@@ -51,5 +51,10 @@ window.brfilms = (() => {
     if (slug && matchMedia("(pointer: coarse)").matches) return `https://watch.plex.tv/movie/${slug}`;
     return `https://app.plex.tv/desktop/#!/server/${plex.servidor}/details?key=${encodeURIComponent("/library/metadata/" + k)}`;
   }
-  return { compartilha, temPlex, plexUrl };
+  // botão preto "▶ Assistir no Plex" (antes da sinopse), como o Buscar da home
+  function botaoPlex(plex, id) {
+    const u = plexUrl(plex, id);
+    return u ? `<a class="assistir" target="_blank" rel="noopener" href="${u.replace(/"/g, "&quot;")}"><span aria-hidden="true">▶</span> Assistir no Plex</a>` : "";
+  }
+  return { compartilha, temPlex, plexUrl, botaoPlex };
 })();

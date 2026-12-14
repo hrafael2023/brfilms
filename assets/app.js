@@ -609,12 +609,11 @@
     const links = [];
     const a = auto[f.id] || {};
     const tmdbId = x.tmdb || a.tmdb, imdbId = x.imdb || a.imdb;
-    const plexLink = brfilms.plexUrl(plex, f.id);
-    if (plexLink) links.push(`<a class="passo" target="_blank" rel="noopener" href="${esc(plexLink)}">Plex ↗</a>`);
     if (tmdbId) links.push(`<a class="passo" target="_blank" rel="noopener" href="https://www.themoviedb.org/movie/${tmdbId}">TMDB ↗</a>`);
     if (imdbId) links.push(`<a class="passo" target="_blank" rel="noopener" href="https://www.imdb.com/title/${esc(imdbId)}/">IMDb ↗</a>`);
     if (x.wd) links.push(`<a class="passo" target="_blank" rel="noopener" href="https://www.wikidata.org/wiki/${esc(x.wd)}">Wikidata ↗</a>`);
     $("#fi-links").innerHTML = links.join("");
+    $("#fi-assistir").innerHTML = brfilms.botaoPlex(plex, f.id);
     if (location.hash !== "#" + f.id) history.replaceState(null, "", location.pathname + location.search + "#" + f.id);   // caminho inteiro: o <base> do catálogo mandaria "#id" para a home
     $("#ficha .compartilha").fecha?.();
     const o = ordem(), pos = o.indexOf(f.id);

@@ -175,13 +175,14 @@ def gerar_filmes():
         {comp}
         <span class="ficha-links">{"".join(links)}</span>
       </div>
+      <div class="assistir-lugar"></div>
       {f'<p class="sinopse">{e(x["sin"])}</p>' if x.get("sin") else ""}
       <dl class="ficha-dados">{"".join(f"<dt>{k_}</dt><dd>{v}</dd>" for k_, v in dados)}</dl>
     </div>
   </article>
 </main>
 <script src="{comum}"></script>
-<script src="assets/filme.js?v=1"></script>
+<script src="assets/filme.js?v=2"></script>
 </body>
 </html>
 """

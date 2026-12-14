@@ -457,3 +457,10 @@ button:disabled { opacity: .5; cursor: progress; }
 @media (max-width: 820px) { .filme-pagina { grid-template-columns: 1fr; } .filme-pagina-img .poster { width: min(70%, 320px); } }
 .ficha-acoes .compartilha-painel { right: auto; left: 0; }   /* na página do filme o botão fica à esquerda */
 dialog.ficha:focus { outline: none; }
+/* ▶ Assistir no Plex: botão preto, como o Buscar da home */
+.assistir {
+  display: inline-flex; align-items: center; gap: 10px; height: 48px; padding: 0 24px; margin: 0 0 22px;
+  background: var(--ink); color: var(--paper); font-weight: 600; font-size: 15px; text-decoration: none;
+}
+.assistir span { font-size: 12px; }
+.assistir:hover { background: #333; }
