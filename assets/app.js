@@ -33,6 +33,7 @@
     const a = auto[f.id];
     if (!a) return null;
     if (a.fonte === "tmdb") return { src: a.u, fonte: `https://www.themoviedb.org/movie/${a.tmdb}`, nome: "TMDB" };
+    if (a.fonte === "ingresso") return { src: a.u, fonte: `https://www.ingresso.com/filme/${a.ingresso}`, nome: "ingresso.com" };
     return { src: a.u, nome: a.imdb ? "IMDb" : "Wikipédia", fonte: a.imdb ? `https://www.imdb.com/title/${a.imdb}/` : a.wiki ? `https://${a.wiki.split(":")[0]}.wikipedia.org/wiki/${encodeURIComponent(a.wiki.slice(3).replace(/ /g, "_"))}` : a.u };
   }
   function htmlPoster(f, carregar = "lazy") {
@@ -371,7 +372,7 @@
     }
     const top = [...diretores].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "pt")).slice(0, 25);
     // pôsteres
-    const fontes = { tmdb: 0, imdb: 0, manual: 0, wiki: 0 };
+    const fontes = { tmdb: 0, imdb: 0, ingresso: 0, manual: 0, wiki: 0 };
     let sem = 0;
     for (const f of filmes) {
       const m = manuais[f.id];
@@ -460,7 +461,7 @@
 
   function graficoPosteres(fontes, sem) {
     const total = filmes.length;
-    const partes = [["TMDB", fontes.tmdb, "#257de0"], ["IMDb", fontes.imdb, "#f47230"], ["Escolhidos à mão", fontes.manual, "#00b894"], ["Wikipédia", fontes.wiki, "#f2a600"]].filter((p) => p[1]);
+    const partes = [["TMDB", fontes.tmdb, "#257de0"], ["IMDb", fontes.imdb, "#f47230"], ["ingresso.com", fontes.ingresso, "#00b894"], ["Escolhidos à mão", fontes.manual, "#f2a600"], ["Wikipédia", fontes.wiki, "#ee7fac"]].filter((p) => p[1]);
     const com = partes.reduce((s, p) => s + p[1], 0);
     return `<p style="margin:0 0 6px;font-size:28px;font-weight:700;letter-spacing:-.03em">${Math.round((com / total) * 100)}% <span style="font-size:14px;font-weight:500;color:var(--muted);letter-spacing:0">com pôster</span></p>
       <div class="cobertura">${partes.map(([n, v, c]) => `<span style="width:${(v / total) * 100}%;background:${c}" data-dica="<b>${n}</b> · ${plural(v, "pôster", "pôsteres")}"></span>`).join("")}<span style="flex:1;background:var(--tile-2)" data-dica="<b>Sem pôster</b> · ${plural(sem, "filme", "filmes")}"></span></div>
@@ -568,8 +569,6 @@
     if (tmdbId) links.push(`<a class="passo" target="_blank" rel="noopener" href="https://www.themoviedb.org/movie/${tmdbId}">TMDB ↗</a>`);
     if (imdbId) links.push(`<a class="passo" target="_blank" rel="noopener" href="https://www.imdb.com/title/${esc(imdbId)}/">IMDb ↗</a>`);
     if (x.wd) links.push(`<a class="passo" target="_blank" rel="noopener" href="https://www.wikidata.org/wiki/${esc(x.wd)}">Wikidata ↗</a>`);
-    const p = poster(f);
-    if (p && (p.manual || p.nome === "Wikipédia")) links.push(`<a class="passo" target="_blank" rel="noopener" href="${esc(p.fonte)}">${p.manual ? "Imagem" : "Wikipédia"} ↗</a>`);
     $("#fi-links").innerHTML = links.join("");
     if (location.hash !== "#" + f.id) history.replaceState(null, "", location.pathname + location.search + "#" + f.id);   // caminho inteiro: o <base> do catálogo mandaria "#id" para a home
     if (!$("#ficha").open) $("#ficha").showModal();
@@ -702,6 +701,10 @@
     atual = f;
     $("#ed-filme").textContent = `${f.t} · ${[f.a, f.d.join(", ")].filter(Boolean).join(" · ")}`;
     $("#ed-atual").innerHTML = htmlPoster(f, "eager");
+    // de onde veio o pôster atual (escolhido à mão ou da Wikipédia): link para a imagem original
+    const pa = poster(f);
+    $("#ed-legenda").innerHTML = pa && (pa.manual || pa.nome === "Wikipédia")
+      ? `atual · <a target="_blank" rel="noopener" href="${esc(pa.fonte)}">${pa.manual ? "Imagem" : "Wikipédia"} ↗</a>` : "atual";
     $("#ed-termo").value = f.t;
     $("#ed-url").value = ""; $("#ed-nova").innerHTML = ""; $("#ed-manual").open = false; $("#ed-salvar").hidden = true;
     $("#ed-token-box").hidden = !!tokenGH();
@@ -711,6 +714,7 @@
     const g = `${f.t} ${f.a || ""} ${f.d[0] || ""} filme cartaz poster`;
     $("#ed-google").href = `https://www.google.com/search?tbm=isch&q=${encodeURIComponent(g)}`;
     $("#ed-imdb").href = `https://www.imdb.com/find/?s=tt&q=${encodeURIComponent(f.t)}`;
+    $("#ed-ingresso").href = `https://www.ingresso.com/busca?q=${encodeURIComponent(f.t)}`;
     mensagemEd("");
     if (!$("#editor").open) $("#editor").showModal();
     mostrarCandidatas(f);

@@ -158,7 +158,7 @@
     <h3 id="ed-titulo">Trocar pôster</h3>
     <p class="ed-filme" id="ed-filme"></p>
     <div class="ed-topo">
-      <figure class="ed-atual"><div id="ed-atual"></div><figcaption>atual</figcaption></figure>
+      <figure class="ed-atual"><div id="ed-atual"></div><figcaption id="ed-legenda">atual</figcaption></figure>
       <div class="ed-instrucao">
         <p>Clique no pôster certo para trocar.</p>
         <label class="ed-termo">Procurar por
@@ -168,6 +168,7 @@
           <button type="button" class="ed-fonte" id="ed-buscar">Procurar de novo</button>
           <a class="ed-fonte" id="ed-google" target="_blank" rel="noopener" title="Abre o Google Imagens em outra aba">Google Imagens ↗</a>
           <a class="ed-fonte" id="ed-imdb" target="_blank" rel="noopener">IMDb ↗</a>
+          <a class="ed-fonte" id="ed-ingresso" target="_blank" rel="noopener" title="Abre a busca do ingresso.com em outra aba">ingresso.com ↗</a>
         </div>
       </div>
     </div>
@@ -207,7 +208,7 @@
 <dialog class="editor" id="dlg-atualizar" aria-labelledby="at-titulo">
   <form method="dialog">
     <h3 id="at-titulo">Atualizar o catálogo</h3>
-    <p class="ed-filme">Lê a planilha, confere o que há de novo, procura pôsteres e dados (TMDB, depois IMDb) e republica o site. Leva de 1 a 10 minutos; pode deixar esta janela aberta para ver o resultado.</p>
+    <p class="ed-filme">Lê a planilha, confere o que há de novo, procura pôsteres e dados (TMDB, IMDb e ingresso.com) e republica o site. Leva de 1 a 10 minutos; pode deixar esta janela aberta para ver o resultado.</p>
     <div id="at-token-box" class="ed-token" hidden>
       <label>Token do GitHub
         <input id="at-token" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…">
@@ -222,6 +223,6 @@
   </form>
 </dialog>
 
-<script src="assets/app.js?v=6"></script>
+<script src="assets/app.js?v=7"></script>
 </body>
 </html>
