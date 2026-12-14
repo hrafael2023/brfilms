@@ -571,7 +571,7 @@
     const p = poster(f);
     if (p && (p.manual || p.nome === "Wikipédia")) links.push(`<a class="passo" target="_blank" rel="noopener" href="${esc(p.fonte)}">${p.manual ? "Imagem" : "Wikipédia"} ↗</a>`);
     $("#fi-links").innerHTML = links.join("");
-    if (location.hash !== "#" + f.id) history.replaceState(null, "", "#" + f.id);
+    if (location.hash !== "#" + f.id) history.replaceState(null, "", location.pathname + location.search + "#" + f.id);   // caminho inteiro: o <base> do catálogo mandaria "#id" para a home
     if (!$("#ficha").open) $("#ficha").showModal();
   }
   function fecharFicha() { $("#ficha").close(); }

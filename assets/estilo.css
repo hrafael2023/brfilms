@@ -269,6 +269,16 @@ dialog::backdrop { background: rgba(14, 20, 18, .45); }
 .fechar { position: absolute; top: 8px; right: 8px; width: 40px; height: 40px; border: 0; background: transparent; font-size: 26px; line-height: 1; cursor: pointer; z-index: 1; }
 .ficha-corpo { display: grid; grid-template-columns: minmax(200px, 340px) 1fr; gap: clamp(20px, 3vw, 40px); padding: clamp(20px, 3vw, 36px); }
 .ficha-poster .poster { box-shadow: 0 12px 30px var(--sombra); }
+/* editar pôster: lápis discreto no canto do pôster */
+.ficha-poster { position: relative; }
+.editar-poster {
+  position: absolute; right: 8px; bottom: 8px; width: 32px; height: 32px; display: grid; place-items: center;
+  border: 0; border-radius: 50%; background: rgba(255,255,255,.82); color: var(--ink); cursor: pointer;
+  opacity: .55; transition: opacity .15s, background .15s; box-shadow: 0 1px 4px rgba(0,0,0,.18);
+}
+.editar-poster svg { width: 16px; height: 16px; }
+.ficha-poster:hover .editar-poster, .editar-poster:focus-visible { opacity: 1; }
+.editar-poster:hover { background: #fff; }
 .ficha-poster .poster.falta b { font-size: 20px; }
 .ficha-info h2 { margin: 0 0 18px; font-size: clamp(24px, 3vw, 36px); line-height: 1.1; letter-spacing: -.03em; padding-right: 30px; }
 .ficha-dados { display: grid; grid-template-columns: auto 1fr; gap: 8px 18px; margin: 0 0 24px; font-size: 15px; }
