@@ -1,27 +1,43 @@
 #!/usr/bin/env python3
-"""Lê a planilha de filmes e procura os pôsteres.
+"""Lê a planilha de filmes, encontra as novidades e procura pôsteres e dados.
 
 1. Baixa a aba "Full List" da planilha em CSV e gera data/filmes.json.
-2. Para cada filme sem pôster, procura no IMDb (sugestões de título, sem chave)
-   e guarda em data/posteres.json. Os não encontrados vão para
-   data/posteres-falhas.json e são tentados de novo depois de 30 dias.
+2. Para cada filme sem pôster, procura nesta ordem:
+   a. TMDB (precisa da chave TMDB_API_KEY): busca por título e ano e só aceita
+      filme com o Brasil entre os países de produção. Guarda pôster, sinopse,
+      título original e os códigos TMDB/IMDb.
+   b. IMDb (sugestões de título, sem chave): só aceita se o TMDB confirmar que o
+      filme é brasileiro ou, quando o TMDB não conhece o filme, se o título for
+      quase igual e o ano bater.
+   Todos os filmes da coleção são brasileiros: casar com filme estrangeiro é erro.
+3. Grava data/posteres.json, data/dados.json (sinopse etc.) e
+   data/atualizacao.json (resumo: filmes novos, removidos, pôsteres achados).
+   Os não encontrados vão para data/posteres-falhas.json e são tentados de novo
+   depois de 30 dias.
 
-Pôsteres trocados à mão (data/posteres-manuais.json) têm prioridade e
-são tratados por scripts/posteres_manuais.py.
+Pôsteres trocados à mão (data/posteres-manuais.json) têm prioridade e são
+tratados por scripts/posteres_manuais.py.
+
+A chave do TMDB vem da variável TMDB_API_KEY ou do arquivo .env.local
+(TMDB_API_KEY=...). Aceita a "API Key" (v3) ou o "API Read Access Token" (v4).
 
 Uso:
     python3 scripts/atualizar.py              # tudo
     python3 scripts/atualizar.py --limite 300 # no máximo 300 buscas novas
     python3 scripts/atualizar.py --sem-busca  # só a planilha
+    python3 scripts/atualizar.py --refazer    # procura de novo todos os pôsteres automáticos
 """
 import argparse
 import csv
 import io
 import json
+import os
 import re
 import sys
+import threading
 import time
 import unicodedata
+import urllib.error
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -35,9 +51,12 @@ PLANILHA = "1SHkJJYqFDblKCFQUvKrxj-LmaW4rUn1YEQaY5I_VTAc"
 ABA = "2076682460"  # Full List
 CSV_URL = f"https://docs.google.com/spreadsheets/d/{PLANILHA}/export?format=csv&gid={ABA}"
 UA = "brfilms/1.0 (catalogo pessoal; https://github.com/hrafael2023/brfilms)"
-TIPOS_OK = {"movie", "short", "tvMovie", "video", "tvSpecial", "tvShort", "musicVideo", "tvMiniSeries", "documentary"}
+TMDB = "https://api.themoviedb.org/3"
+TMDB_IMG = "https://image.tmdb.org/t/p/w342"
+TIPOS_IMDB = {"movie", "short", "tvMovie", "video", "tvSpecial", "tvShort", "documentary"}
 
 
+# ---------------------------------------------------------------- utilidades
 def norm(s):
     s = unicodedata.normalize("NFD", s or "").encode("ascii", "ignore").decode().lower()
     return re.sub(r"[^a-z0-9]+", " ", s).strip()
@@ -45,6 +64,13 @@ def norm(s):
 
 def slug(s):
     return norm(s).replace(" ", "-")[:70].strip("-")
+
+
+def parecido(a, b):
+    a, b = norm(a), norm(b)
+    if not a or not b:
+        return 0.0
+    return SequenceMatcher(None, a, b).ratio()
 
 
 def minutos(d):
@@ -56,18 +82,52 @@ def minutos(d):
     return None
 
 
-def baixar(url, tentativas=3):
+def chave_tmdb():
+    if os.environ.get("TMDB_API_KEY"):
+        return os.environ["TMDB_API_KEY"].strip()
+    env = RAIZ / ".env.local"
+    if env.exists():
+        for linha in env.read_text().splitlines():
+            if linha.strip().startswith("TMDB_API_KEY="):
+                return linha.split("=", 1)[1].strip().strip('"').strip("'")
+    return ""
+
+
+CHAVE = chave_tmdb()
+
+
+def baixar(url, cabecalhos=None, tentativas=4):
     for t in range(tentativas):
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "pt-BR,pt;q=0.9,en;q=0.5"})
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "pt-BR,pt;q=0.9,en;q=0.5", **(cabecalhos or {})})
             with urllib.request.urlopen(req, timeout=30) as r:
                 return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code in (401, 404):
+                raise
+            if t == tentativas - 1:
+                raise
+            time.sleep(int(e.headers.get("Retry-After", 0) or 0) or 2 * (t + 1))
         except Exception:  # noqa: BLE001
             if t == tentativas - 1:
                 raise
             time.sleep(2 * (t + 1))
 
 
+def ler_json(nome, padrao):
+    try:
+        return json.loads((DADOS / nome).read_text())
+    except (FileNotFoundError, json.JSONDecodeError):
+        return padrao
+
+
+def gravar_json(nome, dados, compacto=False):
+    txt = json.dumps(dados, ensure_ascii=False, separators=(",", ":") if compacto else None,
+                     indent=None if compacto else 1, sort_keys=not compacto)
+    (DADOS / nome).write_text(txt + "\n")
+
+
+# ---------------------------------------------------------------- planilha
 def ler_planilha():
     texto = baixar(CSV_URL).decode("utf-8")
     linhas = list(csv.reader(io.StringIO(texto)))
@@ -96,20 +156,120 @@ def ler_planilha():
     return filmes
 
 
-def ler_json(nome, padrao):
+# ---------------------------------------------------------------- TMDB
+_trava = threading.Lock()
+_ultimo = [0.0]
+
+
+def tmdb(caminho, **params):
+    if not CHAVE:
+        return None
+    cab = {"Accept": "application/json"}
+    if CHAVE.startswith("eyJ"):  # token v4
+        cab["Authorization"] = f"Bearer {CHAVE}"
+    else:
+        params["api_key"] = CHAVE
+    url = f"{TMDB}{caminho}?{urllib.parse.urlencode(params)}"
+    with _trava:  # no máximo ~25 pedidos por segundo
+        espera = _ultimo[0] + 0.04 - time.time()
+        if espera > 0:
+            time.sleep(espera)
+        _ultimo[0] = time.time()
     try:
-        return json.loads((DADOS / nome).read_text())
-    except (FileNotFoundError, json.JSONDecodeError):
-        return padrao
+        return json.loads(baixar(url, cab))
+    except urllib.error.HTTPError as e:
+        if e.code == 401:
+            sys.exit("O TMDB recusou a chave (TMDB_API_KEY).")
+        return None
+    except Exception:  # noqa: BLE001
+        return None
 
 
-def gravar_json(nome, dados, compacto=False):
-    txt = json.dumps(dados, ensure_ascii=False, separators=(",", ":") if compacto else None, indent=None if compacto else 1, sort_keys=not compacto)
-    (DADOS / nome).write_text(txt + "\n")
+_detalhes = {}
 
 
-def imagem_pequena(url):
-    # IMDb serve redimensionado trocando o sufixo: ._V1_.jpg → ._V1_QL75_UX380_.jpg
+def tmdb_detalhes(tid):
+    if tid not in _detalhes:
+        _detalhes[tid] = tmdb(f"/movie/{tid}", language="pt-BR", append_to_response="external_ids,images",
+                              include_image_language="pt,en,null") or {}
+    return _detalhes[tid]
+
+
+def brasileiro(det):
+    paises = {p.get("iso_3166_1") for p in det.get("production_countries", [])} | set(det.get("origin_country", []))
+    return "BR" in paises
+
+
+def ano_de(data):
+    return int(data[:4]) if data and data[:4].isdigit() else None
+
+
+def nota_ano(f, y):
+    if not f["a"] or not y:
+        return 0.5
+    dif = abs(y - f["a"])
+    return {0: 1.0, 1: 0.85, 2: 0.6}.get(dif, 0)
+
+
+def poster_de(det):
+    if det.get("poster_path"):
+        return det["poster_path"]
+    # sem pôster principal: qualquer pôster da galeria
+    for p in (det.get("images") or {}).get("posters", []):
+        if p.get("file_path"):
+            return p["file_path"]
+    return None
+
+
+def procurar_tmdb(f):
+    """Devolve (resultado ou None, dados do filme brasileiro casado ou None)."""
+    vistos, cands = set(), []
+    buscas = [dict(query=f["t"], year=f["a"])] if f["a"] else []
+    buscas.append(dict(query=f["t"]))
+    for b in buscas:
+        r = tmdb("/search/movie", language="pt-BR", include_adult="true", **{k: v for k, v in b.items() if v})
+        for c in (r or {}).get("results", []):
+            if c["id"] in vistos:
+                continue
+            vistos.add(c["id"])
+            sim = max(parecido(f["t"], c.get("title")), parecido(f["t"], c.get("original_title")))
+            na = nota_ano(f, ano_de(c.get("release_date")))
+            if sim >= 0.6 and na:
+                cands.append((na * (0.5 + 0.5 * sim), c))
+        if any(n >= 0.9 for n, _ in cands):
+            break
+    for n, c in sorted(cands, key=lambda x: -x[0])[:4]:
+        det = tmdb_detalhes(c["id"])
+        if not det or not brasileiro(det):
+            continue
+        imdb_id = (det.get("external_ids") or {}).get("imdb_id") or det.get("imdb_id")
+        dados = {"tmdb": det["id"], "imdb": imdb_id or None, "sin": (det.get("overview") or "").strip() or None,
+                 "to": det.get("original_title"), "tit": det.get("title"), "y": ano_de(det.get("release_date"))}
+        caminho = poster_de(det)
+        if caminho:
+            return {"u": TMDB_IMG + caminho, "fonte": "tmdb", "tmdb": det["id"], "imdb": dados["imdb"],
+                    "tit": det.get("title"), "y": dados["y"], "conf": round(n, 2)}, dados
+        return None, dados
+    return None, None
+
+
+def pais_pelo_imdb(tt):
+    """'BR', 'outro' ou None (TMDB não conhece o filme)."""
+    r = tmdb(f"/find/{tt}", external_source="imdb_id")
+    if not r or not CHAVE:
+        return None
+    lst = r.get("movie_results") or r.get("tv_results") or []
+    if not lst:
+        return None
+    det = tmdb_detalhes(lst[0]["id"]) if r.get("movie_results") else {}
+    if not det:
+        return None
+    return "BR" if brasileiro(det) else "outro"
+
+
+# ---------------------------------------------------------------- IMDb
+def imagem_imdb(url):
+    # o IMDb serve redimensionado trocando o sufixo: ._V1_.jpg → ._V1_QL75_UX380_.jpg
     return re.sub(r"\._V1_.*\.jpg$", "._V1_QL75_UX380_.jpg", url)
 
 
@@ -124,133 +284,116 @@ def sugestoes(q):
         return []
 
 
-def nota(f, c):
-    """Quão provável é que o resultado c do IMDb seja o filme f (0 = descarta)."""
-    if not c.get("i", {}).get("imageUrl") or not str(c.get("id", "")).startswith("tt"):
-        return 0
-    if c.get("qid") and c["qid"] not in TIPOS_OK:
-        return 0
-    y = c.get("y")
-    if f["a"] and y:
-        dif = abs(y - f["a"])
-        if dif > 2:
-            return 0
-        pa = {0: 1.0, 1: 0.8, 2: 0.5}[dif]
-    elif f["a"]:
-        pa = 0.3
-    else:
-        pa = 0.6
-    sim = SequenceMatcher(None, norm(f["t"]), norm(c.get("l", ""))).ratio()
-    # títulos diferentes (ex.: tradução em inglês) ficam de fora: melhor sem pôster que com o errado
-    return pa * (0.55 + 0.45 * sim) if sim >= 0.6 else 0
-
-
-def wikipedia(f):
-    """Imagem principal do verbete do filme na Wikipédia (pt, depois en)."""
-    alvo = norm(f["t"])
-    for lingua, palavra in (("pt", "filme"), ("en", "film")):
-        q = f'{f["t"]} {palavra} {f["a"] or ""}'
-        url = (f"https://{lingua}.wikipedia.org/w/api.php?action=query&format=json&generator=search&gsrlimit=5"
-               f"&gsrsearch={urllib.parse.quote(q)}&prop=pageimages|extracts&exintro=1&explaintext=1&exchars=600"
-               f"&piprop=thumbnail&pithumbsize=500")
-        try:
-            paginas = json.loads(baixar(url, tentativas=4)).get("query", {}).get("pages", {}).values()
-        except Exception:  # noqa: BLE001
-            return "erro"  # limite de acessos: tenta de novo na próxima rodada
-        time.sleep(0.4)
-        for pg in sorted(paginas, key=lambda x: x.get("index", 99)):
-            img = pg.get("thumbnail", {}).get("source")
-            if not img or re.search(r"\.svg|logo|flag|bandeira", img, re.I):
+def procurar_imdb(f, imdb_conhecido=None):
+    if imdb_conhecido:  # o TMDB já disse qual é o filme (brasileiro), só falta a imagem
+        for c in sugestoes(imdb_conhecido):
+            if c.get("id") == imdb_conhecido and c.get("i", {}).get("imageUrl"):
+                return {"u": imagem_imdb(c["i"]["imageUrl"]), "fonte": "imdb", "imdb": c["id"], "tit": c.get("l"), "y": c.get("y"), "conf": 1.0}
+    cands, vistos = [], set()
+    for q in (f["t"], f"{f['t']} {f['a'] or ''}"):
+        for c in sugestoes(q):
+            if c.get("id") in vistos or not str(c.get("id", "")).startswith("tt") or not c.get("i", {}).get("imageUrl"):
                 continue
-            titulo = norm(re.sub(r"\(.*?\)", "", pg.get("title", "")))
-            texto = norm(pg.get("extract", ""))
-            if SequenceMatcher(None, alvo, titulo).ratio() < 0.85:
+            vistos.add(c["id"])
+            if c.get("qid") and c["qid"] not in TIPOS_IMDB:
                 continue
-            if f["a"] and str(f["a"]) not in texto:
-                continue
-            if not re.search(r"\b(filme|film|documentario|documentary|curta|longa)\b", texto):
-                continue
-            return {"u": img, "wiki": f'{lingua}:{pg["title"]}', "tit": pg["title"], "conf": 0.7}
+            sim = parecido(f["t"], c.get("l"))
+            na = nota_ano(f, c.get("y"))
+            if sim >= 0.6 and na:
+                cands.append((na * (0.5 + 0.5 * sim), sim, c))
+        if any(n >= 0.9 for n, _, _ in cands):
+            break
+    for n, sim, c in sorted(cands, key=lambda x: -x[0])[:3]:
+        pais = pais_pelo_imdb(c["id"])
+        if pais == "outro":
+            continue  # filme estrangeiro: errado
+        if pais is None and not (sim >= 0.9 and nota_ano(f, c.get("y")) >= 0.85):
+            continue  # sem como confirmar o país: só aceita se for quase idêntico
+        return {"u": imagem_imdb(c["i"]["imageUrl"]), "fonte": "imdb", "imdb": c["id"], "tit": c.get("l"), "y": c.get("y"),
+                "conf": round(n * (1 if pais == "BR" else 0.8), 2)}
     return None
 
 
-def procurar_imdb(f):
-    melhores = []
-    for q in (f["t"], f"{f['t']} {f['a'] or ''}"):
-        for c in sugestoes(q):
-            n = nota(f, c)
-            if n:
-                melhores.append((n, c))
-        if melhores and max(m[0] for m in melhores) >= 0.75:
-            break
-    if not melhores:
-        return None
-    n, c = max(melhores, key=lambda m: m[0])
-    if n < 0.45:
-        return None
-    return {"u": imagem_pequena(c["i"]["imageUrl"]), "imdb": c["id"], "tit": c.get("l"), "y": c.get("y"), "conf": round(n, 2)}
+def procurar(f):
+    r, dados = procurar_tmdb(f)
+    if not r:
+        r = procurar_imdb(f, (dados or {}).get("imdb"))
+    return r, dados
 
 
+# ---------------------------------------------------------------- principal
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--limite", type=int, default=100000)
     ap.add_argument("--sem-busca", action="store_true")
+    ap.add_argument("--refazer", action="store_true", help="procura de novo todos os pôsteres automáticos")
     ap.add_argument("--paralelo", type=int, default=6)
     args = ap.parse_args()
 
+    antes = {f["id"] for f in ler_json("filmes.json", [])}
     filmes = ler_planilha()
-    gravar_json("filmes.json", filmes, compacto=True)
-    print(f"{len(filmes)} filmes na planilha.")
-    if args.sem_busca:
-        return
-
-    posteres = ler_json("posteres.json", {})
-    falhas = ler_json("posteres-falhas.json", {})
-    agora = datetime.now(timezone.utc)
     ids = {f["id"] for f in filmes}
+    novos = [f for f in filmes if f["id"] not in antes]
+    removidos = len(antes - ids) if antes else 0
+    gravar_json("filmes.json", filmes, compacto=True)
+    print(f"{len(filmes)} filmes na planilha ({len(novos) if antes else len(filmes)} novos, {removidos} removidos).")
+    if not CHAVE:
+        print("Aviso: sem TMDB_API_KEY; procurando só no IMDb, sem conferir o país.", file=sys.stderr)
+
+    posteres = {} if args.refazer else ler_json("posteres.json", {})
+    dados = ler_json("dados.json", {})
+    falhas = {} if args.refazer else ler_json("posteres-falhas.json", {})
     posteres = {k: v for k, v in posteres.items() if k in ids}
+    dados = {k: v for k, v in dados.items() if k in ids}
     falhas = {k: v for k, v in falhas.items() if k in ids}
+    agora = datetime.now(timezone.utc)
+    achados = 0
 
-    def vencida(k):
-        try:
-            return agora - datetime.fromisoformat(falhas[k]) > timedelta(days=30)
-        except Exception:  # noqa: BLE001
-            return True
+    if not args.sem_busca:
+        def vencida(k):
+            try:
+                return agora - datetime.fromisoformat(falhas[k]) > timedelta(days=30)
+            except Exception:  # noqa: BLE001
+                return True
 
-    fila = [f for f in filmes if f["id"] not in posteres and (f["id"] not in falhas or vencida(f["id"]))][: args.limite]
-    print(f"Procurando {len(fila)} pôsteres no IMDb…")
-    achados, sem = 0, []
-    with ThreadPoolExecutor(args.paralelo) as ex:
-        for i, (f, r) in enumerate(zip(fila, ex.map(procurar_imdb, fila)), 1):
-            if r:
-                posteres[f["id"]] = r
-                falhas.pop(f["id"], None)
-                achados += 1
-            else:
-                sem.append(f)
-            if i % 250 == 0:
-                print(f"  IMDb {i}/{len(fila)} ({achados} achados)", flush=True)
-                gravar_json("posteres.json", posteres)
-    gravar_json("posteres.json", posteres)
-    # a Wikipédia limita acessos: uma busca por vez, com pausa
-    print(f"Procurando {len(sem)} na Wikipédia…", flush=True)
-    for i, f in enumerate(sem, 1):
-        r = wikipedia(f)
-        if r == "erro":
-            continue
-        if r:
-            posteres[f["id"]] = r
-            falhas.pop(f["id"], None)
-            achados += 1
-        else:
-            falhas[f["id"]] = agora.isoformat(timespec="seconds")
-        if i % 250 == 0:
-            print(f"  Wikipédia {i}/{len(sem)} ({achados} achados)", flush=True)
-            gravar_json("posteres.json", posteres)
-            gravar_json("posteres-falhas.json", falhas)
-    gravar_json("posteres.json", posteres)
-    gravar_json("posteres-falhas.json", falhas)
-    print(f"Achados agora: {achados}. Com pôster: {len(posteres)}/{len(filmes)}.")
+        fila = [f for f in filmes if f["id"] not in posteres and (f["id"] not in falhas or vencida(f["id"]))][: args.limite]
+        print(f"Procurando {len(fila)} pôsteres (TMDB, depois IMDb)…", flush=True)
+        with ThreadPoolExecutor(args.paralelo) as ex:
+            for i, (f, (r, d)) in enumerate(zip(fila, ex.map(procurar, fila)), 1):
+                if d:
+                    dados[f["id"]] = {k: v for k, v in d.items() if v}
+                if r:
+                    posteres[f["id"]] = r
+                    falhas.pop(f["id"], None)
+                    achados += 1
+                else:
+                    falhas[f["id"]] = agora.isoformat(timespec="seconds")
+                if i % 250 == 0:
+                    print(f"  {i}/{len(fila)} ({achados} achados)", flush=True)
+                    gravar_json("posteres.json", posteres)
+                    gravar_json("posteres-falhas.json", falhas)
+                    gravar_json("dados.json", dados)
+        gravar_json("posteres.json", posteres)
+        gravar_json("posteres-falhas.json", falhas)
+        gravar_json("dados.json", dados)
+
+    fontes = {}
+    for v in posteres.values():
+        fontes[v.get("fonte", "imdb")] = fontes.get(v.get("fonte", "imdb"), 0) + 1
+    resumo = {
+        "em": agora.isoformat(timespec="seconds"),
+        "total": len(filmes),
+        "novos": [f["id"] for f in novos] if antes else [],
+        "removidos": removidos,
+        "posteres_achados": achados,
+        "com_poster": len(posteres),
+        "fontes": fontes,
+    }
+    atual = ler_json("atualizacao.json", {})
+    # só regrava quando algo mudou, para não gerar commit à toa
+    if {k: v for k, v in atual.items() if k != "em"} != {k: v for k, v in resumo.items() if k != "em"}:
+        gravar_json("atualizacao.json", resumo)
+    print(f"Pôsteres achados agora: {achados}. Com pôster: {len(posteres)}/{len(filmes)} {fontes}.")
 
 
 if __name__ == "__main__":

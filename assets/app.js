@@ -5,6 +5,7 @@
   const REPO = "hrafael2023/brfilms";
   const ARQ_MANUAIS = "data/posteres-manuais.json";
   const CHAVE_TOKEN = "brfilms-gh-token";
+  const CHAVE_TMDB = "brfilms-tmdb";
   const POR_PAGINA = 120;
 
   const norm = (s) => (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
@@ -20,7 +21,7 @@
     return t >= 60 ? `${Math.floor(t / 60)}h${String(t % 60).padStart(2, "0")}` : `${t} min`;
   };
 
-  let filmes = [], porId = new Map(), auto = {}, manuais = {};
+  let filmes = [], porId = new Map(), auto = {}, manuais = {}, extras = {}, ultima = {};
   let lista = [], mostrados = 0;
 
   // ---------- pôster de cada filme ----------
@@ -29,7 +30,8 @@
     if (m) return m.nenhum ? null : { src: m.arquivo || m.url, fonte: m.url, manual: true };
     const a = auto[f.id];
     if (!a) return null;
-    return { src: a.u, fonte: a.imdb ? `https://www.imdb.com/title/${a.imdb}/` : a.wiki ? `https://${a.wiki.split(":")[0]}.wikipedia.org/wiki/${encodeURIComponent(a.wiki.slice(3).replace(/ /g, "_"))}` : a.u };
+    if (a.fonte === "tmdb") return { src: a.u, fonte: `https://www.themoviedb.org/movie/${a.tmdb}`, nome: "TMDB" };
+    return { src: a.u, nome: a.imdb ? "IMDb" : "Wikipédia", fonte: a.imdb ? `https://www.imdb.com/title/${a.imdb}/` : a.wiki ? `https://${a.wiki.split(":")[0]}.wikipedia.org/wiki/${encodeURIComponent(a.wiki.slice(3).replace(/ /g, "_"))}` : a.u };
   }
   function htmlPoster(f, carregar = "lazy") {
     const p = poster(f);
@@ -49,13 +51,15 @@
   // ---------- carregar ----------
   async function carregar() {
     const json = (u, padrao) => fetch(u, { cache: "no-cache" }).then((r) => (r.ok ? r.json() : padrao)).catch(() => padrao);
-    [filmes, auto, manuais] = await Promise.all([json("data/filmes.json", []), json("data/posteres.json", {}), json(ARQ_MANUAIS, {})]);
+    [filmes, auto, manuais, extras, ultima] = await Promise.all([json("data/filmes.json", []), json("data/posteres.json", {}), json(ARQ_MANUAIS, {}), json("data/dados.json", {}), json("data/atualizacao.json", {})]);
     for (const f of filmes) {
       f.k = metragem(f.m);
       f.n = norm(`${f.t} ${f.d.join(" ")} ${f.a || ""}`);
       porId.set(f.id, f);
     }
+    novosIds = new Set(ultima.novos || []);
     montarFiltros();
+    criarCombos();
     lerEndereco();
     aplicar();
     abrirDoHash();
@@ -74,15 +78,87 @@
     $("#f-ano").insertAdjacentHTML("beforeend", h);
     const conta = new Map();
     for (const f of filmes) for (const d of f.d) conta.set(d, (conta.get(d) || 0) + 1);
-    $("#diretores").innerHTML = [...conta].sort((a, b) => a[0].localeCompare(b[0], "pt")).map(([d, n]) => `<option value="${esc(d)}">${n} ${n > 1 ? "filmes" : "filme"}</option>`).join("");
+    $("#f-diretor").insertAdjacentHTML("beforeend", [...conta].sort((a, b) => a[0].localeCompare(b[0], "pt")).map(([d, n]) => `<option value="${esc(d)}">${esc(d)} (${n})</option>`).join(""));
     const comPoster = filmes.filter((f) => poster(f)).length;
     const ini = anos[0], fim = anos[anos.length - 1];
     $("#rotulo").textContent = `Catálogo · ${ini}–${fim}`;
     $("#sub").textContent = `Filmes brasileiros guardados em 3 HDs externos, de ${fmt(conta.size)} diretores. ${fmt(comPoster)} com pôster.`;
   }
 
+  // ---------- caixas de opções (como no brstamps) ----------
+  // Celular: <select> nativo. Computador: caixa com rolagem interna e campo para filtrar
+  // listas longas. O <select> continua por baixo (é ele que o resto do código lê).
+  function criarCombos() {
+    const desktop = matchMedia("(min-width: 901px) and (pointer: fine)").matches;
+    const prop = Object.getOwnPropertyDescriptor(HTMLSelectElement.prototype, "value");
+    for (const sel of document.querySelectorAll(".filtros-campos select, .ordenar select")) {
+      const embrulho = sel.closest(".campo-lista");
+      const marcaValor = () => embrulho && embrulho.classList.toggle("tem-valor", !!sel.value);
+      let mostra = marcaValor;
+      Object.defineProperty(sel, "value", { get() { return prop.get.call(this); }, set(v) { prop.set.call(this, v); mostra(); } });
+      sel.addEventListener("change", () => mostra());
+      if (!desktop) { marcaValor(); continue; }
+      const caixa = document.createElement("div");
+      caixa.className = "combo";
+      caixa.innerHTML = `<button type="button" class="combo-botao" aria-haspopup="listbox" aria-expanded="false" aria-label="${esc(sel.getAttribute("aria-label"))}"></button>
+        <div class="combo-painel" hidden>
+          <input type="search" class="combo-filtro" placeholder="Filtrar…" aria-label="Filtrar opções" autocomplete="off" hidden>
+          <div class="combo-lista" role="listbox"></div>
+        </div>`;
+      sel.hidden = true;
+      sel.after(caixa);
+      const botao = caixa.querySelector(".combo-botao"), painel = caixa.querySelector(".combo-painel");
+      const filtro = caixa.querySelector(".combo-filtro"), lista = caixa.querySelector(".combo-lista");
+      const opcoes = [...sel.options].map((o) => ({ v: o.value, t: o.textContent, n: norm(o.textContent) }));
+      mostra = () => {
+        marcaValor();
+        const o = sel.options[sel.selectedIndex];
+        botao.textContent = o ? o.textContent.replace(/ \(\d[\d.]*\)$/, "") : "";
+      };
+      const MAX = 300;
+      function desenhaLista() {
+        const q = norm(filtro.value);
+        const achadas = opcoes.filter((o) => !q || !o.v || o.n.includes(q));
+        lista.innerHTML = achadas.slice(0, MAX).map((o) => `<button type="button" role="option" class="combo-op" data-valor="${esc(o.v)}" aria-selected="${o.v === sel.value}">${esc(o.t)}</button>`).join("")
+          + (achadas.length > MAX ? `<p class="combo-mais">e mais ${fmt(achadas.length - MAX)}… digite para filtrar</p>` : "");
+      }
+      const itens = () => [...lista.querySelectorAll(".combo-op")];
+      function abre(sim) {
+        painel.hidden = !sim; botao.setAttribute("aria-expanded", String(sim));
+        if (!sim) return;
+        document.querySelectorAll(".combo-painel").forEach((p) => { if (p !== painel) p.hidden = true; });
+        painel.classList.remove("a-direita");
+        if (painel.getBoundingClientRect().right > document.documentElement.clientWidth - 8) painel.classList.add("a-direita");
+        filtro.value = ""; filtro.hidden = opcoes.length <= 15;
+        desenhaLista();
+        const marcado = lista.querySelector('[aria-selected="true"]');
+        if (marcado) marcado.scrollIntoView({ block: "nearest" });
+        (filtro.hidden ? (marcado || itens()[0]) : filtro).focus({ preventScroll: true });
+      }
+      botao.addEventListener("click", (e) => { e.preventDefault(); abre(painel.hidden); });
+      filtro.addEventListener("input", desenhaLista);
+      lista.addEventListener("click", (e) => {
+        const b = e.target.closest(".combo-op"); if (!b) return;
+        e.preventDefault();
+        sel.value = b.dataset.valor;
+        sel.dispatchEvent(new Event("change", { bubbles: true }));
+        abre(false); botao.focus({ preventScroll: true });
+      });
+      painel.addEventListener("keydown", (e) => {
+        const xs = itens(), i = xs.indexOf(document.activeElement);
+        if (e.key === "Escape") { abre(false); botao.focus({ preventScroll: true }); }
+        else if (e.key === "ArrowDown") { e.preventDefault(); (xs[Math.min(i + 1, xs.length - 1)] || xs[0])?.focus(); }
+        else if (e.key === "ArrowUp") { e.preventDefault(); if (i <= 0 && !filtro.hidden) filtro.focus(); else xs[Math.max(i - 1, 0)]?.focus(); }
+        else if (e.key === "Enter" && document.activeElement === filtro && xs[1]) { e.preventDefault(); xs[1].click(); }
+      });
+      document.addEventListener("click", (e) => { if (!caixa.contains(e.target)) abre(false); });
+      mostra();
+    }
+  }
+
   // ---------- estado no endereço ----------
-  const estado = { q: "", ano: "", diretor: "", metragem: "", ordem: "ano", sem: false };
+  const estado = { q: "", ano: "", diretor: "", metragem: "", ordem: "ano", sem: false, novos: false };
+  let novosIds = new Set();
   function lerEndereco() {
     const p = new URLSearchParams(location.search);
     estado.q = p.get("q") || "";
@@ -91,8 +167,9 @@
     estado.metragem = p.get("metragem") || "";
     estado.ordem = p.get("ordem") || "ano";
     estado.sem = p.get("sem") === "1";
-    $("#q").value = estado.q; $("#f-ano").value = estado.ano; $("#f-diretor").value = estado.diretor; $("#f-diretor-x").hidden = !estado.diretor;
-    $("#f-metragem").value = estado.metragem; $("#ordem").value = estado.ordem; $("#f-sem").checked = estado.sem;
+    estado.novos = p.get("novos") === "1";
+    $("#q").value = estado.q; $("#f-ano").value = estado.ano; $("#f-diretor").value = estado.diretor;
+    $("#f-metragem").value = estado.metragem; $("#ordem").value = estado.ordem; $("#f-sem").setAttribute("aria-checked", String(estado.sem));
   }
   function gravarEndereco() {
     const p = new URLSearchParams();
@@ -102,6 +179,7 @@
     if (estado.metragem) p.set("metragem", estado.metragem);
     if (estado.ordem !== "ano") p.set("ordem", estado.ordem);
     if (estado.sem) p.set("sem", "1");
+    if (estado.novos) p.set("novos", "1");
     const s = p.toString();
     history.replaceState(null, "", (s ? "?" + s : location.pathname) + location.hash);
   }
@@ -118,6 +196,7 @@
       (!dir || f.d.some((d) => norm(d) === dir)) &&
       (!estado.metragem || f.k === estado.metragem) &&
       (!estado.sem || !poster(f)) &&
+      (!estado.novos || novosIds.has(f.id)) &&
       termos.every((t) => f.n.includes(t)));
     const titulo = (a, b) => norm(a.t).localeCompare(norm(b.t));
     const ord = {
@@ -136,8 +215,9 @@
   }
 
   function titular() {
-    const filtrado = estado.q || estado.ano || estado.diretor || estado.metragem || estado.sem;
+    const filtrado = estado.q || estado.ano || estado.diretor || estado.metragem || estado.sem || estado.novos;
     $("#limpar").hidden = !filtrado;
+    $("#titulo").classList.toggle("com-filtros", !!filtrado);
     if (!filtrado) { $("#titulo").textContent = `Todos os ${fmt(filmes.length)} filmes`; return; }
     const n = lista.length;
     const partes = [];
@@ -147,6 +227,7 @@
     if (estado.diretor) frase += ` de ${estado.diretor}`;
     if (estado.ano) frase += /s$/.test(estado.ano) ? ` dos anos ${estado.ano.slice(0, 4)}` : ` de ${estado.ano}`;
     if (estado.sem) frase += " sem pôster";
+    if (estado.novos) frase += " novos na última atualização";
     if (estado.q) frase += ` para “${estado.q}”`;
     $("#titulo").textContent = frase;
   }
@@ -173,23 +254,21 @@
   $("#f-ano").addEventListener("change", (e) => { estado.ano = e.target.value; aplicar(); });
   $("#f-metragem").addEventListener("change", (e) => { estado.metragem = e.target.value; aplicar(); });
   $("#ordem").addEventListener("change", (e) => { estado.ordem = e.target.value; aplicar(); });
-  $("#f-sem").addEventListener("change", (e) => { estado.sem = e.target.checked; aplicar(); });
-  const diretorExato = (v) => { const n = norm(v); return filmes.length && [...$("#diretores").options].find((o) => norm(o.value) === n)?.value; };
-  function definirDiretor(v) {
-    estado.diretor = v; $("#f-diretor").value = v; $("#f-diretor-x").hidden = !v; aplicar();
-  }
-  $("#f-diretor").addEventListener("input", (e) => {
-    const v = e.target.value;
-    $("#f-diretor-x").hidden = !v;
-    const exato = diretorExato(v);
-    if (exato) definirDiretor(exato);
-    else if (!v && estado.diretor) definirDiretor("");
+  $("#f-sem").addEventListener("click", (e) => { estado.sem = !estado.sem; e.currentTarget.setAttribute("aria-checked", String(estado.sem)); aplicar(); });
+  $("#f-diretor").addEventListener("change", (e) => { estado.diretor = e.target.value; aplicar(); });
+  function definirDiretor(v) { estado.diretor = v; $("#f-diretor").value = v; aplicar(); }
+  // × dos campos: volta para "Todos"
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest(".limpa-campo");
+    if (!b) return;
+    e.preventDefault();
+    const campo = b.parentElement.querySelector("select");
+    campo.value = "";
+    campo.dispatchEvent(new Event("change", { bubbles: true }));
   });
-  $("#f-diretor").addEventListener("change", (e) => { const ex = diretorExato(e.target.value); if (!ex && estado.diretor) definirDiretor(""); });
-  $("#f-diretor-x").addEventListener("click", () => definirDiretor(""));
   $("#limpar").addEventListener("click", () => {
-    Object.assign(estado, { q: "", ano: "", diretor: "", metragem: "", sem: false });
-    $("#q").value = ""; $("#f-ano").value = ""; $("#f-diretor").value = ""; $("#f-diretor-x").hidden = true; $("#f-metragem").value = ""; $("#f-sem").checked = false;
+    Object.assign(estado, { q: "", ano: "", diretor: "", metragem: "", sem: false, novos: false });
+    $("#q").value = ""; $("#f-ano").value = ""; $("#f-diretor").value = ""; $("#f-metragem").value = ""; $("#f-sem").setAttribute("aria-checked", "false");
     aplicar();
   });
 
@@ -202,7 +281,7 @@
   function abrirFicha(f) {
     if (!f) return;
     atual = f;
-    $("#fi-poster").innerHTML = htmlPoster(f, "eager");
+    $("#fi-poster").innerHTML = htmlPoster(f, "eager").replace("/t/p/w342/", "/t/p/w500/").replace("_UX380_", "_UX600_");
     $("#fi-ano").textContent = f.a || "Ano desconhecido";
     $("#fi-titulo").textContent = f.t;
     const dados = [
@@ -212,10 +291,18 @@
       ["Metragem", f.k ? `<button type="button" class="link" data-metragem="${f.k}">${NOME_METRAGEM[f.k]}-metragem</button>` : "—"],
       ["Resolução", esc(f.r) || "—"],
     ];
+    const x = extras[f.id] || {};
+    if (x.to && norm(x.to) !== norm(f.t)) dados.splice(1, 0, ["Título original", esc(x.to)]);
+    if (x.sin) dados.push(["Sinopse", `<span class="sinopse">${esc(x.sin)}</span>`]);
     $("#fi-dados").innerHTML = dados.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("");
+    const links = [];
+    const a = auto[f.id] || {};
+    const tmdbId = x.tmdb || a.tmdb, imdbId = x.imdb || a.imdb;
+    if (tmdbId) links.push(`<a class="passo" target="_blank" rel="noopener" href="https://www.themoviedb.org/movie/${tmdbId}">TMDB ↗</a>`);
+    if (imdbId) links.push(`<a class="passo" target="_blank" rel="noopener" href="https://www.imdb.com/title/${esc(imdbId)}/">IMDb ↗</a>`);
     const p = poster(f);
-    $("#fi-fonte").hidden = !p;
-    if (p) { $("#fi-fonte").href = p.fonte; $("#fi-fonte").textContent = p.manual ? "Imagem ↗" : p.fonte.includes("imdb") ? "IMDb ↗" : "Wikipédia ↗"; }
+    if (p && (p.manual || p.nome === "Wikipédia")) links.push(`<a class="passo" target="_blank" rel="noopener" href="${esc(p.fonte)}">${p.manual ? "Imagem" : "Wikipédia"} ↗</a>`);
+    $("#fi-links").innerHTML = links.join("");
     if (location.hash !== "#" + f.id) history.replaceState(null, "", "#" + f.id);
     if (!$("#ficha").open) $("#ficha").showModal();
   }
@@ -289,6 +376,21 @@
       titulo: r.l, ano: r.y || "", fonte: "IMDb", extra: r.s || "",
     }));
   }
+  const chaveTmdb = () => { try { return localStorage.getItem(CHAVE_TMDB) || ""; } catch { return ""; } };
+  async function candidatasTmdb(termo, ano) {
+    const k = chaveTmdb();
+    if (!k) return [];
+    const auth = k.startsWith("eyJ") ? { headers: { Authorization: `Bearer ${k}` } } : {};
+    const chave = k.startsWith("eyJ") ? "" : `&api_key=${encodeURIComponent(k)}`;
+    const busca = async (extra) => (await (await fetch(`https://api.themoviedb.org/3/search/movie?language=pt-BR&include_adult=true&query=${encodeURIComponent(termo)}${extra}${chave}`, auth)).json()).results || [];
+    const res = [...(ano ? await busca(`&year=${ano}`) : []), ...(await busca(""))];
+    // os resultados não trazem o país: o original em português vem primeiro
+    return res.filter((r) => r.poster_path).map((r) => ({
+      mini: `https://image.tmdb.org/t/p/w185${r.poster_path}`, grande: `https://image.tmdb.org/t/p/w500${r.poster_path}`,
+      titulo: r.title + (r.original_title && r.original_title !== r.title ? ` (${r.original_title})` : ""), ano: (r.release_date || "").slice(0, 4),
+      fonte: "TMDB", extra: r.original_language === "pt" ? "em português" : `idioma: ${r.original_language}`, pt: r.original_language === "pt",
+    }));
+  }
   async function candidatasWiki(termo, lingua) {
     const r = await fetch(`https://${lingua}.wikipedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrlimit=8&gsrsearch=${encodeURIComponent(termo + (lingua === "pt" ? " filme" : " film"))}&prop=pageimages&piprop=thumbnail&pithumbsize=600`);
     const d = await r.json();
@@ -303,7 +405,7 @@
     const caixa = $("#ed-opcoes");
     const termo = $("#ed-termo").value.trim() || f.t;
     caixa.innerHTML = `<p class="ed-carregando">Procurando pôsteres…</p>`;
-    const fontes = await Promise.allSettled([candidatasImdb(termo), candidatasImdb(`${termo} ${f.a || ""}`), candidatasWiki(termo, "pt"), candidatasWiki(termo, "en")]);
+    const fontes = await Promise.allSettled([candidatasTmdb(termo, f.a), candidatasImdb(termo), candidatasImdb(`${termo} ${f.a || ""}`), candidatasWiki(termo, "pt")]);
     if (id !== buscaId) return;
     const vistas = new Set();
     candidatas = [];
@@ -312,7 +414,9 @@
       vistas.add(c.grande); candidatas.push(c);
     }
     // ano mais próximo primeiro (IMDb), Wikipédia depois
-    candidatas.sort((a, b) => (a.ano ? Math.abs(a.ano - f.a) : 50) - (b.ano ? Math.abs(b.ano - f.a) : 50));
+    // ano mais próximo primeiro; no TMDB, filmes em português antes
+    const dist = (c) => (c.ano ? Math.abs(c.ano - f.a) : 50) + (c.fonte === "TMDB" && !c.pt ? 20 : 0);
+    candidatas.sort((a, b) => dist(a) - dist(b));
     caixa.innerHTML = candidatas.length
       ? candidatas.map((c, i) => `<button type="button" class="ed-op" data-i="${i}"><img src="${esc(c.mini)}" alt="" decoding="async"><span>${esc(c.titulo)}</span><small>${esc([c.ano, c.fonte].filter(Boolean).join(" · "))}${c.extra ? "<br>" + esc(c.extra) : ""}</small></button>`).join("")
       : `<p class="ed-nada">Nada encontrado. Tente outro termo acima, o Google Imagens ou cole o endereço de uma imagem.</p>`;
@@ -327,6 +431,7 @@
     $("#ed-termo").value = f.t;
     $("#ed-url").value = ""; $("#ed-nova").innerHTML = ""; $("#ed-manual").open = false; $("#ed-salvar").hidden = true;
     $("#ed-token-box").hidden = !!tokenGH();
+    $("#ed-tmdb").value = chaveTmdb();
     $("#ed-restaurar").hidden = !manuais[f.id];
     $("#ed-remover").hidden = !!manuais[f.id]?.nenhum;
     const g = `${f.t} ${f.a || ""} ${f.d[0] || ""} filme cartaz poster`;
@@ -373,6 +478,7 @@
     salvar({ url: c.grande, em: agora() }, `${c.fonte}: ${c.titulo}`);
   });
   $("#ed-buscar").addEventListener("click", () => mostrarCandidatas(atual));
+  $("#ed-tmdb").addEventListener("change", (e) => { try { localStorage.setItem(CHAVE_TMDB, e.target.value.trim()); } catch { /* sem armazenamento */ } mostrarCandidatas(atual); });
   $("#ed-termo").addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); mostrarCandidatas(atual); } });
   $("#ed-url").addEventListener("input", (e) => {
     const u = e.target.value.trim();
@@ -410,13 +516,41 @@
     if (!token) { $("#at-token-box").hidden = false; $("#at-token").focus(); return mensagemEd("Cole o token do GitHub para continuar.", "erro", "#at-msg"); }
     $("#at-rodar").disabled = true;
     mensagemEd("Pedindo a atualização…", "", "#at-msg");
+    const inicio = new Date(Date.now() - 60000).toISOString().slice(0, 19) + "Z";
     try {
       const d = await ghApi("actions/workflows/atualizar.yml/dispatches", token, { method: "POST", body: JSON.stringify({ ref: "main" }) });
       if (d.status === 403 || d.status === 404) throw Object.assign(new Error("O token não tem permissão para rodar a atualização (Actions: Read and write)."), { token: true });
       if (!d.ok) throw new Error(`GitHub respondeu ${d.status}`);
       try { localStorage.setItem(CHAVE_TOKEN, token); } catch { /* idem */ }
       $("#at-token-box").hidden = true;
-      mensagemEd("Pronto: a atualização começou. Em alguns minutos o site recarrega com os filmes novos.", "ok", "#at-msg");
+      // acompanha a execução até terminar (lendo a planilha e procurando pôsteres)
+      const t0 = Date.now();
+      let run = null;
+      while (Date.now() - t0 < 60 * 60 * 1000) {
+        await new Promise((ok) => setTimeout(ok, 8000));
+        const l = await (await ghApi(`actions/workflows/atualizar.yml/runs?event=workflow_dispatch&per_page=1&created=%3E%3D${encodeURIComponent(inicio)}`, token)).json();
+        run = (l.workflow_runs || [])[0];
+        const min = Math.round((Date.now() - t0) / 60000);
+        mensagemEd(run ? (run.status === "completed" ? "Terminando…" : `Lendo a planilha e procurando pôsteres… (${min} min)`) : "Esperando a atualização começar…", "", "#at-msg");
+        if (run && run.status === "completed") break;
+      }
+      if (!run || run.status !== "completed") throw new Error("A atualização está demorando; confira depois na aba Actions do GitHub.");
+      if (run.conclusion !== "success") throw new Error(`A atualização falhou (${run.conclusion}). Veja os detalhes na aba Actions do GitHub.`);
+      // lê o resumo direto do repositório (o site publicado demora um pouco para mudar)
+      const r = await ghApi(`contents/data/atualizacao.json?ref=main&t=${Date.now()}`, token);
+      const res = r.ok ? JSON.parse(deB64((await r.json()).content)) : {};
+      const nn = (res.novos || []).length;
+      const quando = res.em && Date.now() - Date.parse(res.em) < 2 * 60 * 60 * 1000;
+      if (!quando || (!nn && !res.removidos && !res.posteres_achados)) {
+        mensagemEd("Nada novo na planilha.", "ok", "#at-msg");
+      } else {
+        const partes = [];
+        if (nn) partes.push(`${fmt(nn)} ${nn === 1 ? "filme novo" : "filmes novos"}`);
+        if (res.removidos) partes.push(`${fmt(res.removidos)} ${res.removidos === 1 ? "removido" : "removidos"}`);
+        if (res.posteres_achados) partes.push(`${fmt(res.posteres_achados)} ${res.posteres_achados === 1 ? "pôster encontrado" : "pôsteres encontrados"}`);
+        $("#at-msg").innerHTML = `${esc(partes.join(", "))}. O site publicado se atualiza em 1 ou 2 minutos. ${nn ? `<a href="./?novos=1">Ver os novos</a>` : `<a href="./">Recarregar</a>`}`;
+        $("#at-msg").className = "ed-msg ok";
+      }
     } catch (err) {
       if (err.token) { $("#at-token-box").hidden = false; try { localStorage.removeItem(CHAVE_TOKEN); } catch { /* idem */ } }
       mensagemEd(err.message, "erro", "#at-msg");

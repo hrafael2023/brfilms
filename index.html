@@ -33,44 +33,48 @@
   </section>
 
   <section class="filtros" aria-label="Busca e filtros">
-    <label class="campo campo-busca">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
-      <span class="vh">Buscar</span>
-      <input type="search" id="q" placeholder="Busque por título, diretor ou ano" autocomplete="off" spellcheck="false">
-    </label>
-    <div class="filtros-campos">
-      <label class="campo"><span class="campo-rot">Ano</span>
-        <select id="f-ano"><option value="">Todos</option></select>
+    <div class="filtros-campos filtros-ano">
+      <label class="campo-lista"><span>Ano</span>
+        <select id="f-ano" aria-label="Ano"><option value="">Todos</option></select>
+        <button type="button" class="limpa-campo" aria-label="Limpar ano">×</button>
       </label>
-      <label class="campo campo-diretor"><span class="campo-rot">Direção</span>
-        <input id="f-diretor" list="diretores" placeholder="Todos" autocomplete="off" spellcheck="false">
-        <button type="button" class="campo-x" id="f-diretor-x" aria-label="Limpar direção" hidden>×</button>
-        <datalist id="diretores"></datalist>
+    </div>
+    <div class="filtros-busca" role="search">
+      <input type="search" id="q" placeholder="Busque por título, diretor ou ano" aria-label="Buscar por título, diretor ou ano" autocomplete="off" spellcheck="false">
+    </div>
+    <div class="filtros-campos filtros-dois">
+      <label class="campo-lista"><span>Direção</span>
+        <select id="f-diretor" aria-label="Direção"><option value="">Todos</option></select>
+        <button type="button" class="limpa-campo" aria-label="Limpar direção">×</button>
       </label>
-      <label class="campo"><span class="campo-rot">Metragem</span>
-        <select id="f-metragem">
+      <label class="campo-lista"><span>Metragem</span>
+        <select id="f-metragem" aria-label="Metragem">
           <option value="">Todas</option>
           <option value="curta">Curta (até 15 min)</option>
           <option value="media">Média (15 a 70 min)</option>
           <option value="longa">Longa (mais de 70 min)</option>
         </select>
-      </label>
-    </div>
-    <div class="barra">
-      <label class="ordem"><span class="campo-rot">Ordenar</span>
-        <select id="ordem">
-          <option value="ano">Mais antigo</option>
-          <option value="-ano">Mais recente</option>
-          <option value="titulo">Título (A–Z)</option>
-          <option value="duracao">Mais curto</option>
-          <option value="-duracao">Mais longo</option>
-        </select>
-      </label>
-      <label class="chave" title="Mostra só os filmes que ainda não têm pôster">
-        <input type="checkbox" id="f-sem"><span class="chave-trilho" aria-hidden="true"></span> Sem pôster
+        <button type="button" class="limpa-campo" aria-label="Limpar metragem">×</button>
       </label>
     </div>
   </section>
+
+  <div class="vista">
+    <label class="ordenar"><span>Ordenar</span>
+      <select id="ordem" aria-label="Ordenar">
+        <option value="ano">Mais antigo</option>
+        <option value="-ano">Mais recente</option>
+        <option value="titulo">Título (A–Z)</option>
+        <option value="duracao">Mais curto</option>
+        <option value="-duracao">Mais longo</option>
+      </select>
+    </label>
+    <div class="chaves">
+      <button type="button" class="chave" id="f-sem" role="switch" aria-checked="false" title="Mostra só os filmes que ainda não têm pôster">
+        <span class="chave-trilho"><span class="chave-botao"></span></span> Sem pôster
+      </button>
+    </div>
+  </div>
 
   <section class="grade" id="grade" aria-live="polite"></section>
   <div class="mais" id="mais" hidden><button type="button" class="passo" id="mais-btn">Mostrar mais</button></div>
@@ -92,7 +96,7 @@
       <dl class="ficha-dados" id="fi-dados"></dl>
       <div class="ficha-acoes">
         <button type="button" class="passo" id="fi-trocar">Trocar pôster</button>
-        <a class="passo" id="fi-fonte" target="_blank" rel="noopener" hidden>Ver fonte ↗</a>
+        <span class="ficha-links" id="fi-links"></span>
       </div>
     </div>
   </div>
@@ -133,6 +137,12 @@
       </label>
       <p>Crie em <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → Fine-grained token</a>: escolha só o repositório <b>brfilms</b> e dê as permissões <b>Contents: Read and write</b> e <b>Actions: Read and write</b> (a segunda é para o botão de atualizar).</p>
     </div>
+    <details class="ed-manual">
+      <summary>Chave do TMDB neste aparelho <small>(opcional: inclui o TMDB nas buscas)</small></summary>
+      <div class="ed-manual-in"><label>API Key ou Read Access Token do TMDB
+        <input id="ed-tmdb" type="password" autocomplete="off" spellcheck="false" placeholder="cole aqui e tecle Enter">
+      </label></div>
+    </details>
     <p class="ed-msg" id="ed-msg" role="alert"></p>
     <div class="ed-botoes">
       <button type="button" class="ed-link" id="ed-remover" title="Para quando o pôster automático está errado e não há outro">Deixar sem pôster</button>
@@ -147,7 +157,7 @@
 <dialog class="editor" id="dlg-atualizar" aria-labelledby="at-titulo">
   <form method="dialog">
     <h3 id="at-titulo">Atualizar o catálogo</h3>
-    <p class="ed-filme">Lê a planilha, procura os pôsteres dos filmes novos e republica o site. Leva alguns minutos.</p>
+    <p class="ed-filme">Lê a planilha, confere o que há de novo, procura pôsteres e dados (TMDB, depois IMDb) e republica o site. Leva de 1 a 10 minutos; pode deixar esta janela aberta para ver o resultado.</p>
     <div id="at-token-box" class="ed-token" hidden>
       <label>Token do GitHub
         <input id="at-token" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…">
