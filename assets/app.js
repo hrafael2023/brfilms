@@ -623,7 +623,10 @@
     $(".ficha-prox").disabled = pos < 0 || pos >= o.length - 1;
     $(".ficha-corpo").scrollTop = 0;
     $(".ficha-conteudo").scrollTop = 0;
-    if (!$("#ficha").open) $("#ficha").showModal();
+    if (!$("#ficha").open) {
+      $("#ficha").showModal();
+      $("#ficha").focus();   // o foco fica no box, não no primeiro botão (Compartilhar)
+    }
   }
   function fecharFicha() { $("#ficha").close(); contexto = null; }
   $("#ficha").addEventListener("close", () => { contexto = null; if (location.hash) history.replaceState(null, "", location.pathname + location.search); });
