@@ -541,10 +541,32 @@
   });
 
   // ---------- ficha ----------
-  let atual = null;
+  let atual = null, contexto = null;
+  // ordem da navegação da ficha: a lista da grade onde o filme foi clicado
+  // (no catálogo, o resultado inteiro do filtro, não só a página)
+  function ordem() {
+    if (contexto) return contexto;
+    if (CATALOGO) return lista.map((f) => f.id);
+    return [...document.querySelectorAll(".grade .filme")].map((b) => b.dataset.id);
+  }
   document.addEventListener("click", (e) => {
     const b = e.target.closest(".grade .filme");
-    if (b) abrirFicha(porId.get(b.dataset.id));
+    if (!b) return;
+    const grade = b.closest(".grade");
+    contexto = grade.id === "grade" && CATALOGO ? null : [...grade.querySelectorAll(".filme")].map((x) => x.dataset.id);
+    abrirFicha(porId.get(b.dataset.id));
+  });
+  function passo(d) {
+    const o = ordem(), p = o.indexOf(atual?.id), n = p + d;
+    if (p < 0 || n < 0 || n >= o.length) return;   // sem loop: para no primeiro e no último
+    abrirFicha(porId.get(o[n]));
+  }
+  $(".ficha-ant").addEventListener("click", () => passo(-1));
+  $(".ficha-prox").addEventListener("click", () => passo(1));
+  $("#ficha").addEventListener("keydown", (e) => {
+    if (e.target.closest("input, textarea, select")) return;
+    if (e.key === "ArrowLeft") passo(-1);
+    if (e.key === "ArrowRight") passo(1);
   });
   function abrirFicha(f) {
     if (!f) return;
@@ -582,10 +604,16 @@
     if (x.wd) links.push(`<a class="passo" target="_blank" rel="noopener" href="https://www.wikidata.org/wiki/${esc(x.wd)}">Wikidata ↗</a>`);
     $("#fi-links").innerHTML = links.join("");
     if (location.hash !== "#" + f.id) history.replaceState(null, "", location.pathname + location.search + "#" + f.id);   // caminho inteiro: o <base> do catálogo mandaria "#id" para a home
+    const o = ordem(), pos = o.indexOf(f.id);
+    $(".ficha-contador").textContent = pos < 0 ? "" : `${fmt(pos + 1)} de ${fmt(o.length)}`;
+    $(".ficha-ant").disabled = pos <= 0;
+    $(".ficha-prox").disabled = pos < 0 || pos >= o.length - 1;
+    $(".ficha-corpo").scrollTop = 0;
+    $(".ficha-conteudo").scrollTop = 0;
     if (!$("#ficha").open) $("#ficha").showModal();
   }
-  function fecharFicha() { $("#ficha").close(); }
-  $("#ficha").addEventListener("close", () => { if (location.hash) history.replaceState(null, "", location.pathname + location.search); });
+  function fecharFicha() { $("#ficha").close(); contexto = null; }
+  $("#ficha").addEventListener("close", () => { contexto = null; if (location.hash) history.replaceState(null, "", location.pathname + location.search); });
   $("#ficha").addEventListener("click", (e) => {
     if (e.target === e.currentTarget || e.target.closest("[data-fecha]")) return fecharFicha();
     const b = e.target.closest("[data-diretor],[data-ano],[data-metragem],[data-genero]");

@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&display=swap">
-<link rel="stylesheet" href="assets/estilo.css?v=12">
+<link rel="stylesheet" href="assets/estilo.css?v=13">
 <script>document.documentElement.className = "pg-" + ((location.pathname.match(/\/(catalogo|numeros)\/?(index\.html)?$/) || [])[1] || "home");</script>
 </head>
 <body>
@@ -134,14 +134,16 @@
 
 <!-- ficha do filme -->
 <dialog class="ficha" id="ficha" aria-labelledby="fi-titulo">
-  <button type="button" class="fechar" data-fecha aria-label="Fechar">×</button>
-  <div class="ficha-corpo">
-    <div class="ficha-poster">
-      <div id="fi-poster"></div>
-    </div>
-    <div class="ficha-info">
+  <div class="ficha-topo">
+    <div>
       <p class="rotulo" id="fi-ano"></p>
       <h2 id="fi-titulo"></h2>
+    </div>
+    <button type="button" class="ficha-fechar" data-fecha aria-label="Fechar">×</button>
+  </div>
+  <div class="ficha-conteudo">
+    <div class="ficha-img" id="fi-poster"></div>
+    <div class="ficha-corpo">
       <p class="sinopse" id="fi-sinopse"></p>
       <dl class="ficha-dados" id="fi-dados"></dl>
       <div class="ficha-acoes">
@@ -149,6 +151,11 @@
         <span class="ficha-links" id="fi-links"></span>
       </div>
     </div>
+  </div>
+  <div class="ficha-rodape">
+    <button type="button" class="ficha-ant" aria-label="Filme anterior"><span aria-hidden="true">←</span> Anterior</button>
+    <span class="ficha-contador" aria-live="polite"></span>
+    <button type="button" class="ficha-prox" aria-label="Próximo filme">Próximo <span aria-hidden="true">→</span></button>
   </div>
 </dialog>
 
@@ -223,6 +230,6 @@
   </form>
 </dialog>
 
-<script src="assets/app.js?v=12"></script>
+<script src="assets/app.js?v=13"></script>
 </body>
 </html>
