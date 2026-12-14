@@ -4507,6 +4507,32 @@
   "v": 2,
   "y": 2011
  },
+ "a-familia-braz-2000": {
+  "fot": [
+   "Adriano Goldman"
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "imdb": "tt1101177",
+  "mon": [
+   "Jordana Berg"
+  ],
+  "mus": [
+   "Maurício Tagliari",
+   "Luca Raele"
+  ],
+  "prod": [
+   "GNT",
+   "VideoFilmes"
+  ],
+  "sin": "O brasileiro médio urbano visto através da radiografia de uma família moradora do bairro de Brasilândia, na vasta periferia de São Paulo. A Família Braz mostra como seu Toninho, dona Maria e os quatro filhos tocam a vida à sombra da cidade grande. E abre o leque para dois persongens coadjuvantes: a casa e o carro.",
+  "tit": "A Família Braz",
+  "tmdb": 527508,
+  "to": "A Família Braz",
+  "v": 2,
+  "y": 2000
+ },
  "a-familia-braz-dois-tempos-2010": {
   "fot": [
    "Alberto Bellezia"
@@ -39221,6 +39247,37 @@
   "y": 2014
  },
  "casa-grande-e-senzala-1974": {
+  "elenco": [
+   [
+    "Gilberto Freyre",
+    "Ele mesmo"
+   ],
+   [
+    "Francisco Milani",
+    "Narrador"
+   ]
+  ],
+  "fot": [
+   "João Carlos Horta"
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "imdb": "tt0210604",
+  "mus": [
+   "J. Lins"
+  ],
+  "prod": [
+   "Saruê Filmes"
+  ],
+  "sin": "Leitura ilustrada de alguns trechos selecionados do livro Casa-grande & senzala (1933), este curta-metragem traz depoimento do sociólogo pernambucano Gilberto Freyre (1900-1987), filmado no engenho Massangana e em sua residência de Apipucos, Recife. Sobre o curta dirigido por Geraldo Sarno, Freyre escreveu: “É, como síntese de um tema complexo, uma espécie de magia: toca nos pontos essenciais – que são também os mais existenciais – sem dar qualquer ideia de ter havido excesso de compressão”. O filme foi realizado por ocasião dos 40 anos de lançamento de Casa-grande & senzala, obra clássica do pensamento brasileiro que discute a formação da família no Brasil sob o regime da economia patriarcal e escravocrata, durante o período colonial.",
+  "tit": "Casa Grande e Senzala",
+  "tmdb": 408076,
+  "to": "Casa Grande e Senzala",
+  "v": 2,
+  "y": 1974
+ },
+ "casa-grande-e-senzala-1974-geraldo-sarno": {
   "elenco": [
    [
     "Gilberto Freyre",
