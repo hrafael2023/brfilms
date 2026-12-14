@@ -11,7 +11,16 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 
 
-PAGINAS = ("catalogo", "numeros")
+SITE = "https://hrafael2023.github.io/brfilms/"
+# título e descrição de cada página (para o navegador e o compartilhamento, Open Graph)
+PAGINAS = {
+    "catalogo": ("Catálogo · brfilms",
+                 "Todos os filmes do acervo, com filtros de ano, direção, gênero e metragem."),
+    "numeros": ("Números · brfilms",
+                "O acervo em gráficos: filmes por ano e por década, metragens e os diretores com mais filmes."),
+}
+TITULO_HOME = "brfilms · Filmografia Brasileira"
+DESCRICAO_HOME = "Um acervo de mais de 5 mil filmes brasileiros, de 1910 a hoje: longas, médias e curtas-metragens, com busca por título, diretor e ano."
 
 
 def gerar():
@@ -21,6 +30,14 @@ def gerar():
 def gerar_uma(nome):
     html = (RAIZ / "index.html").read_text()
     copia = html.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<base href="../">', 1)
+    titulo, descricao = PAGINAS[nome]
+    for velho, novo in ((f"<title>{TITULO_HOME}</title>", f"<title>{titulo}</title>"),
+                        (f'content="{TITULO_HOME}"', f'content="{titulo}"'),
+                        (f'content="{DESCRICAO_HOME}"', f'content="{descricao}"'),
+                        (f'href="{SITE}"', f'href="{SITE}{nome}/"'),
+                        (f'og:url" content="{SITE}"', f'og:url" content="{SITE}{nome}/"')):
+        assert velho in copia, velho
+        copia = copia.replace(velho, novo)
     copia = copia.replace("<!doctype html>", "<!doctype html>\n<!-- gerado por scripts/paginas.py a partir de index.html: não edite aqui -->", 1)
     destino = RAIZ / nome / "index.html"
     destino.parent.mkdir(exist_ok=True)
