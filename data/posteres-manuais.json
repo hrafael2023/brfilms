@@ -1,7 +1,9 @@
 {
  "a-fabulosa-maquina-do-tempo-2026": {
   "url": "https://ingresso-a.akamaihd.net/prd/img/movie/a-fabulosa-maquina-do-tempo/bdc98d06-7dee-4b51-a645-8fe5935903db.webp",
-  "em": "2026-12-14T18:26:45Z"
+  "em": "2026-12-14T18:26:45Z",
+  "arquivo": "posteres/manual/a-fabulosa-maquina-do-tempo-2026.webp",
+  "de": "https://ingresso-a.akamaihd.net/prd/img/movie/a-fabulosa-maquina-do-tempo/bdc98d06-7dee-4b51-a645-8fe5935903db.webp"
  },
  "aba-e-sua-banda-2025": {
   "url": "https://ingresso-a.akamaihd.net/catalogo/img/festival_rio/abesu_p01cor_2024112818.webp",
@@ -15,6 +17,8 @@
  },
  "deus-e-o-diabo-na-terra-do-sol-1964": {
   "url": "https://upload.wikimedia.org/wikipedia/pt/0/09/Poster_Deus_e_o_Diabo_na_Terra_do_Sol.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "em": "2026-12-14T18:21:15Z"
+  "em": "2026-12-14T18:21:15Z",
+  "arquivo": "posteres/manual/deus-e-o-diabo-na-terra-do-sol-1964.webp",
+  "de": "https://upload.wikimedia.org/wikipedia/pt/0/09/Poster_Deus_e_o_Diabo_na_Terra_do_Sol.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
  }
 }
