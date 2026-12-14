@@ -8,6 +8,7 @@
   const CHAVE_TMDB = "brfilms-tmdb";
   const POR_PAGINA = 150;
   const CATALOGO = document.documentElement.classList.contains("pg-catalogo");
+  const NUMEROS = document.documentElement.classList.contains("pg-numeros");
 
   const norm = (s) => (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -61,14 +62,15 @@
       porId.set(f.id, f);
     }
     novosIds = new Set(ultima.novos || []);
-    document.querySelector(`.menu [data-pg="${CATALOGO ? "catalogo" : "home"}"]`)?.setAttribute("aria-current", "page");
-    document.title = CATALOGO ? "Catálogo · brfilms" : "brfilms · Cinema brasileiro";
+    document.querySelector(`.menu [data-pg="${CATALOGO ? "catalogo" : NUMEROS ? "numeros" : "home"}"]`)?.setAttribute("aria-current", "page");
+    document.title = CATALOGO ? "Catálogo · brfilms" : NUMEROS ? "Números · brfilms" : "brfilms · Cinema brasileiro";
     if (CATALOGO) {
       montarFiltros();
       criarCombos();
       lerEndereco();
       aplicar(true);
-    } else montarHome();
+    } else if (NUMEROS) montarNumeros();
+    else montarHome();
     abrirDoHash();
   }
 
@@ -86,6 +88,8 @@
     const conta = new Map();
     for (const f of filmes) for (const d of f.d) conta.set(d, (conta.get(d) || 0) + 1);
     $("#f-diretor").insertAdjacentHTML("beforeend", [...conta].sort((a, b) => a[0].localeCompare(b[0], "pt")).map(([d, n]) => `<option value="${esc(d)}">${esc(d)} (${n})</option>`).join(""));
+    // Metragem: nome e quantidade, como Ano e Direção
+    for (const o of $("#f-metragem").options) if (o.value) o.textContent = `${NOME_METRAGEM[o.value]} (${fmt(filmes.filter((f) => f.k === o.value).length)})`;
     const comPoster = filmes.filter((f) => poster(f)).length;
     const ini = anos[0], fim = anos[anos.length - 1];
     $("#rotulo").textContent = `Catálogo · ${ini}–${fim}`;
@@ -320,6 +324,161 @@
     mostrarPagina();
     ($("#busca-diretores").hidden ? $(".vista") : $("#busca-diretores")).scrollIntoView({ block: "start" });
   });
+
+  // ---------- números ----------
+  const dica = $("#dica");
+  function mostraDica(e, html) {
+    dica.innerHTML = html; dica.hidden = false;
+    const w = dica.offsetWidth, x = Math.min(e.clientX + 14, innerWidth - w - 8);
+    dica.style.left = x + "px"; dica.style.top = (e.clientY - dica.offsetHeight - 12) + "px";
+  }
+  const escondeDica = () => { dica.hidden = true; };
+  const caixaGrafico = (titulo, nota, corpo, largo) => `<section class="grafico${largo ? " largo" : ""}"><h2>${titulo}</h2>${nota ? `<p class="nota">${nota}</p>` : ""}${corpo}</section>`;
+  const plural = (n, um, varios) => `${fmt(n)} ${n === 1 ? um : varios}`;
+
+  function montarNumeros() {
+    const anos = filmes.map((f) => f.a).filter(Boolean);
+    const a0 = Math.min(...anos), a1 = Math.max(...anos);
+    const diretores = new Map();
+    for (const f of filmes) for (const d of f.d) if (d !== "Desconhecido") diretores.set(d, (diretores.get(d) || 0) + 1);
+    const horas = Math.round(filmes.reduce((s, f) => s + (f.m || 0), 0) / 60);
+    const num = (n, rot, sub, href) => `<a class="num" href="${href}"><b>${n}</b><span>${rot}</span><small>${sub}</small><i class="seta" aria-hidden="true">→</i></a>`;
+    $("#rotulo-num").textContent = `Números · ${a0}–${a1}`;
+    $("#numeros-num").innerHTML =
+      num(fmt(filmes.length), "Filmes", "guardados em 3 HDs externos", "catalogo/") +
+      num(fmt(diretores.size), "Diretores", `${plural(filmes.filter((f) => f.d.length > 1).length, "filme", "filmes")} com codireção`, "catalogo/") +
+      num(fmt(horas), "Horas", `média de ${Math.round(filmes.reduce((s, f) => s + (f.m || 0), 0) / filmes.filter((f) => f.m).length)} min por filme`, "catalogo/?ordem=-duracao") +
+      num(`${a1 - a0 + 1}`, "Anos de cinema", `${a0} a ${a1}`, "catalogo/?ordem=ano");
+
+    // por ano
+    const porAno = new Map(); for (const f of filmes) if (f.a) porAno.set(f.a, (porAno.get(f.a) || 0) + 1);
+    const serie = []; for (let a = a0; a <= a1; a++) serie.push([a, porAno.get(a) || 0]);
+    // década x metragem
+    const decadas = new Map();
+    for (const f of filmes) {
+      if (!f.a) continue;
+      const d = Math.floor(f.a / 10) * 10;
+      if (!decadas.has(d)) decadas.set(d, { curta: 0, media: 0, longa: 0, total: 0 });
+      const o = decadas.get(d); o.total++; if (f.k) o[f.k]++;
+    }
+    const top = [...diretores].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "pt")).slice(0, 25);
+    // pôsteres
+    const fontes = { tmdb: 0, imdb: 0, manual: 0, wiki: 0 };
+    let sem = 0;
+    for (const f of filmes) {
+      const m = manuais[f.id];
+      if (m && !m.nenhum) fontes.manual++;
+      else if (!m && auto[f.id]) fontes[auto[f.id].fonte || (auto[f.id].wiki ? "wiki" : "imdb")]++;
+      else sem++;
+    }
+
+    $("#graficos").innerHTML =
+      caixaGrafico("Filmes por ano", `Ano de lançamento, de ${a0} a ${a1}. Clique numa coluna para ver os filmes do ano.`, graficoAnos(serie), true) +
+      caixaGrafico("Filmes por década", "Por metragem: curta até 15 min, média até 70, longa acima disso.", graficoDecadas(decadas)) +
+      caixaGrafico("Tabela por década", "", tabelaDecadas(decadas)) +
+      caixaGrafico("Acumulado ano a ano", "Quantos filmes da coleção existiam até cada ano.", graficoAcumulado(serie), true) +
+      caixaGrafico("Diretores com mais filmes", `Os 25 primeiros de ${fmt(diretores.size)}. Clique para ver os filmes.`, `<div class="ranking">${top.map(([d, n]) =>
+        `<a href="catalogo/?diretor=${encodeURIComponent(d)}"><span class="rk-nome">${esc(d)}</span><span class="rk-barra" style="width:${(n / top[0][1]) * 100}%"></span><span class="rk-n">${n}</span></a>`).join("")}</div>`) +
+      caixaGrafico("Pôsteres", "De onde vêm os pôsteres do catálogo.", graficoPosteres(fontes, sem));
+    ligarDicas();
+  }
+
+  // colunas por ano (uma série: verde do site)
+  function graficoAnos(serie) {
+    const W = 1000, H = 260, pe = 34, ps = 22, pd = 8;
+    const max = Math.max(...serie.map((s) => s[1]));
+    const passo = Math.ceil(max / 4 / 10) * 10 || 1;
+    const bw = (W - pe - pd) / serie.length;
+    const y = (v) => H - ps - (v / (passo * 4)) * (H - ps - 10);
+    let h = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Filmes por ano">`;
+    for (let i = 0; i <= 4; i++) h += `<line class="eixo" x1="${pe}" x2="${W - pd}" y1="${y(i * passo)}" y2="${y(i * passo)}"/><text x="${pe - 6}" y="${y(i * passo) + 4}" text-anchor="end">${i * passo}</text>`;
+    serie.forEach(([a, n], i) => {
+      const x = pe + i * bw;
+      h += `<g data-dica="<b>${a}</b> · ${plural(n, "filme", "filmes")}" data-href="catalogo/?ano=${a}"><rect class="alvo" x="${x}" y="0" width="${bw}" height="${H - ps}"/>`;
+      if (n) h += `<rect class="barra" x="${x + 0.5}" y="${y(n)}" width="${Math.max(bw - 1.5, 1)}" height="${H - ps - y(n)}" rx="1.5"/>`;
+      h += "</g>";
+      if (a % 10 === 0) h += `<text x="${x + bw / 2}" y="${H - 6}" text-anchor="middle">${a}</text>`;
+    });
+    return h + "</svg>";
+  }
+
+  // barras horizontais empilhadas por década
+  function graficoDecadas(decadas) {
+    const lista = [...decadas].sort((a, b) => a[0] - b[0]);
+    const W = 520, lh = 26, H = lista.length * lh + 4, pe = 50, pd = 44;
+    const max = Math.max(...lista.map(([, o]) => o.total));
+    const esc_ = (v) => (v / max) * (W - pe - pd);
+    let h = `<div class="legenda"><span><i class="m-curta"></i>Curta</span><span><i class="m-media"></i>Média</span><span><i class="m-longa"></i>Longa</span></div><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Filmes por década e metragem">`;
+    lista.forEach(([d, o], i) => {
+      const yy = i * lh + 4;
+      h += `<text x="${pe - 8}" y="${yy + 13}" text-anchor="end">${d}s</text>`;
+      let x = pe;
+      for (const k of ["curta", "media", "longa"]) {
+        if (!o[k]) continue;
+        const w = esc_(o[k]);
+        h += `<g data-dica="<b>Anos ${d}</b> · ${plural(o[k], NOME_METRAGEM[k].toLowerCase() + "-metragem", NOME_METRAGEM[k].toLowerCase() + "s-metragens")}" data-href="catalogo/?ano=${d}s&amp;metragem=${k}"><rect class="alvo" x="${x}" y="${yy - 2}" width="${w}" height="${lh - 4}"/><rect class="m-${k}" x="${x}" y="${yy}" width="${Math.max(w - 2, 1)}" height="${lh - 8}"/></g>`;
+        x += w;
+      }
+      h += `<text x="${x + 6}" y="${yy + 13}" style="fill:var(--ink-2)">${fmt(o.total)}</text>`;
+    });
+    return h + "</svg>";
+  }
+
+  function tabelaDecadas(decadas) {
+    const lista = [...decadas].sort((a, b) => b[0] - a[0]);
+    const sem = filmes.filter((f) => !f.a).length;
+    return `<table class="tabela"><thead><tr><th>Década</th><th>Curtas</th><th>Médias</th><th>Longas</th><th>Total</th></tr></thead><tbody>${lista.map(([d, o]) =>
+      `<tr><td><a href="catalogo/?ano=${d}s">${d}s</a></td><td>${fmt(o.curta)}</td><td>${fmt(o.media)}</td><td>${fmt(o.longa)}</td><td><b>${fmt(o.total)}</b></td></tr>`).join("")}
+      ${sem ? `<tr><td>sem ano</td><td></td><td></td><td></td><td>${fmt(sem)}</td></tr>` : ""}</tbody></table>`;
+  }
+
+  // linha acumulada com mira (crosshair)
+  function graficoAcumulado(serie) {
+    const W = 1000, H = 220, pe = 44, ps = 22, pd = 8;
+    let soma = 0;
+    const pts = serie.map(([a, n]) => [a, (soma += n)]);
+    const max = soma, passo = Math.ceil(max / 4 / 100) * 100;
+    const x = (i) => pe + (i / (pts.length - 1)) * (W - pe - pd);
+    const y = (v) => H - ps - (v / (passo * 4)) * (H - ps - 10);
+    let h = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Filmes acumulados ano a ano" class="acumulado">`;
+    for (let i = 0; i <= 4; i++) h += `<line class="eixo" x1="${pe}" x2="${W - pd}" y1="${y(i * passo)}" y2="${y(i * passo)}"/><text x="${pe - 6}" y="${y(i * passo) + 4}" text-anchor="end">${fmt(i * passo)}</text>`;
+    const caminho = pts.map(([, v], i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join("");
+    h += `<path class="area" d="${caminho}L${x(pts.length - 1)},${y(0)}L${x(0)},${y(0)}Z"/><path class="linha" d="${caminho}"/>`;
+    pts.forEach(([a], i) => { if (a % 10 === 0) h += `<text x="${x(i)}" y="${H - 6}" text-anchor="middle">${a}</text>`; });
+    h += `<line class="mira" y1="10" y2="${H - ps}" visibility="hidden"/><circle class="ponto" r="5" visibility="hidden"/>`;
+    h += `<rect class="alvo-linha" x="${pe}" y="0" width="${W - pe - pd}" height="${H - ps}" fill="transparent" data-pts='${JSON.stringify(pts)}' data-geo='${JSON.stringify({ W, H, pe, pd, ps, passo })}'/>`;
+    return h + "</svg>";
+  }
+
+  function graficoPosteres(fontes, sem) {
+    const total = filmes.length;
+    const partes = [["TMDB", fontes.tmdb, "#257de0"], ["IMDb", fontes.imdb, "#f47230"], ["Escolhidos à mão", fontes.manual, "#00b894"], ["Wikipédia", fontes.wiki, "#f2a600"]].filter((p) => p[1]);
+    const com = partes.reduce((s, p) => s + p[1], 0);
+    return `<p style="margin:0 0 6px;font-size:28px;font-weight:700;letter-spacing:-.03em">${Math.round((com / total) * 100)}% <span style="font-size:14px;font-weight:500;color:var(--muted);letter-spacing:0">com pôster</span></p>
+      <div class="cobertura">${partes.map(([n, v, c]) => `<span style="width:${(v / total) * 100}%;background:${c}" data-dica="<b>${n}</b> · ${plural(v, "pôster", "pôsteres")}"></span>`).join("")}<span style="flex:1;background:var(--tile-2)" data-dica="<b>Sem pôster</b> · ${plural(sem, "filme", "filmes")}"></span></div>
+      <div class="legenda">${partes.map(([n, v, c]) => `<span><i style="background:${c}"></i>${n} · ${fmt(v)}</span>`).join("")}<span><i style="background:var(--tile-2)"></i><a href="catalogo/?sem=1">Sem pôster · ${fmt(sem)}</a></span></div>`;
+  }
+
+  function ligarDicas() {
+    const g = $("#graficos");
+    g.addEventListener("mousemove", (e) => {
+      const alvo = e.target.closest("[data-dica]");
+      if (alvo) return mostraDica(e, alvo.dataset.dica);
+      const r = e.target.closest(".alvo-linha");
+      if (!r) return escondeDica();
+      const svg = r.ownerSVGElement, pts = JSON.parse(r.dataset.pts), G = JSON.parse(r.dataset.geo);
+      const caixa = svg.getBoundingClientRect();
+      const px = ((e.clientX - caixa.left) / caixa.width) * G.W;
+      const i = Math.max(0, Math.min(pts.length - 1, Math.round(((px - G.pe) / (G.W - G.pe - G.pd)) * (pts.length - 1))));
+      const xx = G.pe + (i / (pts.length - 1)) * (G.W - G.pe - G.pd), yy = G.H - G.ps - (pts[i][1] / (G.passo * 4)) * (G.H - G.ps - 10);
+      const mira = svg.querySelector(".mira"), ponto = svg.querySelector(".ponto");
+      mira.setAttribute("x1", xx); mira.setAttribute("x2", xx); mira.setAttribute("visibility", "visible");
+      ponto.setAttribute("cx", xx); ponto.setAttribute("cy", yy); ponto.setAttribute("visibility", "visible");
+      mostraDica(e, `<b>Até ${pts[i][0]}</b> · ${plural(pts[i][1], "filme", "filmes")}`);
+    });
+    g.addEventListener("mouseleave", () => { escondeDica(); g.querySelectorAll(".mira,.ponto").forEach((el) => el.setAttribute("visibility", "hidden")); });
+    g.addEventListener("click", (e) => { const a = e.target.closest("[data-href]"); if (a) location.href = a.dataset.href.replace(/&amp;/g, "&"); });
+  }
 
   // ---------- home: números e últimos adicionados ----------
   function montarHome() {

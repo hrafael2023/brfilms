@@ -226,7 +226,8 @@ button, input, select { font: inherit; color: inherit; }
 .pg-info { flex-basis: 100%; text-align: center; font-size: 13px; color: var(--muted); margin-top: 6px; }
 
 /* home x catálogo (mesmo HTML; a classe vem do endereço) */
-.pg-home .so-catalogo, .pg-catalogo .so-home { display: none !important; }
+.pg-home .so-catalogo, .pg-home .so-numeros, .pg-catalogo .so-home, .pg-catalogo .so-numeros,
+.pg-numeros .so-home, .pg-numeros .so-catalogo { display: none !important; }
 .busca-grande { display: flex; margin-top: 28px; width: 100%; max-width: 720px; border: 1px solid var(--line); background: var(--paper); }
 .busca-grande input {
   flex: 1; min-width: 0; height: 64px; padding: 0 20px 0 56px; border: 0; border-radius: 0; font-size: 17px;
@@ -318,3 +319,43 @@ dialog::backdrop { background: rgba(14, 20, 18, .45); }
 .btn { padding: 9px 18px; border: 1px solid var(--ink); background: var(--ink); color: #fff; cursor: pointer; font-weight: 600; }
 .ed-sec:hover { border-color: var(--ink); }
 button:disabled { opacity: .5; cursor: progress; }
+
+/* ---------- números ---------- */
+.graficos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-bottom: 40px; }
+.grafico { border: 1px solid var(--line); padding: 22px 24px 20px; min-width: 0; }
+.grafico.largo { grid-column: 1 / -1; }
+.grafico h2 { margin: 0 0 4px; font-size: 18px; letter-spacing: -.01em; }
+.grafico .nota { margin: 0 0 16px; font-size: 13px; color: var(--muted); }
+.grafico svg { display: block; width: 100%; height: auto; overflow: visible; }
+.grafico svg text { font: 500 11px var(--font); fill: var(--muted); }
+.grafico .eixo { stroke: var(--line); stroke-width: 1; }
+.grafico .barra { fill: var(--accent); }
+.grafico .alvo { fill: transparent; cursor: pointer; }
+.grafico .alvo:hover + .barra, .grafico g.ativo .barra { fill: #0a4f3a; }
+.grafico .linha { fill: none; stroke: var(--accent); stroke-width: 2; }
+.grafico .area { fill: var(--accent-soft); }
+.grafico .mira { stroke: var(--ink); stroke-width: 1; stroke-dasharray: 3 3; }
+.grafico .ponto { fill: var(--accent); stroke: #fff; stroke-width: 2; }
+.legenda { display: flex; gap: 18px; flex-wrap: wrap; margin: 0 0 14px; font-size: 13px; color: var(--ink-2); }
+.legenda i { display: inline-block; width: 12px; height: 12px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+/* metragem: 3 cores categóricas na ordem fixa (paleta validada) */
+.m-curta { fill: #257de0; background: #257de0; }
+.m-media { fill: #f47230; background: #f47230; }
+.m-longa { fill: #00b894; background: #00b894; }
+.ranking { display: grid; gap: 2px; }
+.ranking a { display: grid; grid-template-columns: minmax(120px, 34%) 1fr 40px; align-items: center; gap: 12px; padding: 4px 0; text-decoration: none; font-size: 14px; }
+.ranking a:hover .rk-nome { color: var(--accent); }
+.rk-nome { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-weight: 500; }
+.rk-barra { height: 10px; background: var(--accent); border-radius: 0 4px 4px 0; min-width: 2px; }
+.rk-n { text-align: right; font-variant-numeric: tabular-nums; color: var(--ink-2); font-size: 13px; }
+.tabela { width: 100%; border-collapse: collapse; font-size: 14px; font-variant-numeric: tabular-nums; }
+.tabela th { font-size: 10.5px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); text-align: right; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+.tabela td { text-align: right; padding: 8px 10px; border-bottom: 1px solid var(--line); }
+.tabela th:first-child, .tabela td:first-child { text-align: left; padding-left: 0; }
+.tabela tr:hover td { background: var(--tile); }
+.tabela a { text-decoration: none; font-weight: 600; }
+.cobertura { display: flex; height: 14px; border-radius: 0 4px 4px 0; overflow: hidden; gap: 2px; margin: 4px 0 12px; }
+.cobertura span { height: 100%; }
+.dica { position: fixed; z-index: 50; pointer-events: none; background: var(--ink); color: #fff; font-size: 13px; line-height: 1.35; padding: 7px 10px; border-radius: 4px; box-shadow: 0 6px 20px rgba(0,0,0,.2); white-space: nowrap; }
+.dica b { font-weight: 700; }
+@media (max-width: 900px) { .graficos { grid-template-columns: 1fr; } }

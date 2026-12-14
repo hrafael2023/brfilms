@@ -10,8 +10,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&display=swap">
-<link rel="stylesheet" href="assets/estilo.css?v=2">
-<script>document.documentElement.className = /\/catalogo\/?(index\.html)?$/.test(location.pathname) ? "pg-catalogo" : "pg-home";</script>
+<link rel="stylesheet" href="assets/estilo.css?v=3">
+<script>document.documentElement.className = "pg-" + ((location.pathname.match(/\/(catalogo|numeros)\/?(index\.html)?$/) || [])[1] || "home");</script>
 </head>
 <body>
 <header class="topo"><div class="wrap">
@@ -19,7 +19,7 @@
     <svg class="marca-icone" viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="6" width="24" height="20" rx="2" fill="currentColor"/><g fill="var(--paper)"><rect x="6" y="8" width="3" height="3"/><rect x="6" y="14.5" width="3" height="3"/><rect x="6" y="21" width="3" height="3"/><rect x="23" y="8" width="3" height="3"/><rect x="23" y="14.5" width="3" height="3"/><rect x="23" y="21" width="3" height="3"/></g></svg>
     <span class="marca-nome">brfilms</span>
   </a>
-  <nav class="menu" aria-label="Principal"><a href="./" data-pg="home">Início</a><a href="catalogo/" data-pg="catalogo">Catálogo</a></nav>
+  <nav class="menu" aria-label="Principal"><a href="./" data-pg="home">Início</a><a href="catalogo/" data-pg="catalogo">Catálogo</a><a href="numeros/" data-pg="numeros">Números</a></nav>
   <button type="button" class="icone-btn" id="atualizar-abre" title="Atualizar a partir da planilha (administrador)" aria-label="Atualizar a partir da planilha">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.6-4.5M4 4v4h4M4 13a8 8 0 0 0 14.6 4.5M20 20v-4h-4"/></svg>
   </button>
@@ -44,6 +44,16 @@
     </div>
     <div class="grade" id="grade-home"></div>
   </section>
+
+  <!-- números -->
+  <section class="capa so-numeros">
+    <p class="rotulo" id="rotulo-num">Números</p>
+    <h1 class="h1-frase">O acervo em números</h1>
+    <p class="sub">Passe o mouse nos gráficos para ver os valores; clique para abrir o catálogo filtrado.</p>
+  </section>
+  <section class="numeros so-numeros" id="numeros-num" aria-label="Resumo"></section>
+  <div class="so-numeros graficos" id="graficos"></div>
+  <div class="dica" id="dica" role="tooltip" hidden></div>
 
   <!-- catálogo -->
   <section class="capa so-catalogo">
@@ -71,9 +81,9 @@
       <label class="campo-lista"><span>Metragem</span>
         <select id="f-metragem" aria-label="Metragem">
           <option value="">Todas</option>
-          <option value="curta">Curta (até 15 min)</option>
-          <option value="media">Média (15 a 70 min)</option>
-          <option value="longa">Longa (mais de 70 min)</option>
+          <option value="curta">Curta</option>
+          <option value="media">Média</option>
+          <option value="longa">Longa</option>
         </select>
         <button type="button" class="limpa-campo" aria-label="Limpar metragem">×</button>
       </label>
@@ -199,6 +209,6 @@
   </form>
 </dialog>
 
-<script src="assets/app.js?v=2"></script>
+<script src="assets/app.js?v=3"></script>
 </body>
 </html>
