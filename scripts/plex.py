@@ -3,7 +3,9 @@
 
 Lê PLEX_TOKEN do .env.local (sem mostrar), percorre as bibliotecas de filmes do
 servidor em http://127.0.0.1:32400 e grava data/plex.json:
-  {"servidor": "<machineIdentifier>", "filmes": {"<id>": <ratingKey>, ...}}
+  {"servidor": "<machineIdentifier>", "filmes": {"<id>": <ratingKey>, ...},
+   "watch": {"<id>": "<slug do watch.plex.tv>", ...}}
+O celular usa o watch.plex.tv (abre o app do Plex); o computador, o app.plex.tv.
 Casa pelo IMDb (quando o Plex e o acervo têm) e, senão, por título + ano (±1),
 desempatando pela direção. Só roda na máquina onde está o Plex.
 """
@@ -54,6 +56,7 @@ def main():
             itens.append({
                 "k": int(m["ratingKey"]), "pasta": pasta_ta, "t": [norm(m.get("title")), norm(m.get("originalTitle"))],
                 "a": m.get("year"), "imdb": imdb,
+                "slug": m.get("slug") if str(m.get("guid", "")).startswith("plex://") else None,
                 "d": " ".join(norm(d.get("tag")) for d in m.get("Director", [])),
             })
     print(f"Plex: {len(itens)} filmes em bibliotecas de filmes")
@@ -71,7 +74,7 @@ def main():
         if i["pasta"]:
             por_pasta.setdefault(i["pasta"], []).append(i)
 
-    saida, usados = {}, set()
+    saida, slugs, usados = {}, {}, set()
     for f in filmes:
         pp = por_pasta.get((norm(f["t"]), f.get("a"))) or []
         achado = pp[0] if len(pp) == 1 else None
@@ -88,10 +91,12 @@ def main():
                 achado = cands[0]
         if achado and achado["k"] not in usados:
             saida[f["id"]] = achado["k"]
+            if achado["slug"]:
+                slugs[f["id"]] = achado["slug"]
             usados.add(achado["k"])
 
-    (RAIZ / "data/plex.json").write_text(json.dumps({"servidor": servidor, "filmes": saida}, ensure_ascii=False, sort_keys=True, indent=0))
-    print(f"ligados: {len(saida)} de {len(filmes)} filmes; Plex sem par: {len(itens) - len(usados)}")
+    (RAIZ / "data/plex.json").write_text(json.dumps({"servidor": servidor, "filmes": saida, "watch": slugs}, ensure_ascii=False, sort_keys=True, indent=0))
+    print(f"ligados: {len(saida)} de {len(filmes)} filmes ({len(slugs)} com página no watch.plex.tv); Plex sem par: {len(itens) - len(usados)}")
 
 
 if __name__ == "__main__":
