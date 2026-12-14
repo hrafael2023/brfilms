@@ -395,6 +395,7 @@
         `<a href="catalogo/?diretor=${encodeURIComponent(d)}"><span class="rk-nome">${esc(d)}</span><span class="rk-barra" style="width:${(n / top[0][1]) * 100}%"></span><span class="rk-n">${n}</span></a>`).join("")}</div>`) +
       caixaGrafico("Pôsteres", "De onde vêm os pôsteres do catálogo.", graficoPosteres(fontes, sem));
     ligarDicas();
+    document.querySelectorAll(".anos-rolagem").forEach((el) => { el.scrollLeft = el.scrollWidth; });
   }
 
   // colunas por ano (uma série: verde do site)
@@ -404,7 +405,8 @@
     const passo = Math.ceil(max / 4 / 10) * 10 || 1;
     const bw = (W - pe - pd) / serie.length;
     const y = (v) => H - ps - (v / (passo * 4)) * (H - ps - 10);
-    let h = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Filmes por ano">`;
+    // no celular o gráfico fica largo e rola de lado, começando nos anos recentes (como no brmusic)
+    let h = `<div class="anos-rolagem"><div class="anos-in"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Filmes por ano">`;
     for (let i = 0; i <= 4; i++) h += `<line class="eixo" x1="${pe}" x2="${W - pd}" y1="${y(i * passo)}" y2="${y(i * passo)}"/><text x="${pe - 6}" y="${y(i * passo) + 4}" text-anchor="end">${i * passo}</text>`;
     serie.forEach(([a, n], i) => {
       const x = pe + i * bw;
@@ -413,7 +415,7 @@
       h += "</g>";
       if (a % 10 === 0) h += `<text x="${x + bw / 2}" y="${H - 6}" text-anchor="middle">${a}</text>`;
     });
-    return h + "</svg>";
+    return h + "</svg></div></div>";
   }
 
   // barras horizontais empilhadas por década
