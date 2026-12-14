@@ -88,6 +88,10 @@
     const conta = new Map();
     for (const f of filmes) for (const d of f.d) conta.set(d, (conta.get(d) || 0) + 1);
     $("#f-diretor").insertAdjacentHTML("beforeend", [...conta].sort((a, b) => a[0].localeCompare(b[0], "pt")).map(([d, n]) => `<option value="${esc(d)}">${esc(d)} (${n})</option>`).join(""));
+    // Gênero (do TMDB): nome e quantidade
+    const gens = new Map();
+    for (const f of filmes) for (const g of f.g || []) gens.set(g, (gens.get(g) || 0) + 1);
+    $("#f-genero").insertAdjacentHTML("beforeend", [...gens].sort((a, b) => a[0].localeCompare(b[0], "pt")).map(([g, n]) => `<option value="${esc(g)}">${esc(g)} (${fmt(n)})</option>`).join(""));
     // Metragem: nome e quantidade, como Ano e Direção
     for (const o of $("#f-metragem").options) if (o.value) o.textContent = `${NOME_METRAGEM[o.value]} (${fmt(filmes.filter((f) => f.k === o.value).length)})`;
     const comPoster = filmes.filter((f) => poster(f)).length;
@@ -168,7 +172,7 @@
   }
 
   // ---------- estado no endereço ----------
-  const estado = { q: "", ano: "", diretor: "", metragem: "", ordem: "recentes", sem: false, novos: false, pagina: 1 };
+  const estado = { q: "", ano: "", diretor: "", genero: "", metragem: "", ordem: "recentes", sem: false, novos: false, pagina: 1 };
   let novosIds = new Set();
   function lerEndereco() {
     const p = new URLSearchParams(location.search);
@@ -176,18 +180,20 @@
     estado.ano = p.get("ano") || "";
     estado.diretor = p.get("diretor") || "";
     estado.metragem = p.get("metragem") || "";
+    estado.genero = p.get("genero") || "";
     estado.ordem = p.get("ordem") || "recentes";
     estado.pagina = Math.max(1, parseInt(p.get("p"), 10) || 1);
     estado.sem = p.get("sem") === "1";
     estado.novos = p.get("novos") === "1";
     $("#q").value = estado.q; $("#f-ano").value = estado.ano; $("#f-diretor").value = estado.diretor;
-    $("#f-metragem").value = estado.metragem; $("#ordem").value = estado.ordem; $("#f-sem").setAttribute("aria-checked", String(estado.sem));
+    $("#f-metragem").value = estado.metragem; $("#f-genero").value = estado.genero; $("#ordem").value = estado.ordem; $("#f-sem").setAttribute("aria-checked", String(estado.sem));
   }
   function gravarEndereco() {
     const p = new URLSearchParams();
     if (estado.q) p.set("q", estado.q);
     if (estado.ano) p.set("ano", estado.ano);
     if (estado.diretor) p.set("diretor", estado.diretor);
+    if (estado.genero) p.set("genero", estado.genero);
     if (estado.metragem) p.set("metragem", estado.metragem);
     if (estado.ordem !== "recentes") p.set("ordem", estado.ordem);
     if (estado.sem) p.set("sem", "1");
@@ -208,6 +214,7 @@
       (!ano || f.a === ano) &&
       (!dir || f.d.some((d) => norm(d) === dir)) &&
       (!estado.metragem || f.k === estado.metragem) &&
+      (!estado.genero || (f.g || []).includes(estado.genero)) &&
       (!estado.sem || !poster(f)) &&
       (!estado.novos || novosIds.has(f.id)) &&
       termos.every((t) => f.n.includes(t)));
@@ -231,7 +238,7 @@
   }
 
   function titular() {
-    const filtrado = estado.q || estado.ano || estado.diretor || estado.metragem || estado.sem || estado.novos;
+    const filtrado = estado.q || estado.ano || estado.diretor || estado.genero || estado.metragem || estado.sem || estado.novos;
     $("#limpar").hidden = !filtrado;
     $("#titulo").classList.toggle("com-filtros", !!filtrado);
     if (!filtrado) { $("#titulo").textContent = `Todos os ${fmt(filmes.length)} filmes`; return; }
@@ -242,6 +249,7 @@
     if (estado.metragem) frase = n === 0 ? `Nenhum ${partes[0].replace(/s-/, "-").replace(/s$/, "")}` : `${n === 1 ? "1" : fmt(n)} ${n === 1 ? partes[0].replace(/s-/, "-").replace(/s$/, "") : partes[0]}`;
     if (estado.diretor) frase += ` de ${estado.diretor}`;
     if (estado.ano) frase += /s$/.test(estado.ano) ? ` dos anos ${estado.ano.slice(0, 4)}` : ` de ${estado.ano}`;
+    if (estado.genero) frase += ` · ${estado.genero}`;
     if (estado.sem) frase += " sem pôster";
     if (estado.novos) frase += " novos na última atualização";
     if (estado.q) frase += ` para “${estado.q}”`;
@@ -503,6 +511,7 @@
   $("#q").addEventListener("input", (e) => { clearTimeout(tempo); tempo = setTimeout(() => { estado.q = e.target.value.trim(); aplicar(); }, 150); });
   $("#f-ano").addEventListener("change", (e) => { estado.ano = e.target.value; aplicar(); });
   $("#f-metragem").addEventListener("change", (e) => { estado.metragem = e.target.value; aplicar(); });
+  $("#f-genero").addEventListener("change", (e) => { estado.genero = e.target.value; aplicar(); });
   $("#ordem").addEventListener("change", (e) => { estado.ordem = e.target.value; aplicar(); });
   $("#f-sem").addEventListener("click", (e) => { estado.sem = !estado.sem; e.currentTarget.setAttribute("aria-checked", String(estado.sem)); aplicar(); });
   $("#f-diretor").addEventListener("change", (e) => { estado.diretor = e.target.value; aplicar(); });
@@ -517,8 +526,8 @@
     campo.dispatchEvent(new Event("change", { bubbles: true }));
   });
   $("#limpar").addEventListener("click", () => {
-    Object.assign(estado, { q: "", ano: "", diretor: "", metragem: "", sem: false, novos: false });
-    $("#q").value = ""; $("#f-ano").value = ""; $("#f-diretor").value = ""; $("#f-metragem").value = ""; $("#f-sem").setAttribute("aria-checked", "false");
+    Object.assign(estado, { q: "", ano: "", diretor: "", genero: "", metragem: "", sem: false, novos: false });
+    $("#q").value = ""; $("#f-ano").value = ""; $("#f-diretor").value = ""; $("#f-genero").value = ""; $("#f-metragem").value = ""; $("#f-sem").setAttribute("aria-checked", "false");
     aplicar();
   });
 
@@ -545,7 +554,7 @@
     const x = extras[f.id] || {};
     const nomes = (l) => (l || []).map(esc).join(", ");
     if (x.to && norm(x.to) !== norm(f.t)) dados.splice(1, 0, ["Título original", `<i>${esc(x.to)}</i>`]);
-    if (x.gen) dados.push(["Gêneros", nomes(x.gen)]);
+    if (x.gen) dados.push(["Gêneros", x.gen.map((g) => `<button type="button" class="link" data-genero="${esc(g)}">${esc(g)}</button>`).join(", ")]);
     if (x.elenco) dados.push(["Elenco", x.elenco.map(([n, p]) => esc(n) + (p ? ` <span class="papel">(${esc(p)})</span>` : "")).join(", ")]);
     if (x.rot) dados.push(["Roteiro", nomes(x.rot)]);
     if (x.fot) dados.push(["Fotografia", nomes(x.fot)]);
@@ -570,16 +579,17 @@
   $("#ficha").addEventListener("close", () => { if (location.hash) history.replaceState(null, "", location.pathname + location.search); });
   $("#ficha").addEventListener("click", (e) => {
     if (e.target === e.currentTarget || e.target.closest("[data-fecha]")) return fecharFicha();
-    const b = e.target.closest("[data-diretor],[data-ano],[data-metragem]");
+    const b = e.target.closest("[data-diretor],[data-ano],[data-metragem],[data-genero]");
     if (!b) return;
     fecharFicha();
     if (!CATALOGO) { // na home, os links da ficha levam ao catálogo filtrado
-      const q = b.dataset.diretor ? `diretor=${encodeURIComponent(b.dataset.diretor)}` : b.dataset.ano ? `ano=${b.dataset.ano}` : `metragem=${b.dataset.metragem}`;
+      const q = b.dataset.diretor ? `diretor=${encodeURIComponent(b.dataset.diretor)}` : b.dataset.ano ? `ano=${b.dataset.ano}` : b.dataset.genero ? `genero=${encodeURIComponent(b.dataset.genero)}` : `metragem=${b.dataset.metragem}`;
       location.href = `catalogo/?${q}`;
       return;
     }
     if (b.dataset.diretor) { estado.ano = ""; $("#f-ano").value = ""; definirDiretor(b.dataset.diretor); }
     else if (b.dataset.ano) { estado.ano = b.dataset.ano; $("#f-ano").value = b.dataset.ano; aplicar(); }
+    else if (b.dataset.genero) { estado.genero = b.dataset.genero; $("#f-genero").value = b.dataset.genero; aplicar(); }
     else { estado.metragem = b.dataset.metragem; $("#f-metragem").value = b.dataset.metragem; aplicar(); }
     $(".filtros").scrollIntoView({ behavior: "smooth", block: "start" });
   });

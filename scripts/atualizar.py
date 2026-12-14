@@ -474,6 +474,15 @@ def main():
                         gravar_json("dados.json", dados)
             gravar_json("dados.json", dados)
 
+    # gênero vai junto com o filme (o catálogo filtra por ele sem carregar dados.json)
+    for f in filmes:
+        g = (dados.get(f["id"]) or {}).get("gen")
+        if g:
+            f["g"] = g
+        else:
+            f.pop("g", None)
+    gravar_json("filmes.json", filmes, compacto=True)
+
     fontes = {}
     for v in posteres.values():
         fontes[v.get("fonte", "imdb")] = fontes.get(v.get("fonte", "imdb"), 0) + 1

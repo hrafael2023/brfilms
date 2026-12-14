@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&display=swap">
-<link rel="stylesheet" href="assets/estilo.css?v=3">
+<link rel="stylesheet" href="assets/estilo.css?v=4">
 <script>document.documentElement.className = "pg-" + ((location.pathname.match(/\/(catalogo|numeros)\/?(index\.html)?$/) || [])[1] || "home");</script>
 </head>
 <body>
@@ -64,19 +64,21 @@
   </section>
 
   <section class="filtros so-catalogo" aria-label="Busca e filtros">
-    <div class="filtros-campos filtros-ano">
+    <div class="filtros-busca" role="search">
+      <input type="search" id="q" placeholder="Busque por título, diretor ou ano" aria-label="Buscar por título, diretor ou ano" autocomplete="off" spellcheck="false">
+    </div>
+    <div class="filtros-campos filtros-quatro">
       <label class="campo-lista"><span>Ano</span>
         <select id="f-ano" aria-label="Ano"><option value="">Todos</option></select>
         <button type="button" class="limpa-campo" aria-label="Limpar ano">×</button>
       </label>
-    </div>
-    <div class="filtros-busca" role="search">
-      <input type="search" id="q" placeholder="Busque por título, diretor ou ano" aria-label="Buscar por título, diretor ou ano" autocomplete="off" spellcheck="false">
-    </div>
-    <div class="filtros-campos filtros-dois">
       <label class="campo-lista"><span>Direção</span>
         <select id="f-diretor" aria-label="Direção"><option value="">Todos</option></select>
         <button type="button" class="limpa-campo" aria-label="Limpar direção">×</button>
+      </label>
+      <label class="campo-lista"><span>Gênero</span>
+        <select id="f-genero" aria-label="Gênero"><option value="">Todos</option></select>
+        <button type="button" class="limpa-campo" aria-label="Limpar gênero">×</button>
       </label>
       <label class="campo-lista"><span>Metragem</span>
         <select id="f-metragem" aria-label="Metragem">
@@ -209,6 +211,6 @@
   </form>
 </dialog>
 
-<script src="assets/app.js?v=3"></script>
+<script src="assets/app.js?v=4"></script>
 </body>
 </html>
