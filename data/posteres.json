@@ -1090,15 +1090,6 @@
   "u": "https://image.tmdb.org/t/p/w342/ynJKli9911cuzB20jjllG2MSmS1.jpg",
   "y": 2011
  },
- "a-familia-braz-2000": {
-  "conf": 1.0,
-  "fonte": "tmdb",
-  "imdb": "tt1101177",
-  "tit": "A Família Braz",
-  "tmdb": 527508,
-  "u": "https://image.tmdb.org/t/p/w342/wsOl5aHTY8IwB1cyLVZDGI1G3mG.jpg",
-  "y": 2000
- },
  "a-familia-braz-dois-tempos-2010": {
   "conf": 1.0,
   "fonte": "imdb",
@@ -9054,14 +9045,6 @@
  },
  "casa-grande-e-senzala-1974": {
   "conf": 1.0,
-  "fonte": "letterboxd",
-  "letterboxd": "casa-grande-e-senzala",
-  "tit": "Casa Grande e Senzala",
-  "u": "https://a.ltrbxd.com/resized/film-poster/3/4/2/3/9/5/342395-casa-grande-e-senzala-0-2000-0-3000-crop.jpg?v=a0bd83fa1b",
-  "y": 1974
- },
- "casa-grande-e-senzala-1974-geraldo-sarno": {
-  "conf": 0.9,
   "fonte": "letterboxd",
   "letterboxd": "casa-grande-e-senzala",
   "tit": "Casa Grande e Senzala",
