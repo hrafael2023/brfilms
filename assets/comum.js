@@ -43,18 +43,22 @@ window.brfilms = (() => {
   if (p === "1") localStorage.setItem("plex", "1");
   if (p === "0") localStorage.removeItem("plex");
   const temPlex = () => !!localStorage.getItem("plex");
-  // celular: o watch.plex.tv abre o app do Plex; computador (ou filme sem página lá): o app.plex.tv
+  // celular: o watch.plex.tv abre o app do Plex (ou plex://, se o filme não tem página lá); computador: o app.plex.tv
   function plexUrl(plex, id) {
     const k = plex?.filmes?.[id];
     if (!k) return null;
     const slug = plex.watch?.[id];
-    if (slug && matchMedia("(pointer: coarse)").matches) return `https://watch.plex.tv/movie/${slug}`;
+    if (matchMedia("(pointer: coarse)").matches) {
+      if (slug) return `https://watch.plex.tv/movie/${slug}`;
+      // sem página no watch.plex.tv: link direto do app (plex://, não documentado pelo Plex)
+      return `plex://preplay/?metadataKey=${encodeURIComponent("/library/metadata/" + k)}&metadataType=1&server=${plex.servidor}`;
+    }
     return `https://app.plex.tv/desktop/#!/server/${plex.servidor}/details?key=${encodeURIComponent("/library/metadata/" + k)}`;
   }
   // botão preto "▶ Assistir no Plex" (antes da sinopse), como o Buscar da home
   function botaoPlex(plex, id) {
     const u = plexUrl(plex, id);
-    return u ? `<a class="assistir" target="_blank" rel="noopener" href="${u.replace(/"/g, "&quot;")}"><span aria-hidden="true">▶</span> Assistir no Plex</a>` : "";
+    return u ? `<a class="assistir"${u.startsWith("plex:") ? "" : ' target="_blank" rel="noopener"'} href="${u.replace(/"/g, "&quot;")}"><span aria-hidden="true">▶</span> Assistir no Plex</a>` : "";
   }
   return { compartilha, temPlex, plexUrl, botaoPlex };
 })();
