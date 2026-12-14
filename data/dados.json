@@ -80,6 +80,9 @@
   "v": 2,
   "y": 2013
  },
+ "101-cancoes-que-tocaram-o-brasil-2019": {
+  "v": 2
+ },
  "13-sentimentos-2024": {
   "elenco": [
    [
@@ -384,6 +387,45 @@
   "v": 2,
   "wd": "Q232119",
   "y": 2002
+ },
+ "21-mao-na-cabeca-2019": {
+  "elenco": [
+   [
+    "Prisma Da Mata",
+    ""
+   ],
+   [
+    "André Gonçalves",
+    ""
+   ],
+   [
+    "Roberto Bonfim",
+    ""
+   ],
+   [
+    "Barbara Reis",
+    ""
+   ],
+   [
+    "Claudiana Cotrim",
+    ""
+   ],
+   [
+    "José Antônio Prata",
+    ""
+   ]
+  ],
+  "gen": [
+   "Crime",
+   "Drama"
+  ],
+  "imdb": "tt10558950",
+  "sin": "Depois de sofrer um atentado a tiros e levado para o hospital, os destinos se cruzam e Leonardo conhece Clarissa, a enfermeira que é uma das vítimas da chacina de Vigário Geral há exatos 25 anos atrás. Eles descobrem a possibilidade de uma história de amor impossível, com destino surpreendente.",
+  "tit": "Mão na Cabeça",
+  "tmdb": 807089,
+  "to": "Mão na Cabeça",
+  "v": 2,
+  "y": 2019
  },
  "23-minutos-2020": {
   "gen": [
@@ -3044,6 +3086,9 @@
   "wd": "Q16280703",
   "y": 2005
  },
+ "a-consulta-1979": {
+  "v": 2
+ },
  "a-copa-do-mundo-no-recife-2014": {
   "fot": [
    "Ernesto de Carvalho"
@@ -3407,6 +3452,9 @@
   "v": 2,
   "y": 2020
  },
+ "a-destruicao-do-planeta-live-2021": {
+  "v": 2
+ },
  "a-deusa-negra-1979": {
   "elenco": [
    [
@@ -3642,6 +3690,9 @@
   "to": "A Dupla Coincidência dos desejos",
   "v": 2,
   "y": 2013
+ },
+ "a-dupla-jornada-1975": {
+  "v": 2
  },
  "a-ecologia-dos-orixas-2024": {
   "elenco": [
@@ -4357,6 +4408,9 @@
   "wd": "Q9557103",
   "y": 1965
  },
+ "a-falencia-1967": {
+  "v": 2
+ },
  "a-falta-que-me-faz-2009": {
   "elenco": [
    [
@@ -4742,6 +4796,62 @@
   "v": 2,
   "wd": "Q100997627",
   "y": 2021
+ },
+ "a-febre-do-rato-2011": {
+  "elenco": [
+   [
+    "Irandhir Santos",
+    "Zizo"
+   ],
+   [
+    "Matheus Nachtergaele",
+    "Pazinho"
+   ],
+   [
+    "Nanda Costta",
+    "Eneida"
+   ],
+   [
+    "Conceição Camaroti",
+    "Dona Anja"
+   ],
+   [
+    "Tânia Granussi",
+    "Vanessa"
+   ],
+   [
+    "Maria Gladys",
+    "Stella Maris"
+   ]
+  ],
+  "fot": [
+   "Walter Carvalho"
+  ],
+  "gen": [
+   "Drama"
+  ],
+  "imdb": "tt2200908",
+  "mon": [
+   "Karen Harley"
+  ],
+  "mus": [
+   "Jorge Du Peixe"
+  ],
+  "prod": [
+   "Parabólica Brasil",
+   "Belavista Cinema e Produção",
+   "República Pureza Filmes"
+  ],
+  "rot": [
+   "Hilton Lacerda"
+  ],
+  "sin": "Febre do rato é uma expressão popular típica da cidade de Recife, que designa alguém que está fora de controle, alguém que está danado. E é assim que Zizo, um poeta inconformado e de atitude anarquista, chama um pequeno tablóide que publica às próprias custas.  O personagem está sempre às voltas com o universo que criou ao seu redor. Um mundo todo particular, onde saciar os desafortunados é uma mistura de benefício com altas doses de maldade.  Um dia todas as convicções de Zizo parecem ruir ao se deparar com Eneida, a consciência contemporânea e completamente periférica. As relações de Zizo entram em conflito e todos que fazem parte do jogo festivo do anarquista se manifestam de forma egoísta. O conflito entre o indivíduo e a coletividade se instaura.",
+  "tit": "Febre do Rato",
+  "tmdb": 133569,
+  "to": "Febre do Rato",
+  "v": 2,
+  "wd": "Q22000152",
+  "y": 2012
  },
  "a-felicidade-chega-aos-40-2014": {
   "imdb": "tt14700550",
@@ -5872,6 +5982,9 @@
   "v": 2,
   "y": 2021
  },
+ "a-gis-2016": {
+  "v": 2
+ },
  "a-grande-arte-1991": {
   "elenco": [
    [
@@ -6685,6 +6798,9 @@
   "v": 2,
   "wd": "Q3205045",
   "y": 1980
+ },
+ "a-idade-do-homem-2004": {
+  "v": 2
  },
  "a-ilha-1962": {
   "elenco": [
@@ -7798,6 +7914,9 @@
   "to": "A Mãe de Todas as Lutas",
   "v": 2,
   "y": 2021
+ },
+ "a-maldicao-tropical-2016": {
+  "v": 2
  },
  "a-maldita-2007": {
   "gen": [
@@ -9169,6 +9288,9 @@
   "v": 2,
   "wd": "Q4658373",
   "y": 1960
+ },
+ "a-morte-das-velas-do-reconcavo-1976": {
+  "v": 2
  },
  "a-morte-do-boi-1970": {
   "fot": [
@@ -10850,6 +10972,9 @@
   "wd": "Q104902864",
   "y": 2021
  },
+ "a-odisseia-musical-de-gilberto-mendes-2005": {
+  "v": 2
+ },
  "a-oeste-do-fim-do-mundo-2013": {
   "elenco": [
    [
@@ -11806,6 +11931,9 @@
   "to": "A Poética dos Beiradões",
   "v": 2,
   "y": 2019
+ },
+ "a-ponte-2018": {
+  "v": 2
  },
  "a-pontualidade-dos-tubaroes-2020": {
   "imdb": "tt13635336",
@@ -12842,6 +12970,9 @@
   "to": "A Ronda",
   "v": 2,
   "y": 2022
+ },
+ "a-rota-do-brilho-1990": {
+  "v": 2
  },
  "a-rua-chamada-triumpho-969-70-1971": {
   "fot": [
@@ -16141,6 +16272,9 @@
   "v": 2,
   "y": 2024
  },
+ "adeus-aos-livros-2020": {
+  "v": 2
+ },
  "adeus-capitao-2022": {
   "elenco": [
    [
@@ -16410,6 +16544,9 @@
   "v": 2,
   "y": 2021
  },
+ "afeto-2009": {
+  "v": 2
+ },
  "afeto-2019": {
   "imdb": "tt16061878",
   "tit": "Afeto",
@@ -16589,6 +16726,9 @@
   "tit": "Águas Que Me Tocam",
   "tmdb": 1491246,
   "to": "Águas Que Me Tocam",
+  "v": 2
+ },
+ "aguia-na-cabeca-1984": {
   "v": 2
  },
  "aguias-em-patrulha-1969": {
@@ -17802,6 +17942,9 @@
   "wd": "Q9603557",
   "y": 1972
  },
+ "alice-1984": {
+  "v": 2
+ },
  "alice-junior-2020": {
   "elenco": [
    [
@@ -18117,6 +18260,9 @@
   "to": "Alô Tetéia",
   "v": 2,
   "y": 1978
+ },
+ "alquimista-do-mato-1980": {
+  "v": 2
  },
  "alto-nivel-baixo-1977": {
   "gen": [
@@ -18723,6 +18869,9 @@
  "amazonia-a-nova-minamata-2022": {
   "v": 2
  },
+ "amazonia-como-metafora-1992": {
+  "v": 2
+ },
  "amazonia-sociedade-anonima-2019": {
   "fot": [
    "Dudu Miranda",
@@ -18745,6 +18894,9 @@
   "to": "Amazônia Sociedade Anônima",
   "v": 2,
   "y": 2019
+ },
+ "ambulantes-1976": {
+  "v": 2
  },
  "ameacados-2014": {
   "fot": [
@@ -20528,6 +20680,9 @@
   "v": 2,
   "y": 2007
  },
+ "andorinha-la-fora-2021": {
+  "v": 2
+ },
  "andre-a-cara-e-a-coragem-1971": {
   "elenco": [
    [
@@ -20831,6 +20986,9 @@
   "to": "Animador",
   "v": 2,
   "y": 2012
+ },
+ "animal-indireto-2019": {
+  "v": 2
  },
  "animal-sonhado-2015": {
   "elenco": [
@@ -21956,6 +22114,9 @@
   "wd": "Q17169005",
   "y": 1982
  },
+ "aonde-vao-os-pes-2020": {
+  "v": 2
+ },
  "aos-cuidados-dela-2020": {
   "gen": [
    "Documentário"
@@ -22080,6 +22241,9 @@
   "to": "Aos Olhos de Ernesto",
   "v": 2,
   "y": 2019
+ },
+ "aos-pedacos-2009": {
+  "v": 2
  },
  "aos-pedacos-2019": {
   "elenco": [
@@ -22798,6 +22962,9 @@
   "wd": "Q9626857",
   "y": 1985
  },
+ "aqueles-que-se-foram-2019": {
+  "v": 2
+ },
  "aqui-favela-o-rap-representa-2002": {
   "elenco": [
    [
@@ -23230,6 +23397,9 @@
   "wd": "Q21999986",
   "y": 1957
  },
+ "arco-iris-de-pixel-tem-fim-2015": {
+  "v": 2
+ },
  "areia-2008": {
   "elenco": [
    [
@@ -23508,6 +23678,9 @@
   "to": "Arpoador",
   "v": 2,
   "y": 2014
+ },
+ "arqueologias-em-busca-dos-primeiros-brasileiros-2017": {
+  "v": 2
  },
  "arquitetura-a-transformacao-do-espaco-1972": {
   "elenco": [
@@ -23851,6 +24024,9 @@
   "v": 2,
   "y": 1978
  },
+ "as-7-mortes-de-pedro-o-menino-que-coleciona-cranios-de-vaca-2012": {
+  "v": 2
+ },
  "as-alegres-comadres-2003": {
   "elenco": [
    [
@@ -24051,6 +24227,9 @@
   "v": 2,
   "wd": "Q7713611",
   "y": 1968
+ },
+ "as-audaciosas-1975": {
+  "v": 2
  },
  "as-aventuras-amorosas-de-um-padeiro-1975": {
   "elenco": [
@@ -25182,6 +25361,9 @@
   "wd": "Q9632380",
   "y": 2011
  },
+ "as-incriveis-artimanhas-da-nuvem-cigana-2016": {
+  "v": 2
+ },
  "as-intimidades-de-analu-e-fernanda-1980": {
   "elenco": [
    [
@@ -25361,6 +25543,9 @@
   "v": 2,
   "wd": "Q9632495",
   "y": 2011
+ },
+ "as-maos-de-meu-filho-2010": {
+  "v": 2
  },
  "as-massagistas-profissionais-1976": {
   "elenco": [
@@ -26617,6 +26802,9 @@
   "v": 2,
   "y": 2020
  },
+ "ate-o-ultimo-mercenario-1971": {
+  "v": 2
+ },
  "ate-onde-pode-chegar-um-filme-de-familia-2018": {
   "elenco": [
    [
@@ -27074,6 +27262,9 @@
   "to": "Atriz",
   "v": 2,
   "y": 2023
+ },
+ "au-revoir-2013": {
+  "v": 2
  },
  "audicao-2023": {
   "elenco": [
@@ -28593,6 +28784,9 @@
   "v": 2,
   "y": 2009
  },
+ "balanca-mas-nao-cai-2012": {
+  "v": 2
+ },
  "balancando-na-gangorra-1992": {
   "gen": [
    "Animação"
@@ -29087,6 +29281,9 @@
   "v": 2,
   "wd": "Q112972288",
   "y": 2022
+ },
+ "barbaro-e-nosso-1969": {
+  "v": 2
  },
  "barbeiro-2014": {
   "elenco": [
@@ -32369,6 +32566,9 @@
   "to": "Bodas",
   "v": 2
  },
+ "boi-calemba-1979": {
+  "v": 2
+ },
  "boi-de-prata-1981": {
   "elenco": [
    [
@@ -32645,6 +32845,9 @@
   "wd": "Q9660529",
   "y": 1998
  },
+ "bolpebra-2011": {
+  "v": 2
+ },
  "bolsonaro-reeleito-brasil-campeao-e-todo-mundo-feliz-2023": {
   "sin": "Futebol e política. Brasil e Croácia. Cobranças de pênaltis das quartas de final da Copa do Mundo 2022.",
   "tit": "Bolsonaro reeleito, Brasil campeão e todo mundo feliz",
@@ -32685,6 +32888,9 @@
   "to": "Bom Dia Carlos",
   "v": 2,
   "y": 2015
+ },
+ "bom-dia-santa-maria-2019": {
+  "v": 2
  },
  "bom-mesmo-e-carnaval-1962": {
   "elenco": [
@@ -33847,6 +34053,9 @@
   "v": 2,
   "wd": "Q17168609",
   "y": 1928
+ },
+ "breve-em-nenhum-cinema-2015": {
+  "v": 2
  },
  "breve-miragem-de-sol-2019": {
   "elenco": [
@@ -35601,6 +35810,9 @@
   "to": "Caldo de Cana",
   "v": 2
  },
+ "cale-se-2016": {
+  "v": 2
+ },
  "calmaria-2019": {
   "v": 2
  },
@@ -35731,6 +35943,9 @@
   "to": "Cama Vazia",
   "v": 2,
   "y": 2023
+ },
+ "camara-escura-2011": {
+  "v": 2
  },
  "cambauba-2023": {
   "elenco": [
@@ -36871,6 +37086,9 @@
   "v": 2,
   "wd": "Q10263023",
   "y": 2007
+ },
+ "cao-sem-plumas-2020": {
+  "v": 2
  },
  "capitaes-da-areia-2011": {
   "elenco": [
@@ -38323,6 +38541,12 @@
   "v": 2,
   "y": 2022
  },
+ "carta-a-uma-jovem-cineasta-2013": {
+  "v": 2
+ },
+ "carta-ao-magrao-2021": {
+  "v": 2
+ },
  "carta-do-ceara-02-2013": {
   "rot": [
    "Marcelo Ikeda"
@@ -38903,6 +39127,9 @@
   "to": "Casa de Vó",
   "v": 2,
   "y": 2022
+ },
+ "casa-dos-amigos-2021": {
+  "v": 2
  },
  "casa-forte-2013": {
   "elenco": [
@@ -40411,6 +40638,9 @@
   "to": "Céu de Agosto",
   "v": 2,
   "y": 2020
+ },
+ "ceu-na-terra-2020": {
+  "v": 2
  },
  "ceu-sobre-agua-1978": {
   "elenco": [
@@ -43667,6 +43897,9 @@
   "v": 2,
   "y": 2000
  },
+ "cinema-sozinho-2004": {
+  "v": 2
+ },
  "cinemagia-a-historia-das-videolocadoras-de-sao-paulo-2017": {
   "elenco": [
    [
@@ -44607,6 +44840,9 @@
   "v": 2,
   "y": 2021
  },
+ "colostro-2013": {
+  "v": 2
+ },
  "com-a-cama-na-cabeca-1972": {
   "elenco": [
    [
@@ -45363,6 +45599,9 @@
   "to": "Como Se Fosse da Família",
   "v": 2,
   "y": 2013
+ },
+ "como-se-fossem-maquinas-2018": {
+  "v": 2
  },
  "como-segurar-uma-nuvem-no-chao-2019": {
   "elenco": [
@@ -46530,6 +46769,9 @@
   "wd": "Q17168779",
   "y": 2004
  },
+ "contracorrente-2014": {
+  "v": 2
+ },
  "controle-de-trafego-2021": {
   "fot": [
    "Jackson Abacatu"
@@ -46585,6 +46827,9 @@
   "to": "Conversas no Maranhão",
   "v": 2,
   "y": 1983
+ },
+ "convite-para-jantar-com-o-camarada-stalin-2007": {
+  "v": 2
  },
  "copa-78-o-poder-do-futebol-1979": {
   "elenco": [
@@ -47074,6 +47319,9 @@
   "to": "Coração Migrante",
   "v": 2,
   "y": 2020
+ },
+ "coracao-pela-boca-2015": {
+  "v": 2
  },
  "coracoes-a-mil-1983": {
   "elenco": [
@@ -47949,6 +48197,9 @@
   "v": 2,
   "y": 2022
  },
+ "corpo-mudo-2020": {
+  "v": 2
+ },
  "corpo-presente-2011": {
   "elenco": [
    [
@@ -48248,6 +48499,9 @@
   "to": "Corrompendo Paulo",
   "v": 2,
   "y": 2004
+ },
+ "cortina-de-fumaca-2010": {
+  "v": 2
  },
  "coruja-2001": {
   "elenco": [
@@ -49335,6 +49589,9 @@
   "v": 2,
   "y": 2013
  },
+ "crua-2020": {
+  "v": 2
+ },
  "crueldade-mortal-1976": {
   "elenco": [
    [
@@ -49813,6 +50070,9 @@
   "to": "Da Janela Vejo o Mundo",
   "v": 2,
   "y": 2021
+ },
+ "da-selva-a-cordilheira-2008": {
+  "v": 2
  },
  "damas-do-prazer-1978": {
   "elenco": [
@@ -50783,6 +51043,9 @@
   "v": 2,
   "y": 2020
  },
+ "debret-uma-aquarela-do-brasil-2000": {
+  "v": 2
+ },
  "dede-mamata-1988": {
   "elenco": [
    [
@@ -50967,6 +51230,9 @@
   "to": "Delete Deleite",
   "v": 2,
   "y": 2013
+ },
+ "delicias-do-sexo-1980": {
+  "v": 2
  },
  "delirios-de-um-anormal-1978": {
   "elenco": [
@@ -51879,6 +52145,9 @@
   "v": 2,
   "y": 2011
  },
+ "desencanto-2020": {
+  "v": 2
+ },
  "deserto-2017": {
   "elenco": [
    [
@@ -52089,6 +52358,9 @@
   "v": 2,
   "wd": "Q110339759",
   "y": 1968
+ },
+ "designio-caderno-de-notas-e-esbocos-a-respeito-de-um-filme-chamado-mul": {
+  "v": 2
  },
  "deslembro-2018": {
   "elenco": [
@@ -53381,6 +53653,9 @@
   "v": 2,
   "y": 2018
  },
+ "dicionario-2012": {
+  "v": 2
+ },
  "dinheiro-na-mao-e-2021": {
   "rot": [
    "Giancarlo Di Tommaso"
@@ -53897,6 +54172,9 @@
   "v": 2,
   "y": 2016
  },
+ "do-sertao-ao-beco-da-lapa-1972": {
+  "v": 2
+ },
  "do-tempo-que-eu-comia-pipoca-2001": {
   "elenco": [
    [
@@ -54170,6 +54448,9 @@
   "v": 2,
   "y": 1943
  },
+ "dois-atos-2005": {
+  "v": 2
+ },
  "dois-casamentos-2015": {
   "elenco": [
    [
@@ -54385,6 +54666,9 @@
   "v": 2,
   "wd": "Q10267896",
   "y": 1968
+ },
+ "dois-nove-cinco-ponto-cinco-1981": {
+  "v": 2
  },
  "dois-perdidos-numa-noite-suja-1971": {
   "elenco": [
@@ -54834,6 +55118,9 @@
   "to": "Dominguinhos",
   "v": 2,
   "y": 2014
+ },
+ "dominio-publico-2014": {
+  "v": 2
  },
  "dona-flor-e-seus-dois-maridos-1976": {
   "elenco": [
@@ -56145,6 +56432,9 @@
   "v": 2,
   "y": 2022
  },
+ "e-noite-na-america-2022": {
+  "v": 2
+ },
  "e-o-bicho-nao-deu-1958": {
   "elenco": [
    [
@@ -56930,6 +57220,9 @@
   "wd": "Q27703587",
   "y": 2013
  },
+ "efeito-zuvuya-2020": {
+  "v": 2
+ },
  "efigenia-da-tudo-que-tem-1975": {
   "elenco": [
    [
@@ -57208,6 +57501,9 @@
   "to": "Ela que Mora no Andar de Cima",
   "v": 2,
   "y": 2020
+ },
+ "ela-viu-aranhas-2020": {
+  "v": 2
  },
  "ela-volta-na-quinta-2014": {
   "elenco": [
@@ -58643,6 +58939,9 @@
  "encantado-o-brasil-em-desencanto-2018": {
   "v": 2
  },
+ "encanto-2007": {
+  "v": 2
+ },
  "encarnacao-do-demonio-2008": {
   "elenco": [
    [
@@ -58875,6 +59174,9 @@
   "to": "Enfoque - Sete Povos das Missões",
   "v": 2,
   "y": 1973
+ },
+ "engano-2008": {
+  "v": 2
  },
  "engolervilha-2003": {
   "elenco": [
@@ -59191,6 +59493,9 @@
   "to": "Enquanto Estamos Aqui",
   "v": 2,
   "y": 2019
+ },
+ "enraizadas-2019": {
+  "v": 2
  },
  "ensaio-1975": {
   "fot": [
@@ -60409,6 +60714,12 @@
   "v": 2,
   "y": 2012
  },
+ "escalada-da-violencia-1982": {
+  "v": 2
+ },
+ "escape-from-my-eyes-fuja-dos-meus-olhos-2015": {
+  "v": 2
+ },
  "escola-base-um-reporter-enfrenta-o-passado-2022": {
   "elenco": [
    [
@@ -61338,6 +61649,9 @@
   "wd": "Q18475653",
   "y": 2013
  },
+ "estado-de-neblina-2019": {
+  "v": 2
+ },
  "estado-itinerante-2016": {
   "gen": [
    "Drama"
@@ -62161,6 +62475,9 @@
   "to": "Estrelas e Universo",
   "v": 2,
   "y": 1969
+ },
+ "estudantes-condicionamento-e-revolta-1968": {
+  "v": 2
  },
  "estudo-em-vermelho-2013": {
   "elenco": [
@@ -63153,7 +63470,13 @@
  "euclides-da-cunha-1944": {
   "v": 2
  },
+ "euphrasia-1973": {
+  "v": 2
+ },
  "europa-2011": {
+  "v": 2
+ },
+ "evoe-retrato-de-um-antropofago-2011": {
   "v": 2
  },
  "ex-isto-2010": {
@@ -63427,6 +63750,9 @@
   "wd": "Q7718692",
   "y": 1974
  },
+ "experimental-1993": {
+  "v": 2
+ },
  "experimentando-o-vermelho-em-diluvio-2016": {
   "elenco": [
    [
@@ -63663,6 +63989,9 @@
   "v": 2,
   "y": 1979
  },
+ "exumacao-da-arte-2020": {
+  "v": 2
+ },
  "fabricacao-da-rapadura-1958": {
   "fot": [
    "José A. Mauro"
@@ -63698,6 +64027,9 @@
   "to": "Fabricação de Ampolas",
   "v": 2,
   "y": 1946
+ },
+ "fabricando-tom-ze-2006": {
+  "v": 2
  },
  "fabulas-1966": {
   "elenco": [
@@ -64233,6 +64565,9 @@
   "v": 2,
   "y": 2010
  },
+ "farra-dos-brinquedos-2014": {
+  "v": 2
+ },
  "fartura-2019": {
   "gen": [
    "Documentário"
@@ -64639,6 +64974,9 @@
   "to": "Feio, Eu?",
   "v": 2,
   "y": 2013
+ },
+ "feio-velho-e-ruim-2015": {
+  "v": 2
  },
  "feira-de-campina-grande-1979": {
   "fot": [
@@ -66002,6 +66340,9 @@
   "v": 2,
   "y": 2012
  },
+ "filme-selvagem-2014": {
+  "v": 2
+ },
  "filme-sobre-um-bom-fim-2015": {
   "elenco": [
    [
@@ -66147,6 +66488,9 @@
   "to": "Fim de Semana",
   "v": 2,
   "y": 1976
+ },
+ "fim-de-semana-2014": {
+  "v": 2
  },
  "finado-taquari-2021": {
   "v": 2
@@ -67187,6 +67531,9 @@
   "to": "Foro Íntimo",
   "v": 2,
   "y": 2017
+ },
+ "forofina-um-filme-a-ser-feito-2020": {
+  "v": 2
  },
  "forrando-a-vastidao-2021": {
   "v": 2
@@ -68332,6 +68679,64 @@
   "to": "Gafieira",
   "v": 2,
   "y": 1972
+ },
+ "gaijin-os-caminhos-da-liberdade-1980": {
+  "elenco": [
+   [
+    "Kyoko Tsukamoto",
+    "Titoe"
+   ],
+   [
+    "Antônio Fagundes",
+    "Tonho"
+   ],
+   [
+    "河原崎次郎",
+    "Yamada"
+   ],
+   [
+    "Gianfrancesco Guarnieri",
+    "Enrico"
+   ],
+   [
+    "Álvaro Freire",
+    "Chico Santos"
+   ],
+   [
+    "Louise Cardoso",
+    "Angelina"
+   ]
+  ],
+  "fot": [
+   "Edgar Moura"
+  ],
+  "gen": [
+   "Drama"
+  ],
+  "imdb": "tt0132989",
+  "mon": [
+   "Lael Rodrigues",
+   "Vera Freire"
+  ],
+  "mus": [
+   "John Neschling"
+  ],
+  "prod": [
+   "Embrafilme",
+   "Ponto Filmes",
+   "Sociedade Brasileira de Cultura Japonesa"
+  ],
+  "rot": [
+   "Tizuka Yamasaki",
+   "Jorge Durán"
+  ],
+  "sin": "Jovem japonesa sai de seu país em busca de uma vida melhor e novas oportunidades de trabalho. Ela vem para o Brasil e começa a trabalhar nas lavouras do café, onde descobre que a exploração é igual em qualquer lugar do mundo.",
+  "tit": "Gaijin: Caminhos da Liberdade",
+  "tmdb": 200663,
+  "to": "Gaijin: Caminhos da Liberdade",
+  "v": 2,
+  "wd": "Q10287993",
+  "y": 1980
  },
  "gaiola-da-morte-1992": {
   "elenco": [
@@ -70920,6 +71325,9 @@
   "v": 2,
   "y": 2016
  },
+ "guerras-2005": {
+  "v": 2
+ },
  "guerrilha-do-araguaia-as-faces-ocultas-da-historia-2008": {
   "gen": [
    "Documentário"
@@ -72338,6 +72746,9 @@
   "v": 2,
   "y": 1979
  },
+ "hoje-a-aula-e-na-rua-2022": {
+  "v": 2
+ },
  "hoje-e-dia-de-rock-1999": {
   "elenco": [
    [
@@ -72407,6 +72818,9 @@
   "v": 2,
   "wd": "Q15485665",
   "y": 2014
+ },
+ "hollywood-sem-filtro-2-2005": {
+  "v": 2
  },
  "holocausto-brasileiro-2016": {
   "elenco": [
@@ -72890,6 +73304,9 @@
   "wd": "Q30927788",
   "y": 2009
  },
+ "hotel-cidade-alta-2016": {
+  "v": 2
+ },
  "hotel-paraiso-2016": {
   "fot": [
    "Rafael Macculoch"
@@ -73090,6 +73507,9 @@
   "to": "Humberto Mauro: Eu Coração Dou Bom",
   "v": 2,
   "y": 1979
+ },
+ "i-am-virus-2020": {
+  "v": 2
  },
  "ibiuna-primavera-brasileira-2019": {
   "elenco": [
@@ -73336,6 +73756,9 @@
   "v": 2,
   "wd": "Q27467",
   "y": 1989
+ },
+ "ilha-grande-1981": {
+  "v": 2
  },
  "iluminados-2007": {
   "elenco": [
@@ -75083,6 +75506,9 @@
   "v": 2,
   "y": 1979
  },
+ "isso-me-faz-pensar-2019": {
+  "v": 2
+ },
  "isto-e-lamartine-1969": {
   "elenco": [
    [
@@ -75572,6 +75998,9 @@
   "to": "Jair Rodrigues - Deixa Que Digam",
   "v": 2,
   "y": 2023
+ },
+ "jamais-esquecer-2022": {
+  "v": 2
  },
  "jamais-visto-2024": {
   "gen": [
@@ -76597,6 +77026,9 @@
   "v": 2,
   "wd": "Q57959131",
   "y": 2016
+ },
+ "jo-1993": {
+  "v": 2
  },
  "joana-angelica-1978": {
   "elenco": [
@@ -78853,6 +79285,9 @@
   "wd": "Q101245346",
   "y": 2015
  },
+ "kenoma-1998": {
+  "v": 2
+ },
  "ketwaje-2023": {
   "gen": [
    "Documentário"
@@ -78939,6 +79374,9 @@
   "to": "King Kong en Asunción",
   "v": 2,
   "y": 2020
+ },
+ "kogi-2009": {
+  "v": 2
  },
  "kopacabana-2019": {
   "v": 2
@@ -79092,6 +79530,9 @@
   "v": 2,
   "wd": "Q10314788",
   "y": 1975
+ },
+ "kunhangue-arandu-a-sabedoria-das-mulheres-2021": {
+  "v": 2
  },
  "kyrie-ou-o-inicio-do-caos-1998": {
   "elenco": [
@@ -79981,6 +80422,63 @@
  "lampiao-e-maria-bonita-1982": {
   "v": 2
  },
+ "lampiao-o-rei-do-cangaco-1965": {
+  "elenco": [
+   [
+    "Leonardo Villar",
+    "Lampião"
+   ],
+   [
+    "Vanja Orico",
+    "Maria Bonita"
+   ],
+   [
+    "Dionísio Azevedo",
+    "João de Mariana"
+   ],
+   [
+    "Milton Ribeiro",
+    "Sabino"
+   ],
+   [
+    "Glória Menezes",
+    "Açucena"
+   ],
+   [
+    "Roberto Ferreira",
+    "Sargento"
+   ]
+  ],
+  "fot": [
+   "Tony Rabatoni"
+  ],
+  "gen": [
+   "Ação",
+   "Aventura",
+   "Drama"
+  ],
+  "imdb": "tt0184659",
+  "mon": [
+   "Carlos Coimbra"
+  ],
+  "mus": [
+   "Gabriel Migliori"
+  ],
+  "prod": [
+   "Cinedistri"
+  ],
+  "rot": [
+   "Thalma de Oliveira",
+   "Carlos Coimbra"
+  ],
+  "sin": "O filme conta a história de Virgulino Ferreira da Silva, conhecido como Lampião, que liderou um bando de cangaceiros através dos estados do nordeste do Brasil, e que era respeitado e considerado um herói pelos pobres locais.\r Os crimes praticados por coronéis para se apossar de terras de fazendeiros mais humildes, geravam violência entre os nordestinos. Virgolino Ferreira da Silva, ainda menino, encontra um cangaceiro ferido, lhe dá água, e, em troca, pede seu chapéu de couro. O velho cangaceiro atende seu pedido, mas lhe diz \"somente use este chapéu quando tiver um motivo\" e vai embora. Anos depois, Virgulino vê sua casa dizimada e seus pais mortos. Revoltado, pega o chapéu de couro e põe na cabeça. Inicia-se ai a maior lenda do nordeste brasileiro, a saga de Lampião que se tornaria o mais temido cangaceiro do nordeste na década de 30, que fazia justiça com as próprias mãos, tornando-se conhecido e respeitado entre os oprimidos camponeses. (Cinemateca Brasileira)",
+  "tit": "Lampião, Rei do Cangaço",
+  "tmdb": 327353,
+  "to": "Lampião, Rei do Cangaço",
+  "v": 2,
+  "wd": "Q10316170",
+  "y": 1963
+ },
  "lance-maior-1968": {
   "elenco": [
    [
@@ -80063,6 +80561,9 @@
   "to": "Landi, o arquiteto régio do Grão-Pará",
   "v": 2,
   "y": 1978
+ },
+ "landscape-2017": {
+  "v": 2
  },
  "lapa-2007": {
   "elenco": [
@@ -80464,6 +80965,9 @@
  "leila-para-sempre-diniz-1976": {
   "v": 2
  },
+ "leite-e-ferro-2009": {
+  "v": 2
+ },
  "lembrancas-de-mayo-2015": {
   "elenco": [
    [
@@ -80791,6 +81295,9 @@
   "to": "Leste Oeste",
   "v": 2,
   "y": 2016
+ },
+ "let-s-play-jazz-2014": {
+  "v": 2
  },
  "leticia-monte-bonito-04-2020": {
   "elenco": [
@@ -83042,6 +83549,9 @@
   "wd": "Q6702741",
   "y": 2010
  },
+ "lullaby-2011": {
+  "v": 2
+ },
  "luta-da-erva-2024": {
   "fot": [
    "Ralf Tambke",
@@ -84467,6 +84977,9 @@
  "mais-triste-que-chuva-num-recreio-de-colegio-2018": {
   "v": 2
  },
+ "makota-valdina-2019": {
+  "v": 2
+ },
  "maksuara-crepusculo-dos-deuses-2007": {
   "elenco": [
    [
@@ -85383,6 +85896,9 @@
   "to": "Manhã Cinzenta",
   "v": 2,
   "y": 1969
+ },
+ "manoel-de-oliveira-o-caso-dele-2007": {
+  "v": 2
  },
  "manoushe-1992": {
   "elenco": [
@@ -86789,6 +87305,9 @@
   "v": 2,
   "y": 1973
  },
+ "mariana-parana-e-greve-1984": {
+  "v": 2
+ },
  "maridinho-de-luxo-1938": {
   "elenco": [
    [
@@ -87657,6 +88176,9 @@
   "v": 2,
   "y": 2014
  },
+ "materia-de-composicao-2013": {
+  "v": 2
+ },
  "material-bruto-2006": {
   "imdb": "tt12990108",
   "tit": "Material Bruto",
@@ -88365,6 +88887,9 @@
   "v": 2,
   "y": 2015
  },
+ "medo-nos-tem-mas-nao-usa-2022": {
+  "v": 2
+ },
  "medusa-2021": {
   "elenco": [
    [
@@ -88509,6 +89034,9 @@
   "to": "Meia Hora e as Manchetes que Viram Manchete",
   "v": 2,
   "y": 2015
+ },
+ "meia-lua-falciforme-2019": {
+  "v": 2
  },
  "meio-dia-1970": {
   "elenco": [
@@ -94600,6 +95128,9 @@
  "musica-contemporanea-no-brasil-1974": {
   "v": 2
  },
+ "musica-distante-1-2021": {
+  "v": 2
+ },
  "musica-para-morrer-de-amor-2020": {
   "elenco": [
    [
@@ -95712,6 +96243,9 @@
   "v": 2,
   "y": 2014
  },
+ "nada-esta-fora-do-lugar-2017": {
+  "v": 2
+ },
  "nada-haver-2022": {
   "gen": [
    "Documentário"
@@ -95862,6 +96396,9 @@
   "to": "Nadir",
   "v": 2,
   "y": 2019
+ },
+ "nakua-pewerewerekae-jawabelia-hasta-el-fin-del-mundo-ate-o-fim-do-mund": {
+  "v": 2
  },
  "nao-devore-meu-coracao-2017": {
   "elenco": [
@@ -96547,6 +97084,9 @@
   "wd": "Q10335633",
   "y": 1988
  },
+ "naticorda-2019": {
+  "v": 2
+ },
  "natureza-morta-2019": {
   "elenco": [
    [
@@ -97069,6 +97609,9 @@
   "v": 2,
   "y": 1971
  },
+ "nenhum-genocida-de-pe-2022": {
+  "v": 2
+ },
  "nervos-de-aco-2016": {
   "v": 2
  },
@@ -97248,6 +97791,12 @@
   "v": 2,
   "y": 2020
  },
+ "ney-matogrosso-atento-aos-sinais-2014": {
+  "v": 2
+ },
+ "ney-matogrosso-bloco-na-rua-2020": {
+  "v": 2
+ },
  "nietzsche-sils-maria-rochedo-de-surlej-2019": {
   "elenco": [
    [
@@ -97283,6 +97832,9 @@
   "to": "Nietzsche Sils Maria Rochedo de Surlej",
   "v": 2,
   "y": 2019
+ },
+ "nilson-filho-do-campeao-2021": {
+  "v": 2
  },
  "nina-2004": {
   "elenco": [
@@ -98041,6 +98593,9 @@
   "to": "No Rio das Amazonas",
   "v": 2,
   "y": 1995
+ },
+ "no-verso-tem-um-ceu-2020": {
+  "v": 2
  },
  "nocoes-de-casa-2020": {
   "fot": [
@@ -99396,6 +99951,9 @@
   "v": 2,
   "y": 2021
  },
+ "nos-por-exemplo-1979": {
+  "v": 2
+ },
  "nos-que-aqui-estamos-por-vos-esperamos-1999": {
   "gen": [
    "Documentário"
@@ -99611,6 +100169,9 @@
   "to": "Nossa Escola de Samba",
   "v": 2,
   "y": 1965
+ },
+ "nossas-imagens-2009": {
+  "v": 2
  },
  "nosso-amigo-radames-gnattali-1990": {
   "elenco": [
@@ -99955,6 +100516,9 @@
   "to": "Nũhũ yãgmũ yõg hãm：Essa terra é nossa!",
   "v": 2,
   "y": 2020
+ },
+ "num-pais-estrangeiro-2018": {
+  "v": 2
  },
  "nunca-fomos-tao-felizes-1984": {
   "elenco": [
@@ -100470,6 +101034,9 @@
   "v": 2,
   "wd": "Q10338673",
   "y": 1978
+ },
+ "o-alquimista-do-som-1978": {
+  "v": 2
  },
  "o-amante-de-julia-2021": {
   "elenco": [
@@ -102056,6 +102623,9 @@
   "v": 2,
   "y": 1980
  },
+ "o-bolao-1970": {
+  "v": 2
+ },
  "o-bolo-2007": {
   "elenco": [
    [
@@ -102331,6 +102901,9 @@
   "v": 2,
   "wd": "Q16845984",
   "y": 1968
+ },
+ "o-brilho-nos-meus-olhos-2007": {
+  "v": 2
  },
  "o-buraco-2005": {
   "gen": [
@@ -103029,6 +103602,9 @@
  "o-canto-livre-de-nara-leao-2021": {
   "v": 2
  },
+ "o-cantor-das-multidoes-1969": {
+  "v": 2
+ },
  "o-cantor-e-o-milionario-1958": {
   "elenco": [
    [
@@ -103432,6 +104008,9 @@
   "v": 2,
   "wd": "Q5048354",
   "y": 1967
+ },
+ "o-caso-j-2017": {
+  "v": 2
  },
  "o-castelo-2015": {
   "elenco": [
@@ -106152,6 +106731,12 @@
   "wd": "Q10339037",
   "y": 2003
  },
+ "o-dinheiro-2007": {
+  "v": 2
+ },
+ "o-discurso-das-imagens-2010": {
+  "v": 2
+ },
  "o-doce-esporte-do-sexo-1971": {
   "elenco": [
    [
@@ -106492,6 +107077,9 @@
   "v": 2,
   "wd": "Q10339062",
   "y": 2012
+ },
+ "o-duque-de-capuleto-2019": {
+  "v": 2
  },
  "o-ebrio-1946": {
   "elenco": [
@@ -108166,6 +108754,9 @@
   "to": "O Galante Rei da Boca",
   "v": 2,
   "y": 2003
+ },
+ "o-garoto-do-fim-do-mundo-2019": {
+  "v": 2
  },
  "o-gato-2019": {
   "elenco": [
@@ -110577,6 +111168,9 @@
   "v": 2,
   "y": 2025
  },
+ "o-jogo-da-divida-1989": {
+  "v": 2
+ },
  "o-jogo-da-vida-1977": {
   "elenco": [
    [
@@ -111603,6 +112197,9 @@
   "v": 2,
   "wd": "Q10339361",
   "y": 1974
+ },
+ "o-marido-virgem-1974": {
+  "v": 2
  },
  "o-mastro-do-bino-santo-1971": {
   "v": 2
@@ -114277,6 +114874,9 @@
   "v": 2,
   "y": 2016
  },
+ "o-porto-2013": {
+  "v": 2
+ },
  "o-porto-de-santos-1978": {
   "elenco": [
    [
@@ -115055,6 +115655,9 @@
   "to": "O Prólogo",
   "v": 2,
   "y": 2013
+ },
+ "o-proximo-samba-2017": {
+  "v": 2
  },
  "o-puraque-1939": {
   "elenco": [
@@ -116255,6 +116858,9 @@
   "v": 2,
   "y": 2021
  },
+ "o-resto-e-silencio-2003": {
+  "v": 2
+ },
  "o-rio-do-desejo-2023": {
   "elenco": [
    [
@@ -116419,6 +117025,9 @@
   "v": 2,
   "wd": "Q27703368",
   "y": 2016
+ },
+ "o-roubo-das-calcinhas-1975": {
+  "v": 2
  },
  "o-saci-1951": {
   "elenco": [
@@ -117846,6 +118455,12 @@
   "v": 2,
   "y": 1980
  },
+ "o-sosia-da-morte-1975": {
+  "v": 2
+ },
+ "o-super-manso-1974": {
+  "v": 2
+ },
  "o-suposto-filme-2021": {
   "elenco": [
    [
@@ -118993,6 +119608,9 @@
   "v": 2,
   "y": 2014
  },
+ "o-vampiro-1988": {
+  "v": 2
+ },
  "o-vampiro-da-cinemateca-1977": {
   "elenco": [
    [
@@ -119272,6 +119890,57 @@
   "v": 2,
   "wd": "Q10339921",
   "y": 1962
+ },
+ "o-vendedor-de-passados-2015": {
+  "elenco": [
+   [
+    "Lázaro Ramos",
+    "Vicente"
+   ],
+   [
+    "Mayana Neiva",
+    "Stela"
+   ],
+   [
+    "Alinne Moraes",
+    "Clara"
+   ],
+   [
+    "Marcello Escorel",
+    "Heitor"
+   ],
+   [
+    "Debora Olivieri",
+    "Sonia"
+   ],
+   [
+    "Ruth de Souza",
+    "Dona Célia"
+   ]
+  ],
+  "fot": [
+   "Toca Seabra"
+  ],
+  "gen": [
+   "Drama"
+  ],
+  "imdb": "tt2078693",
+  "mon": [
+   "Natara Ney"
+  ],
+  "prod": [
+   "Conspiração Filmes"
+  ],
+  "rot": [
+   "Isabel Muniz",
+   "José Eduardo Agualusa"
+  ],
+  "sin": "Vicente é especializado em criar versões fictícias de histórias de vidas, ele também as usa para conquistar as mulheres com quem se relaciona. Até que surge Clara, uma misteriosa cliente que o contrata para inventar uma história, com um pedido muito especial: ela deve ter cometido um crime.",
+  "tit": "O Vendedor de Passados",
+  "tmdb": 248549,
+  "to": "O Vendedor de Passados",
+  "v": 2,
+  "y": 2014
  },
  "o-vendedor-de-sonhos-2016": {
   "elenco": [
@@ -119592,6 +120261,9 @@
   "to": "Obra",
   "v": 2,
   "y": 2014
+ },
+ "observatorio-1982": {
+  "v": 2
  },
  "oceano-2018": {
   "elenco": [
@@ -120464,52 +121136,6 @@
   "v": 2,
   "y": 2013
  },
- "onde-dormem-os-sonhos-2018": {
-  "elenco": [
-   [
-    "Anita Santana",
-    ""
-   ],
-   [
-    "Ana Sophia",
-    ""
-   ],
-   [
-    "Bruna Teixeira",
-    ""
-   ],
-   [
-    "Gerson Davi",
-    ""
-   ],
-   [
-    "Jeisequele",
-    ""
-   ]
-  ],
-  "fot": [
-   "Gabriel Teixeira"
-  ],
-  "gen": [
-   "Documentário"
-  ],
-  "imdb": "tt36948077",
-  "mon": [
-   "Pablo Oliveira"
-  ],
-  "prod": [
-   "Tenda dos Milagres"
-  ],
-  "rot": [
-   "Cecília Amado"
-  ],
-  "sin": "Que intimidade é maior que a do sonho? A pergunta conduz “Onde Dormem os Sonhos”, documentário que mergulha no universo de cinco crianças de Salvador. Partindo do quarto, ou do espaço onde se dorme, o filme atravessa a observação e adentra a delicada intimidade de suas protagonistas. A obra revela as teias de relações familiares e afetivas que moldam suas experiências, compondo um retrato sensível e singular de cada uma.",
-  "tit": "Onde Dormem os Sonhos",
-  "tmdb": 1705261,
-  "to": "Onde Dormem os Sonhos",
-  "v": 2,
-  "y": 2017
- },
  "onde-dormem-os-sonhos-2019": {
   "elenco": [
    [
@@ -120952,6 +121578,9 @@
  "opressao-1993": {
   "v": 2
  },
+ "opyi-regua-2020": {
+  "v": 2
+ },
  "oraculo-2020": {
   "elenco": [
    [
@@ -121341,6 +121970,9 @@
   "to": "Orquestra Invisível Let’s Dance",
   "v": 2,
   "y": 2016
+ },
+ "orwo-foma-2012": {
+  "v": 2
  },
  "os-12-trabalhos-2006": {
   "elenco": [
@@ -125094,6 +125726,9 @@
   "v": 2,
   "y": 2024
  },
+ "otimo-amarelo-2016": {
+  "v": 2
+ },
  "otto-2012": {
   "gen": [
    "Documentário"
@@ -125104,6 +125739,9 @@
   "to": "Otto",
   "v": 2,
   "y": 2012
+ },
+ "ouro-para-o-bem-do-brasil-2020": {
+  "v": 2
  },
  "ouro-preto-1959": {
   "sin": "Um olhar geográfico, artístico e arquitetônico sobre a cidade de Ouro Preto, em Minas Gerais.",
@@ -125155,6 +125793,9 @@
   "y": 2020
  },
  "ouroboros-2017": {
+  "v": 2
+ },
+ "outras-2018": {
   "v": 2
  },
  "outro-sertao-2013": {
@@ -125299,6 +125940,9 @@
   "v": 2,
   "wd": "Q113440886",
   "y": 1974
+ },
+ "ovos-de-dinossauro-na-sala-de-estar-2011": {
+  "v": 2
  },
  "ozualdo-candeias-e-o-cinema-2013": {
   "elenco": [
@@ -127687,6 +128331,9 @@
   "wd": "Q131341681",
   "y": 2024
  },
+ "passaros-na-boca-2016": {
+  "v": 2
+ },
  "passe-livre-1974": {
   "elenco": [
    [
@@ -127954,6 +128601,9 @@
   "v": 2,
   "wd": "Q141580284",
   "y": 1930
+ },
+ "pattaki-2019": {
+  "v": 2
  },
  "patty-a-mulher-proibida-1979": {
   "elenco": [
@@ -128744,6 +129394,9 @@
   "v": 2,
   "y": 2001
  },
+ "pequenas-consideracoes-sobre-o-espaco-tempo-2020": {
+  "v": 2
+ },
  "pequeno-dicionario-amoroso-1997": {
   "elenco": [
    [
@@ -129027,6 +129680,9 @@
   "to": "Perequeté",
   "v": 2,
   "y": 1981
+ },
+ "perfoda-se-um-documentario-sobre-performance-arte-2013": {
+  "v": 2
  },
  "performance-com-uisque-2024": {
   "elenco": [
@@ -129874,6 +130530,9 @@
   "to": "Pinta",
   "v": 2,
   "y": 2013
+ },
+ "pintinho-1994": {
+  "v": 2
  },
  "pinto-vem-ai-1977": {
   "gen": [
@@ -130962,6 +131621,9 @@
   "to": "Por Outras Primaveras",
   "v": 2,
   "y": 2021
+ },
+ "por-que-so-tataui-1987": {
+  "v": 2
  },
  "por-que-voce-nao-chora-2020": {
   "elenco": [
@@ -133010,6 +133672,9 @@
   "v": 2,
   "y": 2020
  },
+ "proxy-reverso-2015": {
+  "v": 2
+ },
  "psicose-4-48-2023": {
   "elenco": [
    [
@@ -133039,6 +133704,12 @@
   "to": "Psicose 4.48",
   "v": 2,
   "y": 2023
+ },
+ "puberdade-2-1996": {
+  "v": 2
+ },
+ "puberdade-3-1996": {
+  "v": 2
  },
  "pulmao-de-pedra-2023": {
   "fot": [
@@ -134124,6 +134795,9 @@
   "wd": "Q10355906",
   "y": 2005
  },
+ "quarentena-pra-quem-2020": {
+  "v": 2
+ },
  "quarta-b-2005": {
   "elenco": [
    [
@@ -135121,6 +135795,9 @@
   "v": 2,
   "wd": "Q10356148",
   "y": 1975
+ },
+ "quem-voce-mais-deseja-2005": {
+  "v": 2
  },
  "querencia-2019": {
   "v": 2
@@ -137310,6 +137987,9 @@
   "v": 2,
   "y": 2019
  },
+ "remanescente-2019": {
+  "v": 2
+ },
  "renascente-2023": {
   "rot": [
    "Gustavo Wanderley"
@@ -137804,6 +138484,9 @@
   "to": "Retorna, Vencedor",
   "v": 2,
   "y": 1968
+ },
+ "retorno-2018": {
+  "v": 2
  },
  "retrato-de-classe-1977": {
   "gen": [
@@ -138689,6 +139372,9 @@
   "to": "Rio Doce",
   "v": 2,
   "y": 2021
+ },
+ "rio-em-chamas-2014": {
+  "v": 2
  },
  "rio-fantasia-1956": {
   "elenco": [
@@ -140262,6 +140948,9 @@
   "to": "Rouge",
   "v": 2,
   "y": 2003
+ },
+ "rua-6-sem-numero-2003": {
+  "v": 2
  },
  "rua-aperana-52-2012": {
   "elenco": [
@@ -142582,6 +143271,9 @@
   "v": 2,
   "y": 2010
  },
+ "sao-2009": {
+  "v": 2
+ },
  "sao-bernardo-1974": {
   "elenco": [
    [
@@ -143074,6 +143766,9 @@
   "v": 2,
   "y": 2021
  },
+ "satan-satie-ou-memorias-de-um-amnesico-2015": {
+  "v": 2
+ },
  "satyrianas-78-horas-em-78-minutos-2013": {
   "elenco": [
    [
@@ -143316,6 +144011,9 @@
   "to": "Sci Fi Saci",
   "v": 2,
   "y": 2025
+ },
+ "science-fiction-1993": {
+  "v": 2
  },
  "se-deus-vier-que-venha-armado-2014": {
   "elenco": [
@@ -144078,6 +144776,9 @@
   "y": 1975
  },
  "segunda-natureza-2021": {
+  "v": 2
+ },
+ "segundo-movimento-para-piano-e-costura-2011": {
   "v": 2
  },
  "seis-dias-em-ouricuri-1976": {
@@ -145951,6 +146652,9 @@
   "wd": "Q10370841",
   "y": 1981
  },
+ "shala-2016": {
+  "v": 2
+ },
  "sherlock-de-araque-1958": {
   "elenco": [
    [
@@ -146726,6 +147430,9 @@
   "wd": "Q10371929",
   "y": 1953
  },
+ "siri-ara-cinema-figural-brasileiro-2008": {
+  "v": 2
+ },
  "sismico-2017": {
   "gen": [
    "Documentário"
@@ -147140,6 +147847,9 @@
   "to": "Sobre Amizade e Bicicletas",
   "v": 2,
   "y": 2022
+ },
+ "sobre-o-conceito-de-espetaculo-2013": {
+  "v": 2
  },
  "sobre-rios-e-corregos-2010": {
   "gen": [
@@ -148010,6 +148720,9 @@
   "to": "Soneca e Jupa",
   "v": 2,
   "y": 2024
+ },
+ "soneto-do-desmantelo-blue-1993": {
+  "v": 2
  },
  "sonhar-com-leoes-2025": {
   "elenco": [
@@ -148912,6 +149625,9 @@
   "to": "Subsolo",
   "v": 2,
   "y": 2020
+ },
+ "subsolos-2015": {
+  "v": 2
  },
  "subterranea-2020": {
   "elenco": [
@@ -150016,6 +150732,9 @@
   "v": 2,
   "y": 2013
  },
+ "tapajos-ameacado-2021": {
+  "v": 2
+ },
  "tapete-vermelho-2006": {
   "elenco": [
    [
@@ -150203,6 +150922,56 @@
   "v": 2,
   "wd": "Q22000383",
   "y": 1979
+ },
+ "tarja-branca-2014": {
+  "elenco": [
+   [
+    "Alberto Ikeda",
+    "Self"
+   ],
+   [
+    "Alfredo Bello",
+    "Self"
+   ],
+   [
+    "Ana Lúcia Villela",
+    "Self"
+   ],
+   [
+    "Andrea Jabor",
+    "Self"
+   ],
+   [
+    "Antônio Nóbrega",
+    "Self"
+   ],
+   [
+    "Bráulio Tavares",
+    "Self"
+   ]
+  ],
+  "fot": [
+   "Janice D'Avila"
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "imdb": "tt3733622",
+  "mon": [
+   "André Finotti"
+  ],
+  "rot": [
+   "Marcos Nisti",
+   "Estela Renner",
+   "Cacau Rhoden",
+   "Marcelo Negri"
+  ],
+  "sin": "A partir dos depoimentos de adultos de gerações, origens e profissões diferentes, o documentário discorre sobre a pluralidade do ato de brincar, e como o homem pode se relacionar com a criança que mora dentro dele. Por meio de reflexões, o filme mostra as diferentes formas de como a brincadeira, ação tão primordial à natureza humana, pode estar interligada com o comportamento do homem contemporâneo e seu \"espírito lúdico\".",
+  "tit": "Tarja Branca - A Revolução que Faltava",
+  "tmdb": 280755,
+  "to": "Tarja Branca - A Revolução que Faltava",
+  "v": 2,
+  "y": 2014
  },
  "taro-1985": {
   "tit": "Tarô",
@@ -150700,6 +151469,9 @@
   "to": "Telégrapho no Brasil",
   "v": 2,
   "y": 1936
+ },
+ "tem-dono-2015": {
+  "v": 2
  },
  "tempo-de-ensaio-1986": {
   "elenco": [
@@ -154609,6 +155381,12 @@
   "wd": "Q66588063",
   "y": 2020
  },
+ "tribuna-de-honra-2014": {
+  "v": 2
+ },
+ "trincheira-2020": {
+  "v": 2
+ },
  "trindade-2020": {
   "gen": [
    "Documentário"
@@ -156816,6 +157594,17 @@
   "v": 2,
   "y": 1970
  },
+ "um-ensaio-sobre-a-ausencia-2018": {
+  "gen": [
+   "Documentário"
+  ],
+  "imdb": "tt13475586",
+  "tit": "Um Ensaio Sobre Ausência",
+  "tmdb": 545736,
+  "to": "Um Ensaio Sobre Ausência",
+  "v": 2,
+  "y": 2018
+ },
  "um-filme-100-brazileiro-1985": {
   "elenco": [
    [
@@ -157059,6 +157848,9 @@
   "to": "Um Filme para Beatrice",
   "v": 2,
   "y": 2024
+ },
+ "um-filme-para-dirceu-2012": {
+  "v": 2
  },
  "um-homem-celebre-1974": {
   "elenco": [
@@ -157489,6 +158281,9 @@
   "to": "Um lugar ao sol",
   "v": 2,
   "y": 2009
+ },
+ "um-marido-contagiante-1977": {
+  "v": 2
  },
  "um-moco-de-74-anos-1964": {
   "elenco": [
@@ -158413,6 +159208,9 @@
   "wd": "Q10387443",
   "y": 2010
  },
+ "uma-noite-sem-lua-2020": {
+  "v": 2
+ },
  "uma-nova-onda-de-liberdade-a-historia-do-madame-sata-2015": {
   "v": 2
  },
@@ -158886,6 +159684,9 @@
   "v": 2,
   "wd": "Q129676409",
   "y": 2009
+ },
+ "urdido-2021": {
+  "v": 2
  },
  "ursa-2021": {
   "elenco": [
@@ -161074,6 +161875,9 @@
   "wd": "Q10389931",
   "y": 2009
  },
+ "versao-francesa-2011": {
+  "v": 2
+ },
  "vestida-2008": {
   "elenco": [
    [
@@ -161921,6 +162725,9 @@
   "wd": "Q2192521",
   "y": 1963
  },
+ "videomemoria-2020": {
+  "v": 2
+ },
  "videotape-2018": {
   "tit": "Videotape",
   "tmdb": 520384,
@@ -161938,6 +162745,9 @@
   "to": "Vidigal",
   "v": 2,
   "y": 2008
+ },
+ "vigario-geral-2005": {
+  "v": 2
  },
  "vigilia-2019": {
   "fot": [
@@ -164329,6 +165139,9 @@
   "to": "Zahy - Uma Fábula do Maracanã",
   "v": 2,
   "y": 2012
+ },
+ "zanine-ser-do-arquitetar-2016": {
+  "v": 2
  },
  "ze-ramalho-o-herdeiro-do-avohai-2009": {
   "elenco": [

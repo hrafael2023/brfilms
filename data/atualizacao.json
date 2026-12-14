@@ -1,14 +1,18 @@
 {
- "com_poster": 4260,
- "em": "2026-12-14T21:10:14+00:00",
+ "com_poster": 4449,
+ "em": "2026-12-14T22:59:54+00:00",
  "fontes": {
+  "embauba": 39,
   "imdb": 617,
   "ingresso": 50,
   "letterboxd": 185,
+  "makingoff": 150,
   "tmdb": 3408
  },
- "novos": [],
- "posteres_achados": 0,
+ "novos": [
+  "o-vendedor-de-passados-2015"
+ ],
+ "posteres_achados": 1,
  "removidos": 1,
  "total": 5183
 }

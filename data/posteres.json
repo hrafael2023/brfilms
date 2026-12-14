@@ -28097,6 +28097,15 @@
   "u": "https://image.tmdb.org/t/p/w342/ickitHOcRJOAhddF9wMvtTQB8Ll.jpg",
   "y": 1962
  },
+ "o-vendedor-de-passados-2015": {
+  "conf": 0.85,
+  "fonte": "tmdb",
+  "imdb": "tt2078693",
+  "tit": "O Vendedor de Passados",
+  "tmdb": 248549,
+  "u": "https://image.tmdb.org/t/p/w342/yEDegnyXrIDoTKCWHvqCuOhzgOB.jpg",
+  "y": 2014
+ },
  "o-vendedor-de-sonhos-2016": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -28383,15 +28392,6 @@
   "tmdb": 487324,
   "u": "https://image.tmdb.org/t/p/w342/siTXvr760tDpdREK5WcoZOuZ3SM.jpg",
   "y": 2013
- },
- "onde-dormem-os-sonhos-2018": {
-  "conf": 0.85,
-  "fonte": "tmdb",
-  "imdb": "tt36948077",
-  "tit": "Onde Dormem os Sonhos",
-  "tmdb": 1705261,
-  "u": "https://image.tmdb.org/t/p/w342/x8tiI0nTAA8eHKgueCRFw81t1qA.jpg",
-  "y": 2017
  },
  "onde-dormem-os-sonhos-2019": {
   "conf": 0.6,
