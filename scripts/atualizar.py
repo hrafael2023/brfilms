@@ -260,13 +260,20 @@ def nota_ano(f, y):
 
 
 def poster_de(det):
-    if det.get("poster_path"):
-        return det["poster_path"]
-    # sem pôster principal: qualquer pôster da galeria
-    for p in (det.get("images") or {}).get("posters", []):
-        if p.get("file_path"):
-            return p["file_path"]
-    return None
+    """Só cartaz em português (ou sem idioma marcado). Devolve (caminho, só_estrangeiro):
+    só_estrangeiro = o TMDB tem cartaz, mas todos em outro idioma (inglês etc.)."""
+    galeria = [p for p in (det.get("images") or {}).get("posters", []) if p.get("file_path")]
+    melhor = lambda ps: sorted(ps, key=lambda p: (-(p.get("vote_average") or 0), -(p.get("vote_count") or 0)))[0]["file_path"]
+    pt = [p for p in galeria if p.get("iso_639_1") == "pt"]
+    if pt:
+        return melhor(pt), False
+    principal = next((p for p in galeria if p["file_path"] == det.get("poster_path")), None)
+    if principal and not principal.get("iso_639_1"):
+        return principal["file_path"], False
+    sem_idioma = [p for p in galeria if not p.get("iso_639_1")]
+    if sem_idioma:
+        return melhor(sem_idioma), False
+    return None, bool(galeria or det.get("poster_path"))
 
 
 def procurar_tmdb(f):
@@ -291,12 +298,12 @@ def procurar_tmdb(f):
         if not det or not brasileiro(det):
             continue
         dados = ficha_tmdb(det)
-        caminho = poster_de(det)
+        caminho, estrangeiro = poster_de(det)
         if caminho:
             return {"u": TMDB_IMG + caminho, "fonte": "tmdb", "tmdb": det["id"], "imdb": dados["imdb"],
-                    "tit": det.get("title"), "y": dados.get("y"), "conf": round(n, 2)}, dados
-        return None, dados
-    return None, None
+                    "tit": det.get("title"), "y": dados.get("y"), "conf": round(n, 2)}, dados, False
+        return None, dados, estrangeiro
+    return None, None, False
 
 
 def pais_pelo_imdb(tt):
@@ -400,13 +407,17 @@ def procurar_ingresso(f):
 
 
 def procurar(f):
-    r, dados = procurar_tmdb(f)
-    if not r:
+    r, dados, estrangeiro = procurar_tmdb(f)
+    # o TMDB só tem cartaz em outro idioma: o do IMDb costuma ser o mesmo, então vai direto ao ingresso.com
+    if not r and not estrangeiro:
         r = procurar_imdb(f, (dados or {}).get("imdb"))
         if r and not dados and r.get("imdb") and CHAVE:
             det = tmdb_pelo_imdb(r["imdb"])  # pôster do IMDb, dados do TMDB
             if det:
                 dados = ficha_tmdb(det)
+                caminho, _ = poster_de(det)   # o TMDB tem o cartaz em português? então fica com ele
+                if caminho:
+                    r = {**r, "u": TMDB_IMG + caminho, "fonte": "tmdb", "tmdb": det["id"]}
     if not r:
         r = procurar_ingresso(f)
     return r, dados
