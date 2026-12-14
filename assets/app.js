@@ -63,7 +63,7 @@
     }
     novosIds = new Set(ultima.novos || []);
     document.querySelector(`.menu [data-pg="${CATALOGO ? "catalogo" : NUMEROS ? "numeros" : "home"}"]`)?.setAttribute("aria-current", "page");
-    document.title = CATALOGO ? "Catálogo · brfilms" : NUMEROS ? "Números · brfilms" : "brfilms · Cinema brasileiro";
+    document.title = CATALOGO ? "Catálogo · brfilms" : NUMEROS ? "Números · brfilms" : "brfilms · Filmografia Brasileira";
     if (CATALOGO) {
       montarFiltros();
       criarCombos();
@@ -493,8 +493,7 @@
     const anos = filmes.map((f) => f.a).filter(Boolean);
     const diretores = new Set(filmes.flatMap((f) => f.d).filter((d) => d !== "Desconhecido"));
     const conta = (k) => filmes.filter((f) => f.k === k).length;
-    $("#rotulo-home").textContent = `Coleção · ${Math.min(...anos)}–${Math.max(...anos)}`;
-    $("#sub-home").textContent = `${fmt(filmes.length)} filmes brasileiros guardados em 3 HDs externos, de ${fmt(diretores.size)} diretores.`;
+    $("#sub-home").textContent = `Um acervo de ${fmt(filmes.length)} filmes brasileiros, de ${Math.min(...anos)} a ${Math.max(...anos)}: longas, médias e curtas-metragens de ${fmt(diretores.size)} diretores.`;
     const num = (n, rot, sub, href) => `<a class="num" href="${href}"><b>${fmt(n)}</b><span>${rot}</span><small>${sub}</small><i class="seta" aria-hidden="true">→</i></a>`;
     const horas = Math.round(filmes.reduce((s, f) => s + (f.m || 0), 0) / 60);
     $("#numeros").innerHTML =

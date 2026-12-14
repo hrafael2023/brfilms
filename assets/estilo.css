@@ -223,6 +223,17 @@ button, input, select { font: inherit; color: inherit; }
 .pg-reticencias { padding: 0 4px; color: var(--muted); }
 .pg-info { flex-basis: 100%; text-align: center; font-size: 13px; color: var(--muted); margin-top: 6px; }
 
+/* home: título grande em gradiente vermelho → laranja (cartaz de Deus e o Diabo na Terra do Sol) */
+.capa h1.h1-medio { margin: 0; font-weight: 700; font-size: clamp(44px, 7vw, 96px); letter-spacing: -.05em; line-height: .92; }
+.so-home.capa { padding: clamp(28px, 5vw, 56px) clamp(20px, 4vw, 48px); }
+.h1-gradiente {
+  width: fit-content; max-width: 100%; padding-bottom: .08em;
+  background: linear-gradient(90deg, #a5101a 0%, #d7261b 38%, #ee5a1d 70%, #f7931e 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent;
+}
+.so-home .sub { max-width: 52ch; }
+@media (max-width: 560px) { .capa h1.h1-gradiente { font-size: 12vw; } }
+
 /* home x catálogo (mesmo HTML; a classe vem do endereço) */
 .pg-home .so-catalogo, .pg-home .so-numeros, .pg-catalogo .so-home, .pg-catalogo .so-numeros,
 .pg-numeros .so-home, .pg-numeros .so-catalogo { display: none !important; }
