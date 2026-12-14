@@ -264,13 +264,16 @@ def poster_de(det):
     """Só cartaz em português (ou sem idioma marcado). Devolve (caminho, só_estrangeiro):
     só_estrangeiro = o TMDB tem cartaz, mas todos em outro idioma (inglês etc.)."""
     galeria = [p for p in (det.get("images") or {}).get("posters", []) if p.get("file_path")]
-    # vários cartazes: os votados pela comunidade (em geral o oficial, de cinema) primeiro; entre eles, o de maior resolução
-    melhor = lambda ps: sorted(ps, key=lambda p: (-(1 if (p.get("vote_count") or 0) > 0 else 0), -(p.get("width") or 0),
-                                                  -(p.get("vote_average") or 0)))[0]["file_path"]
+    # vários cartazes: o principal do TMDB em português (o oficial, de cinema, em geral) e, se não houver,
+    # o mais bem votado; a resolução só desempata (cartaz alternativo em alta não passa na frente do oficial)
+    melhor = lambda ps: sorted(ps, key=lambda p: (-(p.get("vote_average") or 0), -(p.get("vote_count") or 0),
+                                                  -(p.get("width") or 0)))[0]["file_path"]
+    principal = next((p for p in galeria if p["file_path"] == det.get("poster_path")), None)
+    if principal and principal.get("iso_639_1") == "pt":
+        return principal["file_path"], False
     pt = [p for p in galeria if p.get("iso_639_1") == "pt"]
     if pt:
         return melhor(pt), False
-    principal = next((p for p in galeria if p["file_path"] == det.get("poster_path")), None)
     if principal and not principal.get("iso_639_1"):
         return principal["file_path"], False
     sem_idioma = [p for p in galeria if not p.get("iso_639_1")]
