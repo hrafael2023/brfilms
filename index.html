@@ -62,6 +62,7 @@
   <div class="vista">
     <label class="ordenar"><span>Ordenar</span>
       <select id="ordem" aria-label="Ordenar">
+        <option value="recentes">Últimos adicionados</option>
         <option value="ano">Mais antigo</option>
         <option value="-ano">Mais recente</option>
         <option value="titulo">Título (A–Z)</option>
@@ -76,6 +77,8 @@
     </div>
   </div>
 
+  <section class="busca-diretores" id="busca-diretores" hidden></section>
+  <h2 class="secao-titulo" id="titulo-filmes" hidden></h2>
   <section class="grade" id="grade" aria-live="polite"></section>
   <div class="mais" id="mais" hidden><button type="button" class="passo" id="mais-btn">Mostrar mais</button></div>
   <p class="vazio" id="vazio" hidden>Nenhum filme encontrado.</p>
@@ -93,6 +96,7 @@
     <div class="ficha-info">
       <p class="rotulo" id="fi-ano"></p>
       <h2 id="fi-titulo"></h2>
+      <p class="sinopse" id="fi-sinopse"></p>
       <dl class="ficha-dados" id="fi-dados"></dl>
       <div class="ficha-acoes">
         <button type="button" class="passo" id="fi-trocar">Trocar pôster</button>

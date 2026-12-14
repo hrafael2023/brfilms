@@ -70,7 +70,16 @@ def parecido(a, b):
     a, b = norm(a), norm(b)
     if not a or not b:
         return 0.0
-    return SequenceMatcher(None, a, b).ratio()
+    # "Blá Blá Blá" = "Blablablá": compara também sem espaços
+    return max(SequenceMatcher(None, a, b).ratio(), SequenceMatcher(None, a.replace(" ", ""), b.replace(" ", "")).ratio())
+
+
+def aceita(f, sim, y):
+    """Título parecido o bastante para o ano: ano exato tolera mais diferença no título."""
+    if not f["a"] or not y:
+        return sim >= 0.9
+    dif = abs(y - f["a"])
+    return (dif == 0 and sim >= 0.7) or (dif <= 2 and sim >= 0.85)
 
 
 def minutos(d):
@@ -137,6 +146,8 @@ def ler_planilha():
     filmes, usados = [], {}
     for l in linhas[1:]:
         l += [""] * (len(cab) - len(l))
+        # acentos às vezes vêm decompostos (letra + acento): "Júlio" e "Júlio" viram o mesmo nome
+        l = [unicodedata.normalize("NFC", re.sub(r"\s+", " ", c)).strip() for c in l]
         titulo = l[i_tit].strip()
         if not titulo:
             continue
@@ -190,9 +201,46 @@ _detalhes = {}
 
 def tmdb_detalhes(tid):
     if tid not in _detalhes:
-        _detalhes[tid] = tmdb(f"/movie/{tid}", language="pt-BR", append_to_response="external_ids,images",
+        _detalhes[tid] = tmdb(f"/movie/{tid}", language="pt-BR", append_to_response="external_ids,images,credits",
                               include_image_language="pt,en,null") or {}
     return _detalhes[tid]
+
+
+VERSAO_DADOS = 2  # sobe quando a ficha passa a guardar campos novos (a segunda passada completa)
+
+
+def pessoas(crew, *funcoes):
+    vistos = []
+    for c in crew:
+        if c.get("job") in funcoes and c.get("name") not in vistos:
+            vistos.append(c["name"])
+    return vistos or None
+
+
+def ficha_tmdb(det):
+    """Campos que entram no detalhe do filme."""
+    ext = det.get("external_ids") or {}
+    cred = det.get("credits") or {}
+    crew = cred.get("crew") or []
+    elenco = [[c["name"], c.get("character") or ""] for c in sorted(cred.get("cast") or [], key=lambda c: c.get("order", 99))[:6]]
+    d = {
+        "v": VERSAO_DADOS,
+        "tmdb": det["id"],
+        "imdb": ext.get("imdb_id") or det.get("imdb_id"),
+        "wd": ext.get("wikidata_id"),
+        "sin": (det.get("overview") or "").strip(),
+        "to": det.get("original_title"),
+        "tit": det.get("title"),
+        "y": ano_de(det.get("release_date")),
+        "gen": [g["name"] for g in det.get("genres") or []],
+        "elenco": elenco,
+        "rot": pessoas(crew, "Screenplay", "Writer", "Story", "Novel", "Adaptation"),
+        "fot": pessoas(crew, "Director of Photography", "Cinematography"),
+        "mon": pessoas(crew, "Editor"),
+        "mus": pessoas(crew, "Original Music Composer", "Music", "Composer"),
+        "prod": [c["name"] for c in det.get("production_companies") or []][:4],
+    }
+    return {k: v for k, v in d.items() if v}
 
 
 def brasileiro(det):
@@ -234,7 +282,7 @@ def procurar_tmdb(f):
             vistos.add(c["id"])
             sim = max(parecido(f["t"], c.get("title")), parecido(f["t"], c.get("original_title")))
             na = nota_ano(f, ano_de(c.get("release_date")))
-            if sim >= 0.6 and na:
+            if na and aceita(f, sim, ano_de(c.get("release_date"))):
                 cands.append((na * (0.5 + 0.5 * sim), c))
         if any(n >= 0.9 for n, _ in cands):
             break
@@ -242,13 +290,11 @@ def procurar_tmdb(f):
         det = tmdb_detalhes(c["id"])
         if not det or not brasileiro(det):
             continue
-        imdb_id = (det.get("external_ids") or {}).get("imdb_id") or det.get("imdb_id")
-        dados = {"tmdb": det["id"], "imdb": imdb_id or None, "sin": (det.get("overview") or "").strip() or None,
-                 "to": det.get("original_title"), "tit": det.get("title"), "y": ano_de(det.get("release_date"))}
+        dados = ficha_tmdb(det)
         caminho = poster_de(det)
         if caminho:
             return {"u": TMDB_IMG + caminho, "fonte": "tmdb", "tmdb": det["id"], "imdb": dados["imdb"],
-                    "tit": det.get("title"), "y": dados["y"], "conf": round(n, 2)}, dados
+                    "tit": det.get("title"), "y": dados.get("y"), "conf": round(n, 2)}, dados
         return None, dados
     return None, None
 
@@ -265,6 +311,16 @@ def pais_pelo_imdb(tt):
     if not det:
         return None
     return "BR" if brasileiro(det) else "outro"
+
+
+def tmdb_pelo_imdb(tt):
+    """Detalhes do TMDB de um filme brasileiro achado pelo código do IMDb (ou None)."""
+    r = tmdb(f"/find/{tt}", external_source="imdb_id")
+    lst = (r or {}).get("movie_results") or []
+    if not lst:
+        return None
+    det = tmdb_detalhes(lst[0]["id"])
+    return det if det and brasileiro(det) else None
 
 
 # ---------------------------------------------------------------- IMDb
@@ -299,7 +355,7 @@ def procurar_imdb(f, imdb_conhecido=None):
                 continue
             sim = parecido(f["t"], c.get("l"))
             na = nota_ano(f, c.get("y"))
-            if sim >= 0.6 and na:
+            if na and aceita(f, sim, c.get("y")):
                 cands.append((na * (0.5 + 0.5 * sim), sim, c))
         if any(n >= 0.9 for n, _, _ in cands):
             break
@@ -318,7 +374,24 @@ def procurar(f):
     r, dados = procurar_tmdb(f)
     if not r:
         r = procurar_imdb(f, (dados or {}).get("imdb"))
+        if r and not dados and r.get("imdb") and CHAVE:
+            det = tmdb_pelo_imdb(r["imdb"])  # pôster do IMDb, dados do TMDB
+            if det:
+                dados = ficha_tmdb(det)
     return r, dados
+
+
+def completar(fid, poster, dado):
+    """Segunda passada: busca de novo a ficha no TMDB para filmes já casados."""
+    tid = (dado or {}).get("tmdb") or (poster or {}).get("tmdb")
+    if tid:
+        det = tmdb_detalhes(tid)
+        return ficha_tmdb(det) if det and det.get("id") else None
+    tt = (dado or {}).get("imdb") or (poster or {}).get("imdb")
+    if tt:
+        det = tmdb_pelo_imdb(tt)
+        return ficha_tmdb(det) if det else None
+    return None
 
 
 # ---------------------------------------------------------------- principal
@@ -328,6 +401,7 @@ def main():
     ap.add_argument("--sem-busca", action="store_true")
     ap.add_argument("--refazer", action="store_true", help="procura de novo todos os pôsteres automáticos")
     ap.add_argument("--paralelo", type=int, default=6)
+    ap.add_argument("--completar-dados", action="store_true", help="atualiza a ficha (elenco, equipe…) dos filmes já casados")
     args = ap.parse_args()
 
     antes = {f["id"] for f in ler_json("filmes.json", [])}
@@ -335,6 +409,13 @@ def main():
     ids = {f["id"] for f in filmes}
     novos = [f for f in filmes if f["id"] not in antes]
     removidos = len(antes - ids) if antes else 0
+    # data em que cada filme apareceu na planilha pela primeira vez ("últimos adicionados")
+    entradas = ler_json("entradas.json", {})
+    hoje = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    for f in filmes:
+        entradas.setdefault(f["id"], hoje)
+        f["e"] = entradas[f["id"]]
+    gravar_json("entradas.json", {k: v for k, v in entradas.items() if k in ids})
     gravar_json("filmes.json", filmes, compacto=True)
     print(f"{len(filmes)} filmes na planilha ({len(novos) if antes else len(filmes)} novos, {removidos} removidos).")
     if not CHAVE:
@@ -361,7 +442,7 @@ def main():
         with ThreadPoolExecutor(args.paralelo) as ex:
             for i, (f, (r, d)) in enumerate(zip(fila, ex.map(procurar, fila)), 1):
                 if d:
-                    dados[f["id"]] = {k: v for k, v in d.items() if v}
+                    dados[f["id"]] = d
                 if r:
                     posteres[f["id"]] = r
                     falhas.pop(f["id"], None)
@@ -376,6 +457,22 @@ def main():
         gravar_json("posteres.json", posteres)
         gravar_json("posteres-falhas.json", falhas)
         gravar_json("dados.json", dados)
+
+    # completa a ficha dos filmes casados que ainda não têm todos os campos
+    if CHAVE and (not args.sem_busca or args.completar_dados):
+        faltam = [k for k in ids if (k in posteres or k in dados) and (dados.get(k) or {}).get("v", 0) < VERSAO_DADOS]
+        if faltam:
+            print(f"Completando a ficha de {len(faltam)} filmes…", flush=True)
+            with ThreadPoolExecutor(args.paralelo) as ex:
+                for i, (k, d) in enumerate(zip(faltam, ex.map(lambda k: completar(k, posteres.get(k), dados.get(k)), faltam)), 1):
+                    if d:
+                        dados[k] = d
+                    else:
+                        dados.setdefault(k, {})["v"] = VERSAO_DADOS  # não há no TMDB: não tenta de novo
+                    if i % 250 == 0:
+                        print(f"  fichas {i}/{len(faltam)}", flush=True)
+                        gravar_json("dados.json", dados)
+            gravar_json("dados.json", dados)
 
     fontes = {}
     for v in posteres.values():

@@ -167,6 +167,34 @@ button, input, select { font: inherit; color: inherit; }
 .chave:focus-visible { outline: none; }
 .chave:focus-visible .chave-trilho { outline: 2px solid var(--accent); outline-offset: 2px; }
 
+/* ---------- busca: diretores acima dos filmes (como no music-br) ---------- */
+.secao-titulo { margin: 0; font-size: 22px; font-weight: 700; letter-spacing: -.02em; }
+#titulo-filmes { margin: 28px 0 14px; }
+.busca-diretores { border: 1px solid var(--line); margin-bottom: 8px; }
+.busca-diretores > .secao-titulo { padding: 22px 24px 16px; }
+.diretores-cab {
+  display: grid; grid-template-columns: repeat(var(--cols, 3), 1fr); column-gap: 32px;
+  padding: 10px 24px; background: var(--tile); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+  font-size: 10.5px; font-weight: 600; text-transform: uppercase; letter-spacing: .12em; color: var(--muted);
+}
+.diretores-cab div { display: flex; justify-content: space-between; padding-right: 16px; }
+.diretores { columns: var(--cols, 3); column-gap: 32px; padding: 4px 24px 20px; }
+.diretores button {
+  display: flex; justify-content: space-between; gap: 8px; width: 100%; padding: 9px 16px 9px 0;
+  border: 0; border-bottom: 1px solid var(--line); background: none; text-align: left;
+  font-size: 14.5px; font-weight: 500; cursor: pointer; break-inside: avoid;
+}
+.diretores button:hover { color: var(--accent); }
+.diretores button span { color: var(--muted); font-size: 13px; font-weight: 400; font-variant-numeric: tabular-nums; }
+.diretores button.extra { display: none; }
+.busca-diretores.aberta .diretores button.extra { display: flex; }
+.busca-diretores .ver-mais { padding: 0 24px 22px; }
+@media (max-width: 720px) {
+  .diretores { columns: 1; }
+  .diretores-cab { grid-template-columns: 1fr; }
+  .diretores-cab div + div { display: none; }
+}
+
 /* ---------- grade ---------- */
 .grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(176px, 1fr)); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
 .filme { display: flex; flex-direction: column; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 18px 18px 16px; text-align: left; background: var(--paper); border-top: 0; border-left: 0; cursor: pointer; min-width: 0; }
@@ -202,7 +230,11 @@ dialog::backdrop { background: rgba(14, 20, 18, .45); }
 .ficha-dados button.link { border: 0; background: none; padding: 0; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: 3px; cursor: pointer; }
 .ficha-dados button.link:hover { text-decoration-color: currentColor; }
 .ficha-acoes, .ficha-links { display: flex; gap: 10px; flex-wrap: wrap; }
-.sinopse { display: block; color: var(--ink-2); font-size: 14.5px; line-height: 1.55; max-width: 60ch; }
+.sinopse { margin: -6px 0 22px; color: var(--ink-2); font-size: 15.5px; line-height: 1.6; max-width: 62ch; }
+.sinopse:empty { display: none; }
+.papel { color: var(--muted); }
+.ficha-dados dd { line-height: 1.45; }
+.ficha-acoes { align-items: center; }
 .ed-manual summary small { font-weight: 400; color: var(--muted); }
 .ed-msg a { color: inherit; font-weight: 600; }
 @media (max-width: 640px) { .ficha-corpo { grid-template-columns: 1fr; } .ficha-poster { max-width: 240px; } }

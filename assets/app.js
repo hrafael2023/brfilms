@@ -51,7 +51,9 @@
   // ---------- carregar ----------
   async function carregar() {
     const json = (u, padrao) => fetch(u, { cache: "no-cache" }).then((r) => (r.ok ? r.json() : padrao)).catch(() => padrao);
-    [filmes, auto, manuais, extras, ultima] = await Promise.all([json("data/filmes.json", []), json("data/posteres.json", {}), json(ARQ_MANUAIS, {}), json("data/dados.json", {}), json("data/atualizacao.json", {})]);
+    // dados do TMDB (sinopse, elenco…) só são usados na ficha: carregam sem atrasar a grade
+    json("data/dados.json", {}).then((d) => { extras = d; if ($("#ficha").open && atual) abrirFicha(atual); });
+    [filmes, auto, manuais, ultima] = await Promise.all([json("data/filmes.json", []), json("data/posteres.json", {}), json(ARQ_MANUAIS, {}), json("data/atualizacao.json", {})]);
     for (const f of filmes) {
       f.k = metragem(f.m);
       f.n = norm(`${f.t} ${f.d.join(" ")} ${f.a || ""}`);
@@ -157,7 +159,7 @@
   }
 
   // ---------- estado no endereço ----------
-  const estado = { q: "", ano: "", diretor: "", metragem: "", ordem: "ano", sem: false, novos: false };
+  const estado = { q: "", ano: "", diretor: "", metragem: "", ordem: "recentes", sem: false, novos: false };
   let novosIds = new Set();
   function lerEndereco() {
     const p = new URLSearchParams(location.search);
@@ -165,7 +167,7 @@
     estado.ano = p.get("ano") || "";
     estado.diretor = p.get("diretor") || "";
     estado.metragem = p.get("metragem") || "";
-    estado.ordem = p.get("ordem") || "ano";
+    estado.ordem = p.get("ordem") || "recentes";
     estado.sem = p.get("sem") === "1";
     estado.novos = p.get("novos") === "1";
     $("#q").value = estado.q; $("#f-ano").value = estado.ano; $("#f-diretor").value = estado.diretor;
@@ -177,7 +179,7 @@
     if (estado.ano) p.set("ano", estado.ano);
     if (estado.diretor) p.set("diretor", estado.diretor);
     if (estado.metragem) p.set("metragem", estado.metragem);
-    if (estado.ordem !== "ano") p.set("ordem", estado.ordem);
+    if (estado.ordem !== "recentes") p.set("ordem", estado.ordem);
     if (estado.sem) p.set("sem", "1");
     if (estado.novos) p.set("novos", "1");
     const s = p.toString();
@@ -200,6 +202,8 @@
       termos.every((t) => f.n.includes(t)));
     const titulo = (a, b) => norm(a.t).localeCompare(norm(b.t));
     const ord = {
+      // últimos adicionados; no mesmo dia, o filme mais recente primeiro
+      recentes: (a, b) => (b.e || "").localeCompare(a.e || "") || (b.a || 0) - (a.a || 0) || titulo(a, b),
       ano: (a, b) => (a.a || 9999) - (b.a || 9999) || titulo(a, b),
       "-ano": (a, b) => (b.a || 0) - (a.a || 0) || titulo(a, b),
       titulo,
@@ -209,6 +213,7 @@
     lista.sort(ord);
     gravarEndereco();
     titular();
+    diretoresDaBusca(termos);
     $("#grade").innerHTML = "";
     mostrados = 0;
     mostrarMais();
@@ -232,6 +237,46 @@
     $("#titulo").textContent = frase;
   }
 
+  // ---------- busca: diretores encontrados, acima dos filmes (como no music-br) ----------
+  const MOSTRA_DIRETORES = 15;
+  let contaDiretores = null;
+  function diretoresDaBusca(termos) {
+    const caixa = $("#busca-diretores");
+    const palavras = termos.filter((t) => !/^\d+$/.test(t)); // busca só por ano: só filmes
+    if (!contaDiretores) {
+      contaDiretores = new Map();
+      for (const f of filmes) for (const d of f.d) contaDiretores.set(d, (contaDiretores.get(d) || 0) + 1);
+    }
+    const alvo = palavras.join(" ");
+    const achados = !palavras.length ? [] : [...contaDiretores].filter(([d]) => d !== "Desconhecido").map(([nome, n]) => {
+      const nn = norm(nome);
+      if (!palavras.every((t) => nn.includes(t))) return null;
+      const ps = nn.split(" ");
+      const inicio = palavras.every((t) => ps.some((w) => w.startsWith(t)));
+      // nome idêntico, começa com a busca, alguma palavra começa com a busca, contém no meio
+      return { nome, n, peso: nn === alvo ? 0 : nn.startsWith(alvo) ? 1 : inicio ? 2 : 3 };
+    }).filter(Boolean).sort((a, b) => a.peso - b.peso || b.n - a.n || a.nome.localeCompare(b.nome, "pt"));
+    caixa.hidden = !achados.length;
+    $("#titulo-filmes").hidden = !achados.length;
+    if (!achados.length) { caixa.innerHTML = ""; return; }
+    const cols = Math.min(3, achados.length);
+    caixa.style.setProperty("--cols", cols);
+    caixa.classList.remove("aberta");
+    caixa.innerHTML = `<h2 class="secao-titulo">${fmt(achados.length)} ${achados.length === 1 ? "Diretor" : "Diretores"}</h2>
+      <div class="diretores-cab" aria-hidden="true">${"<div><span>Diretor</span><span>Filmes</span></div>".repeat(cols)}</div>
+      <div class="diretores">${achados.map((a, i) => `<button type="button" data-diretor="${esc(a.nome)}"${i >= MOSTRA_DIRETORES ? ' class="extra"' : ""}>${esc(a.nome)}<span title="${a.n} ${a.n === 1 ? "filme" : "filmes"}">${a.n}</span></button>`).join("")}</div>
+      ${achados.length > MOSTRA_DIRETORES ? `<div class="ver-mais"><button type="button" class="passo" id="ver-diretores">Ver todos os ${fmt(achados.length)} diretores</button></div>` : ""}`;
+  }
+  $("#busca-diretores").addEventListener("click", (e) => {
+    if (e.target.closest("#ver-diretores")) { $("#busca-diretores").classList.add("aberta"); e.target.closest(".ver-mais").remove(); return; }
+    const b = e.target.closest("[data-diretor]");
+    if (!b) return;
+    // escolher um diretor troca a busca pelo filtro de direção
+    estado.q = ""; $("#q").value = "";
+    definirDiretor(b.dataset.diretor);
+    $(".filtros").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+
   function mostrarMais() {
     const fatia = lista.slice(mostrados, mostrados + POR_PAGINA);
     $("#grade").insertAdjacentHTML("beforeend", fatia.map((f) => `
@@ -241,6 +286,7 @@
         <span class="filme-m">${[f.a, f.d.slice(0, 2).join(", ") + (f.d.length > 2 ? "…" : "")].filter(Boolean).map(esc).join(" · ")}</span>
       </button>`).join(""));
     mostrados += fatia.length;
+    $("#titulo-filmes").textContent = `${fmt(lista.length)} ${lista.length === 1 ? "Filme" : "Filmes"}`;
     $("#mais").hidden = mostrados >= lista.length;
     $("#vazio").hidden = lista.length > 0;
   }
@@ -291,15 +337,25 @@
       ["Metragem", f.k ? `<button type="button" class="link" data-metragem="${f.k}">${NOME_METRAGEM[f.k]}-metragem</button>` : "—"],
       ["Resolução", esc(f.r) || "—"],
     ];
+    if (f.e) dados.push(["No catálogo", new Date(f.e + "T12:00:00").toLocaleDateString("pt-BR")]);
     const x = extras[f.id] || {};
-    if (x.to && norm(x.to) !== norm(f.t)) dados.splice(1, 0, ["Título original", esc(x.to)]);
-    if (x.sin) dados.push(["Sinopse", `<span class="sinopse">${esc(x.sin)}</span>`]);
+    const nomes = (l) => (l || []).map(esc).join(", ");
+    if (x.to && norm(x.to) !== norm(f.t)) dados.splice(1, 0, ["Título original", `<i>${esc(x.to)}</i>`]);
+    if (x.gen) dados.push(["Gêneros", nomes(x.gen)]);
+    if (x.elenco) dados.push(["Elenco", x.elenco.map(([n, p]) => esc(n) + (p ? ` <span class="papel">(${esc(p)})</span>` : "")).join(", ")]);
+    if (x.rot) dados.push(["Roteiro", nomes(x.rot)]);
+    if (x.fot) dados.push(["Fotografia", nomes(x.fot)]);
+    if (x.mon) dados.push(["Montagem", nomes(x.mon)]);
+    if (x.mus) dados.push(["Música", nomes(x.mus)]);
+    if (x.prod) dados.push(["Produção", nomes(x.prod)]);
     $("#fi-dados").innerHTML = dados.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("");
+    $("#fi-sinopse").textContent = x.sin || "";
     const links = [];
     const a = auto[f.id] || {};
     const tmdbId = x.tmdb || a.tmdb, imdbId = x.imdb || a.imdb;
     if (tmdbId) links.push(`<a class="passo" target="_blank" rel="noopener" href="https://www.themoviedb.org/movie/${tmdbId}">TMDB ↗</a>`);
     if (imdbId) links.push(`<a class="passo" target="_blank" rel="noopener" href="https://www.imdb.com/title/${esc(imdbId)}/">IMDb ↗</a>`);
+    if (x.wd) links.push(`<a class="passo" target="_blank" rel="noopener" href="https://www.wikidata.org/wiki/${esc(x.wd)}">Wikidata ↗</a>`);
     const p = poster(f);
     if (p && (p.manual || p.nome === "Wikipédia")) links.push(`<a class="passo" target="_blank" rel="noopener" href="${esc(p.fonte)}">${p.manual ? "Imagem" : "Wikipédia"} ↗</a>`);
     $("#fi-links").innerHTML = links.join("");
