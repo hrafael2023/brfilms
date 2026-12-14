@@ -30,6 +30,7 @@ Uso:
 import argparse
 import csv
 import io
+import html as html_mod
 import json
 import os
 import re
@@ -263,7 +264,9 @@ def poster_de(det):
     """Só cartaz em português (ou sem idioma marcado). Devolve (caminho, só_estrangeiro):
     só_estrangeiro = o TMDB tem cartaz, mas todos em outro idioma (inglês etc.)."""
     galeria = [p for p in (det.get("images") or {}).get("posters", []) if p.get("file_path")]
-    melhor = lambda ps: sorted(ps, key=lambda p: (-(p.get("vote_average") or 0), -(p.get("vote_count") or 0)))[0]["file_path"]
+    # vários cartazes: os votados pela comunidade (em geral o oficial, de cinema) primeiro; entre eles, o de maior resolução
+    melhor = lambda ps: sorted(ps, key=lambda p: (-(1 if (p.get("vote_count") or 0) > 0 else 0), -(p.get("width") or 0),
+                                                  -(p.get("vote_average") or 0)))[0]["file_path"]
     pt = [p for p in galeria if p.get("iso_639_1") == "pt"]
     if pt:
         return melhor(pt), False
@@ -406,6 +409,46 @@ def procurar_ingresso(f):
     return None
 
 
+LETTERBOXD = "https://letterboxd.com"
+UA_NAVEGADOR = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36"
+
+
+def procurar_letterboxd(f, dados):
+    """Quarta opção: o cartaz do Letterboxd. Chega ao filme pelo código do TMDB/IMDb (quando já
+    sabemos) ou pelo endereço do título (a busca do site é bloqueada para robôs). Só filme
+    brasileiro; pelo título, também o ano (±1) ou o diretor. Pede a imagem no maior tamanho."""
+    caminhos = []
+    if (dados or {}).get("tmdb"):
+        caminhos.append((f"/tmdb/{dados['tmdb']}/", True))
+    if (dados or {}).get("imdb"):
+        caminhos.append((f"/imdb/{dados['imdb']}/", True))
+    base = slug(f["t"])
+    caminhos += [(f"/film/{base}/", False)] + ([(f"/film/{base}-{f['a']}/", False)] if f["a"] else [])
+    for caminho, pelo_codigo in caminhos:
+        try:
+            html = baixar(LETTERBOXD + caminho, {"User-Agent": UA_NAVEGADOR}, tentativas=2).decode("utf-8", "ignore")
+        except Exception:  # noqa: BLE001
+            continue
+        if "/films/country/brazil/" not in html:
+            continue
+        img = re.search(r'"image":"(https://a\.ltrbxd\.com/resized/film-poster/[^"]+)"', html)
+        if not img:
+            continue
+        tit = re.search(r'<meta property="og:title" content="([^"]*?)(?: \((\d{4})\))?"', html)
+        ano = int(tit.group(2)) if tit and tit.group(2) else None
+        if not pelo_codigo:
+            diretores = {slug(d) for d in f["d"]}
+            dir_ok = any(d in diretores for d in re.findall(r'href="/director/([^/"]+)/"', html))
+            ano_ok = bool(f["a"] and ano and abs(ano - f["a"]) <= 1)
+            if not (dir_ok or ano_ok):
+                continue
+        u = re.sub(r"-0-\d+-0-\d+-crop", "-0-2000-0-3000-crop", img.group(1))   # o maior tamanho que houver
+        m = re.search(r'letterboxd\.com/film/([^/"]+)/', html)
+        return {"u": u, "fonte": "letterboxd", "letterboxd": m.group(1) if m else None,
+                "tit": html_mod.unescape(tit.group(1)) if tit else None, "y": ano, "conf": 1.0 if pelo_codigo else 0.9}
+    return None
+
+
 def procurar(f):
     r, dados, estrangeiro = procurar_tmdb(f)
     # o TMDB só tem cartaz em outro idioma: o do IMDb costuma ser o mesmo, então vai direto ao ingresso.com
@@ -420,6 +463,8 @@ def procurar(f):
                     r = {**r, "u": TMDB_IMG + caminho, "fonte": "tmdb", "tmdb": det["id"]}
     if not r:
         r = procurar_ingresso(f)
+    if not r:
+        r = procurar_letterboxd(f, dados)
     return r, dados
 
 
@@ -481,7 +526,7 @@ def main():
                 return True
 
         fila = [f for f in filmes if f["id"] not in posteres and (f["id"] not in falhas or vencida(f["id"]))][: args.limite]
-        print(f"Procurando {len(fila)} pôsteres (TMDB, IMDb e ingresso.com)…", flush=True)
+        print(f"Procurando {len(fila)} pôsteres (TMDB, IMDb, ingresso.com e Letterboxd)…", flush=True)
         with ThreadPoolExecutor(args.paralelo) as ex:
             for i, (f, (r, d)) in enumerate(zip(fila, ex.map(procurar, fila)), 1):
                 if d:

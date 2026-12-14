@@ -33,6 +33,7 @@
     const a = auto[f.id];
     if (!a) return null;
     if (a.fonte === "tmdb") return { src: a.u, fonte: `https://www.themoviedb.org/movie/${a.tmdb}`, nome: "TMDB" };
+    if (a.fonte === "letterboxd") return { src: a.u, fonte: `https://letterboxd.com/film/${a.letterboxd}/`, nome: "Letterboxd" };
     if (a.fonte === "ingresso") return { src: a.u, fonte: `https://www.ingresso.com/filme/${a.ingresso}`, nome: "ingresso.com" };
     return { src: a.u, nome: a.imdb ? "IMDb" : "Wikipédia", fonte: a.imdb ? `https://www.imdb.com/title/${a.imdb}/` : a.wiki ? `https://${a.wiki.split(":")[0]}.wikipedia.org/wiki/${encodeURIComponent(a.wiki.slice(3).replace(/ /g, "_"))}` : a.u };
   }
@@ -372,7 +373,7 @@
     }
     const top = [...diretores].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "pt")).slice(0, 25);
     // pôsteres
-    const fontes = { tmdb: 0, imdb: 0, ingresso: 0, manual: 0, wiki: 0 };
+    const fontes = { tmdb: 0, imdb: 0, ingresso: 0, letterboxd: 0, manual: 0, wiki: 0 };
     let sem = 0;
     for (const f of filmes) {
       const m = manuais[f.id];
@@ -461,7 +462,7 @@
 
   function graficoPosteres(fontes, sem) {
     const total = filmes.length;
-    const partes = [["TMDB", fontes.tmdb, "#257de0"], ["IMDb", fontes.imdb, "#f47230"], ["ingresso.com", fontes.ingresso, "#00b894"], ["Escolhidos à mão", fontes.manual, "#f2a600"], ["Wikipédia", fontes.wiki, "#ee7fac"]].filter((p) => p[1]);
+    const partes = [["TMDB", fontes.tmdb, "#257de0"], ["IMDb", fontes.imdb, "#f47230"], ["ingresso.com", fontes.ingresso, "#00b894"], ["Letterboxd", fontes.letterboxd, "#f2a600"], ["Escolhidos à mão", fontes.manual, "#ee7fac"], ["Wikipédia", fontes.wiki, "#008a17"]].filter((p) => p[1]);
     const com = partes.reduce((s, p) => s + p[1], 0);
     return `<p style="margin:0 0 6px;font-size:28px;font-weight:700;letter-spacing:-.03em">${Math.round((com / total) * 100)}% <span style="font-size:14px;font-weight:500;color:var(--muted);letter-spacing:0">com pôster</span></p>
       <div class="cobertura">${partes.map(([n, v, c]) => `<span style="width:${(v / total) * 100}%;background:${c}" data-dica="<b>${n}</b> · ${plural(v, "pôster", "pôsteres")}"></span>`).join("")}<span style="flex:1;background:var(--tile-2)" data-dica="<b>Sem pôster</b> · ${plural(sem, "filme", "filmes")}"></span></div>
