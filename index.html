@@ -10,7 +10,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&display=swap">
-<link rel="stylesheet" href="assets/estilo.css?v=1">
+<link rel="stylesheet" href="assets/estilo.css?v=2">
+<script>document.documentElement.className = /\/catalogo\/?(index\.html)?$/.test(location.pathname) ? "pg-catalogo" : "pg-home";</script>
 </head>
 <body>
 <header class="topo"><div class="wrap">
@@ -18,21 +19,41 @@
     <svg class="marca-icone" viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="6" width="24" height="20" rx="2" fill="currentColor"/><g fill="var(--paper)"><rect x="6" y="8" width="3" height="3"/><rect x="6" y="14.5" width="3" height="3"/><rect x="6" y="21" width="3" height="3"/><rect x="23" y="8" width="3" height="3"/><rect x="23" y="14.5" width="3" height="3"/><rect x="23" y="21" width="3" height="3"/></g></svg>
     <span class="marca-nome">brfilms</span>
   </a>
-  <nav class="menu" aria-label="Principal"><a href="./" aria-current="page">Catálogo</a></nav>
+  <nav class="menu" aria-label="Principal"><a href="./" data-pg="home">Início</a><a href="catalogo/" data-pg="catalogo">Catálogo</a></nav>
   <button type="button" class="icone-btn" id="atualizar-abre" title="Atualizar a partir da planilha (administrador)" aria-label="Atualizar a partir da planilha">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.6-4.5M4 4v4h4M4 13a8 8 0 0 0 14.6 4.5M20 20v-4h-4"/></svg>
   </button>
 </div></header>
 
 <main class="wrap">
-  <section class="capa">
+  <!-- home -->
+  <section class="capa so-home">
+    <p class="rotulo" id="rotulo-home">Coleção</p>
+    <h1 class="h1-frase">Cinema brasileiro</h1>
+    <p class="sub" id="sub-home">Carregando…</p>
+    <form class="busca-grande" action="catalogo/" role="search">
+      <input type="search" name="q" placeholder="Busque por título, diretor ou ano" aria-label="Buscar por título, diretor ou ano" autocomplete="off" spellcheck="false">
+      <button type="submit">Buscar</button>
+    </form>
+  </section>
+  <section class="numeros so-home" id="numeros" aria-label="Números do acervo"></section>
+  <section class="so-home">
+    <div class="secao-topo">
+      <h2 class="secao-titulo">Últimos adicionados</h2>
+      <a class="passo" href="catalogo/">Ver o catálogo completo →</a>
+    </div>
+    <div class="grade" id="grade-home"></div>
+  </section>
+
+  <!-- catálogo -->
+  <section class="capa so-catalogo">
     <p class="rotulo" id="rotulo">Catálogo</p>
     <h1 class="h1-frase" id="titulo" aria-live="polite">Carregando o catálogo…</h1>
     <p class="sub" id="sub"></p>
     <div class="capa-acoes"><button type="button" class="passo" id="limpar" hidden>× Limpar filtros</button></div>
   </section>
 
-  <section class="filtros" aria-label="Busca e filtros">
+  <section class="filtros so-catalogo" aria-label="Busca e filtros">
     <div class="filtros-campos filtros-ano">
       <label class="campo-lista"><span>Ano</span>
         <select id="f-ano" aria-label="Ano"><option value="">Todos</option></select>
@@ -59,7 +80,7 @@
     </div>
   </section>
 
-  <div class="vista">
+  <div class="vista so-catalogo">
     <label class="ordenar"><span>Ordenar</span>
       <select id="ordem" aria-label="Ordenar">
         <option value="recentes">Últimos adicionados</option>
@@ -77,15 +98,17 @@
     </div>
   </div>
 
-  <section class="busca-diretores" id="busca-diretores" hidden></section>
-  <h2 class="secao-titulo" id="titulo-filmes" hidden></h2>
-  <section class="grade" id="grade" aria-live="polite"></section>
-  <div class="mais" id="mais" hidden><button type="button" class="passo" id="mais-btn">Mostrar mais</button></div>
-  <p class="vazio" id="vazio" hidden>Nenhum filme encontrado.</p>
+  <div class="so-catalogo">
+    <section class="busca-diretores" id="busca-diretores" hidden></section>
+    <h2 class="secao-titulo" id="titulo-filmes" hidden></h2>
+    <section class="grade" id="grade" aria-live="polite"></section>
+    <nav class="paginas" id="paginas" aria-label="Páginas" hidden></nav>
+    <p class="vazio" id="vazio" hidden>Nenhum filme encontrado.</p>
+  </div>
 </main>
 
 <footer class="rodape"><div class="wrap">
-  <span>brfilms · coleção pessoal de filmes brasileiros em 3 HDs externos. Pôsteres: IMDb e Wikipédia, ou escolhidos à mão.</span>
+  <span>brfilms · coleção pessoal de filmes brasileiros em 3 HDs externos. Pôsteres e dados: TMDB e IMDb, ou escolhidos à mão.</span>
 </div></footer>
 
 <!-- ficha do filme -->
@@ -176,6 +199,6 @@
   </form>
 </dialog>
 
-<script src="assets/app.js?v=1"></script>
+<script src="assets/app.js?v=2"></script>
 </body>
 </html>

@@ -6,7 +6,8 @@
   const ARQ_MANUAIS = "data/posteres-manuais.json";
   const CHAVE_TOKEN = "brfilms-gh-token";
   const CHAVE_TMDB = "brfilms-tmdb";
-  const POR_PAGINA = 120;
+  const POR_PAGINA = 150;
+  const CATALOGO = document.documentElement.classList.contains("pg-catalogo");
 
   const norm = (s) => (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -22,7 +23,7 @@
   };
 
   let filmes = [], porId = new Map(), auto = {}, manuais = {}, extras = {}, ultima = {};
-  let lista = [], mostrados = 0;
+  let lista = [];
 
   // ---------- pôster de cada filme ----------
   function poster(f) {
@@ -60,10 +61,14 @@
       porId.set(f.id, f);
     }
     novosIds = new Set(ultima.novos || []);
-    montarFiltros();
-    criarCombos();
-    lerEndereco();
-    aplicar();
+    document.querySelector(`.menu [data-pg="${CATALOGO ? "catalogo" : "home"}"]`)?.setAttribute("aria-current", "page");
+    document.title = CATALOGO ? "Catálogo · brfilms" : "brfilms · Cinema brasileiro";
+    if (CATALOGO) {
+      montarFiltros();
+      criarCombos();
+      lerEndereco();
+      aplicar(true);
+    } else montarHome();
     abrirDoHash();
   }
 
@@ -159,7 +164,7 @@
   }
 
   // ---------- estado no endereço ----------
-  const estado = { q: "", ano: "", diretor: "", metragem: "", ordem: "recentes", sem: false, novos: false };
+  const estado = { q: "", ano: "", diretor: "", metragem: "", ordem: "recentes", sem: false, novos: false, pagina: 1 };
   let novosIds = new Set();
   function lerEndereco() {
     const p = new URLSearchParams(location.search);
@@ -168,6 +173,7 @@
     estado.diretor = p.get("diretor") || "";
     estado.metragem = p.get("metragem") || "";
     estado.ordem = p.get("ordem") || "recentes";
+    estado.pagina = Math.max(1, parseInt(p.get("p"), 10) || 1);
     estado.sem = p.get("sem") === "1";
     estado.novos = p.get("novos") === "1";
     $("#q").value = estado.q; $("#f-ano").value = estado.ano; $("#f-diretor").value = estado.diretor;
@@ -182,12 +188,13 @@
     if (estado.ordem !== "recentes") p.set("ordem", estado.ordem);
     if (estado.sem) p.set("sem", "1");
     if (estado.novos) p.set("novos", "1");
-    const s = p.toString();
-    history.replaceState(null, "", (s ? "?" + s : location.pathname) + location.hash);
+    if (estado.pagina > 1) p.set("p", estado.pagina);
+    history.replaceState(null, "", location.pathname + (p.toString() ? "?" + p.toString() : "") + location.hash);
   }
 
   // ---------- filtrar e ordenar ----------
-  function aplicar() {
+  function aplicar(manterPagina = false) {
+    if (!manterPagina) estado.pagina = 1;
     const termos = norm(estado.q).split(" ").filter(Boolean);
     const dir = norm(estado.diretor);
     const dec = /^\d{4}s$/.test(estado.ano) ? +estado.ano.slice(0, 4) : null;
@@ -214,9 +221,9 @@
     gravarEndereco();
     titular();
     diretoresDaBusca(termos);
-    $("#grade").innerHTML = "";
-    mostrados = 0;
-    mostrarMais();
+    estado.pagina = Math.min(estado.pagina, Math.max(1, Math.ceil(lista.length / POR_PAGINA)));
+    gravarEndereco();
+    mostrarPagina();
   }
 
   function titular() {
@@ -277,22 +284,60 @@
     $(".filtros").scrollIntoView({ behavior: "smooth", block: "start" });
   });
 
-  function mostrarMais() {
-    const fatia = lista.slice(mostrados, mostrados + POR_PAGINA);
-    $("#grade").insertAdjacentHTML("beforeend", fatia.map((f) => `
+  const cartao = (f) => `
       <button type="button" class="filme" data-id="${esc(f.id)}">
         ${htmlPoster(f)}
         <span class="filme-t">${esc(f.t)}</span>
         <span class="filme-m">${[f.a, f.d.slice(0, 2).join(", ") + (f.d.length > 2 ? "…" : "")].filter(Boolean).map(esc).join(" · ")}</span>
-      </button>`).join(""));
-    mostrados += fatia.length;
+      </button>`;
+
+  // ---------- páginas de 150 filmes ----------
+  function mostrarPagina() {
+    const total = Math.ceil(lista.length / POR_PAGINA), pg = estado.pagina;
+    const ini = (pg - 1) * POR_PAGINA;
+    $("#grade").innerHTML = lista.slice(ini, ini + POR_PAGINA).map(cartao).join("");
     $("#titulo-filmes").textContent = `${fmt(lista.length)} ${lista.length === 1 ? "Filme" : "Filmes"}`;
-    $("#mais").hidden = mostrados >= lista.length;
     $("#vazio").hidden = lista.length > 0;
+    const nav = $("#paginas");
+    nav.hidden = total <= 1;
+    if (total <= 1) { nav.innerHTML = ""; return; }
+    // 1 … 4 5 [6] 7 8 … 35
+    const nums = [...new Set([1, total, ...[-2, -1, 0, 1, 2].map((d) => pg + d)])].filter((n) => n >= 1 && n <= total).sort((a, b) => a - b);
+    let h = `<button type="button" class="pg-seta" data-pg="${pg - 1}" ${pg === 1 ? "disabled" : ""} aria-label="Página anterior">←</button>`;
+    nums.forEach((n, i) => {
+      if (i && n - nums[i - 1] > 1) h += `<span class="pg-reticencias">…</span>`;
+      h += `<button type="button" data-pg="${n}" ${n === pg ? 'aria-current="page"' : ""}>${n}</button>`;
+    });
+    h += `<button type="button" class="pg-seta" data-pg="${pg + 1}" ${pg === total ? "disabled" : ""} aria-label="Próxima página">→</button>`;
+    h += `<span class="pg-info">${fmt(ini + 1)}–${fmt(Math.min(ini + POR_PAGINA, lista.length))} de ${fmt(lista.length)}</span>`;
+    nav.innerHTML = h;
   }
-  // carrega mais ao chegar perto do fim
-  new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting) && mostrados < lista.length) mostrarMais(); }, { rootMargin: "800px" }).observe($("#mais"));
-  $("#mais-btn").addEventListener("click", mostrarMais);
+  $("#paginas").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-pg]");
+    if (!b || b.disabled) return;
+    estado.pagina = +b.dataset.pg;
+    gravarEndereco();
+    mostrarPagina();
+    ($("#busca-diretores").hidden ? $(".vista") : $("#busca-diretores")).scrollIntoView({ block: "start" });
+  });
+
+  // ---------- home: números e últimos adicionados ----------
+  function montarHome() {
+    const anos = filmes.map((f) => f.a).filter(Boolean);
+    const diretores = new Set(filmes.flatMap((f) => f.d).filter((d) => d !== "Desconhecido"));
+    const conta = (k) => filmes.filter((f) => f.k === k).length;
+    $("#rotulo-home").textContent = `Coleção · ${Math.min(...anos)}–${Math.max(...anos)}`;
+    $("#sub-home").textContent = `${fmt(filmes.length)} filmes brasileiros guardados em 3 HDs externos, de ${fmt(diretores.size)} diretores.`;
+    const num = (n, rot, sub, href) => `<a class="num" href="${href}"><b>${fmt(n)}</b><span>${rot}</span><small>${sub}</small><i class="seta" aria-hidden="true">→</i></a>`;
+    const horas = Math.round(filmes.reduce((s, f) => s + (f.m || 0), 0) / 60);
+    $("#numeros").innerHTML =
+      num(filmes.length, "Filmes", `${fmt(horas)} horas de cinema`, "catalogo/") +
+      num(conta("longa"), "Longas", "mais de 70 min", "catalogo/?metragem=longa") +
+      num(conta("media"), "Médias", "de 15 a 70 min", "catalogo/?metragem=media") +
+      num(conta("curta"), "Curtas", "até 15 min", "catalogo/?metragem=curta");
+    const recentes = [...filmes].sort((a, b) => (b.e || "").localeCompare(a.e || "") || (b.a || 0) - (a.a || 0) || norm(a.t).localeCompare(norm(b.t)));
+    $("#grade-home").innerHTML = recentes.slice(0, 12).map(cartao).join("");
+  }
 
   // ---------- eventos dos filtros ----------
   let tempo;
@@ -320,8 +365,8 @@
 
   // ---------- ficha ----------
   let atual = null;
-  $("#grade").addEventListener("click", (e) => {
-    const b = e.target.closest(".filme");
+  document.addEventListener("click", (e) => {
+    const b = e.target.closest(".grade .filme");
     if (b) abrirFicha(porId.get(b.dataset.id));
   });
   function abrirFicha(f) {
@@ -369,6 +414,11 @@
     const b = e.target.closest("[data-diretor],[data-ano],[data-metragem]");
     if (!b) return;
     fecharFicha();
+    if (!CATALOGO) { // na home, os links da ficha levam ao catálogo filtrado
+      const q = b.dataset.diretor ? `diretor=${encodeURIComponent(b.dataset.diretor)}` : b.dataset.ano ? `ano=${b.dataset.ano}` : `metragem=${b.dataset.metragem}`;
+      location.href = `catalogo/?${q}`;
+      return;
+    }
     if (b.dataset.diretor) { estado.ano = ""; $("#f-ano").value = ""; definirDiretor(b.dataset.diretor); }
     else if (b.dataset.ano) { estado.ano = b.dataset.ano; $("#f-ano").value = b.dataset.ano; aplicar(); }
     else { estado.metragem = b.dataset.metragem; $("#f-metragem").value = b.dataset.metragem; aplicar(); }
@@ -604,7 +654,7 @@
         if (nn) partes.push(`${fmt(nn)} ${nn === 1 ? "filme novo" : "filmes novos"}`);
         if (res.removidos) partes.push(`${fmt(res.removidos)} ${res.removidos === 1 ? "removido" : "removidos"}`);
         if (res.posteres_achados) partes.push(`${fmt(res.posteres_achados)} ${res.posteres_achados === 1 ? "pôster encontrado" : "pôsteres encontrados"}`);
-        $("#at-msg").innerHTML = `${esc(partes.join(", "))}. O site publicado se atualiza em 1 ou 2 minutos. ${nn ? `<a href="./?novos=1">Ver os novos</a>` : `<a href="./">Recarregar</a>`}`;
+        $("#at-msg").innerHTML = `${esc(partes.join(", "))}. O site publicado se atualiza em 1 ou 2 minutos. ${nn ? `<a href="catalogo/?novos=1">Ver os novos</a>` : `<a href="./">Recarregar</a>`}`;
         $("#at-msg").className = "ed-msg ok";
       }
     } catch (err) {

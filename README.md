@@ -9,6 +9,10 @@ Catálogo da coleção de filmes brasileiros guardada em 3 HDs externos: busca
 - **Fonte dos dados:** a planilha (aba `Full List`: ANO, TITLE, DURATION,
   RESOLUTION, DIRECTOR 1…8), que precisa continuar com acesso
   "Qualquer pessoa com o link: Leitor".
+- **Páginas:** a home (`/`) tem a busca, números e os 12 últimos adicionados; o
+  catálogo (`/catalogo/`) tem filtros, busca (Diretores acima dos Filmes) e páginas de
+  150 filmes. As duas usam o mesmo `index.html`: `catalogo/index.html` é gerado por
+  `scripts/paginas.py` (rode depois de mudar o `index.html`; o `atualizar.py` também roda).
 - **Site:** HTML/CSS/JS puro (`index.html`, `assets/`), sem build. Busca e
   filtros rodam no navegador; tudo fica no endereço
   (ex.: `?diretor=Humberto Mauro&metragem=curta`, e `#id` abre a ficha).
