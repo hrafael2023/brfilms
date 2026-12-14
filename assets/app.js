@@ -1,0 +1,430 @@
+/* brfilms — catálogo: busca, filtros (ano, direção, metragem), ficha e troca de pôster. */
+(() => {
+  "use strict";
+  const $ = (s) => document.querySelector(s);
+  const REPO = "hrafael2023/brfilms";
+  const ARQ_MANUAIS = "data/posteres-manuais.json";
+  const CHAVE_TOKEN = "brfilms-gh-token";
+  const POR_PAGINA = 120;
+
+  const norm = (s) => (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+  const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+  const fmt = (n) => n.toLocaleString("pt-BR");
+
+  // Metragem pela regra da Ancine: curta até 15 min, média até 70, longa acima disso.
+  const metragem = (m) => (m == null ? "" : m <= 15 ? "curta" : m <= 70 ? "media" : "longa");
+  const NOME_METRAGEM = { curta: "Curta", media: "Média", longa: "Longa" };
+  const duracaoTexto = (m) => {
+    if (m == null) return "";
+    const t = Math.round(m);
+    return t >= 60 ? `${Math.floor(t / 60)}h${String(t % 60).padStart(2, "0")}` : `${t} min`;
+  };
+
+  let filmes = [], porId = new Map(), auto = {}, manuais = {};
+  let lista = [], mostrados = 0;
+
+  // ---------- pôster de cada filme ----------
+  function poster(f) {
+    const m = manuais[f.id];
+    if (m) return m.nenhum ? null : { src: m.arquivo || m.url, fonte: m.url, manual: true };
+    const a = auto[f.id];
+    if (!a) return null;
+    return { src: a.u, fonte: a.imdb ? `https://www.imdb.com/title/${a.imdb}/` : a.wiki ? `https://${a.wiki.split(":")[0]}.wikipedia.org/wiki/${encodeURIComponent(a.wiki.slice(3).replace(/ /g, "_"))}` : a.u };
+  }
+  function htmlPoster(f, carregar = "lazy") {
+    const p = poster(f);
+    if (p) return `<div class="poster" data-t="${esc(f.t)}" data-a="${f.a || ""}"><img src="${esc(p.src)}" alt="" loading="${carregar}" decoding="async"></div>`;
+    return `<div class="poster falta"><b>${esc(f.t)}</b><span>${f.a || ""}</span></div>`;
+  }
+
+  // imagem que não abre vira o cartão sem pôster
+  document.addEventListener("error", (e) => {
+    const img = e.target;
+    if (img.tagName !== "IMG" || !img.parentNode?.classList?.contains("poster")) return;
+    const p = img.parentNode;
+    p.classList.add("falta");
+    p.innerHTML = `<b>${esc(p.dataset.t)}</b><span>${esc(p.dataset.a)}</span>`;
+  }, true);
+
+  // ---------- carregar ----------
+  async function carregar() {
+    const json = (u, padrao) => fetch(u, { cache: "no-cache" }).then((r) => (r.ok ? r.json() : padrao)).catch(() => padrao);
+    [filmes, auto, manuais] = await Promise.all([json("data/filmes.json", []), json("data/posteres.json", {}), json(ARQ_MANUAIS, {})]);
+    for (const f of filmes) {
+      f.k = metragem(f.m);
+      f.n = norm(`${f.t} ${f.d.join(" ")} ${f.a || ""}`);
+      porId.set(f.id, f);
+    }
+    montarFiltros();
+    lerEndereco();
+    aplicar();
+    abrirDoHash();
+  }
+
+  function montarFiltros() {
+    const anos = [...new Set(filmes.map((f) => f.a).filter(Boolean))].sort((a, b) => a - b);
+    const decadas = new Map();
+    for (const a of anos) { const d = Math.floor(a / 10) * 10; if (!decadas.has(d)) decadas.set(d, []); decadas.get(d).push(a); }
+    const contaAno = new Map(); for (const f of filmes) contaAno.set(f.a, (contaAno.get(f.a) || 0) + 1);
+    let h = "";
+    for (const [d, lst] of decadas) {
+      const n = lst.reduce((s, a) => s + contaAno.get(a), 0);
+      h += `<optgroup label="Anos ${d}"><option value="${d}s">Anos ${d} — todos (${fmt(n)})</option>${lst.map((a) => `<option value="${a}">${a} (${contaAno.get(a)})</option>`).join("")}</optgroup>`;
+    }
+    $("#f-ano").insertAdjacentHTML("beforeend", h);
+    const conta = new Map();
+    for (const f of filmes) for (const d of f.d) conta.set(d, (conta.get(d) || 0) + 1);
+    $("#diretores").innerHTML = [...conta].sort((a, b) => a[0].localeCompare(b[0], "pt")).map(([d, n]) => `<option value="${esc(d)}">${n} ${n > 1 ? "filmes" : "filme"}</option>`).join("");
+    const comPoster = filmes.filter((f) => poster(f)).length;
+    const ini = anos[0], fim = anos[anos.length - 1];
+    $("#rotulo").textContent = `Catálogo · ${ini}–${fim}`;
+    $("#sub").textContent = `Filmes brasileiros guardados em 3 HDs externos, de ${fmt(conta.size)} diretores. ${fmt(comPoster)} com pôster.`;
+  }
+
+  // ---------- estado no endereço ----------
+  const estado = { q: "", ano: "", diretor: "", metragem: "", ordem: "ano", sem: false };
+  function lerEndereco() {
+    const p = new URLSearchParams(location.search);
+    estado.q = p.get("q") || "";
+    estado.ano = p.get("ano") || "";
+    estado.diretor = p.get("diretor") || "";
+    estado.metragem = p.get("metragem") || "";
+    estado.ordem = p.get("ordem") || "ano";
+    estado.sem = p.get("sem") === "1";
+    $("#q").value = estado.q; $("#f-ano").value = estado.ano; $("#f-diretor").value = estado.diretor; $("#f-diretor-x").hidden = !estado.diretor;
+    $("#f-metragem").value = estado.metragem; $("#ordem").value = estado.ordem; $("#f-sem").checked = estado.sem;
+  }
+  function gravarEndereco() {
+    const p = new URLSearchParams();
+    if (estado.q) p.set("q", estado.q);
+    if (estado.ano) p.set("ano", estado.ano);
+    if (estado.diretor) p.set("diretor", estado.diretor);
+    if (estado.metragem) p.set("metragem", estado.metragem);
+    if (estado.ordem !== "ano") p.set("ordem", estado.ordem);
+    if (estado.sem) p.set("sem", "1");
+    const s = p.toString();
+    history.replaceState(null, "", (s ? "?" + s : location.pathname) + location.hash);
+  }
+
+  // ---------- filtrar e ordenar ----------
+  function aplicar() {
+    const termos = norm(estado.q).split(" ").filter(Boolean);
+    const dir = norm(estado.diretor);
+    const dec = /^\d{4}s$/.test(estado.ano) ? +estado.ano.slice(0, 4) : null;
+    const ano = !dec && estado.ano ? +estado.ano : null;
+    lista = filmes.filter((f) =>
+      (!dec || (f.a >= dec && f.a < dec + 10)) &&
+      (!ano || f.a === ano) &&
+      (!dir || f.d.some((d) => norm(d) === dir)) &&
+      (!estado.metragem || f.k === estado.metragem) &&
+      (!estado.sem || !poster(f)) &&
+      termos.every((t) => f.n.includes(t)));
+    const titulo = (a, b) => norm(a.t).localeCompare(norm(b.t));
+    const ord = {
+      ano: (a, b) => (a.a || 9999) - (b.a || 9999) || titulo(a, b),
+      "-ano": (a, b) => (b.a || 0) - (a.a || 0) || titulo(a, b),
+      titulo,
+      duracao: (a, b) => (a.m ?? 1e9) - (b.m ?? 1e9),
+      "-duracao": (a, b) => (b.m ?? -1) - (a.m ?? -1),
+    }[estado.ordem] || titulo;
+    lista.sort(ord);
+    gravarEndereco();
+    titular();
+    $("#grade").innerHTML = "";
+    mostrados = 0;
+    mostrarMais();
+  }
+
+  function titular() {
+    const filtrado = estado.q || estado.ano || estado.diretor || estado.metragem || estado.sem;
+    $("#limpar").hidden = !filtrado;
+    if (!filtrado) { $("#titulo").textContent = `Todos os ${fmt(filmes.length)} filmes`; return; }
+    const n = lista.length;
+    const partes = [];
+    if (estado.metragem) partes.push(`${NOME_METRAGEM[estado.metragem].toLowerCase()}s-metragens`);
+    let frase = n === 0 ? "Nenhum filme" : n === 1 ? "1 filme" : `${fmt(n)} filmes`;
+    if (estado.metragem) frase = n === 0 ? `Nenhum ${partes[0].replace(/s-/, "-").replace(/s$/, "")}` : `${n === 1 ? "1" : fmt(n)} ${n === 1 ? partes[0].replace(/s-/, "-").replace(/s$/, "") : partes[0]}`;
+    if (estado.diretor) frase += ` de ${estado.diretor}`;
+    if (estado.ano) frase += /s$/.test(estado.ano) ? ` dos anos ${estado.ano.slice(0, 4)}` : ` de ${estado.ano}`;
+    if (estado.sem) frase += " sem pôster";
+    if (estado.q) frase += ` para “${estado.q}”`;
+    $("#titulo").textContent = frase;
+  }
+
+  function mostrarMais() {
+    const fatia = lista.slice(mostrados, mostrados + POR_PAGINA);
+    $("#grade").insertAdjacentHTML("beforeend", fatia.map((f) => `
+      <button type="button" class="filme" data-id="${esc(f.id)}">
+        ${htmlPoster(f)}
+        <span class="filme-t">${esc(f.t)}</span>
+        <span class="filme-m">${[f.a, f.d.slice(0, 2).join(", ") + (f.d.length > 2 ? "…" : "")].filter(Boolean).map(esc).join(" · ")}</span>
+      </button>`).join(""));
+    mostrados += fatia.length;
+    $("#mais").hidden = mostrados >= lista.length;
+    $("#vazio").hidden = lista.length > 0;
+  }
+  // carrega mais ao chegar perto do fim
+  new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting) && mostrados < lista.length) mostrarMais(); }, { rootMargin: "800px" }).observe($("#mais"));
+  $("#mais-btn").addEventListener("click", mostrarMais);
+
+  // ---------- eventos dos filtros ----------
+  let tempo;
+  $("#q").addEventListener("input", (e) => { clearTimeout(tempo); tempo = setTimeout(() => { estado.q = e.target.value.trim(); aplicar(); }, 150); });
+  $("#f-ano").addEventListener("change", (e) => { estado.ano = e.target.value; aplicar(); });
+  $("#f-metragem").addEventListener("change", (e) => { estado.metragem = e.target.value; aplicar(); });
+  $("#ordem").addEventListener("change", (e) => { estado.ordem = e.target.value; aplicar(); });
+  $("#f-sem").addEventListener("change", (e) => { estado.sem = e.target.checked; aplicar(); });
+  const diretorExato = (v) => { const n = norm(v); return filmes.length && [...$("#diretores").options].find((o) => norm(o.value) === n)?.value; };
+  function definirDiretor(v) {
+    estado.diretor = v; $("#f-diretor").value = v; $("#f-diretor-x").hidden = !v; aplicar();
+  }
+  $("#f-diretor").addEventListener("input", (e) => {
+    const v = e.target.value;
+    $("#f-diretor-x").hidden = !v;
+    const exato = diretorExato(v);
+    if (exato) definirDiretor(exato);
+    else if (!v && estado.diretor) definirDiretor("");
+  });
+  $("#f-diretor").addEventListener("change", (e) => { const ex = diretorExato(e.target.value); if (!ex && estado.diretor) definirDiretor(""); });
+  $("#f-diretor-x").addEventListener("click", () => definirDiretor(""));
+  $("#limpar").addEventListener("click", () => {
+    Object.assign(estado, { q: "", ano: "", diretor: "", metragem: "", sem: false });
+    $("#q").value = ""; $("#f-ano").value = ""; $("#f-diretor").value = ""; $("#f-diretor-x").hidden = true; $("#f-metragem").value = ""; $("#f-sem").checked = false;
+    aplicar();
+  });
+
+  // ---------- ficha ----------
+  let atual = null;
+  $("#grade").addEventListener("click", (e) => {
+    const b = e.target.closest(".filme");
+    if (b) abrirFicha(porId.get(b.dataset.id));
+  });
+  function abrirFicha(f) {
+    if (!f) return;
+    atual = f;
+    $("#fi-poster").innerHTML = htmlPoster(f, "eager");
+    $("#fi-ano").textContent = f.a || "Ano desconhecido";
+    $("#fi-titulo").textContent = f.t;
+    const dados = [
+      [f.d.length > 1 ? "Direção" : "Direção", f.d.map((d) => `<button type="button" class="link" data-diretor="${esc(d)}">${esc(d)}</button>`).join(", ") || "—"],
+      ["Ano", f.a ? `<button type="button" class="link" data-ano="${f.a}">${f.a}</button>` : "—"],
+      ["Duração", f.m != null ? `${duracaoTexto(f.m)} <span style="color:var(--muted)">(${esc(f.dur)})</span>` : "—"],
+      ["Metragem", f.k ? `<button type="button" class="link" data-metragem="${f.k}">${NOME_METRAGEM[f.k]}-metragem</button>` : "—"],
+      ["Resolução", esc(f.r) || "—"],
+    ];
+    $("#fi-dados").innerHTML = dados.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("");
+    const p = poster(f);
+    $("#fi-fonte").hidden = !p;
+    if (p) { $("#fi-fonte").href = p.fonte; $("#fi-fonte").textContent = p.manual ? "Imagem ↗" : p.fonte.includes("imdb") ? "IMDb ↗" : "Wikipédia ↗"; }
+    if (location.hash !== "#" + f.id) history.replaceState(null, "", "#" + f.id);
+    if (!$("#ficha").open) $("#ficha").showModal();
+  }
+  function fecharFicha() { $("#ficha").close(); }
+  $("#ficha").addEventListener("close", () => { if (location.hash) history.replaceState(null, "", location.pathname + location.search); });
+  $("#ficha").addEventListener("click", (e) => {
+    if (e.target === e.currentTarget || e.target.closest("[data-fecha]")) return fecharFicha();
+    const b = e.target.closest("[data-diretor],[data-ano],[data-metragem]");
+    if (!b) return;
+    fecharFicha();
+    if (b.dataset.diretor) { estado.ano = ""; $("#f-ano").value = ""; definirDiretor(b.dataset.diretor); }
+    else if (b.dataset.ano) { estado.ano = b.dataset.ano; $("#f-ano").value = b.dataset.ano; aplicar(); }
+    else { estado.metragem = b.dataset.metragem; $("#f-metragem").value = b.dataset.metragem; aplicar(); }
+    $(".filtros").scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+  function abrirDoHash() { const id = decodeURIComponent(location.hash.slice(1)); if (id && porId.has(id)) abrirFicha(porId.get(id)); }
+  addEventListener("hashchange", abrirDoHash);
+  $("#fi-trocar").addEventListener("click", () => abrirEditor(atual));
+
+  // ---------- troca de pôster (administrador) ----------
+  // O navegador grava a escolha em data/posteres-manuais.json pela API do GitHub,
+  // com o token do administrador (guardado só neste aparelho). A Action
+  // "Pôsteres manuais" baixa a imagem para posteres/manual/ e aponta o arquivo.
+  const tokenGH = () => { try { return localStorage.getItem(CHAVE_TOKEN) || ""; } catch { return ""; } };
+  const b64 = (txt) => { const by = new TextEncoder().encode(txt); let s = ""; by.forEach((b) => (s += String.fromCharCode(b))); return btoa(s); };
+  const deB64 = (b) => new TextDecoder().decode(Uint8Array.from(atob(b.replace(/\s/g, "")), (c) => c.charCodeAt(0)));
+
+  async function gravarManual(id, entrada, token, mensagem) {
+    const url = `https://api.github.com/repos/${REPO}/contents/${ARQ_MANUAIS}`;
+    const cab = { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json" };
+    for (let tentativa = 0; tentativa < 4; tentativa++) {
+      const r = await fetch(`${url}?ref=main&t=${Date.now()}`, { headers: cab, cache: "no-store" });
+      if (r.status === 401 || r.status === 403) throw Object.assign(new Error("token"), { token: true });
+      let sha, dados = {};
+      if (r.ok) { const j = await r.json(); sha = j.sha; dados = JSON.parse(deB64(j.content) || "{}"); }
+      else if (r.status !== 404) throw new Error(`GitHub respondeu ${r.status}`);
+      if (entrada) dados[id] = entrada; else delete dados[id];
+      const ordenado = Object.fromEntries(Object.entries(dados).sort(([a], [b]) => a.localeCompare(b)));
+      const p = await fetch(url, {
+        method: "PUT", headers: cab,
+        body: JSON.stringify({ message: mensagem, branch: "main", content: b64(JSON.stringify(ordenado, null, 1) + "\n"), ...(sha ? { sha } : {}) }),
+      });
+      if (p.ok) return ordenado;
+      if (p.status === 401 || p.status === 403) throw Object.assign(new Error("token"), { token: true });
+      if (p.status !== 409 && p.status !== 422) throw new Error(`GitHub respondeu ${p.status}`);
+      // 409/422: a Action gravou no meio do caminho; lê de novo e tenta outra vez
+    }
+    throw new Error("o arquivo mudou várias vezes seguidas; tente de novo");
+  }
+
+  // ---- candidatas ----
+  function jsonp(url, nomeCallback, ms = 9000) {
+    return new Promise((ok, falha) => {
+      const cb = nomeCallback || "cb" + Math.random().toString(36).slice(2);
+      const s = document.createElement("script");
+      const fim = () => { try { delete window[cb]; } catch { window[cb] = undefined; } s.remove(); clearTimeout(t); };
+      const t = setTimeout(() => { fim(); falha(new Error("tempo esgotado")); }, ms);
+      window[cb] = (d) => { fim(); ok(d); };
+      s.onerror = () => { fim(); falha(new Error("falhou")); };
+      s.src = nomeCallback ? url : url + (url.includes("?") ? "&" : "?") + "callback=" + cb;
+      document.head.appendChild(s);
+    });
+  }
+  async function candidatasImdb(termo) {
+    // endpoint de sugestões do IMDb em JSONP: o nome da função é imdb$<termo>
+    const q = norm(termo).replace(/ /g, "_").slice(0, 60);
+    if (!q) return [];
+    const d = await jsonp(`https://sg.media-imdb.com/suggests/${q[0]}/${encodeURIComponent(q)}.json`, `imdb$${q}`);
+    return (d.d || []).filter((r) => r.i && /^tt/.test(r.id)).map((r) => ({
+      mini: r.i[0].replace(/\._V1_.*\.jpg$/, "._V1_QL75_UX240_.jpg"), grande: r.i[0].replace(/\._V1_.*\.jpg$/, "._V1_QL80_UX600_.jpg"),
+      titulo: r.l, ano: r.y || "", fonte: "IMDb", extra: r.s || "",
+    }));
+  }
+  async function candidatasWiki(termo, lingua) {
+    const r = await fetch(`https://${lingua}.wikipedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrlimit=8&gsrsearch=${encodeURIComponent(termo + (lingua === "pt" ? " filme" : " film"))}&prop=pageimages&piprop=thumbnail&pithumbsize=600`);
+    const d = await r.json();
+    return Object.values(d.query?.pages || {}).sort((a, b) => a.index - b.index).filter((p) => p.thumbnail && !/\.svg/i.test(p.thumbnail.source)).map((p) => ({
+      mini: p.thumbnail.source, grande: p.thumbnail.source, titulo: p.title, ano: "", fonte: `Wikipédia ${lingua.toUpperCase()}`, extra: "",
+    }));
+  }
+
+  let candidatas = [], buscaId = 0;
+  async function mostrarCandidatas(f) {
+    const id = ++buscaId;
+    const caixa = $("#ed-opcoes");
+    const termo = $("#ed-termo").value.trim() || f.t;
+    caixa.innerHTML = `<p class="ed-carregando">Procurando pôsteres…</p>`;
+    const fontes = await Promise.allSettled([candidatasImdb(termo), candidatasImdb(`${termo} ${f.a || ""}`), candidatasWiki(termo, "pt"), candidatasWiki(termo, "en")]);
+    if (id !== buscaId) return;
+    const vistas = new Set();
+    candidatas = [];
+    for (const r of fontes) if (r.status === "fulfilled") for (const c of r.value) {
+      if (vistas.has(c.grande)) continue;
+      vistas.add(c.grande); candidatas.push(c);
+    }
+    // ano mais próximo primeiro (IMDb), Wikipédia depois
+    candidatas.sort((a, b) => (a.ano ? Math.abs(a.ano - f.a) : 50) - (b.ano ? Math.abs(b.ano - f.a) : 50));
+    caixa.innerHTML = candidatas.length
+      ? candidatas.map((c, i) => `<button type="button" class="ed-op" data-i="${i}"><img src="${esc(c.mini)}" alt="" decoding="async"><span>${esc(c.titulo)}</span><small>${esc([c.ano, c.fonte].filter(Boolean).join(" · "))}${c.extra ? "<br>" + esc(c.extra) : ""}</small></button>`).join("")
+      : `<p class="ed-nada">Nada encontrado. Tente outro termo acima, o Google Imagens ou cole o endereço de uma imagem.</p>`;
+  }
+
+  function mensagemEd(t, tipo = "", alvo = "#ed-msg") { const m = $(alvo); m.textContent = t; m.className = "ed-msg " + tipo; }
+  function abrirEditor(f) {
+    if (!f) return;
+    atual = f;
+    $("#ed-filme").textContent = `${f.t} · ${[f.a, f.d.join(", ")].filter(Boolean).join(" · ")}`;
+    $("#ed-atual").innerHTML = htmlPoster(f, "eager");
+    $("#ed-termo").value = f.t;
+    $("#ed-url").value = ""; $("#ed-nova").innerHTML = ""; $("#ed-manual").open = false; $("#ed-salvar").hidden = true;
+    $("#ed-token-box").hidden = !!tokenGH();
+    $("#ed-restaurar").hidden = !manuais[f.id];
+    $("#ed-remover").hidden = !!manuais[f.id]?.nenhum;
+    const g = `${f.t} ${f.a || ""} ${f.d[0] || ""} filme cartaz poster`;
+    $("#ed-google").href = `https://www.google.com/search?tbm=isch&q=${encodeURIComponent(g)}`;
+    $("#ed-imdb").href = `https://www.imdb.com/find/?s=tt&q=${encodeURIComponent(f.t)}`;
+    mensagemEd("");
+    if (!$("#editor").open) $("#editor").showModal();
+    mostrarCandidatas(f);
+  }
+
+  async function salvar(entrada, resumo) {
+    const token = tokenGH() || $("#ed-token").value.trim();
+    if (!token) {
+      $("#ed-token-box").hidden = false; $("#ed-token").focus();
+      return mensagemEd("Falta o token do GitHub (só na primeira vez). Cole e escolha o pôster de novo.", "erro");
+    }
+    const botoes = document.querySelectorAll("#editor button");
+    botoes.forEach((b) => (b.disabled = true));
+    mensagemEd("Gravando…");
+    try {
+      const f = atual;
+      manuais = await gravarManual(f.id, entrada, token, `Pôster: ${f.t} (${f.a || "s/ano"}) — ${resumo}`);
+      try { localStorage.setItem(CHAVE_TOKEN, token); } catch { /* pede de novo da próxima vez */ }
+      $("#editor").close();
+      atualizarCartao(f);
+      if ($("#ficha").open) abrirFicha(f);
+    } catch (e) {
+      if (e.token) {
+        try { localStorage.removeItem(CHAVE_TOKEN); } catch { /* idem */ }
+        $("#ed-token-box").hidden = false; $("#ed-token").value = "";
+        mensagemEd("O GitHub recusou o token. Confira se ele tem permissão de escrita (Contents) no repositório brfilms.", "erro");
+      } else mensagemEd("Não deu para gravar: " + e.message, "erro");
+    } finally { botoes.forEach((b) => (b.disabled = false)); }
+  }
+  function atualizarCartao(f) {
+    const b = document.querySelector(`.filme[data-id="${CSS.escape(f.id)}"] .poster`);
+    if (b) b.outerHTML = htmlPoster(f, "eager");
+  }
+  const agora = () => new Date().toISOString().slice(0, 19) + "Z";
+  $("#ed-opcoes").addEventListener("click", (e) => {
+    const b = e.target.closest(".ed-op");
+    if (!b) return;
+    const c = candidatas[+b.dataset.i];
+    salvar({ url: c.grande, em: agora() }, `${c.fonte}: ${c.titulo}`);
+  });
+  $("#ed-buscar").addEventListener("click", () => mostrarCandidatas(atual));
+  $("#ed-termo").addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); mostrarCandidatas(atual); } });
+  $("#ed-url").addEventListener("input", (e) => {
+    const u = e.target.value.trim();
+    const ok = /^https?:\/\/\S+$/.test(u);
+    $("#ed-salvar").hidden = !ok;
+    $("#ed-nova").innerHTML = ok ? `<img src="${esc(u)}" alt="">` : "";
+  });
+  $("#editor form").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const u = $("#ed-url").value.trim();
+    if (/^https?:\/\/\S+$/.test(u)) salvar({ url: u, em: agora() }, "endereço colado");
+  });
+  $("#ed-restaurar").addEventListener("click", () => salvar(null, "volta ao automático"));
+  $("#ed-remover").addEventListener("click", () => salvar({ nenhum: true, em: agora() }, "sem pôster"));
+  $("#ed-cancelar").addEventListener("click", () => $("#editor").close());
+
+  // ---------- atualizar a partir da planilha ----------
+  async function ghApi(caminho, token, opcoes = {}) {
+    const r = await fetch(`https://api.github.com/repos/${REPO}/${caminho}`, {
+      ...opcoes, cache: "no-store",
+      headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json", ...(opcoes.body ? { "Content-Type": "application/json" } : {}) },
+    });
+    if (r.status === 401) throw Object.assign(new Error("O GitHub recusou o token."), { token: true });
+    return r;
+  }
+  $("#atualizar-abre").addEventListener("click", () => {
+    $("#at-token-box").hidden = !!tokenGH();
+    mensagemEd("", "", "#at-msg");
+    $("#dlg-atualizar").showModal();
+  });
+  $("#at-cancelar").addEventListener("click", () => $("#dlg-atualizar").close());
+  $("#dlg-atualizar form").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const token = tokenGH() || $("#at-token").value.trim();
+    if (!token) { $("#at-token-box").hidden = false; $("#at-token").focus(); return mensagemEd("Cole o token do GitHub para continuar.", "erro", "#at-msg"); }
+    $("#at-rodar").disabled = true;
+    mensagemEd("Pedindo a atualização…", "", "#at-msg");
+    try {
+      const d = await ghApi("actions/workflows/atualizar.yml/dispatches", token, { method: "POST", body: JSON.stringify({ ref: "main" }) });
+      if (d.status === 403 || d.status === 404) throw Object.assign(new Error("O token não tem permissão para rodar a atualização (Actions: Read and write)."), { token: true });
+      if (!d.ok) throw new Error(`GitHub respondeu ${d.status}`);
+      try { localStorage.setItem(CHAVE_TOKEN, token); } catch { /* idem */ }
+      $("#at-token-box").hidden = true;
+      mensagemEd("Pronto: a atualização começou. Em alguns minutos o site recarrega com os filmes novos.", "ok", "#at-msg");
+    } catch (err) {
+      if (err.token) { $("#at-token-box").hidden = false; try { localStorage.removeItem(CHAVE_TOKEN); } catch { /* idem */ } }
+      mensagemEd(err.message, "erro", "#at-msg");
+    } finally { $("#at-rodar").disabled = false; }
+  });
+
+  // fecha diálogos clicando fora
+  for (const d of document.querySelectorAll("dialog.editor")) d.addEventListener("click", (e) => { if (e.target === d) d.close(); });
+
+  carregar();
+})();

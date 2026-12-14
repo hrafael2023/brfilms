@@ -1,0 +1,45 @@
+name: Pôsteres manuais
+
+# Roda quando o site grava data/posteres-manuais.json (botão "Trocar pôster"):
+# baixa as imagens novas para posteres/manual/ (WebP) e faz commit.
+on:
+  push:
+    branches: [main]
+    paths: [data/posteres-manuais.json]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: escreve-no-repo
+  cancel-in-progress: false
+
+jobs:
+  baixar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet pillow
+      - name: Baixar pôsteres novos
+        run: python3 scripts/posteres_manuais.py
+      - name: Commit se mudou
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          for tentativa in 1 2 3; do
+            if git diff --quiet && [ -z "$(git ls-files --others --exclude-standard posteres)" ]; then echo "Nada novo."; exit 0; fi
+            git add -A data/posteres-manuais.json posteres
+            git commit -q -m "Guarda os pôsteres trocados à mão"
+            if git pull --rebase -q origin main && git push; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 scripts/posteres_manuais.py
+          done
+          exit 1

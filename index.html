@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>brfilms · Catálogo</title>
+<meta name="description" content="Catálogo de uma coleção de filmes brasileiros, de 1910 a hoje: busca por título, diretor e ano, com filtros de ano, direção e metragem.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='4' y='6' width='24' height='20' rx='2' fill='%23111'/%3E%3Cg fill='%23fff'%3E%3Crect x='6' y='8' width='3' height='3'/%3E%3Crect x='6' y='14.5' width='3' height='3'/%3E%3Crect x='6' y='21' width='3' height='3'/%3E%3Crect x='23' y='8' width='3' height='3'/%3E%3Crect x='23' y='14.5' width='3' height='3'/%3E%3Crect x='23' y='21' width='3' height='3'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&display=swap">
+<link rel="stylesheet" href="assets/estilo.css?v=1">
+</head>
+<body>
+<header class="topo"><div class="wrap">
+  <a class="marca" href="./" aria-label="brfilms, início">
+    <svg class="marca-icone" viewBox="0 0 32 32" aria-hidden="true"><rect x="4" y="6" width="24" height="20" rx="2" fill="currentColor"/><g fill="var(--paper)"><rect x="6" y="8" width="3" height="3"/><rect x="6" y="14.5" width="3" height="3"/><rect x="6" y="21" width="3" height="3"/><rect x="23" y="8" width="3" height="3"/><rect x="23" y="14.5" width="3" height="3"/><rect x="23" y="21" width="3" height="3"/></g></svg>
+    <span class="marca-nome">brfilms</span>
+  </a>
+  <nav class="menu" aria-label="Principal"><a href="./" aria-current="page">Catálogo</a></nav>
+  <button type="button" class="icone-btn" id="atualizar-abre" title="Atualizar a partir da planilha (administrador)" aria-label="Atualizar a partir da planilha">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.6-4.5M4 4v4h4M4 13a8 8 0 0 0 14.6 4.5M20 20v-4h-4"/></svg>
+  </button>
+</div></header>
+
+<main class="wrap">
+  <section class="capa">
+    <p class="rotulo" id="rotulo">Catálogo</p>
+    <h1 class="h1-frase" id="titulo" aria-live="polite">Carregando o catálogo…</h1>
+    <p class="sub" id="sub"></p>
+    <div class="capa-acoes"><button type="button" class="passo" id="limpar" hidden>× Limpar filtros</button></div>
+  </section>
+
+  <section class="filtros" aria-label="Busca e filtros">
+    <label class="campo campo-busca">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+      <span class="vh">Buscar</span>
+      <input type="search" id="q" placeholder="Busque por título, diretor ou ano" autocomplete="off" spellcheck="false">
+    </label>
+    <div class="filtros-campos">
+      <label class="campo"><span class="campo-rot">Ano</span>
+        <select id="f-ano"><option value="">Todos</option></select>
+      </label>
+      <label class="campo campo-diretor"><span class="campo-rot">Direção</span>
+        <input id="f-diretor" list="diretores" placeholder="Todos" autocomplete="off" spellcheck="false">
+        <button type="button" class="campo-x" id="f-diretor-x" aria-label="Limpar direção" hidden>×</button>
+        <datalist id="diretores"></datalist>
+      </label>
+      <label class="campo"><span class="campo-rot">Metragem</span>
+        <select id="f-metragem">
+          <option value="">Todas</option>
+          <option value="curta">Curta (até 15 min)</option>
+          <option value="media">Média (15 a 70 min)</option>
+          <option value="longa">Longa (mais de 70 min)</option>
+        </select>
+      </label>
+    </div>
+    <div class="barra">
+      <label class="ordem"><span class="campo-rot">Ordenar</span>
+        <select id="ordem">
+          <option value="ano">Mais antigo</option>
+          <option value="-ano">Mais recente</option>
+          <option value="titulo">Título (A–Z)</option>
+          <option value="duracao">Mais curto</option>
+          <option value="-duracao">Mais longo</option>
+        </select>
+      </label>
+      <label class="chave" title="Mostra só os filmes que ainda não têm pôster">
+        <input type="checkbox" id="f-sem"><span class="chave-trilho" aria-hidden="true"></span> Sem pôster
+      </label>
+    </div>
+  </section>
+
+  <section class="grade" id="grade" aria-live="polite"></section>
+  <div class="mais" id="mais" hidden><button type="button" class="passo" id="mais-btn">Mostrar mais</button></div>
+  <p class="vazio" id="vazio" hidden>Nenhum filme encontrado.</p>
+</main>
+
+<footer class="rodape"><div class="wrap">
+  <span>brfilms · coleção pessoal de filmes brasileiros em 3 HDs externos. Pôsteres: IMDb e Wikipédia, ou escolhidos à mão.</span>
+</div></footer>
+
+<!-- ficha do filme -->
+<dialog class="ficha" id="ficha" aria-labelledby="fi-titulo">
+  <button type="button" class="fechar" data-fecha aria-label="Fechar">×</button>
+  <div class="ficha-corpo">
+    <div class="ficha-poster" id="fi-poster"></div>
+    <div class="ficha-info">
+      <p class="rotulo" id="fi-ano"></p>
+      <h2 id="fi-titulo"></h2>
+      <dl class="ficha-dados" id="fi-dados"></dl>
+      <div class="ficha-acoes">
+        <button type="button" class="passo" id="fi-trocar">Trocar pôster</button>
+        <a class="passo" id="fi-fonte" target="_blank" rel="noopener" hidden>Ver fonte ↗</a>
+      </div>
+    </div>
+  </div>
+</dialog>
+
+<!-- editor de pôster (administrador) -->
+<dialog class="editor" id="editor" aria-labelledby="ed-titulo">
+  <form method="dialog">
+    <h3 id="ed-titulo">Trocar pôster</h3>
+    <p class="ed-filme" id="ed-filme"></p>
+    <div class="ed-topo">
+      <figure class="ed-atual"><div id="ed-atual"></div><figcaption>atual</figcaption></figure>
+      <div class="ed-instrucao">
+        <p>Clique no pôster certo para trocar.</p>
+        <label class="ed-termo">Procurar por
+          <input id="ed-termo" type="search" autocomplete="off" spellcheck="false">
+        </label>
+        <div class="ed-fontes">
+          <button type="button" class="ed-fonte" id="ed-buscar">Procurar de novo</button>
+          <a class="ed-fonte" id="ed-google" target="_blank" rel="noopener" title="Abre o Google Imagens em outra aba">Google Imagens ↗</a>
+          <a class="ed-fonte" id="ed-imdb" target="_blank" rel="noopener">IMDb ↗</a>
+        </div>
+      </div>
+    </div>
+    <div class="ed-opcoes" id="ed-opcoes" aria-live="polite"></div>
+    <details class="ed-manual" id="ed-manual">
+      <summary>Ou cole o endereço de uma imagem</summary>
+      <div class="ed-manual-in">
+        <div class="ed-nova" id="ed-nova"></div>
+        <label>Endereço (URL) da imagem
+          <input id="ed-url" type="url" inputmode="url" placeholder="https://…/poster.jpg" autocomplete="off">
+        </label>
+      </div>
+    </details>
+    <div id="ed-token-box" class="ed-token" hidden>
+      <label>Token do GitHub <small>(só na primeira vez neste aparelho)</small>
+        <input id="ed-token" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…">
+      </label>
+      <p>Crie em <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">GitHub → Fine-grained token</a>: escolha só o repositório <b>brfilms</b> e dê as permissões <b>Contents: Read and write</b> e <b>Actions: Read and write</b> (a segunda é para o botão de atualizar).</p>
+    </div>
+    <p class="ed-msg" id="ed-msg" role="alert"></p>
+    <div class="ed-botoes">
+      <button type="button" class="ed-link" id="ed-remover" title="Para quando o pôster automático está errado e não há outro">Deixar sem pôster</button>
+      <button type="button" class="ed-link" id="ed-restaurar">Voltar ao automático</button>
+      <button type="button" class="ed-sec" id="ed-cancelar">Cancelar</button>
+      <button type="submit" class="btn" id="ed-salvar" hidden>Salvar endereço</button>
+    </div>
+  </form>
+</dialog>
+
+<!-- atualizar a partir da planilha -->
+<dialog class="editor" id="dlg-atualizar" aria-labelledby="at-titulo">
+  <form method="dialog">
+    <h3 id="at-titulo">Atualizar o catálogo</h3>
+    <p class="ed-filme">Lê a planilha, procura os pôsteres dos filmes novos e republica o site. Leva alguns minutos.</p>
+    <div id="at-token-box" class="ed-token" hidden>
+      <label>Token do GitHub
+        <input id="at-token" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…">
+      </label>
+      <p>O token precisa das permissões <b>Contents: Read and write</b> e <b>Actions: Read and write</b> no repositório brfilms.</p>
+    </div>
+    <p class="ed-msg" id="at-msg" role="alert"></p>
+    <div class="ed-botoes">
+      <button type="button" class="ed-sec" id="at-cancelar">Fechar</button>
+      <button type="submit" class="btn" id="at-rodar">Atualizar agora</button>
+    </div>
+  </form>
+</dialog>
+
+<script src="assets/app.js?v=1"></script>
+</body>
+</html>
