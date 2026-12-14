@@ -588,6 +588,14 @@
   "u": "https://image.tmdb.org/t/p/w342/nVVeZhtmWSHmMCV0rRyBWc8P4Lj.jpg",
   "y": 2009
  },
+ "a-casa-do-tom-mundo-monde-mondo-2007": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "a-casa-do-tom-mundo-monde-mondo",
+  "tit": "A Casa do Tom: Mundo, Monde, Mondo",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/0/5/8/1/3/105813-tom-jobim-a-casa-do-tom-0-2000-0-3000-crop.jpg?v=b63e9af139",
+  "y": 2007
+ },
  "a-cauda-do-dinossauro-2007": {
   "conf": 1.0,
   "fonte": "imdb",
@@ -764,6 +772,14 @@
   "u": "https://image.tmdb.org/t/p/w342/jnE6dduy7oec66jqws6zE2Zo34l.jpg",
   "y": 1987
  },
+ "a-dama-do-estacio-2017": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "the-lady-from-estacio",
+  "tit": "The Lady from Estácio",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/1/9/9/8/9/219989-a-dama-do-estacio-0-2000-0-3000-crop.jpg?v=0a3d6df39f",
+  "y": 2012
+ },
  "a-dama-do-lotacao-1978": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -790,6 +806,14 @@
   "tmdb": 421198,
   "u": "https://image.tmdb.org/t/p/w342/9LHj1mkc23BkI0XtnmAadgGh7yu.jpg",
   "y": 2011
+ },
+ "a-densa-nuve-o-seio-2020": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "a-densa-nuve-o-seio",
+  "tit": "A Densa Nuve, o Seio",
+  "u": "https://a.ltrbxd.com/resized/film-poster/6/2/2/5/5/3/622553-a-densa-nuve-o-seio-0-2000-0-3000-crop.jpg?v=372742801c",
+  "y": 2020
  },
  "a-deusa-negra-1979": {
   "conf": 0.85,
@@ -1341,6 +1365,14 @@
   "u": "https://image.tmdb.org/t/p/w342/5l9ozrEdVCvONQJ78PhGQ5GrwRD.jpg",
   "y": 1972
  },
+ "a-grande-noitada-1997": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "a-grande-noitada",
+  "tit": "A Grande Noitada",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/0/1/4/9/3/201493-a-grande-noitada-0-2000-0-3000-crop.jpg?v=6d3f09b9e2",
+  "y": 1997
+ },
  "a-grande-vedete-1958": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -1410,6 +1442,14 @@
   "tit": "Herança",
   "u": "https://m.media-amazon.com/images/M/MV5BNDg3YmYxOTEtYTdhNy00MTdjLWE0NWMtNDJlNTNlZGEyNDRjXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 2024
+ },
+ "a-hidra-do-iguacu-2000": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "the-iguacu-hydra",
+  "tit": "The Iguaçu Hydra",
+  "u": "https://a.ltrbxd.com/resized/film-poster/6/8/7/4/9/1/687491-a-hidra-do-iguacu-0-2000-0-3000-crop.jpg?v=2bd26c6df4",
+  "y": 2020
  },
  "a-historia-da-eternidade-2014": {
   "conf": 1.0,
@@ -1757,6 +1797,14 @@
   "u": "https://image.tmdb.org/t/p/w342/rviuptqBu6Ek3t5oBTxBVPxJht1.jpg",
   "y": 2021
  },
+ "a-maquina-o-amor-e-o-combustivel-2006": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "the-machine-2005",
+  "tit": "The Machine",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/0/8/6/6/10866-the-machine-0-2000-0-3000-crop.jpg?v=d8bed54d16",
+  "y": 2005
+ },
  "a-marca-do-terrir-2005": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -2070,6 +2118,14 @@
   "u": "https://image.tmdb.org/t/p/w342/i1N19nsiIHs7Ll7D1dBdKX6Lx3c.jpg",
   "y": 1969
  },
+ "a-mulher-do-atirador-de-facas-1988": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "a-mulher-do-atirador-de-facas",
+  "tit": "A Mulher do Atirador de Facas",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/8/2/7/5/8/182758-a-mulher-do-atirador-de-facas-0-2000-0-3000-crop.jpg?v=a71fd03f4f",
+  "y": 1984
+ },
  "a-mulher-do-desejo-1975": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -2087,6 +2143,14 @@
   "tmdb": 602745,
   "u": "https://image.tmdb.org/t/p/w342/qKNe7klzAjb1VmQCJ6l9ZF3ibRt.jpg",
   "y": 1987
+ },
+ "a-mulher-no-cangaco-1976": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "a-mulher-no-cangaco",
+  "tit": "A Mulher no Cangaço",
+  "u": "https://a.ltrbxd.com/resized/film-poster/3/2/9/4/0/3/329403-a-mulher-no-cangaco-0-2000-0-3000-crop.jpg?v=7fdec887ae",
+  "y": 1976
  },
  "a-mulher-no-fim-do-mundo-2017": {
   "conf": 0.6,
@@ -2150,6 +2214,14 @@
   "u": "https://image.tmdb.org/t/p/w342/oALwNaxlOeuLjXGzH9oR13R95fd.jpg",
   "y": 1983
  },
+ "a-musa-do-cangaco-1982": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "a-musa-do-cangaco",
+  "tit": "A Musa do Cangaço",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/9/0/9/1/9/290919-a-musa-do-cangaco-0-2000-0-3000-crop.jpg?v=b7e1bf2653",
+  "y": 1982
+ },
  "a-musa-impassivel-2011": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -2167,6 +2239,14 @@
   "tmdb": 112409,
   "u": "https://image.tmdb.org/t/p/w342/8k5CIDgKcZwfde0Xo28d8wyeGje.jpg",
   "y": 2012
+ },
+ "a-nacao-que-nao-esperou-por-deus-2012": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "a-nacao-que-nao-esperou-por-deus",
+  "tit": "A Nação que Não Esperou por Deus",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/7/0/4/8/0/270480-a-nacao-que-nao-esperou-por-deus-0-2000-0-3000-crop.jpg?v=fee724ac1c",
+  "y": 2015
  },
  "a-nativa-solitaria-1954": {
   "conf": 1.0,
@@ -2329,6 +2409,14 @@
   "tmdb": 260951,
   "u": "https://image.tmdb.org/t/p/w342/zyh8B3sFEypldOhHtCJWtj27bLt.jpg",
   "y": 2014
+ },
+ "a-oitava-cor-do-arco-iris-2004": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "the-eighth-color-of-the-rainbow",
+  "tit": "The Eighth Color of the Rainbow",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/4/3/7/0/4/243704-the-eighth-color-of-the-rainbow-0-2000-0-3000-crop.jpg?v=cece580b1a",
+  "y": 2004
  },
  "a-onda-traz-o-vento-leva-2012": {
   "conf": 1.0,
@@ -3071,6 +3159,14 @@
   "u": "https://image.tmdb.org/t/p/w342/lllNOmsGOmCj6UsdXDKnWuhKHjK.jpg",
   "y": 2022
  },
+ "a-vida-como-ela-e-1996": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "a-vida-como-ela-e",
+  "tit": "A Vida Como Ela É...",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/6/0/7/9/4/5/1607945-a-vida-como-ela-e-0-2000-0-3000-crop.jpg?v=6e9930d1fb",
+  "y": 1996
+ },
  "a-vida-extra-ordinaria-de-tarso-de-castro-2017": {
   "conf": 1.0,
   "fonte": "ingresso",
@@ -3467,6 +3563,14 @@
   "u": "https://image.tmdb.org/t/p/w342/iO5wzlXNKcUtWczmRKRyBeTRKcb.jpg",
   "y": 1989
  },
+ "adhemar-gonzaga-1950": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "adhemar-gonzaga",
+  "tit": "Adhemar Gonzaga",
+  "u": "https://a.ltrbxd.com/resized/film-poster/6/3/8/0/8/8/638088-adhemar-gonzaga-0-2000-0-3000-crop.jpg?v=2cdc470e8a",
+  "y": 1969
+ },
  "adoniran-meu-nome-e-joao-rubinato-2018": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -3484,6 +3588,14 @@
   "tmdb": 739591,
   "u": "https://image.tmdb.org/t/p/w342/ooQJZrZABxc4cyayHKInwr3lv17.jpg",
   "y": 2011
+ },
+ "adriano-imperador-2022": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "adriano-imperador",
+  "tit": "Adriano Imperador",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/5/8/8/0/3/4/1588034-adriano-imperador-0-2000-0-3000-crop.jpg?v=ed5ea49579",
+  "y": 2022
  },
  "adulterio-as-regras-do-jogo-1974": {
   "conf": 1.0,
@@ -3546,6 +3658,14 @@
   "tmdb": 749979,
   "u": "https://image.tmdb.org/t/p/w342/vm8DJKLYXgq4jaO1jPSgJMsctCu.jpg",
   "y": 2020
+ },
+ "agreste-2013": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "agreste",
+  "tit": "Agreste",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/0/1/5/0/3/201503-agreste-0-2000-0-3000-crop.jpg?v=7f0b278d3d",
+  "y": 2010
  },
  "agtux-2005": {
   "conf": 1.0,
@@ -3828,6 +3948,14 @@
   "u": "https://image.tmdb.org/t/p/w342/p4ZagDzWA8IMErsPBb0DFsJLUuF.jpg",
   "y": 2020
  },
+ "alguem-qualquer-2015": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "anyone-out-there",
+  "tit": "Anyone Out There",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/3/1/3/9/6/231396-alguem-qualquer-0-2000-0-3000-crop.jpg?v=6b7cc9c98c",
+  "y": 2012
+ },
  "ali-baba-e-os-40-ladroes-1972": {
   "conf": 0.91,
   "fonte": "tmdb",
@@ -4003,6 +4131,14 @@
   "tit": "Amanhã Nunca Mais",
   "u": "https://m.media-amazon.com/images/M/MV5BMTY0YjEwMDktZWU4NC00MWVhLTlkMzgtMTA0YTE4MzBiZjVlXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 2011
+ },
+ "amante-latino-1979": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "amante-latino",
+  "tit": "Amante Latino",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/3/5/4/3/3/135433-amante-latino-0-2000-0-3000-crop.jpg?v=82edaea3ef",
+  "y": 1979
  },
  "amante-muito-louca-1973": {
   "conf": 1.0,
@@ -4180,6 +4316,14 @@
   "tmdb": 393448,
   "u": "https://image.tmdb.org/t/p/w342/ytNxjP3a7wQNylaVLcOGUZAd5i6.jpg",
   "y": 1966
+ },
+ "amor-e-traicao-1979": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "the-animals-skin",
+  "tit": "The Animal's Skin",
+  "u": "https://a.ltrbxd.com/resized/film-poster/3/4/4/3/9/7/344397-the-animal-s-skin-0-2000-0-3000-crop.jpg?v=c30bc235e1",
+  "y": 1979
  },
  "amor-estranho-amor-1982": {
   "conf": 1.0,
@@ -4368,6 +4512,14 @@
   "u": "https://image.tmdb.org/t/p/w342/ozVuqTzdmdurDAV7IdyHzZ2rWzB.jpg",
   "y": 2021
  },
+ "anatomia-do-espectador-1975": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "anatomia-do-espectador",
+  "tit": "Anatomia do Espectador",
+  "u": "https://a.ltrbxd.com/resized/film-poster/6/6/8/0/7/9/668079-anatomia-do-espectador-0-2000-0-3000-crop.jpg?v=9906976085",
+  "y": 1980
+ },
  "anaue-o-integralismo-e-o-nazismo-na-regiao-de-blumenau-2017": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -4510,6 +4662,14 @@
   "u": "https://image.tmdb.org/t/p/w342/pt5oOA6Jq6IsMuAi2AiQ0nBihGN.jpg",
   "y": 1987
  },
+ "anjos-das-marquises-2017": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "sidewalk-angels",
+  "tit": "Sidewalk Angels",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/1/6/6/2/0/2/1166202-sidewalk-angels-0-2000-0-3000-crop.jpg?v=b56c1cdebe",
+  "y": 2017
+ },
  "anjos-do-arrabalde-1987": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -4553,6 +4713,22 @@
   "tit": "Anônimo",
   "u": "https://m.media-amazon.com/images/M/MV5BMWVkYjc5ZjMtZjYzNS00NTU0LWE0N2QtYzk0NTI4MjlkZjc3XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 2000
+ },
+ "anonimo-i-teresa-1998": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "anonimo-i-teresa",
+  "tit": "Anônimo I: Teresa",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/4/5/0/6/1/8/1450618-anonimo-i-teresa-0-2000-0-3000-crop.jpg?v=4bc3e60e9a",
+  "y": 1988
+ },
+ "anos-dourados-o-filme-1986": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "luz-camera-50-anos-anos-dourados-o-filme",
+  "tit": "Luz, Câmera, 50 Anos: Anos Dourados - O Filme",
+  "u": "https://a.ltrbxd.com/resized/film-poster/7/5/3/3/1/0/753310-luz-camera-50-anos-anos-dourados-o-filme-0-2000-0-3000-crop.jpg?v=91194eaed8",
+  "y": 2015
  },
  "anos-jk-uma-trajetoria-politica-1980": {
   "conf": 0.98,
@@ -4675,6 +4851,14 @@
   "tmdb": 1238325,
   "u": "https://image.tmdb.org/t/p/w342/9MeCIRgZAVylFG7z48XkE17ambw.jpg",
   "y": 1993
+ },
+ "anuska-manequim-e-mulher-1968": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "anuska-manequim-e-mulher",
+  "tit": "Anuska, Manequim e Mulher",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/4/3/4/0/4/143404-anuska-manequim-e-mulher-0-2000-0-3000-crop.jpg?v=7262cd95b5",
+  "y": 1968
  },
  "ao-final-da-conversa-eles-se-despedem-com-um-abraco-2017": {
   "conf": 1.0,
@@ -5065,6 +5249,14 @@
   "tmdb": 420263,
   "u": "https://image.tmdb.org/t/p/w342/nZo4ChvYFO0AIDl9E7VNm3iqC7b.jpg",
   "y": 1970
+ },
+ "arrombada-vou-mijar-na-porra-do-seu-tumulo-2007": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "arrombada",
+  "tit": "Arrombada",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/0/8/7/5/1/208751-arrombada-i-will-piss-in-your-grave-0-2000-0-3000-crop.jpg?v=4a57d0f982",
+  "y": 2007
  },
  "arte-e-caos-2019": {
   "conf": 1.0,
@@ -5485,6 +5677,14 @@
   "u": "https://image.tmdb.org/t/p/w342/b03gnbYNszno3doIYUalPRMSc8C.jpg",
   "y": 1971
  },
+ "as-noivas-de-copacabana-o-filme-1992": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "luz-camera-50-anos-as-noivas-de-copacabana-o-filme",
+  "tit": "Luz, Câmera, 50 Anos: As Noivas de Copacabana - O Filme",
+  "u": "https://a.ltrbxd.com/resized/film-poster/7/1/7/9/0/2/717902-as-noivas-de-copacabana-o-filme-0-2000-0-3000-crop.jpg?v=ab69002d0b",
+  "y": 2015
+ },
  "as-novas-aventuras-do-kaiser-2020": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -5563,6 +5763,14 @@
   "tmdb": 372879,
   "u": "https://image.tmdb.org/t/p/w342/dCcLDyqpQOyFAcuPinvEZE4KgQz.jpg",
   "y": 1971
+ },
+ "as-safadas-1962": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "as-safadas",
+  "tit": "As Safadas",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/4/0/8/2/6/140826-as-safadas-0-2000-0-3000-crop.jpg?v=988de11f84",
+  "y": 1982
  },
  "as-seis-mulheres-de-adao-1982": {
   "conf": 1.0,
@@ -5925,6 +6133,14 @@
   "u": "https://image.tmdb.org/t/p/w342/ct58fDLxiQ4QngMKUMisdK18knE.jpg",
   "y": 2010
  },
+ "aventuras-com-tio-maneco-1971": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "adventures-with-uncle-manuelo",
+  "tit": "Adventures with Uncle Manuelo",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/6/2/3/6/9/162369-adventures-with-uncle-manuelo-0-2000-0-3000-crop.jpg?v=c9fcd151e3",
+  "y": 1971
+ },
  "aventuras-de-um-paraiba-1982": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -5978,6 +6194,14 @@
   "tmdb": 420276,
   "u": "https://image.tmdb.org/t/p/w342/9dafGuDYZZhleXfGGnpbridpMJR.jpg",
   "y": 2017
+ },
+ "azougue-2015": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "azougue",
+  "tit": "Azougue",
+  "u": "https://a.ltrbxd.com/resized/film-poster/3/5/6/5/3/9/356539-azougue-0-2000-0-3000-crop.jpg?v=b0aa15a599",
+  "y": 2015
  },
  "azougue-nazare-2018": {
   "conf": 1.0,
@@ -6530,6 +6754,14 @@
   "u": "https://ingresso-a.akamaihd.net/prd/img/movie/bela-donna/01e83760-dc8e-4fab-8d5d-e3271af8d2f0.webp",
   "y": 1998
  },
+ "bela-noite-para-voar-2005": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "bela-noite-para-voar",
+  "tit": "Bela Noite Para Voar",
+  "u": "https://a.ltrbxd.com/resized/film-poster/7/0/5/2/9/70529-bela-noite-para-voar-0-2000-0-3000-crop.jpg?v=61bf2a381a",
+  "y": 2009
+ },
  "belair-2011": {
   "conf": 0.6,
   "fonte": "tmdb",
@@ -6717,6 +6949,14 @@
   "tmdb": 268282,
   "u": "https://image.tmdb.org/t/p/w342/dzhS66IsRdZjB0EJQvMUKeTHp1f.jpg",
   "y": 1984
+ },
+ "bethania-bem-de-perto-1966": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "bethania-bem-de-perto-a-proposito-de-um-show",
+  "tit": "Bethânia Bem de Perto: A Propósito de um Show",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/5/5/8/2/8/255828-bethania-bem-de-perto-a-proposito-de-um-show-0-2000-0-3000-crop.jpg?v=4d26577a2d",
+  "y": 1966
  },
  "beto-rockfeller-1970": {
   "conf": 0.98,
@@ -6915,6 +7155,14 @@
   "u": "https://image.tmdb.org/t/p/w342/467yzGcL1NvfzQvWJWONZq2JKaA.jpg",
   "y": 2019
  },
+ "boca-1994": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "boca-1994",
+  "tit": "Boca",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/4/4/3/6/9/144369-boca-0-2000-0-3000-crop.jpg?v=2df5770c21",
+  "y": 1994
+ },
  "boca-aberta-1985": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -7032,6 +7280,14 @@
   "u": "https://image.tmdb.org/t/p/w342/n4fJ23DkMiqNZQGMe9NwLQRqet9.jpg",
   "y": 1998
  },
+ "bom-dia-carlos-2015": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "good-morning-carlos",
+  "tit": "Good Morning Carlos",
+  "u": "https://a.ltrbxd.com/resized/film-poster/6/0/9/2/2/3/609223-good-morning-carlos-0-2000-0-3000-crop.jpg?v=41a72d378f",
+  "y": 2015
+ },
  "bom-mesmo-e-carnaval-1962": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -7102,6 +7358,14 @@
   "tmdb": 461247,
   "u": "https://image.tmdb.org/t/p/w342/r8r0qJOzJyBfIZvAWB9vLeJxDwj.jpg",
   "y": 2016
+ },
+ "bossa-nova-2000": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "bossa-nova",
+  "tit": "Bossa Nova",
+  "u": "https://a.ltrbxd.com/resized/film-poster/3/9/5/3/6/39536-bossa-nova-0-2000-0-3000-crop.jpg?v=5c4d2ded8f",
+  "y": 2000
  },
  "botucatu-territorio-cinematografico-2024": {
   "conf": 1.0,
@@ -7269,6 +7533,22 @@
   "u": "https://image.tmdb.org/t/p/w342/apW697JFq6MOP8oYAypSDLonF4j.jpg",
   "y": 1948
  },
+ "brasilianas-engenhos-e-usinas-1955": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "mills-and-factories",
+  "tit": "Mills and Factories",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/5/6/7/4/2/256742-brasilianas-engenhos-e-usinas-0-2000-0-3000-crop.jpg?v=3354a1bc7d",
+  "y": 1955
+ },
+ "brasilianas-manha-na-roca-carro-de-bois-1956": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "manha-na-roca-o-carro-de-bois",
+  "tit": "Manhã Na Roça: O Carro de Bois",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/5/6/7/4/7/256747-brasilianas-manha-na-roca-o-carro-de-bois-0-2000-0-3000-crop.jpg?v=ab0c6c9461",
+  "y": 1956
+ },
  "brava-gente-brasileira-2000": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -7277,6 +7557,14 @@
   "tmdb": 249756,
   "u": "https://image.tmdb.org/t/p/w342/3GdD3wkAHEE2AsIY5SvtFqqh6zl.jpg",
   "y": 2000
+ },
+ "braza-dormida-1928": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "dormant-embers",
+  "tit": "Dormant Embers",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/3/9/7/8/7/139787-dormant-embers-0-2000-0-3000-crop.jpg?v=c0c8bd7d75",
+  "y": 1928
  },
  "breve-miragem-de-sol-2019": {
   "conf": 0.85,
@@ -7448,6 +7736,14 @@
   "u": "https://image.tmdb.org/t/p/w342/a4IZKqfqf3svw67EHhYJ54AwrXg.jpg",
   "y": 2017
  },
+ "cabo-de-guerra-2022": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "cabo-de-guerra",
+  "tit": "Cabo de Guerra",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/0/1/0/0/8/9/1010089-tug-of-war-0-2000-0-3000-crop.jpg?v=ea6715ff92",
+  "y": 2022
+ },
  "cabra-cega-2004": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -7500,6 +7796,14 @@
   "tit": "Cachaça",
   "u": "https://m.media-amazon.com/images/M/MV5BMGVmNDE3Y2YtMDg2Ni00YzM1LWE3YmYtNGViNTY0NmJlMmQ0XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 1995
+ },
+ "cacicus-2021": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "cacicus",
+  "tit": "Cacicus",
+  "u": "https://a.ltrbxd.com/resized/film-poster/7/4/4/2/5/7/744257-cacicus-0-2000-0-3000-crop.jpg?v=a1de06dd1a",
+  "y": 2021
  },
  "cada-um-da-o-que-tem-1975": {
   "conf": 1.0,
@@ -7572,6 +7876,14 @@
   "u": "https://image.tmdb.org/t/p/w342/9ayfuCeEFPPiVsMpaUzMHhXPHnl.jpg",
   "y": 1950
  },
+ "caingangue-a-pontaria-do-diabo-1973": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "caingangue-a-pontaria-do-diabo",
+  "tit": "Caingangue - A Pontaria do Diabo",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/2/3/6/4/2/223642-caingangue-a-pontaria-do-diabo-0-2000-0-3000-crop.jpg?v=4c2ac0c6ec",
+  "y": 1973
+ },
  "caixa-d-agua-2013": {
   "conf": 0.8,
   "fonte": "imdb",
@@ -7605,6 +7917,14 @@
   "tmdb": 250088,
   "u": "https://image.tmdb.org/t/p/w342/aqJ8LBh1DPAnIIvzybMQJGKefb2.jpg",
   "y": 1958
+ },
+ "calmaria-2019": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "serenity-2020",
+  "tit": "Serenity",
+  "u": "https://a.ltrbxd.com/resized/film-poster/5/9/3/9/1/6/593916-serenity-0-2000-0-3000-crop.jpg?v=0f3c67ec4f",
+  "y": 2020
  },
  "calor-uma-viagem-ao-mundo-das-moleculas-1971": {
   "conf": 1.0,
@@ -7948,6 +8268,14 @@
   "u": "https://image.tmdb.org/t/p/w342/oT3adiwEZdt3IuIFJR3OFY3x7wR.jpg",
   "y": 1968
  },
+ "capitu-2008": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "capitu-2008",
+  "tit": "Capitu",
+  "u": "https://a.ltrbxd.com/resized/film-poster/3/7/0/7/6/6/370766-capitu-0-2000-0-3000-crop.jpg?v=3dc342120e",
+  "y": 2008
+ },
  "capitu-e-o-capitulo-2021": {
   "conf": 0.6,
   "fonte": "tmdb",
@@ -7983,6 +8311,14 @@
   "tmdb": 829722,
   "u": "https://image.tmdb.org/t/p/w342/pU0rRqcltVKwNi5x6nWnfYbQnHI.jpg",
   "y": 1950
+ },
+ "caramujo-flor-1988": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "caramujo-flor",
+  "tit": "Caramujo-Flor",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/5/6/5/7/5/256575-caramujo-flor-0-2000-0-3000-crop.jpg?v=ddc1b81180",
+  "y": 1988
  },
  "caramuru-a-invencao-do-brasil-2001": {
   "conf": 0.89,
@@ -8054,6 +8390,14 @@
   "tmdb": 397287,
   "u": "https://image.tmdb.org/t/p/w342/e8Xk7Tto3jd6g9rwDdGotKLUk2U.jpg",
   "y": 1969
+ },
+ "carmen-miranda-bananas-is-my-business-1995": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "carmen-miranda-bananas-is-my-business",
+  "tit": "Carmen Miranda: Bananas Is My Business",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/7/9/3/8/1/179381-carmen-miranda-bananas-is-my-business-0-2000-0-3000-crop.jpg?v=75ae118721",
+  "y": 1995
  },
  "carmen-santos-1969": {
   "conf": 1.0,
@@ -8314,6 +8658,14 @@
   "tmdb": 268100,
   "u": "https://image.tmdb.org/t/p/w342/hNsBCjQ3p1RSxZtEj9t38WSLAEV.jpg",
   "y": 2014
+ },
+ "casa-grande-e-senzala-1974": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "casa-grande-e-senzala",
+  "tit": "Casa Grande e Senzala",
+  "u": "https://a.ltrbxd.com/resized/film-poster/3/4/2/3/9/5/342395-casa-grande-e-senzala-0-2000-0-3000-crop.jpg?v=a0bd83fa1b",
+  "y": 1974
  },
  "casa-grande-e-senzala-2001": {
   "conf": 0.99,
@@ -8868,6 +9220,14 @@
   "u": "https://image.tmdb.org/t/p/w342/upiQxjOdXPZCgPIGgBJwpzzK6oA.jpg",
   "y": 2005
  },
+ "chico-buarque-romance-2005": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "chico-buarque-romance",
+  "tit": "Chico Buarque - Romance",
+  "u": "https://a.ltrbxd.com/resized/film-poster/3/6/5/8/7/6/365876-chico-buarque-romance-0-2000-0-3000-crop.jpg?v=9c2ea0c54c",
+  "y": 2015
+ },
  "chico-buarque-vai-passar-2005": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -8911,6 +9271,14 @@
   "tmdb": 480671,
   "u": "https://image.tmdb.org/t/p/w342/bO1O5ELBhxXAppD7WAczIBWyV0N.jpg",
   "y": 1989
+ },
+ "chico-rei-1985": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "chico-rei",
+  "tit": "Chico Rei",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/7/5/5/3/6/175536-chico-rei-0-2000-0-3000-crop.jpg?v=923eb3ed43",
+  "y": 1985
  },
  "chico-rei-entre-nos-2020": {
   "conf": 1.0,
@@ -9397,6 +9765,14 @@
   "u": "https://image.tmdb.org/t/p/w342/tKPqAg486tpjt0FlPoDRDzo85Tn.jpg",
   "y": 2016
  },
+ "cinema-porno-e-outras-mas-formacoes-congenitas-2000": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "cinema-porno-e-outras-mas-formacoes-congenitas",
+  "tit": "Cinema Pornô e Outras Más Formações Congênitas",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/9/2/3/4/0/292340-cinema-porno-e-outras-mas-formacoes-congenitas-0-2000-0-3000-crop.jpg?v=6c4fec568a",
+  "y": 2000
+ },
  "cinemagia-a-historia-das-videolocadoras-de-sao-paulo-2017": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -9521,6 +9897,14 @@
   "tmdb": 554976,
   "u": "https://image.tmdb.org/t/p/w342/pAv95gMY8SDyrCgi49VOMjkc567.jpg",
   "y": 2019
+ },
+ "cleo-e-daniel-1970": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "cleo-e-daniel",
+  "tit": "Cleo e Daniel",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/7/1/5/5/0/271550-cleo-e-daniel-0-2000-0-3000-crop.jpg?v=8956016b85",
+  "y": 1970
  },
  "cleopatra-2007": {
   "conf": 1.0,
@@ -9669,6 +10053,14 @@
   "u": "https://m.media-amazon.com/images/M/MV5BMzUzZDMyNzMtNjBmZC00Nzk0LTllZDYtZTAwODI5MTkzNmVkXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 1961
  },
+ "com-o-oceano-inteiro-para-nadar-1997": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "with-the-whole-ocean-to-swim",
+  "tit": "With the Whole Ocean to Swim",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/1/6/9/4/0/216940-with-the-whole-ocean-to-swim-0-2000-0-3000-crop.jpg?v=5b93a813dd",
+  "y": 1997
+ },
  "com-os-punhos-cerrados-2014": {
   "conf": 0.9,
   "fonte": "ingresso",
@@ -9773,6 +10165,14 @@
   "u": "https://image.tmdb.org/t/p/w342/qnB014Lkp5oq6yuSJpr6jH8U91J.jpg",
   "y": 2017
  },
+ "como-se-fosse-da-familia-2013": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "como-se-fosse-da-familia",
+  "tit": "Como Se Fosse da Família",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/7/7/8/3/5/277835-como-se-fosse-da-familia-0-2000-0-3000-crop.jpg?v=08774a6f3f",
+  "y": 2013
+ },
  "como-segurar-uma-nuvem-no-chao-2019": {
   "conf": 1.0,
   "fonte": "imdb",
@@ -9816,6 +10216,14 @@
   "tmdb": 1705187,
   "u": "https://image.tmdb.org/t/p/w342/ganpesgAIMOVWNE0eIOLrbdN0Yi.jpg",
   "y": 1922
+ },
+ "compasso-de-espera-1973": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "compasso-de-espera",
+  "tit": "Compasso de Espera",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/5/4/1/8/7/254187-compasso-de-espera-0-2000-0-3000-crop.jpg?v=b998c9f04e",
+  "y": 1969
  },
  "composto-2017": {
   "conf": 0.77,
@@ -10063,6 +10471,14 @@
   "u": "https://image.tmdb.org/t/p/w342/2sDSM31tW04ReR9DiuJhjeS41wM.jpg",
   "y": 2020
  },
+ "contos-eroticos-1977": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "erotic-stories",
+  "tit": "Erotic Stories",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/3/5/3/1/4/235314-erotic-stories-0-2000-0-3000-crop.jpg?v=8d26756b89",
+  "y": 1980
+ },
  "contra-file-2019": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -10116,6 +10532,14 @@
   "tmdb": 459885,
   "u": "https://image.tmdb.org/t/p/w342/uK3cKrVy0qWyjzArFPY7F7LpA0U.jpg",
   "y": 1979
+ },
+ "copa-roca-1939": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "copa-roca",
+  "tit": "Copa Roca",
+  "u": "https://a.ltrbxd.com/resized/film-poster/6/3/9/3/6/5/639365-copa-roca-0-2000-0-3000-crop.jpg?v=e5ad12643c",
+  "y": 1939
  },
  "copacabana-madureira-2020": {
   "conf": 0.85,
@@ -10311,6 +10735,14 @@
   "u": "https://image.tmdb.org/t/p/w342/k4vkYZcmWs2SxkAVGW1T8m0sDA0.jpg",
   "y": 1969
  },
+ "coronel-delmiro-gouveia-1979": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "colonel-delmiro-gouveia",
+  "tit": "Colonel Delmiro Gouveia",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/5/5/9/6/0/255960-colonel-delmiro-gouveia-0-2000-0-3000-crop.jpg?v=6e57822d2a",
+  "y": 1978
+ },
  "corpo-2007": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -10363,6 +10795,14 @@
   "tmdb": 434471,
   "u": "https://image.tmdb.org/t/p/w342/ntd2K66Zfp9wAHGsISNztFAdZDs.jpg",
   "y": 2017
+ },
+ "corpo-em-delito-1990": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "corpo-em-delito",
+  "tit": "Corpo em Delito",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/9/0/7/3/6/290736-corpo-em-delito-0-2000-0-3000-crop.jpg?v=ae87931a8d",
+  "y": 1990
  },
  "corpo-em-guerra-2022": {
   "conf": 1.0,
@@ -10791,6 +11231,14 @@
   "u": "https://image.tmdb.org/t/p/w342/qsVDLXhLWKEDn7uiswDSRCeATOq.jpg",
   "y": 2021
  },
+ "damas-do-prazer-1978": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "damas-do-prazer",
+  "tit": "Damas do Prazer",
+  "u": "https://a.ltrbxd.com/resized/film-poster/3/7/2/2/5/6/372256-damas-do-prazer-0-2000-0-3000-crop.jpg?v=820a8c1e3d",
+  "y": 1978
+ },
  "daminhao-experienca-2007": {
   "conf": 0.8,
   "fonte": "imdb",
@@ -11119,6 +11567,14 @@
   "u": "https://image.tmdb.org/t/p/w342/oo71s80GxTyLzjn3JNd9Tmlx4pO.jpg",
   "y": 2021
  },
+ "denuncia-vazia-1984": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "denuncia-vazia",
+  "tit": "Denúncia Vazia",
+  "u": "https://a.ltrbxd.com/resized/film-poster/6/1/3/7/7/0/613770-denuncia-vazia-0-2000-0-3000-crop.jpg?v=befd54eaa3",
+  "y": 1979
+ },
  "dependencias-2023": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -11163,6 +11619,14 @@
   "tmdb": 962232,
   "u": "https://image.tmdb.org/t/p/w342/jv8PbopI3r3p0HrQJbLYcOzFHle.jpg",
   "y": 2022
+ },
+ "depois-eu-conto-1956": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "depois-eu-conto",
+  "tit": "Depois Eu Conto",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/3/9/8/6/6/139866-depois-eu-conto-0-2000-0-3000-crop.jpg?v=ccdbde1c56",
+  "y": 1956
  },
  "depravacao-a-orgia-das-taras-1980": {
   "conf": 0.85,
@@ -11700,6 +12164,14 @@
   "u": "https://image.tmdb.org/t/p/w342/tHLLQnmLfMh0J82kR2Cw6fDO0Ok.jpg",
   "y": 2010
  },
+ "doces-poderes-1994": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "doces-poderes",
+  "tit": "Doces Poderes",
+  "u": "https://a.ltrbxd.com/resized/film-poster/3/8/5/0/4/1/385041-doces-poderes-0-2000-0-3000-crop.jpg?v=30c0c57dcf",
+  "y": 1997
+ },
  "documentario-1966": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -11983,6 +12455,14 @@
   "u": "https://image.tmdb.org/t/p/w342/7bQvr98UStCIAcQ0BYW2LYiFNWw.jpg",
   "y": 2008
  },
+ "doutor-castor-2021": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "doctor-castor",
+  "tit": "Doctor Castor",
+  "u": "https://a.ltrbxd.com/resized/film-poster/7/1/4/0/5/2/714052-doctor-castor-0-2000-0-3000-crop.jpg?v=96538f3ca2",
+  "y": 2021
+ },
  "doutor-gama-2021": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -12000,6 +12480,14 @@
   "tmdb": 341990,
   "u": "https://image.tmdb.org/t/p/w342/tP4od9xqVJ9c4nO9SkDwDy984UR.jpg",
   "y": 1989
+ },
+ "dramatica-popular-1969": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "dramatica-popular",
+  "tit": "Dramática Popular",
+  "u": "https://a.ltrbxd.com/resized/film-poster/3/4/2/3/4/1/342341-dramatica-popular-0-2000-0-3000-crop.jpg?v=856da121c0",
+  "y": 1969
  },
  "dreznica-2008": {
   "conf": 1.0,
@@ -12036,6 +12524,14 @@
   "tmdb": 925581,
   "u": "https://image.tmdb.org/t/p/w342/1OpTlLfLNtlvi7pR4Nn5fAIvwOM.jpg",
   "y": 1985
+ },
+ "dub-echoes-2007": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "dub-echoes",
+  "tit": "Dub Echoes",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/2/2/4/3/12243-dub-echoes-0-2000-0-3000-crop.jpg?v=6aa213f74c",
+  "y": 2008
  },
  "duetto-2022": {
   "conf": 1.0,
@@ -12285,6 +12781,14 @@
   "u": "https://image.tmdb.org/t/p/w342/kXCu2bWEwCuAXgucUb2MVzXjIWP.jpg",
   "y": 1968
  },
+ "eduardo-coutinho-7-de-outubro-2013": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "eduardo-coutinho-7-de-outubro",
+  "tit": "Eduardo Coutinho, 7 de outubro",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/6/9/2/4/7/169247-eduardo-coutinho-7-de-outubro-0-2000-0-3000-crop.jpg?v=4039142ae5",
+  "y": 2013
+ },
  "eduardo-e-monica-2021": {
   "conf": 0.8,
   "fonte": "tmdb",
@@ -12302,6 +12806,14 @@
   "tmdb": 533415,
   "u": "https://image.tmdb.org/t/p/w342/fHGz4nr1wF228MCxUQ4j941ZTVX.jpg",
   "y": 2018
+ },
+ "educacao-sentimental-2013": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "sentimental-education-2013",
+  "tit": "Sentimental Education",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/5/9/0/6/0/159060-sentimental-education-0-2000-0-3000-crop.jpg?v=6bc355fb6c",
+  "y": 2013
  },
  "efigenia-da-tudo-que-tem-1975": {
   "conf": 1.0,
@@ -12373,6 +12885,22 @@
   "tmdb": 298710,
   "u": "https://image.tmdb.org/t/p/w342/S9RKPbx3Stl39kbOjqMWHNTbN2.jpg",
   "y": 2016
+ },
+ "elas-da-favela-2007": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "elas-da-favela",
+  "tit": "Elas da Favela",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/5/8/0/7/1/158071-elas-da-favela-0-2000-0-3000-crop.jpg?v=56929c7860",
+  "y": 2010
+ },
+ "ele-e-o-rabisco-1966": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "ele-e-o-rabisco",
+  "tit": "Ele e o Rabisco",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/2/6/7/1/0/6/1267106-ele-e-o-rabisco-0-2000-0-3000-crop.jpg?v=5726b22b2b",
+  "y": 1966
  },
  "ele-o-boto-1987": {
   "conf": 1.0,
@@ -13510,6 +14038,14 @@
   "u": "https://image.tmdb.org/t/p/w342/w2VuStOacjsFl6utlfD32KUYF94.jpg",
   "y": 2024
  },
+ "estranho-desejo-1984": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "estranho-desejo",
+  "tit": "Estranho Desejo",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/4/0/2/3/0/140230-estranho-desejo-0-2000-0-3000-crop.jpg?v=b50fb44f36",
+  "y": 1984
+ },
  "estranho-encontro-1958": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -13765,6 +14301,14 @@
   "tmdb": 698942,
   "u": "https://image.tmdb.org/t/p/w342/loKZS6bT9Bd179sFOg8Hv99kKzP.jpg",
   "y": 2021
+ },
+ "eu-transo-ela-transa-1972": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "eu-transo-ela-transa",
+  "tit": "Eu Transo, Ela Transa",
+  "u": "https://a.ltrbxd.com/resized/film-poster/3/0/7/7/6/8/307768-eu-transo-ela-transa-0-2000-0-3000-crop.jpg?v=18805461c3",
+  "y": 1972
  },
  "eu-tu-eles-2000": {
   "conf": 1.0,
@@ -14231,6 +14775,14 @@
   "u": "https://m.media-amazon.com/images/M/MV5BMzU4MTlkMDYtYmZhNC00M2U0LWE4OTMtN2JlM2Y2MTY4ZDVjXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 1995
  },
+ "feliz-ano-novo-2025": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "happy-new-year-2015",
+  "tit": "Happy New Year",
+  "u": "https://a.ltrbxd.com/resized/film-poster/7/0/9/4/6/2/709462-feliz-ano-novo-0-2000-0-3000-crop.jpg?v=d3286f7a7d",
+  "y": 2015
+ },
  "feliz-ano-velho-1987": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -14257,6 +14809,14 @@
   "tmdb": 217005,
   "u": "https://image.tmdb.org/t/p/w342/sxnbXGJva2xTPuqeH7IgwhcroLz.jpg",
   "y": 2004
+ },
+ "feminino-cangaco-2016": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "feminino-cangaco",
+  "tit": "Feminino Cangaço",
+  "u": "https://a.ltrbxd.com/resized/film-poster/4/6/4/6/2/3/464623-feminino-cangaco-0-2000-0-3000-crop.jpg?v=cce8a2b0e1",
+  "y": 2013
  },
  "feminino-plural-1976": {
   "conf": 1.0,
@@ -14496,6 +15056,14 @@
   "u": "https://image.tmdb.org/t/p/w342/q0L8Iwrfab0e7ivcCHUnjv988e7.jpg",
   "y": 2021
  },
+ "filme-paisagem-um-olhar-sobre-roberto-burle-marx-2018": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "landscape-film-roberto-burle-marx",
+  "tit": "Landscape Film, Roberto Burle Marx",
+  "u": "https://a.ltrbxd.com/resized/film-poster/4/8/4/8/7/4/484874-filme-paisagem-um-olhar-sobre-roberto-burle-marx-0-2000-0-3000-crop.jpg?v=41811f3039",
+  "y": 2018
+ },
  "filme-para-poeta-cego-2012": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -14584,6 +15152,14 @@
   "u": "https://image.tmdb.org/t/p/w342/78sCge8MAggF55YYu4lfTn9SVeM.jpg",
   "y": 2023
  },
+ "flagrantes-da-vida-rural-fazendas-classicas-1977": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "flagrantes-da-vida-rural-fazendas-classicas",
+  "tit": "Flagrantes da Vida Rural: Fazendas Clássicas",
+  "u": "https://a.ltrbxd.com/resized/film-poster/9/3/7/9/8/4/937984-flagrantes-da-vida-rural-fazendas-classicas-0-2000-0-3000-crop.jpg?v=4e7f1d1bcd",
+  "y": 1977
+ },
  "flamengo-paixao-1980": {
   "conf": 1.0,
   "fonte": "imdb",
@@ -14601,6 +15177,14 @@
   "u": "https://image.tmdb.org/t/p/w342/2ibINvdVhyVwZdwV5f8zHMsmGff.jpg",
   "y": 2009
  },
+ "flavio-rangel-o-teatro-na-palma-da-mao-2009": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "flavio-rangel-o-teatro-na-palma-da-mao",
+  "tit": "Flávio Rangel - O Teatro na Palma da Mão",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/7/0/4/6/4/270464-flavio-rangel-o-teatro-na-palma-da-mao-0-2000-0-3000-crop.jpg?v=fb37ea6214",
+  "y": 2009
+ },
  "flor-de-abril-2011": {
   "conf": 0.8,
   "fonte": "imdb",
@@ -14608,6 +15192,14 @@
   "tit": "Flor de Abril",
   "u": "https://m.media-amazon.com/images/M/MV5BMTQwMTc0YzUtNmU1Ni00ZDhmLTkxMWQtNzcyOWU2NWMwODhiXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 2011
+ },
+ "flor-do-desejo-1983": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "flor-do-desejo",
+  "tit": "Flor do Desejo",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/7/1/5/5/7/271557-flor-do-desejo-0-2000-0-3000-crop.jpg?v=4daeb3965c",
+  "y": 1983
  },
  "flor-pedra-1975": {
   "conf": 1.0,
@@ -14822,6 +15414,14 @@
   "u": "https://image.tmdb.org/t/p/w342/aaAhwGMhPkOR50aUX3L2Z7RJRCi.jpg",
   "y": 1987
  },
+ "francisco-brennand-2012": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "francisco-brennand",
+  "tit": "Francisco Brennand",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/8/7/2/3/0/187230-francisco-brennand-0-2000-0-3000-crop.jpg?v=53fc63f6ca",
+  "y": 2012
+ },
  "francoise-2001": {
   "conf": 1.0,
   "fonte": "imdb",
@@ -14891,6 +15491,14 @@
   "tit": "Fronteira das Almas",
   "u": "https://m.media-amazon.com/images/M/MV5BMzRiZDM1OTgtNDkyYy00ZWExLTg3NTAtMDk3NWM1N2Q4YWE4XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 1987
+ },
+ "fronteiras-do-inferno-1959": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "lonesome-women",
+  "tit": "Lonesome Women",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/6/5/7/9/9/265799-lonesome-women-0-2000-0-3000-crop.jpg?v=562951ba63",
+  "y": 1959
  },
  "fruto-do-amor-1981": {
   "conf": 1.0,
@@ -15105,6 +15713,14 @@
   "u": "https://image.tmdb.org/t/p/w342/cS1w8I26EmrDh6juav14YYjWAfq.jpg",
   "y": 2003
  },
+ "garotas-e-samba-1957": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "garotas-e-samba",
+  "tit": "Garotas e Samba",
+  "u": "https://a.ltrbxd.com/resized/film-poster/3/2/1/4/8/1/321481-garotas-e-samba-0-2000-0-3000-crop.jpg?v=57bfac9870",
+  "y": 1957
+ },
  "garoto-2015": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -15307,6 +15923,14 @@
   "u": "https://ingresso-a.akamaihd.net/img/cinema/cartaz/12687-cartaz.jpg",
   "y": 2015
  },
+ "golpe-de-vista-2021": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "golpe-de-vista",
+  "tit": "Golpe de Vista",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/1/9/5/4/7/6/1195476-golpe-de-vista-0-2000-0-3000-crop.jpg?v=7044f16fa3",
+  "y": 2024
+ },
  "gordos-e-magros-1976": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -15420,6 +16044,14 @@
   "tit": "Greve",
   "tmdb": 516634,
   "u": "https://image.tmdb.org/t/p/w342/gSLs5WirukXy6UK2Pq0UOWOUW3K.jpg",
+  "y": 1979
+ },
+ "greve-de-marco-1979": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "que-ninguem-nunca-mais-ouse-duvidar-da-capacidade-de-luta-dos-trabalhadores",
+  "tit": "Que Ninguém, Nunca Mais, Ouse Duvidar da Capacidade de Luta dos Trabalhadores",
+  "u": "https://a.ltrbxd.com/resized/film-poster/4/4/6/4/0/7/446407-greve-de-marco-0-2000-0-3000-crop.jpg?v=e0131885bd",
   "y": 1979
  },
  "grin-2016": {
@@ -15661,6 +16293,14 @@
   "u": "https://image.tmdb.org/t/p/w342/nRxCJpmbltsBadtctqaGr5ZzQKW.jpg",
   "y": 2023
  },
+ "helo-e-dirce-1971": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "helo-e-dirce-mangu-bangue",
+  "tit": "Helô e Dirce - Mangú Bangue",
+  "u": "https://a.ltrbxd.com/resized/film-poster/6/4/0/6/7/0/640670-helo-e-dirce-0-2000-0-3000-crop.jpg?v=b9b8e99712",
+  "y": 1972
+ },
  "henfil-2017": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -15732,6 +16372,14 @@
   "u": "https://image.tmdb.org/t/p/w342/dNvQAOXPhNtNJaVlNwrkSEB643M.jpg",
   "y": 1981
  },
+ "hi-fi-1999": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "hi-fi",
+  "tit": "Hi-Fi",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/5/6/5/8/1/256581-hi-fi-0-2000-0-3000-crop.jpg?v=d6dd7300b3",
+  "y": 1999
+ },
  "hipoteses-para-o-amor-e-a-verdade-2014": {
   "conf": 0.85,
   "fonte": "imdb",
@@ -15775,6 +16423,14 @@
   "tmdb": 64515,
   "u": "https://image.tmdb.org/t/p/w342/xz30eQd0PCkGEcDX1ztpVfPw8fu.jpg",
   "y": 2009
+ },
+ "historias-em-quadrinhos-1976": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "comics",
+  "tit": "Comics",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/4/8/1/5/4/248154-hq-0-2000-0-3000-crop.jpg?v=08674910d6",
+  "y": 1969
  },
  "historias-estranhas-2017": {
   "conf": 1.0,
@@ -15918,6 +16574,14 @@
   "tmdb": 721934,
   "u": "https://image.tmdb.org/t/p/w342/bftmeauvIehgdTdkhNsSB8qNi30.jpg",
   "y": 2020
+ },
+ "horas-fatais-cabecas-trocadas-1987": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "fatal-hours",
+  "tit": "Fatal Hours",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/6/7/5/0/6/167506-fatal-hours-0-2000-0-3000-crop.jpg?v=97b76ada71",
+  "y": 1987
  },
  "horizonte-2022": {
   "conf": 0.6,
@@ -16453,6 +17117,14 @@
   "u": "https://image.tmdb.org/t/p/w342/csQirvfqIGGotbjaK4DGsJyOkLM.jpg",
   "y": 1976
  },
+ "irma-2020": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "sisters-in-the-end-of-the-world",
+  "tit": "Sisters in the End of the World",
+  "u": "https://a.ltrbxd.com/resized/film-poster/5/9/0/9/2/9/590929-sisters-in-the-end-of-the-world-0-2000-0-3000-crop.jpg?v=66697cb85e",
+  "y": 2020
+ },
  "irmaos-mai-2013": {
   "conf": 0.95,
   "fonte": "tmdb",
@@ -16609,6 +17281,14 @@
   "tmdb": 63407,
   "u": "https://image.tmdb.org/t/p/w342/8ycr7elZUPJHovo7vMueLzbyJul.jpg",
   "y": 2001
+ },
+ "janelas-daqui-2021": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "windows-from-here",
+  "tit": "Windows from Here",
+  "u": "https://a.ltrbxd.com/resized/film-poster/7/2/5/9/8/8/725988-janelas-daqui-0-2000-0-3000-crop.jpg?v=4df07108bf",
+  "y": 2021
  },
  "jangada-1949": {
   "conf": 0.6,
@@ -17374,6 +18054,14 @@
   "u": "https://image.tmdb.org/t/p/w342/ppB3mMEcjbdMADFvojeGX2TeS6c.jpg",
   "y": 1989
  },
+ "kung-fu-contra-as-bonecas-1975": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "bruce-lee-versus-gay-power",
+  "tit": "Bruce Lee Versus Gay Power",
+  "u": "https://a.ltrbxd.com/resized/film-poster/7/3/7/2/9/73729-bruce-lee-versus-gay-power-0-2000-0-3000-crop.jpg?v=23c3882c44",
+  "y": 1975
+ },
  "kyrie-ou-o-inicio-do-caos-1998": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -17577,6 +18265,14 @@
   "u": "https://m.media-amazon.com/images/M/MV5BZmY2MTgxM2YtY2E3Zi00NjIxLTgyNzktNTMzM2I2MTE2ODIwXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 2016
  },
+ "lampiao-e-maria-bonita-1982": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "luz-camera-50-anos-lampiao-e-maria-bonita-o-filme",
+  "tit": "Luz, Câmera, 50 Anos: Lampião e Maria Bonita - O Filme",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/5/4/8/1/7/254817-bloody-destiny-0-2000-0-3000-crop.jpg?v=7fbc5780ff",
+  "y": 2015
+ },
  "lance-maior-1968": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -17675,6 +18371,14 @@
   "tmdb": 479266,
   "u": "https://image.tmdb.org/t/p/w342/6SZ2dcN4LwC4Q9bsS0Li128jksU.jpg",
   "y": 2017
+ },
+ "lei-da-selva-a-historia-do-jogo-do-bicho-2022": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "lei-da-selva-a-historia-do-jogo-do-bicho",
+  "tit": "Lei da Selva: A História do Jogo do Bicho",
+  "u": "https://a.ltrbxd.com/resized/film-poster/8/7/3/3/1/8/873318-lei-da-selva-a-historia-do-jogo-do-bicho-0-2000-0-3000-crop.jpg?v=eb33f7b761",
+  "y": 2022
  },
  "leila-diniz-1987": {
   "conf": 1.0,
@@ -17788,6 +18492,14 @@
   "tmdb": 1008568,
   "u": "https://image.tmdb.org/t/p/w342/iiJLc7yQVjEQTdoDJCgylWJBwed.jpg",
   "y": 2023
+ },
+ "libelu-abaixo-a-ditadura-2021": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "libelu-down-with-the-dictatorship",
+  "tit": "Libelu: Down With The Dictatorship",
+  "u": "https://a.ltrbxd.com/resized/film-poster/6/0/7/7/8/4/607784-libelu-down-with-the-dictatorship-0-2000-0-3000-crop.jpg?v=006bf23adf",
+  "y": 2020
  },
  "liberdade-de-imprensa-1967": {
   "conf": 1.0,
@@ -18021,6 +18733,14 @@
   "u": "https://m.media-amazon.com/images/M/MV5BNzMyZDU2OTEtZjU0NC00YjMzLWJhZDYtOWI2NjEyMmMxYTE1XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 2023
  },
+ "loki-arnaldo-baptista-2008": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "loki-arnaldo-baptista",
+  "tit": "Loki: Arnaldo Baptista",
+  "u": "https://a.ltrbxd.com/resized/film-poster/4/0/9/2/4092-loki-arnaldo-baptista-0-2000-0-3000-crop.jpg?v=137630fcd7",
+  "y": 2008
+ },
  "longa-noite-do-prazer-1983": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -18100,6 +18820,14 @@
   "u": "https://image.tmdb.org/t/p/w342/2nRMuDCZvQTapn2ypjpFYms9V9x.jpg",
   "y": 2019
  },
+ "louco-por-cinema-1994": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "louco-por-cinema",
+  "tit": "Louco por Cinema",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/4/0/6/1/4/240614-louco-por-cinema-0-2000-0-3000-crop.jpg?v=aac901a012",
+  "y": 1994
+ },
  "loucos-por-cinema-1994": {
   "conf": 0.84,
   "fonte": "imdb",
@@ -18107,6 +18835,14 @@
   "tit": "Louco Por Cinema",
   "u": "https://m.media-amazon.com/images/M/MV5BYjNiNzAwNjUtNmJjYy00ZTY4LWJmMDMtYjM5OTZlMWNmNmQ1XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 1995
+ },
+ "loucos-por-musica-1950": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "loucos-por-musica",
+  "tit": "Loucos por Música",
+  "u": "https://a.ltrbxd.com/resized/film-poster/6/9/3/2/3/0/693230-loucos-por-musica-0-2000-0-3000-crop.jpg?v=8772f5fac1",
+  "y": 1945
  },
  "lua-cambara-1977": {
   "conf": 0.8,
@@ -18132,6 +18868,14 @@
   "tmdb": 409574,
   "u": "https://image.tmdb.org/t/p/w342/b73ng8LxtsKGW8yyAkW2SVt95QX.jpg",
   "y": 1971
+ },
+ "lua-em-cancer-2021": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "lua-em-cancer",
+  "tit": "Lua em Câncer",
+  "u": "https://a.ltrbxd.com/resized/film-poster/7/4/4/4/4/1/744441-lua-em-cancer-0-2000-0-3000-crop.jpg?v=0b8a467987",
+  "y": 2021
  },
  "lua-em-sagitario-2016": {
   "conf": 1.0,
@@ -18537,6 +19281,14 @@
   "u": "https://m.media-amazon.com/images/M/MV5BODhkYTFjYzMtNTJmYi00ODU3LTliYTAtNTMwNWU2ZWE0MjEwXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 2007
  },
+ "malandro-termo-civilizado-ou-malandrando-2019": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "malandrando",
+  "tit": "Malandrando",
+  "u": "https://a.ltrbxd.com/resized/film-poster/5/3/5/3/0/8/535308-malandrando-0-2000-0-3000-crop.jpg?v=2b909722f0",
+  "y": 1986
+ },
  "malaria-2013": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -18652,6 +19404,14 @@
   "u": "https://image.tmdb.org/t/p/w342/hRyo6HpGbVbNDEgL4px91UWV3zL.jpg",
   "y": 1961
  },
+ "maneco-o-super-tio-1978": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "maneco-o-super-tio",
+  "tit": "Maneco, o Super Tio",
+  "u": "https://a.ltrbxd.com/resized/film-poster/3/3/7/0/5/5/337055-maneco-o-super-tio-0-2000-0-3000-crop.jpg?v=735131abfb",
+  "y": 1979
+ },
  "manelao-o-cacador-de-orelhas-1982": {
   "conf": 1.0,
   "fonte": "imdb",
@@ -18730,6 +19490,14 @@
   "tmdb": 465665,
   "u": "https://image.tmdb.org/t/p/w342/hKH1vF6e03gVG9UvPkpE8oGaBTp.jpg",
   "y": 2016
+ },
+ "manual-de-barros-2005": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "manual-de-barros-retrato-do-poeta-quando-coisa",
+  "tit": "Manual de Barros - Retrato do poeta quando coisa",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/7/4/7/4/9/174749-manual-de-barros-0-2000-0-3000-crop.jpg?v=653db4b31e",
+  "y": 2006
  },
  "maos-sangrentas-1954": {
   "conf": 0.85,
@@ -19152,6 +19920,14 @@
   "u": "https://image.tmdb.org/t/p/w342/5jYEcEXicwS55w00xkwZRh4mVTs.jpg",
   "y": 2020
  },
+ "massacre-no-supermercado-1968": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "massacre-no-supermercado",
+  "tit": "Massacre no Supermercado",
+  "u": "https://a.ltrbxd.com/resized/film-poster/3/7/0/5/6/9/370569-massacre-no-supermercado-0-2000-0-3000-crop.jpg?v=62e39a07dc",
+  "y": 1968
+ },
  "mata-2020": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -19286,6 +20062,14 @@
   "tmdb": 261255,
   "u": "https://image.tmdb.org/t/p/w342/dEbmdcWvKjZ0XSfSVhIntkL0hM5.jpg",
   "y": 2012
+ },
+ "mauro-humberto-1975": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "mauro-humberto",
+  "tit": "Mauro, Humberto",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/5/5/9/6/9/255969-mauro-humberto-0-2000-0-3000-crop.jpg?v=7ecd7be0cf",
+  "y": 1975
  },
  "maxixe-a-danca-perdida-1980": {
   "conf": 0.8,
@@ -20068,6 +20852,14 @@
   "u": "https://m.media-amazon.com/images/M/MV5BYTM0ZWY5ZmMtODIxZC00NTBkLTg1ZGItMWFlNzY3NTBkODJjXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 2020
  },
+ "milton-nascimento-a-ultima-sessao-de-musica-2022": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "milton-nascimento-a-ultima-sessao-de-musica",
+  "tit": "Milton Nascimento: A Última Sessão de Música",
+  "u": "https://a.ltrbxd.com/resized/film-poster/9/4/5/2/5/2/945252-milton-nascimento-a-ultima-sessao-de-musica-0-2000-0-3000-crop.jpg?v=4dcd976067",
+  "y": 2022
+ },
  "milton-santos-pensador-do-brasil-2001": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -20192,6 +20984,14 @@
   "u": "https://image.tmdb.org/t/p/w342/pb7SDm7NBIYI1mwup6l0e9Sszrm.jpg",
   "y": 1997
  },
+ "miserere-nobis-1982": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "miserere-nobis",
+  "tit": "Miserere Nobis",
+  "u": "https://a.ltrbxd.com/resized/film-poster/9/4/5/4/2/7/945427-miserere-nobis-0-2000-0-3000-crop.jpg?v=0be7b0cb9a",
+  "y": 1983
+ },
  "miserias-e-grandesas-de-sao-jose-do-rio-preto-1948": {
   "conf": 1.0,
   "fonte": "imdb",
@@ -20260,6 +21060,14 @@
   "tmdb": 542763,
   "u": "https://image.tmdb.org/t/p/w342/l36tSaE9ZUjLWSgsvwyaUlVNc6R.jpg",
   "y": 1974
+ },
+ "mokoi-tekoa-petei-jeguata-duas-aldeias-uma-caminhada-2015": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "two-villages-one-single-walk",
+  "tit": "Two villages, one single walk",
+  "u": "https://a.ltrbxd.com/resized/film-poster/6/0/8/5/5/3/608553-two-villages-one-single-walk-0-2000-0-3000-crop.jpg?v=ee1f9ca476",
+  "y": 2008
  },
  "momento-de-prazer-e-agonia-1983": {
   "conf": 0.99,
@@ -20332,6 +21140,14 @@
   "tmdb": 374677,
   "u": "https://image.tmdb.org/t/p/w342/ubCrYvy1uGA9nQh2T3rBY09kEi3.jpg",
   "y": 1973
+ },
+ "morgue-story-sangue-baiacu-e-quadrinhos-2009": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "morgue-story-sangue-baiacu-e-quadrinhos",
+  "tit": "Morgue Story: Sangue, Baiacu e Quadrinhos",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/4/6/3/5/7/146357-morgue-story-sangue-baiacu-e-quadrinhos-0-2000-0-3000-crop.jpg?v=2d280ba3b1",
+  "y": 2009
  },
  "mormaco-2018": {
   "conf": 1.0,
@@ -20477,6 +21293,14 @@
   "u": "https://image.tmdb.org/t/p/w342/lyaYptYOt7huJY1kK5ieCTiyRn3.jpg",
   "y": 1931
  },
+ "mulher-a-tarde-2010": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "afternoon-woman",
+  "tit": "Afternoon Woman",
+  "u": "https://a.ltrbxd.com/resized/film-poster/3/6/0/2/0/8/360208-afternoon-woman-0-2000-0-3000-crop.jpg?v=812182cf7c",
+  "y": 2012
+ },
  "mulher-de-verdade-1954": {
   "conf": 0.85,
   "fonte": "tmdb",
@@ -20503,6 +21327,14 @@
   "tmdb": 925481,
   "u": "https://image.tmdb.org/t/p/w342/rQpODuD7d7ZeXpvfR55TdRrisB3.jpg",
   "y": 1981
+ },
+ "mulher-do-fim-do-mundo-elza-soares-2017": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "elza-soares-a-mulher-do-fim-do-mundo",
+  "tit": "Elza Soares: A Mulher do Fim do Mundo",
+  "u": "https://a.ltrbxd.com/resized/film-poster/7/0/6/7/5/5/706755-elza-soares-a-mulher-do-fim-do-mundo-0-2000-0-3000-crop.jpg?v=a457d230b2",
+  "y": 2017
  },
  "mulher-do-pai-2016": {
   "conf": 0.85,
@@ -20813,6 +21645,14 @@
   "tmdb": 165061,
   "u": "https://image.tmdb.org/t/p/w342/dCEv6SyiuwEfp2dEwz9k6R0gNKz.jpg",
   "y": 2012
+ },
+ "na-corda-bamba-1957": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "na-corda-bamba",
+  "tit": "Na Corda Bamba",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/6/6/9/4/5/166945-na-corda-bamba-0-2000-0-3000-crop.jpg?v=683c3adac6",
+  "y": 1958
  },
  "na-garganta-do-diabo-1960": {
   "conf": 1.0,
@@ -21256,6 +22096,14 @@
   "u": "https://image.tmdb.org/t/p/w342/7Quur3Dw5iPMhN4BrP7UtUtgyT4.jpg",
   "y": 2023
  },
+ "nem-sansao-nem-dalila-1959": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "nem-sansao-nem-dalila",
+  "tit": "Nem Sansão Nem Dalila",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/3/9/8/7/7/139877-nem-sansao-nem-dalila-0-2000-0-3000-crop.jpg?v=9da9394d8f",
+  "y": 1955
+ },
  "nem-tudo-e-verdade-1986": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -21625,6 +22473,14 @@
   "u": "https://image.tmdb.org/t/p/w342/AmVKDRGOEbpF31hTwZeNdPc5nrt.jpg",
   "y": 1978
  },
+ "noite-escura-da-alma-2015": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "a-noite-escura-da-alma",
+  "tit": "A Noite Escura da Alma",
+  "u": "https://a.ltrbxd.com/resized/film-poster/3/1/6/2/0/4/316204-a-noite-escura-da-alma-0-2000-0-3000-crop.jpg?v=f99163e6e7",
+  "y": 2016
+ },
  "noite-final-menos-cinco-minutos-1993": {
   "conf": 0.85,
   "fonte": "tmdb",
@@ -21750,6 +22606,14 @@
   "u": "https://image.tmdb.org/t/p/w342/fMaSaWJlDHFzMgAd8cYWuYPYIJH.jpg",
   "y": 2022
  },
+ "nordeste-sangrento-1963": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "nordeste-sangrento",
+  "tit": "Nordeste Sangrento",
+  "u": "https://a.ltrbxd.com/resized/film-poster/3/5/3/1/5/0/353150-nordeste-sangrento-0-2000-0-3000-crop.jpg?v=5483415022",
+  "y": 1963
+ },
  "nos-2018": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -21758,6 +22622,14 @@
   "tmdb": 544497,
   "u": "https://image.tmdb.org/t/p/w342/wELGtF287aVGfpgosEp2HIPHaqh.jpg",
   "y": 2018
+ },
+ "nos-2021": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "nos-2021",
+  "tit": "Nós",
+  "u": "https://a.ltrbxd.com/resized/film-poster/7/8/6/4/9/0/786490-nos-0-2000-0-3000-crop.jpg?v=7788345e6f",
+  "y": 2021
  },
  "nos-a-metade-de-tudo-2023": {
   "conf": 1.0,
@@ -21854,6 +22726,14 @@
   "tmdb": 362959,
   "u": "https://image.tmdb.org/t/p/w342/kv9HjSXN5aUdPV8veb8Q0E6C1pJ.jpg",
   "y": 1965
+ },
+ "nosso-amigo-radames-gnattali-1990": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "nosso-amigo-radames-gnattali",
+  "tit": "Nosso Amigo Radamés Gnattali",
+  "u": "https://a.ltrbxd.com/resized/film-poster/3/7/7/8/7/1/377871-nosso-amigo-radames-gnattali-0-2000-0-3000-crop.jpg?v=a5012d3441",
+  "y": 1991
  },
  "nossos-espiritos-seguem-chegando-nhee-kuery-jogueru-teri-2021": {
   "conf": 1.0,
@@ -22156,6 +23036,14 @@
   "u": "https://image.tmdb.org/t/p/w342/bFs27H1Grxh30j655VDQhwywTTU.jpg",
   "y": 2006
  },
+ "o-anunciador-1970": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "o-anunciador",
+  "tit": "O Anunciador",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/8/4/9/2/6/284926-o-anunciador-0-2000-0-3000-crop.jpg?v=e8d8e48249",
+  "y": 1967
+ },
  "o-artesao-de-mulheres-1978": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -22430,6 +23318,14 @@
   "u": "https://m.media-amazon.com/images/M/MV5BMWJkMDI0NTktNGNhYS00NjZmLTk3MmItYjAwNDY4ODQ0N2E3XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 1975
  },
+ "o-cabeleira-1963": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "o-cabeleira",
+  "tit": "O Cabeleira",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/1/0/2/9/9/110299-o-cabeleira-0-2000-0-3000-crop.jpg?v=fe53c9af6e",
+  "y": 1963
+ },
  "o-cacador-de-diamantes-1932": {
   "conf": 0.6,
   "fonte": "imdb",
@@ -22445,6 +23341,14 @@
   "tit": "O Cafetão",
   "u": "https://m.media-amazon.com/images/M/MV5BNmQwZmJjYmEtYjgyOC00N2RhLTgxMTItZjRkNGU5MzJmOTVlXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 1983
+ },
+ "o-cajueiro-nordestino-1962": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "o-cajueiro-nordestino",
+  "tit": "O Cajueiro Nordestino",
+  "u": "https://a.ltrbxd.com/resized/film-poster/3/3/8/8/9/4/338894-o-cajueiro-nordestino-0-2000-0-3000-crop.jpg?v=57a171ecb5",
+  "y": 1962
  },
  "o-caldeirao-da-santa-cruz-do-deserto-1985": {
   "conf": 0.85,
@@ -22525,6 +23429,14 @@
   "tmdb": 199432,
   "u": "https://image.tmdb.org/t/p/w342/3COVF6WMkMtuI26JhQYI3BDTLsy.jpg",
   "y": 1953
+ },
+ "o-canto-livre-de-nara-leao-2021": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "o-canto-livre-de-nara-leao",
+  "tit": "O Canto Livre de Nara Leão",
+  "u": "https://a.ltrbxd.com/resized/film-poster/8/3/1/2/2/6/831226-o-canto-livre-de-nara-leao-0-2000-0-3000-crop.jpg?v=daade3a7ca",
+  "y": 2022
  },
  "o-cantor-e-o-milionario-1958": {
   "conf": 1.0,
@@ -23131,6 +24043,14 @@
   "u": "https://image.tmdb.org/t/p/w342/2y5OvVBIWxSNwEVV65UIyFIHf6s.jpg",
   "y": 2024
  },
+ "o-diabo-de-vila-velha-1966": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "the-devil-in-old-town",
+  "tit": "The Devil in Old Town",
+  "u": "https://a.ltrbxd.com/resized/film-poster/3/5/3/1/4/8/353148-the-devil-in-old-town-0-2000-0-3000-crop.jpg?v=8252c88efc",
+  "y": 1966
+ },
  "o-diabo-mora-aqui-2015": {
   "conf": 0.85,
   "fonte": "tmdb",
@@ -23421,6 +24341,14 @@
   "u": "https://image.tmdb.org/t/p/w342/vz9r7a93ZTFkUN6wmWlxS13vrAA.jpg",
   "y": 1974
  },
+ "o-explorador-de-saturno-2017": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "o-explorador-de-saturno",
+  "tit": "O Explorador de Saturno",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/0/3/8/4/6/3/1038463-o-explorador-de-saturno-0-2000-0-3000-crop.jpg?v=e1776ca3c7",
+  "y": 2017
+ },
  "o-fabuloso-fittipaldi-1973": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -23527,6 +24455,14 @@
   "tmdb": 620111,
   "u": "https://image.tmdb.org/t/p/w342/zCEBJqjuNs3M6tH60LaBvvi2dAX.jpg",
   "y": 2012
+ },
+ "o-fim-do-sem-fim-2000": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "the-end-of-the-endless",
+  "tit": "The End of the Endless",
+  "u": "https://a.ltrbxd.com/resized/film-poster/3/4/3/6/9/3/343693-o-fim-do-sem-fim-0-2000-0-3000-crop.jpg?v=e1a4b6ab29",
+  "y": 2001
  },
  "o-fim-e-o-principio-2005": {
   "conf": 0.85,
@@ -23810,6 +24746,14 @@
   "u": "https://image.tmdb.org/t/p/w342/4HSDTecXEvDz2ThsKKWKX5AKRP3.jpg",
   "y": 1986
  },
+ "o-homem-das-estrelas-1970": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "le-maitre-du-temps",
+  "tit": "Le Maître du temps",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/8/4/9/2/7/284927-le-maitre-du-temps-0-2000-0-3000-crop.jpg?v=4d43959219",
+  "y": 1971
+ },
  "o-homem-das-multidoes-2013": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -23845,6 +24789,14 @@
   "tmdb": 73624,
   "u": "https://image.tmdb.org/t/p/w342/t7jhfy4A3SVxNZusALZtRxXocAt.jpg",
   "y": 2011
+ },
+ "o-homem-do-morcego-1980": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "o-homem-do-morcego",
+  "tit": "O Homem do Morcego",
+  "u": "https://a.ltrbxd.com/resized/film-poster/3/4/3/2/6/2/343262-o-homem-do-morcego-0-2000-0-3000-crop.jpg?v=11a28313b5",
+  "y": 1980
  },
  "o-homem-do-pau-brasil-1982": {
   "conf": 1.0,
@@ -24078,6 +25030,14 @@
   "u": "https://image.tmdb.org/t/p/w342/g2kXYR4CvULwbJSO3NrIRPMjJT1.jpg",
   "y": 2021
  },
+ "o-joao-de-barro-1956": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "the-rufous-hornero",
+  "tit": "The Rufous Hornero",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/5/6/7/4/9/256749-o-joao-de-barro-0-2000-0-3000-crop.jpg?v=86423ca568",
+  "y": 1956
+ },
  "o-jogo-da-vida-1977": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -24280,6 +25240,22 @@
   "u": "https://image.tmdb.org/t/p/w342/5qcPohlj0Fxrd9X0zgbaK2j2CKv.jpg",
   "y": 1974
  },
+ "o-mastro-do-bino-santo-1971": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "o-mastro-do-bino-santo",
+  "tit": "O Mastro do Bino Santo",
+  "u": "https://a.ltrbxd.com/resized/film-poster/6/8/2/8/4/5/682845-o-mastro-do-bino-santo-0-2000-0-3000-crop.jpg?v=611d3d4c09",
+  "y": 1976
+ },
+ "o-medium-1983": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "o-medium",
+  "tit": "O Médium",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/6/2/3/6/3/162363-o-medium-0-2000-0-3000-crop.jpg?v=68f40bb0f1",
+  "y": 1983
+ },
  "o-melhor-amigo-2024": {
   "conf": 0.85,
   "fonte": "tmdb",
@@ -24315,6 +25291,14 @@
   "tmdb": 446541,
   "u": "https://image.tmdb.org/t/p/w342/rZUHKzmFMoCaoulpv8v8Jgh7V49.jpg",
   "y": 2012
+ },
+ "o-menino-arco-iris-1980": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "o-menino-arco-iris",
+  "tit": "O Menino Arco-Íris",
+  "u": "https://a.ltrbxd.com/resized/film-poster/5/9/5/2/1/7/595217-o-menino-arco-iris-0-2000-0-3000-crop.jpg?v=bd9cd7aabf",
+  "y": 1983
  },
  "o-menino-e-o-mundo-2013": {
   "conf": 0.85,
@@ -24564,6 +25548,14 @@
   "u": "https://image.tmdb.org/t/p/w342/fSCso8sdVvBsyNetxkpE563bH2P.jpg",
   "y": 2018
  },
+ "o-nome-dela-e-gal-2022": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "o-nome-dela-e-gal",
+  "tit": "O Nome Dela é Gal",
+  "u": "https://a.ltrbxd.com/resized/film-poster/3/9/3/2/6/5/393265-o-nome-dela-e-gal-0-2000-0-3000-crop.jpg?v=5234957c3e",
+  "y": 2017
+ },
  "o-nome-dele-o-clovis-2004": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -24635,6 +25627,14 @@
   "tmdb": 282475,
   "u": "https://image.tmdb.org/t/p/w342/wLDfMzbXRTYI9GJ2q0MsCphCVfH.jpg",
   "y": 2014
+ },
+ "o-ouvido-de-vinicius-2013": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "el-oido-de-vinicius",
+  "tit": "El Oído de Vinicius",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/5/0/5/8/9/6/1505896-el-oido-de-vinicius-0-2000-0-3000-crop.jpg?v=3b20b665af",
+  "y": 2013
  },
  "o-paciente-o-caso-tancredo-neves-2018": {
   "conf": 1.0,
@@ -24839,6 +25839,14 @@
   "u": "https://image.tmdb.org/t/p/w342/8yjMEKYAzOavImdnAj7g4ml1xv7.jpg",
   "y": 1978
  },
+ "o-povo-brasileiro-2000": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "o-povo-brasileiro-2000",
+  "tit": "O Povo Brasileiro",
+  "u": "https://a.ltrbxd.com/resized/film-poster/9/3/3/0/8/7/933087-o-povo-brasileiro-0-2000-0-3000-crop.jpg?v=a99a0fbc6c",
+  "y": 2000
+ },
  "o-prazer-de-matar-2020": {
   "conf": 0.9,
   "fonte": "tmdb",
@@ -24996,6 +26004,14 @@
   "tmdb": 1239091,
   "u": "https://image.tmdb.org/t/p/w342/c1BprZsUJwjnzFlHuM82zpPWRs7.jpg",
   "y": 1939
+ },
+ "o-quarto-1968": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "o-quarto",
+  "tit": "O Quarto",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/6/2/1/9/0/162190-o-quarto-0-2000-0-3000-crop.jpg?v=e5cdd2a156",
+  "y": 1968
  },
  "o-quatrilho-1995": {
   "conf": 1.0,
@@ -25164,6 +26180,14 @@
   "u": "https://image.tmdb.org/t/p/w342/sozjZb9qN4GQ8N2au2TauVK2NNo.jpg",
   "y": 1975
  },
+ "o-rei-da-pilantragem-1969": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "o-rei-da-pilantragem",
+  "tit": "O Rei da Pilantragem",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/6/6/1/3/5/166135-o-rei-da-pilantragem-0-2000-0-3000-crop.jpg?v=48b91a7493",
+  "y": 1968
+ },
  "o-rei-da-vela-1982": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -25190,6 +26214,22 @@
   "tmdb": 336989,
   "u": "https://image.tmdb.org/t/p/w342/iZMyWWDv7bORavFmz6hUgJXofgS.jpg",
   "y": 1977
+ },
+ "o-rei-do-movimento-1954": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "o-rei-do-movimento",
+  "tit": "O Rei do Movimento",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/8/0/1/5/4/180154-o-rei-do-movimento-0-2000-0-3000-crop.jpg?v=ef33a52b95",
+  "y": 1955
+ },
+ "o-rei-do-rio-1985": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "the-king-of-rio",
+  "tit": "The King of Rio",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/3/4/5/5/0/134550-rei-do-rio-0-2000-0-3000-crop.jpg?v=075c98fcb4",
+  "y": 1985
  },
  "o-rei-do-samba-1999": {
   "conf": 1.0,
@@ -25798,6 +26838,14 @@
   "u": "https://m.media-amazon.com/images/M/MV5BY2VmMzRjNWYtNzllZi00NzVmLWIwNzYtZjA5M2Y1Zjg5OWRiXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 2014
  },
+ "o-vampiro-da-cinemateca-1977": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "the-vampire-of-the-cinematheque",
+  "tit": "The Vampire of the Cinematheque",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/5/6/8/1/7/256817-the-vampire-of-the-cinemateque-0-2000-0-3000-crop.jpg?v=d56c7fd33f",
+  "y": 1976
+ },
  "o-vampiro-do-meio-dia-2008": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -26311,6 +27359,14 @@
   "u": "https://image.tmdb.org/t/p/w342/iaYmiZJwicSO5R1DQ2q6lKLAXEi.jpg",
   "y": 1959
  },
+ "orgia-ou-o-homem-que-deu-cria-1970": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "orgy-or-the-man-who-gave-birth",
+  "tit": "Orgy or The Man Who Gave Birth",
+  "u": "https://a.ltrbxd.com/resized/film-poster/3/1/0/1/0/2/310102-orgia-ou-o-homem-que-deu-cria-0-2000-0-3000-crop.jpg?v=e9f7206a11",
+  "y": 1970
+ },
  "ori-1989": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -26382,6 +27438,14 @@
   "tmdb": 272399,
   "u": "https://image.tmdb.org/t/p/w342/daq7OuwrfFXDxuEw8Mn4iy7SsAG.jpg",
   "y": 1980
+ },
+ "os-arara-1980": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "os-arara",
+  "tit": "Os Arara",
+  "u": "https://a.ltrbxd.com/resized/film-poster/6/3/8/6/4/9/638649-os-arara-0-2000-0-3000-crop.jpg?v=ec1890614d",
+  "y": 1983
  },
  "os-arrependidos-2021": {
   "conf": 1.0,
@@ -26642,6 +27706,14 @@
   "u": "https://image.tmdb.org/t/p/w342/irNY8QlWFstRTf4tiapQvB3UWEG.jpg",
   "y": 1968
  },
+ "os-matadores-1997": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "belly-up",
+  "tit": "Belly Up",
+  "u": "https://a.ltrbxd.com/resized/film-poster/7/2/9/6/1/72961-belly-up-0-2000-0-3000-crop.jpg?v=b950f41697",
+  "y": 1997
+ },
  "os-monstros-2011": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -26746,6 +27818,14 @@
   "tit": "The Birds are Busy",
   "u": "https://m.media-amazon.com/images/M/MV5BODg1ZWE2N2QtOTMwNi00ODM4LTgwOGUtOTJmZTUxNzc4MGYwXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 2016
+ },
+ "os-pastores-da-noite-1979": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "bahia",
+  "tit": "Bahia",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/5/4/6/8/4/254684-bahia-0-2000-0-3000-crop.jpg?v=7309d2bf11",
+  "y": 1976
  },
  "os-pilotos-do-plano-2021": {
   "conf": 1.0,
@@ -26924,6 +28004,14 @@
   "u": "https://image.tmdb.org/t/p/w342/hUm2JrHuGBXgVYB0V8qbG7hiaLA.jpg",
   "y": 1985
  },
+ "os-tres-cangaceiros-1959": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "os-tres-cangaceiros",
+  "tit": "Os Três Cangaceiros",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/9/1/9/3/5/191935-os-tres-cangaceiros-0-2000-0-3000-crop.jpg?v=77c0711ef0",
+  "y": 1959
+ },
  "os-tres-mosqueteiros-trapalhoes-1980": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -27011,6 +28099,14 @@
   "tmdb": 684122,
   "u": "https://image.tmdb.org/t/p/w342/uNaBIBXVD3uv6rWcSwiRQz19eV6.jpg",
   "y": 2014
+ },
+ "ostinato-2021": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "ostinato",
+  "tit": "Ostinato",
+  "u": "https://a.ltrbxd.com/resized/film-poster/7/0/6/3/8/9/706389-ostinato-0-2000-0-3000-crop.jpg?v=232bd38383",
+  "y": 2021
  },
  "oswaldo-cruz-1973": {
   "conf": 1.0,
@@ -27126,6 +28222,14 @@
   "tmdb": 374297,
   "u": "https://image.tmdb.org/t/p/w342/lHWj7CE7qprRuAYetSw8MdcfA8j.jpg",
   "y": 2010
+ },
+ "pacific-2009": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "pacific",
+  "tit": "Pacific",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/2/2/3/4/6/122346-pacific-0-2000-0-3000-crop.jpg?v=ca3715d7cb",
+  "y": 2009
  },
  "pacificado-2019": {
   "conf": 0.89,
@@ -27249,6 +28353,14 @@
   "tmdb": 726860,
   "u": "https://image.tmdb.org/t/p/w342/pMMBU2z6LWT1tTW2C6S51coQRSS.jpg",
   "y": 2019
+ },
+ "palace-ii-2000": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "palace-ii",
+  "tit": "Palace II",
+  "u": "https://a.ltrbxd.com/resized/film-poster/3/2/5/6/5/4/325654-palace-ii-0-2000-0-3000-crop.jpg?v=b0c298c954",
+  "y": 2000
  },
  "palacio-de-venus-1980": {
   "conf": 1.0,
@@ -27596,6 +28708,14 @@
   "u": "https://image.tmdb.org/t/p/w342/jD5bJiPhHA8JA5Q7tBTDRFxARfI.jpg",
   "y": 2023
  },
+ "partido-alto-1982": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "partido-alto",
+  "tit": "Partido Alto",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/5/1/4/8/2/251482-partido-alto-0-2000-0-3000-crop.jpg?v=a83249f7d8",
+  "y": 1976
+ },
  "passado-e-futuro-2023": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -27777,6 +28897,14 @@
   "u": "https://image.tmdb.org/t/p/w342/4FjsqKO7UA7wvnDFJ3HRiGKB9lz.jpg",
   "y": null
  },
+ "pcc-poder-secreto-2022": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "pcc-secret-power",
+  "tit": "PCC, Secret Power",
+  "u": "https://a.ltrbxd.com/resized/film-poster/8/9/4/0/6/3/894063-pcc-poder-secreto-0-2000-0-3000-crop.jpg?v=7cd7927048",
+  "y": 2022
+ },
  "pe-sem-chao-2014": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -27900,6 +29028,14 @@
   "tmdb": 436365,
   "u": "https://image.tmdb.org/t/p/w342/6yU9lmNDBihsPpxxdHAi8PbiqmB.jpg",
   "y": 2017
+ },
+ "pensionato-de-mulheres-1974": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "pensionato-de-mulheres",
+  "tit": "Pensionato de Mulheres",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/7/6/8/8/6/176886-pensionato-de-mulheres-0-2000-0-3000-crop.jpg?v=f1c82de6db",
+  "y": 1974
  },
  "peoes-2004": {
   "conf": 1.0,
@@ -28362,6 +29498,14 @@
   "u": "https://image.tmdb.org/t/p/w342/rzKws198LPpfLHPMtr3Gfpt9iGD.jpg",
   "y": 1948
  },
+ "poetica-popular-1970": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "poetica-popular",
+  "tit": "Poética popular",
+  "u": "https://a.ltrbxd.com/resized/film-poster/3/3/8/9/2/9/338929-poetica-popular-0-2000-0-3000-crop.jpg?v=35893c381b",
+  "y": 1970
+ },
  "polemica-1999": {
   "conf": 0.8,
   "fonte": "imdb",
@@ -28526,6 +29670,22 @@
   "u": "https://image.tmdb.org/t/p/w342/zNSHszBLb0fI1RcNPZw9YulKpzP.jpg",
   "y": 2020
  },
+ "porrada-2013": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "porrada",
+  "tit": "Porrada!",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/8/2/8/5/5/282855-porrada--0-2000-0-3000-crop.jpg?v=4460450a10",
+  "y": 2000
+ },
+ "porta-de-fogo-1982": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "porta-de-fogo",
+  "tit": "Porta de Fogo",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/5/4/8/1/6/254816-porta-de-fogo-0-2000-0-3000-crop.jpg?v=318df4b381",
+  "y": 1984
+ },
  "portas-da-cidade-2004": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -28543,6 +29703,14 @@
   "tmdb": 194978,
   "u": "https://image.tmdb.org/t/p/w342/wxrpi9wLfHmDnUHhrFgzxL0t0xD.jpg",
   "y": 1963
+ },
+ "porto-dos-mortos-2010": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "beyond-the-grave",
+  "tit": "Beyond the Grave",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/1/9/5/5/9/119559-beyond-the-grave-0-2000-0-3000-crop.jpg?v=cd53e7e47e",
+  "y": 2010
  },
  "portugal-pequeno-2020": {
   "conf": 1.0,
@@ -28615,6 +29783,14 @@
   "tmdb": 480213,
   "u": "https://image.tmdb.org/t/p/w342/5xtukR0jCsBodtnLHj212sT0TOJ.jpg",
   "y": 2017
+ },
+ "praca-saens-pena-2008": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "praca-saens-pena",
+  "tit": "Praça Saens Peña",
+  "u": "https://a.ltrbxd.com/resized/film-poster/6/6/8/7/4/66874-praca-saens-pena-0-2000-0-3000-crop.jpg?v=e07e3a926c",
+  "y": 2008
  },
  "praca-walt-disney-2011": {
   "conf": 1.0,
@@ -28694,6 +29870,14 @@
   "tmdb": 199876,
   "u": "https://image.tmdb.org/t/p/w342/hKWVMAy0B5MSi1GWeO2eUDIpPRx.jpg",
   "y": 1951
+ },
+ "presenca-de-anita-o-filme-2011": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "luz-camera-50-anos-presenca-de-anita-o-filme",
+  "tit": "Luz, Câmera, 50 Anos: Presença de Anita - O Filme",
+  "u": "https://a.ltrbxd.com/resized/film-poster/5/6/6/4/6/1/566461-luz-camera-50-anos-presenca-de-anita-o-filme-0-2000-0-3000-crop.jpg?v=c72c70b997",
+  "y": 2015
  },
  "presepio-2025": {
   "conf": 0.8,
@@ -28863,6 +30047,14 @@
   "u": "https://image.tmdb.org/t/p/w342/yrlKP6OIv2jsQz6qIfHn5dlsYJ6.jpg",
   "y": 2023
  },
+ "propriedades-de-uma-poltrona-2020": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "propriedades-de-uma-poltrona",
+  "tit": "Propriedades de uma Poltrona",
+  "u": "https://a.ltrbxd.com/resized/film-poster/8/2/5/6/7/1/825671-propriedades-de-uma-poltrona-0-2000-0-3000-crop.jpg?v=087923b5f0",
+  "y": 2010
+ },
  "prova-de-coragem-2015": {
   "conf": 0.85,
   "fonte": "tmdb",
@@ -28933,6 +30125,14 @@
   "u": "https://m.media-amazon.com/images/M/MV5BYWQyYWZlYmItOTcxOC00ODJkLTlmNDYtZjNkNTcyYzJkNmQ4XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 1995
  },
+ "punks-1983": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "punks-de-sao-paulo",
+  "tit": "Punks de São Paulo",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/4/5/1/9/3/145193-punks-de-sao-paulo-0-2000-0-3000-crop.jpg?v=9bf694d990",
+  "y": 1984
+ },
  "punks-os-filhos-da-noite-1982": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -28950,6 +30150,14 @@
   "tmdb": 651907,
   "u": "https://image.tmdb.org/t/p/w342/2DQy29WWpoVFk2RhizKz4oE9LAR.jpg",
   "y": 2022
+ },
+ "pureza-proibida-1974": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "pureza-proibida",
+  "tit": "Pureza Proibida",
+  "u": "https://a.ltrbxd.com/resized/film-poster/3/3/4/0/6/8/334068-pureza-proibida-0-2000-0-3000-crop.jpg?v=7996244994",
+  "y": 1975
  },
  "putta-2016": {
   "conf": 1.0,
@@ -29049,6 +30257,14 @@
   "u": "https://image.tmdb.org/t/p/w342/nuWuyVOPjttUBgUAth8MI1KcJrR.jpg",
   "y": 2024
  },
+ "quando-o-carnaval-chegar-1972": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "when-carnaval-comes",
+  "tit": "When Carnaval Comes",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/7/9/2/7/4/179274-when-carnaval-comes-0-2000-0-3000-crop.jpg?v=ebfa2f106f",
+  "y": 1972
+ },
  "quando-o-ceu-desce-ao-chao-2012": {
   "conf": 0.85,
   "fonte": "tmdb",
@@ -29075,6 +30291,14 @@
   "tmdb": 315585,
   "u": "https://image.tmdb.org/t/p/w342/jFFAtXUJQOusuUPiTM9PWrtSe8p.jpg",
   "y": 1972
+ },
+ "quando-os-morcegos-se-calam-1986": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "when-the-bats-are-quiet",
+  "tit": "When the Bats are Quiet",
+  "u": "https://a.ltrbxd.com/resized/film-poster/3/4/8/7/1/8/348718-when-the-bats-are-quiet-0-2000-0-3000-crop.jpg?v=26dbe1c5e9",
+  "y": 1986
  },
  "quando-os-yamiy-vem-dancar-conosco-2012": {
   "conf": 1.0,
@@ -29538,6 +30762,22 @@
   "u": "https://image.tmdb.org/t/p/w342/ck6BWd527bY07e8yiPvY3MV5sTz.jpg",
   "y": 2011
  },
+ "raoni-1978": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "raoni",
+  "tit": "Raoni",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/1/2/6/1/7/112617-raoni-0-2000-0-3000-crop.jpg?v=a3fb3cb88f",
+  "y": 1978
+ },
+ "rap-o-canto-da-ceilandia-2005": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "rap-o-canto-da-ceilandia",
+  "tit": "Rap, O Canto da Ceilândia",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/9/9/1/0/6/199106-rap-o-canto-da-ceilandia-0-2000-0-3000-crop.jpg?v=8204a27f46",
+  "y": 2005
+ },
  "rapsodia-para-o-homem-negro-2015": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -29582,6 +30822,14 @@
   "tmdb": 129414,
   "u": "https://image.tmdb.org/t/p/w342/okfYRfPbX70WazoK2vU9Wc1yr65.jpg",
   "y": 2012
+ },
+ "ravina-1958": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "ravina",
+  "tit": "Ravina",
+  "u": "https://a.ltrbxd.com/resized/film-poster/3/0/8/1/2/0/308120-ravina-0-2000-0-3000-crop.jpg?v=c016022e6e",
+  "y": 1959
  },
  "real-beleza-2015": {
   "conf": 1.0,
@@ -30184,6 +31432,14 @@
   "u": "https://image.tmdb.org/t/p/w342/uAcU7ZNutXWSdJiFIsrLFgRNlvu.jpg",
   "y": 1957
  },
+ "riocorrente-2013": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "riocorrente",
+  "tit": "Riocorrente",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/6/0/5/4/9/160549-riocorrente-0-2000-0-3000-crop.jpg?v=05b8f7c11d",
+  "y": 2013
+ },
  "riscado-2010": {
   "conf": 0.85,
   "fonte": "tmdb",
@@ -30209,6 +31465,14 @@
   "tmdb": 1444695,
   "u": "https://image.tmdb.org/t/p/w342/unqAMlRU1WVRomfdQHtgoK5TMBO.jpg",
   "y": 2025
+ },
+ "ritmo-alucinante-1975": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "ritmo-alucinante",
+  "tit": "Ritmo Alucinante",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/6/9/0/6/0/269060-ritmo-alucinante-0-2000-0-3000-crop.jpg?v=78bcaa76db",
+  "y": 1975
  },
  "ritos-populares-umbanda-no-brasil-1986": {
   "conf": 1.0,
@@ -30386,6 +31650,14 @@
   "u": "https://image.tmdb.org/t/p/w342/mAR4jkZfvqKfCJi8qnBwaUnoMwe.jpg",
   "y": 1938
  },
+ "romance-1988": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "romance-1988",
+  "tit": "Romance",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/0/7/8/2/0/207820-romance-0-2000-0-3000-crop.jpg?v=3514f86ffa",
+  "y": 1988
+ },
  "romance-2008": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -30411,6 +31683,14 @@
   "tit": "Romance do Vaqueiro Voador",
   "u": "https://m.media-amazon.com/images/M/MV5BY2Y0MDFmMDAtMjIzNC00YzRhLWEwMjctMDczNDUxM2Y5NjU2XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 2007
+ },
+ "romario-o-cara-2024": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "romario-o-cara",
+  "tit": "Romário, o Cara",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/1/8/8/6/3/6/1188636-romario-the-one-0-2000-0-3000-crop.jpg?v=9912a95335",
+  "y": 2024
  },
  "rompecabezas-2020": {
   "conf": 1.0,
@@ -30447,6 +31727,14 @@
   "tmdb": 544486,
   "u": "https://image.tmdb.org/t/p/w342/fBzmfJXFhG5gxQWFfGrAKvt46M6.jpg",
   "y": 2018
+ },
+ "rosa-morena-2010": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "rosa-morena",
+  "tit": "Rosa Morena",
+  "u": "https://a.ltrbxd.com/resized/film-poster/6/6/2/8/7/66287-rosa-morena-0-2000-0-3000-crop.jpg?v=a984b93f05",
+  "y": 2011
  },
  "rosa-tirana-2020": {
   "conf": 1.0,
@@ -30631,6 +31919,14 @@
   "tit": "Sábado à Noite",
   "u": "https://m.media-amazon.com/images/M/MV5BOTI3ZmVjNTItZTI1NC00ZjdhLWJiY2YtZGY5YWQ1MTBmY2Q4XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 2007
+ },
+ "sabado-alucinante-1979": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "delirious-saturdays",
+  "tit": "Delirious Saturdays",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/7/4/5/3/0/174530-delirious-saturdays-0-2000-0-3000-crop.jpg?v=e9187d5b24",
+  "y": 1979
  },
  "saberes-quilombolas-2022": {
   "conf": 0.85,
@@ -30872,6 +32168,14 @@
   "u": "https://image.tmdb.org/t/p/w342/jjcruu00GztKSC58oDnZ7WPqNOo.jpg",
   "y": 2007
  },
+ "sangre-2022": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "blood-2020",
+  "tit": "Blood",
+  "u": "https://a.ltrbxd.com/resized/film-poster/6/0/4/3/7/4/604374-sangre-0-2000-0-3000-crop.jpg?v=35b443906f",
+  "y": 2020
+ },
  "sangue-azul-2014": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -30959,6 +32263,14 @@
   "tmdb": 229280,
   "u": "https://image.tmdb.org/t/p/w342/c5PVKMI654Mytk7vyhqB6wNeL28.jpg",
   "y": 1999
+ },
+ "santo-milagroso-1966": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "o-santo-milagroso",
+  "tit": "O Santo Milagroso",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/6/8/3/3/9/268339-o-santo-milagroso-0-2000-0-3000-crop.jpg?v=f243f683b6",
+  "y": 1966
  },
  "santos-dumont-pre-cineasta-2010": {
   "conf": 1.0,
@@ -31473,6 +32785,14 @@
   "u": "https://image.tmdb.org/t/p/w342/xSiDLbiWOkz4ciAdFrVmwyqsoHi.jpg",
   "y": 2020
  },
+ "sentenca-de-deus-1972": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "gods-sentence",
+  "tit": "God's Sentence",
+  "u": "https://a.ltrbxd.com/resized/film-poster/4/4/7/5/8/7/447587-god-s-sentence-0-2000-0-3000-crop.jpg?v=50cb9992bb",
+  "y": 1972
+ },
  "separacoes-2002": {
   "conf": 1.0,
   "fonte": "imdb",
@@ -31697,6 +33017,22 @@
   "u": "https://image.tmdb.org/t/p/w342/mSbmGOCO0xK21kUWaswp16dqf0R.jpg",
   "y": 1982
  },
+ "sexo-e-sangue-na-trilha-do-tesouro-1972": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "sex-and-blood-on-treasure-trail",
+  "tit": "Sex and Blood on Treasure Trail",
+  "u": "https://a.ltrbxd.com/resized/film-poster/3/2/2/2/6/7/322267-sex-and-blood-on-treasure-trail-0-2000-0-3000-crop.jpg?v=dc477253e3",
+  "y": 1972
+ },
+ "sexo-sexo-e-sexo-1984": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "sexo-sexo-e-sexo",
+  "tit": "Sexo, Sexo e Sexo",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/9/2/3/0/9/292309-sexo-sexo-e-sexo-0-2000-0-3000-crop.jpg?v=9a4eabe2bf",
+  "y": 1984
+ },
  "sexo-sua-unica-arma-1981": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -31810,6 +33146,22 @@
   "tmdb": 516493,
   "u": "https://image.tmdb.org/t/p/w342/msAJclkeDsKiC4kfb20jdDkDF9F.jpg",
   "y": 1977
+ },
+ "sinais-de-cinza-a-peleja-de-olney-contra-o-dragao-da-maldade-2013": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "sinais-de-cinza-a-peleja-de-olney-contra-o-dragao-da-maldade",
+  "tit": "Sinais de Cinza, A Peleja de Olney Contra o Dragão da Maldade",
+  "u": "https://a.ltrbxd.com/resized/film-poster/3/4/0/1/5/4/340154-sinais-de-cinza-a-peleja-de-olney-contra-o-dragao-da-maldade-0-2000-0-3000-crop.jpg?v=8e76e90ff4",
+  "y": 2013
+ },
+ "sinal-vermelho-as-femeas-1972": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "sinal-vermelho-as-femeas",
+  "tit": "Sinal Vermelho - As Fêmeas",
+  "u": "https://a.ltrbxd.com/resized/film-poster/3/0/7/6/9/2/307692-sinal-vermelho-as-femeas-0-2000-0-3000-crop.jpg?v=1368b19435",
+  "y": 1972
  },
  "sinfonia-amazonica-1953": {
   "conf": 0.6,
@@ -32149,6 +33501,14 @@
   "u": "https://image.tmdb.org/t/p/w342/1eKLseOupvPElKdcw5tV7iXwe9O.jpg",
   "y": 2017
  },
+ "sombra-2021": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "sombra-2021",
+  "tit": "Sombra",
+  "u": "https://a.ltrbxd.com/resized/film-poster/7/4/6/4/2/1/746421-sombra-0-2000-0-3000-crop.jpg?v=fafca0dd15",
+  "y": 2021
+ },
  "sombras-do-amanha-2021": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -32220,6 +33580,14 @@
   "tmdb": 372065,
   "u": "https://image.tmdb.org/t/p/w342/6P6Byao2OibtnSCch6V3wGuQcsS.jpg",
   "y": 1986
+ },
+ "sonhos-2022": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "dreams-2022-2",
+  "tit": "Dreams",
+  "u": "https://a.ltrbxd.com/resized/film-poster/8/3/6/1/6/6/836166-dreams-0-2000-0-3000-crop.jpg?v=432c9f4837",
+  "y": 2022
  },
  "sonhos-de-menina-moca-1988": {
   "conf": 1.0,
@@ -32299,6 +33667,14 @@
   "tit": "Sou Ana Mazzotti",
   "u": "https://m.media-amazon.com/images/M/MV5BYmZiZmQ1MzktZDEwYi00ZGYzLTlkOTUtYTUxMDU1YjBlNmEwXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 2017
+ },
+ "soy-cuba-o-mamute-siberiano-2005": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "i-am-cuba-the-siberian-mammoth",
+  "tit": "I Am Cuba, the Siberian Mammoth",
+  "u": "https://a.ltrbxd.com/resized/film-poster/6/4/5/9/9/64599-i-am-cuba-the-siberian-mammoth-0-2000-0-3000-crop.jpg?v=0be75785e6",
+  "y": 2004
  },
  "sp-cronicas-de-uma-cidade-real-2018": {
   "conf": 1.0,
@@ -32710,6 +34086,22 @@
   "tmdb": 227493,
   "u": "https://image.tmdb.org/t/p/w342/dRD33fOPDP5zJzbk8MGLmFJe92D.jpg",
   "y": 2013
+ },
+ "tchau-amor-1982": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "tchau-amor",
+  "tit": "Tchau, Amor",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/4/0/2/3/7/140237-tchau-amor-0-2000-0-3000-crop.jpg?v=ef50231492",
+  "y": 1983
+ },
+ "tchau-e-bencao-2009": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "tchau-e-bencao",
+  "tit": "Tchau e Bênção",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/6/3/6/9/6/263696-tchau-e-bencao-0-2000-0-3000-crop.jpg?v=5051deeb44",
+  "y": 2010
  },
  "teatro-brasileiro-novas-tendencias-1974": {
   "conf": 0.85,
@@ -33220,6 +34612,14 @@
   "tmdb": 1202425,
   "u": "https://image.tmdb.org/t/p/w342/dcgC9wtiXIGIQYYatccCSpMss4c.jpg",
   "y": 1974
+ },
+ "tiradentes-o-martir-da-independencia-1972": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "tiradentes-o-martir-da-independencia",
+  "tit": "Tiradentes, O Mártir da Independência",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/6/3/3/3/5/163335-tiradentes-o-martir-da-independencia-0-2000-0-3000-crop.jpg?v=8da0d9465a",
+  "y": 1977
  },
  "titas-a-vida-ate-parece-uma-festa-2009": {
   "conf": 0.85,
@@ -34049,6 +35449,14 @@
   "u": "https://image.tmdb.org/t/p/w342/cZH4GZ4ZQyiVaGtEYMoHYViH78e.jpg",
   "y": 1973
  },
+ "um-candango-na-belacap-1961": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "um-candango-na-belacap",
+  "tit": "Um Candango na Belacap",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/9/0/5/1/7/190517-um-candango-na-belacap-0-2000-0-3000-crop.jpg?v=76d4a8a796",
+  "y": 1961
+ },
  "um-caso-do-outro-mundo-2022": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -34206,6 +35614,14 @@
   "tmdb": 463131,
   "u": "https://image.tmdb.org/t/p/w342/3g58hjdAWIWQHrG1387W9U1Z9uq.jpg",
   "y": 1970
+ },
+ "um-filme-100-brazileiro-1985": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "um-filme-100-brasileiro",
+  "tit": "Um Filme 100% Brasileiro",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/9/1/6/3/7/191637-um-filme-100-brasileiro-0-2000-0-3000-crop.jpg?v=f247ab2d48",
+  "y": 1985
  },
  "um-filme-de-cinema-2017": {
   "conf": 0.6,
@@ -34438,6 +35854,14 @@
   "u": "https://image.tmdb.org/t/p/w342/gSAWr0SMDpeei5Op2pbOZmsjyf.jpg",
   "y": 1989
  },
+ "uma-aventura-aos-40-1947": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "uma-aventura-aos-40",
+  "tit": "Uma Aventura aos 40",
+  "u": "https://a.ltrbxd.com/resized/film-poster/2/9/2/3/7/1/292371-uma-aventura-aos-40-0-2000-0-3000-crop.jpg?v=d037b54f96",
+  "y": 1947
+ },
  "uma-dose-violenta-de-qualquer-coisa-2013": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -34578,6 +36002,14 @@
   "tmdb": 232530,
   "u": "https://image.tmdb.org/t/p/w342/8c30kGNsSNQQihUOWtrsQYGUvPE.jpg",
   "y": 1969
+ },
+ "uma-primavera-2011": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "uma-primavera",
+  "tit": "Uma Primavera",
+  "u": "https://a.ltrbxd.com/resized/film-poster/3/5/1/2/0/6/351206-uma-primavera-0-2000-0-3000-crop.jpg?v=f6631d589c",
+  "y": 2011
  },
  "uma-pulga-na-balanca-1953": {
   "conf": 1.0,
@@ -34791,6 +36223,14 @@
   "u": "https://image.tmdb.org/t/p/w342/rREjHnosAMceEM6A4shFCNqicOJ.jpg",
   "y": 2022
  },
+ "vale-tudo-com-tim-maia-2022": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "vale-tudo-com-tim-maia-2022",
+  "tit": "Vale Tudo com Tim Maia",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/5/9/8/7/0/4/1598704-vale-tudo-com-tim-maia-2022-0-2000-0-3000-crop.jpg?v=c3dfe52acb",
+  "y": 2022
+ },
  "valentina-2020": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -34906,6 +36346,14 @@
   "tmdb": 504594,
   "u": "https://image.tmdb.org/t/p/w342/66dSMwZoUYE6FmO2hIsJrTvcslf.jpg",
   "y": 2017
+ },
+ "veneno-1952": {
+  "conf": 1.0,
+  "fonte": "letterboxd",
+  "letterboxd": "veneno",
+  "tit": "Veneno",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/4/9/6/6/7/149667-veneno-0-2000-0-3000-crop.jpg?v=f78449abdc",
+  "y": 1952
  },
  "veneza-1938": {
   "conf": 1.0,
@@ -35209,6 +36657,14 @@
   "u": "https://image.tmdb.org/t/p/w342/moL7AWgl5o50ChwSxTQ6YBPCM0.jpg",
   "y": 2010
  },
+ "vianinha-1978": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "vianinha",
+  "tit": "Vianinha",
+  "u": "https://a.ltrbxd.com/resized/film-poster/6/1/8/0/0/4/618004-vianinha-0-2000-0-3000-crop.jpg?v=699166d123",
+  "y": 1987
+ },
  "vicentina-pede-desculpas-2026": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -35486,6 +36942,14 @@
   "u": "https://image.tmdb.org/t/p/w342/1arzU5XIOykvgZZIefqMLRS6LC1.jpg",
   "y": 1970
  },
+ "visoes-do-mangue-1982": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "visoes-de-mangue",
+  "tit": "Visões de Mangue",
+  "u": "https://a.ltrbxd.com/resized/film-poster/9/9/2/3/7/7/992377-visoes-do-mangue-0-2000-0-3000-crop.jpg?v=f15e6f5de1",
+  "y": 1982
+ },
  "vistas-e-visoes-2014": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -35705,6 +37169,14 @@
   "tit": "Waldick: Sempre no Meu Coração",
   "u": "https://m.media-amazon.com/images/M/MV5BY2ZlNTAwMzMtOGYyNi00NWJlLWE1ODAtZjMwZjNiNDA4YmE1XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 2009
+ },
+ "waleska-molotov-2021": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "waleska-molotov",
+  "tit": "Waleska Molotov",
+  "u": "https://a.ltrbxd.com/resized/film-poster/7/4/3/1/7/4/743174-waleska-molotov-0-2000-0-3000-crop.jpg?v=ed0bdfe57f",
+  "y": 2017
  },
  "walter-franco-muito-tudo-2000": {
   "conf": 1.0,
@@ -35997,6 +37469,14 @@
   "tmdb": 555816,
   "u": "https://image.tmdb.org/t/p/w342/5c5jbmRqoolkVqjQdFSnDtd70J1.jpg",
   "y": 2018
+ },
+ "zuza-homem-de-mello-2015": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "zuza-homem-de-mello",
+  "tit": "Zuza Homem de Mello",
+  "u": "https://a.ltrbxd.com/resized/film-poster/1/6/4/3/2/4/8/1643248-zuza-homem-de-mello-0-2000-0-3000-crop.jpg?v=eda274274e",
+  "y": 2020
  },
  "zuzu-angel-2006": {
   "conf": 1.0,

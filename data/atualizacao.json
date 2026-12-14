@@ -1,13 +1,14 @@
 {
- "com_poster": 4075,
- "em": "2026-12-14T18:33:57+00:00",
+ "com_poster": 4260,
+ "em": "2026-12-14T18:50:38+00:00",
  "fontes": {
   "imdb": 617,
   "ingresso": 50,
+  "letterboxd": 185,
   "tmdb": 3408
  },
  "novos": [],
- "posteres_achados": 541,
+ "posteres_achados": 185,
  "removidos": 0,
  "total": 5184
 }
