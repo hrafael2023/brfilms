@@ -35,7 +35,7 @@ button, input, select { font: inherit; color: inherit; }
 .topo { position: sticky; top: 0; z-index: 20; background: var(--topo); backdrop-filter: saturate(1.4) blur(10px); -webkit-backdrop-filter: saturate(1.4) blur(10px); border-bottom: 1px solid var(--line); }
 .topo .wrap { display: flex; align-items: center; gap: 32px; height: 60px; }
 .marca { display: flex; align-items: center; gap: 10px; text-decoration: none; }
-.marca-icone { width: 28px; height: 28px; }
+.marca-icone { width: 40px; height: 25px; flex: none; }
 .marca-nome { font-weight: 700; font-size: 19px; letter-spacing: -.03em; }
 .menu { display: flex; gap: 24px; font-size: 14px; font-weight: 500; }
 .menu a { text-decoration: none; }
