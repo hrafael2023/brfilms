@@ -355,7 +355,7 @@
     const num = (n, rot, sub, href) => `<a class="num" href="${href}"><b>${n}</b><span>${rot}</span><small>${sub}</small><i class="seta" aria-hidden="true">→</i></a>`;
     $("#rotulo-num").textContent = `Números · ${a0}–${a1}`;
     $("#numeros-num").innerHTML =
-      num(fmt(filmes.length), "Filmes", "guardados em 3 HDs externos", "catalogo/") +
+      num(fmt(filmes.length), "Filmes", `${fmt(filmes.filter((f) => poster(f)).length)} com pôster`, "catalogo/") +
       num(fmt(diretores.size), "Diretores", `${plural(filmes.filter((f) => f.d.length > 1).length, "filme", "filmes")} com codireção`, "catalogo/") +
       num(fmt(horas), "Horas", `média de ${Math.round(filmes.reduce((s, f) => s + (f.m || 0), 0) / filmes.filter((f) => f.m).length)} min por filme`, "catalogo/?ordem=-duracao") +
       num(`${a1 - a0 + 1}`, "Anos de cinema", `${a0} a ${a1}`, "catalogo/?ordem=ano");
