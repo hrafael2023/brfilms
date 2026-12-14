@@ -99,7 +99,7 @@
     const comPoster = filmes.filter((f) => poster(f)).length;
     const ini = anos[0], fim = anos[anos.length - 1];
     $("#rotulo").textContent = `Catálogo · ${ini}–${fim}`;
-    $("#sub").textContent = `Filmes brasileiros guardados em 3 HDs externos, de ${fmt(conta.size)} diretores. ${fmt(comPoster)} com pôster.`;
+    $("#sub").textContent = `Filmes brasileiros de ${fmt(conta.size)} diretores. ${fmt(comPoster)} com pôster.`;
   }
 
   // ---------- caixas de opções (como no brstamps) ----------
