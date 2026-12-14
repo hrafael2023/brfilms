@@ -568,6 +568,17 @@
     if (e.key === "ArrowLeft") passo(-1);
     if (e.key === "ArrowRight") passo(1);
   });
+  // celular: deslizar o dedo para o lado troca de filme (como no brstamps)
+  let toque = null;
+  $("#ficha").addEventListener("touchstart", (e) => {
+    const t = e.touches[0]; toque = e.touches.length === 1 ? { x: t.clientX, y: t.clientY } : null;
+  }, { passive: true });
+  $("#ficha").addEventListener("touchend", (e) => {
+    if (!toque) return;
+    const t = e.changedTouches[0], dx = t.clientX - toque.x, dy = t.clientY - toque.y;
+    toque = null;
+    if (Math.abs(dx) > 60 && Math.abs(dx) > 1.5 * Math.abs(dy)) passo(dx < 0 ? 1 : -1);
+  }, { passive: true });
   function abrirFicha(f) {
     if (!f) return;
     atual = f;
