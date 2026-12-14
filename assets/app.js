@@ -23,7 +23,11 @@
     return t >= 60 ? `${Math.floor(t / 60)}h${String(t % 60).padStart(2, "0")}` : `${t} min`;
   };
 
-  let filmes = [], porId = new Map(), auto = {}, manuais = {}, extras = {}, ultima = {};
+  let filmes = [], porId = new Map(), auto = {}, manuais = {}, extras = {}, ultima = {}, plex = null;
+  // link do Plex só neste aparelho: abra o site uma vez com ?plex=1 (e ?plex=0 para tirar)
+  const plexParam = new URLSearchParams(location.search).get("plex");
+  if (plexParam === "1") localStorage.setItem("plex", "1");
+  if (plexParam === "0") localStorage.removeItem("plex");
   let lista = [];
 
   // ---------- pôster de cada filme ----------
@@ -58,6 +62,7 @@
   async function carregar() {
     const json = (u, padrao) => fetch(u, { cache: "no-cache" }).then((r) => (r.ok ? r.json() : padrao)).catch(() => padrao);
     // dados do TMDB (sinopse, elenco…) só são usados na ficha: carregam sem atrasar a grade
+    if (localStorage.getItem("plex")) json("data/plex.json", null).then((d) => { plex = d; if ($("#ficha").open && atual) abrirFicha(atual); });
     json("data/dados.json", {}).then((d) => { extras = d; if ($("#ficha").open && atual) abrirFicha(atual); });
     [filmes, auto, manuais, ultima] = await Promise.all([json("data/filmes.json", []), json("data/posteres.json", {}), json(ARQ_MANUAIS, {}), json("data/atualizacao.json", {})]);
     for (const f of filmes) {
@@ -570,6 +575,8 @@
     const links = [];
     const a = auto[f.id] || {};
     const tmdbId = x.tmdb || a.tmdb, imdbId = x.imdb || a.imdb;
+    const pk = plex?.filmes?.[f.id];
+    if (pk) links.push(`<a class="passo" target="_blank" rel="noopener" href="https://app.plex.tv/desktop/#!/server/${plex.servidor}/details?key=${encodeURIComponent("/library/metadata/" + pk)}">Plex ↗</a>`);
     if (tmdbId) links.push(`<a class="passo" target="_blank" rel="noopener" href="https://www.themoviedb.org/movie/${tmdbId}">TMDB ↗</a>`);
     if (imdbId) links.push(`<a class="passo" target="_blank" rel="noopener" href="https://www.imdb.com/title/${esc(imdbId)}/">IMDb ↗</a>`);
     if (x.wd) links.push(`<a class="passo" target="_blank" rel="noopener" href="https://www.wikidata.org/wiki/${esc(x.wd)}">Wikidata ↗</a>`);
