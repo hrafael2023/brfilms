@@ -1,5 +1,22 @@
 // brfilms — peças usadas na ficha (app.js) e na página de cada filme (filme.js)
 window.brfilms = (() => {
+  // ---------- app instalável (PWA, como no Music BR) ----------
+  if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
+  // o navegador avisa quando dá para instalar: mostra o botão "Instalar" no topo
+  let pedidoInstalar = null;
+  const btnInstalar = () => document.getElementById("instalar");
+  addEventListener("beforeinstallprompt", (e) => {
+    e.preventDefault();
+    pedidoInstalar = e;
+    if (btnInstalar()) btnInstalar().hidden = false;
+  });
+  document.addEventListener("click", (e) => {
+    if (!e.target.closest("#instalar") || !pedidoInstalar) return;
+    pedidoInstalar.prompt();
+    pedidoInstalar.userChoice.then(() => { pedidoInstalar = null; btnInstalar().hidden = true; });
+  });
+  addEventListener("appinstalled", () => { if (btnInstalar()) btnInstalar().hidden = true; });
+
   // botão Compartilhar (como no brstamps): painel do sistema quando existe (celular, Safari);
   // senão, a lista com Copiar link e as redes. dados() -> {url, texto, img}
   function compartilha(comp, dados) {

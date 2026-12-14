@@ -142,7 +142,7 @@ def gerar_filmes():
 <head>
 <meta charset="utf-8">
 <base href="../../">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{e(titulo)} · brfilms</title>
 <meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{url}">
@@ -156,6 +156,9 @@ def gerar_filmes():
 <meta property="og:image:alt" content="{e('Pôster de ' + t if og else 'brfilms')}">
 <meta name="twitter:card" content="{'summary' if og else 'summary_large_image'}">
 <link rel="icon" href="assets/logo-pb.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icones/apple-touch-icon.png">
+<meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&display=swap">

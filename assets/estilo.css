@@ -464,3 +464,15 @@ dialog.ficha:focus { outline: none; }
 }
 .assistir span { font-size: 12px; }
 .assistir:hover { background: #333; }
+
+/* ---------- app instalável (PWA) ---------- */
+.instalar { width: auto; display: inline-flex; align-items: center; gap: 6px; padding: 0 12px; font: inherit; font-size: 14px; font-weight: 600; color: var(--ink); }
+.instalar[hidden] { display: none; }
+.instalar + .icone-btn { margin-left: 8px; }
+/* app em tela cheia: respeita a câmera (topo) e a barra de gestos (base) */
+.topo { padding-top: env(safe-area-inset-top); }
+main.wrap { padding-bottom: calc(clamp(48px, 6vw, 80px) + env(safe-area-inset-bottom)); }
+@media (max-width: 820px) {
+  .ficha-topo { padding-top: calc(14px + env(safe-area-inset-top)); }
+  .ficha-rodape { padding-bottom: calc(12px + env(safe-area-inset-bottom)); }
+}
