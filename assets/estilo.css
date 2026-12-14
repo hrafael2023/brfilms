@@ -261,7 +261,7 @@ button, input, select { font: inherit; color: inherit; }
 .secao-topo { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 0 0 16px; }
 .vazio { padding: 48px 0; text-align: center; color: var(--muted); }
 
-main { padding-bottom: 48px; }
+main.wrap { padding-bottom: clamp(48px, 6vw, 80px); }   /* respiro no fim da página (sem rodapé) */
 
 /* ---------- diálogos ---------- */
 dialog { border: 1px solid var(--line); padding: 0; color: var(--ink); background: var(--paper); box-shadow: 0 24px 60px rgba(0,0,0,.18); max-width: min(940px, calc(100vw - 24px)); width: 100%; max-height: calc(100vh - 24px); }
