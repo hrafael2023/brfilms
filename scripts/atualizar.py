@@ -300,7 +300,7 @@ def procurar_tmdb(f):
         dados = ficha_tmdb(det)
         caminho, estrangeiro = poster_de(det)
         if caminho:
-            return {"u": TMDB_IMG + caminho, "fonte": "tmdb", "tmdb": det["id"], "imdb": dados["imdb"],
+            return {"u": TMDB_IMG + caminho, "fonte": "tmdb", "tmdb": det["id"], "imdb": dados.get("imdb"),
                     "tit": det.get("title"), "y": dados.get("y"), "conf": round(n, 2)}, dados, False
         return None, dados, estrangeiro
     return None, None, False
