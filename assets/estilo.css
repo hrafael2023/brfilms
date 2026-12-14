@@ -413,3 +413,4 @@ button:disabled { opacity: .5; cursor: progress; }
 /* editar pôster: botão só com o lápis, no estilo dos links da ficha */
 .passo-icone { padding: 8px 10px; }
 .passo-icone svg { width: 16px; height: 16px; display: block; }
+@media (max-width: 640px) { .marca-nome { display: none; } }   /* celular: só o ícone, como no brstamps */
