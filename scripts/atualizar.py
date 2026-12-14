@@ -596,4 +596,6 @@ def main():
 if __name__ == "__main__":
     import paginas  # catalogo/index.html sempre igual ao index.html
     paginas.gerar()
-    sys.exit(main())
+    r = main()
+    paginas.gerar_filmes()   # página de cada filme (filme/<id>/), com os dados novos
+    sys.exit(r)

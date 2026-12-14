@@ -24,10 +24,7 @@
   };
 
   let filmes = [], porId = new Map(), auto = {}, manuais = {}, extras = {}, ultima = {}, plex = null;
-  // link do Plex só neste aparelho: abra o site uma vez com ?plex=1 (e ?plex=0 para tirar)
-  const plexParam = new URLSearchParams(location.search).get("plex");
-  if (plexParam === "1") localStorage.setItem("plex", "1");
-  if (plexParam === "0") localStorage.removeItem("plex");
+
   let lista = [];
 
   // ---------- pôster de cada filme ----------
@@ -62,7 +59,7 @@
   async function carregar() {
     const json = (u, padrao) => fetch(u, { cache: "no-cache" }).then((r) => (r.ok ? r.json() : padrao)).catch(() => padrao);
     // dados do TMDB (sinopse, elenco…) só são usados na ficha: carregam sem atrasar a grade
-    if (localStorage.getItem("plex")) json("data/plex.json", null).then((d) => { plex = d; if ($("#ficha").open && atual) abrirFicha(atual); });
+    if (brfilms.temPlex()) json("data/plex.json", null).then((d) => { plex = d; if ($("#ficha").open && atual) abrirFicha(atual); });
     json("data/dados.json", {}).then((d) => { extras = d; if ($("#ficha").open && atual) abrirFicha(atual); });
     [filmes, auto, manuais, ultima] = await Promise.all([json("data/filmes.json", []), json("data/posteres.json", {}), json(ARQ_MANUAIS, {}), json("data/atualizacao.json", {})]);
     for (const f of filmes) {
@@ -561,6 +558,10 @@
     if (p < 0 || n < 0 || n >= o.length) return;   // sem loop: para no primeiro e no último
     abrirFicha(porId.get(o[n]));
   }
+  // compartilhar: o link é a página do filme (filme/<id>/), com o pôster na prévia
+  brfilms.compartilha($("#ficha .compartilha"), () => atual && {
+    url: `filme/${atual.id}/`, texto: `${atual.t}${atual.a ? ` (${atual.a})` : ""} · brfilms`,
+  });
   $(".ficha-ant").addEventListener("click", () => passo(-1));
   $(".ficha-prox").addEventListener("click", () => passo(1));
   $("#ficha").addEventListener("keydown", (e) => {
@@ -608,13 +609,14 @@
     const links = [];
     const a = auto[f.id] || {};
     const tmdbId = x.tmdb || a.tmdb, imdbId = x.imdb || a.imdb;
-    const pk = plex?.filmes?.[f.id];
-    if (pk) links.push(`<a class="passo" target="_blank" rel="noopener" href="https://app.plex.tv/desktop/#!/server/${plex.servidor}/details?key=${encodeURIComponent("/library/metadata/" + pk)}">Plex ↗</a>`);
+    const plexLink = brfilms.plexUrl(plex, f.id);
+    if (plexLink) links.push(`<a class="passo" target="_blank" rel="noopener" href="${esc(plexLink)}">Plex ↗</a>`);
     if (tmdbId) links.push(`<a class="passo" target="_blank" rel="noopener" href="https://www.themoviedb.org/movie/${tmdbId}">TMDB ↗</a>`);
     if (imdbId) links.push(`<a class="passo" target="_blank" rel="noopener" href="https://www.imdb.com/title/${esc(imdbId)}/">IMDb ↗</a>`);
     if (x.wd) links.push(`<a class="passo" target="_blank" rel="noopener" href="https://www.wikidata.org/wiki/${esc(x.wd)}">Wikidata ↗</a>`);
     $("#fi-links").innerHTML = links.join("");
     if (location.hash !== "#" + f.id) history.replaceState(null, "", location.pathname + location.search + "#" + f.id);   // caminho inteiro: o <base> do catálogo mandaria "#id" para a home
+    $("#ficha .compartilha").fecha?.();
     const o = ordem(), pos = o.indexOf(f.id);
     $(".ficha-contador").textContent = pos < 0 ? "" : `${fmt(pos + 1)} de ${fmt(o.length)}`;
     $(".ficha-ant").disabled = pos <= 0;

@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&display=swap">
-<link rel="stylesheet" href="assets/estilo.css?v=14">
+<link rel="stylesheet" href="assets/estilo.css?v=16">
 <script>document.documentElement.className = "pg-" + ((location.pathname.match(/\/(catalogo|numeros)\/?(index\.html)?$/) || [])[1] || "home");</script>
 </head>
 <body>
@@ -139,7 +139,16 @@
       <p class="rotulo" id="fi-ano"></p>
       <h2 id="fi-titulo"></h2>
     </div>
-    <button type="button" class="ficha-fechar" data-fecha aria-label="Fechar">×</button>
+    <div class="ficha-topo-acoes">
+      <div class="compartilha">
+        <button class="ficha-compartilhar" type="button" aria-haspopup="true" aria-expanded="false" title="Compartilhar"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5l6.8-4M8.6 13.5l6.8 4"/></svg><span>Compartilhar</span></button>
+        <div class="compartilha-painel" hidden>
+          <button type="button" class="compartilha-copiar">Copiar link</button>
+          <a data-rede="whatsapp" target="_blank" rel="noopener">WhatsApp</a><a data-rede="facebook" target="_blank" rel="noopener">Facebook</a><a data-rede="x" target="_blank" rel="noopener">X</a><a data-rede="bluesky" target="_blank" rel="noopener">Bluesky</a><a data-rede="email">E-mail</a>
+        </div>
+      </div>
+      <button type="button" class="ficha-fechar" data-fecha aria-label="Fechar">×</button>
+    </div>
   </div>
   <div class="ficha-conteudo">
     <div class="ficha-img" id="fi-poster"></div>
@@ -230,6 +239,7 @@
   </form>
 </dialog>
 
-<script src="assets/app.js?v=14"></script>
+<script src="assets/comum.js?v=1"></script>
+<script src="assets/app.js?v=15"></script>
 </body>
 </html>

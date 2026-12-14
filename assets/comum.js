@@ -1,0 +1,55 @@
+// brfilms — peças usadas na ficha (app.js) e na página de cada filme (filme.js)
+window.brfilms = (() => {
+  // botão Compartilhar (como no brstamps): painel do sistema quando existe (celular, Safari);
+  // senão, a lista com Copiar link e as redes. dados() -> {url, texto, img}
+  function compartilha(comp, dados) {
+    if (!comp) return;
+    const botao = comp.querySelector(".ficha-compartilhar"), painel = comp.querySelector(".compartilha-painel");
+    const copiar = comp.querySelector(".compartilha-copiar"), rotulo = copiar.textContent;
+    const abre = (sim) => { painel.hidden = !sim; botao.setAttribute("aria-expanded", String(sim)); };
+    comp.fecha = () => abre(false);
+    const atual = () => { const d = dados(); return d && { ...d, url: new URL(d.url, document.baseURI).href }; };
+    botao.addEventListener("click", async () => {
+      const d = atual();
+      if (!d) return;
+      if (navigator.share && matchMedia("(pointer: coarse)").matches) {
+        try { await navigator.share({ title: d.texto, url: d.url }); } catch (e) {}
+        return;
+      }
+      const u = encodeURIComponent(d.url), t = encodeURIComponent(d.texto);
+      const links = {
+        whatsapp: `https://wa.me/?text=${t}%20${u}`,
+        facebook: `https://www.facebook.com/sharer/sharer.php?u=${u}`,
+        x: `https://x.com/intent/post?text=${t}&url=${u}`,
+        bluesky: `https://bsky.app/intent/compose?text=${t}%20${u}`,
+        email: `mailto:?subject=${t}&body=${u}`,
+      };
+      painel.querySelectorAll("a[data-rede]").forEach((a) => { a.href = links[a.dataset.rede]; });
+      abre(painel.hidden);
+    });
+    copiar.addEventListener("click", async () => {
+      try { await navigator.clipboard.writeText(atual().url); copiar.textContent = "Link copiado"; } catch (e) {}
+      setTimeout(() => { copiar.textContent = rotulo; abre(false); }, 1200);
+    });
+    painel.addEventListener("click", (e) => { if (e.target.closest("a")) abre(false); });
+    document.addEventListener("click", (e) => { if (!painel.hidden && !comp.contains(e.target)) abre(false); });
+    comp.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && !painel.hidden) { e.preventDefault(); e.stopPropagation(); abre(false); botao.focus(); }
+    });
+  }
+
+  // link do Plex só aparece no aparelho marcado com ?plex=1 (e some com ?plex=0)
+  const p = new URLSearchParams(location.search).get("plex");
+  if (p === "1") localStorage.setItem("plex", "1");
+  if (p === "0") localStorage.removeItem("plex");
+  const temPlex = () => !!localStorage.getItem("plex");
+  // celular: o watch.plex.tv abre o app do Plex; computador (ou filme sem página lá): o app.plex.tv
+  function plexUrl(plex, id) {
+    const k = plex?.filmes?.[id];
+    if (!k) return null;
+    const slug = plex.watch?.[id];
+    if (slug && matchMedia("(pointer: coarse)").matches) return `https://watch.plex.tv/movie/${slug}`;
+    return `https://app.plex.tv/desktop/#!/server/${plex.servidor}/details?key=${encodeURIComponent("/library/metadata/" + k)}`;
+  }
+  return { compartilha, temPlex, plexUrl };
+})();
