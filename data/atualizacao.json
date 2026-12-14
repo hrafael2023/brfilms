@@ -1,6 +1,6 @@
 {
  "com_poster": 4260,
- "em": "2026-12-14T18:50:38+00:00",
+ "em": "2026-12-14T21:10:14+00:00",
  "fontes": {
   "imdb": 617,
   "ingresso": 50,
@@ -8,7 +8,7 @@
   "tmdb": 3408
  },
  "novos": [],
- "posteres_achados": 185,
- "removidos": 0,
- "total": 5184
+ "posteres_achados": 0,
+ "removidos": 1,
+ "total": 5183
 }
