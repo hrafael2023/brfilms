@@ -370,6 +370,35 @@ def procurar_imdb(f, imdb_conhecido=None):
     return None
 
 
+INGRESSO_API = "https://api-content.ingresso.com/v0/events/url-key/{}/partnership/home"
+
+
+def procurar_ingresso(f):
+    """Terceira opção: o cartaz do ingresso.com (filmes lançados ou relançados em cinema).
+    Só aceita filme brasileiro, de título igual, e do mesmo ano (±1) ou do mesmo diretor."""
+    base = slug(f["t"])
+    for chave in dict.fromkeys([base, f"{base}-{f['a']}" if f["a"] else base]):
+        try:
+            d = json.loads(baixar(INGRESSO_API.format(chave), {"Accept": "application/json"}, tentativas=2))
+        except Exception:  # noqa: BLE001  (404: não há página com esse endereço)
+            continue
+        if "brasil" not in norm(d.get("countryOrigin")):
+            continue
+        if max(parecido(f["t"], d.get("title")), parecido(f["t"], d.get("originalTitle"))) < 0.9:
+            continue
+        anos = {d.get("releaseYear")} | {int(str((d.get("premiereDate") or {}).get("year") or 0) or 0)}
+        ano_ok = f["a"] and any(a and abs(a - f["a"]) <= 1 for a in anos)
+        diretores = [x.strip() for x in re.split(r",| e ", d.get("director") or "") if x.strip()]
+        dir_ok = any(parecido(a, b) >= 0.85 for a in f["d"] for b in diretores)
+        if not (ano_ok or dir_ok):
+            continue
+        img = next((i["url"] for i in d.get("images") or [] if i.get("type") == "PosterPortrait"), None)
+        if img:
+            return {"u": img, "fonte": "ingresso", "ingresso": d.get("urlKey"), "tit": d.get("title"),
+                    "y": d.get("releaseYear"), "conf": 1.0 if ano_ok and dir_ok else 0.9}
+    return None
+
+
 def procurar(f):
     r, dados = procurar_tmdb(f)
     if not r:
@@ -378,6 +407,8 @@ def procurar(f):
             det = tmdb_pelo_imdb(r["imdb"])  # pôster do IMDb, dados do TMDB
             if det:
                 dados = ficha_tmdb(det)
+    if not r:
+        r = procurar_ingresso(f)
     return r, dados
 
 
@@ -401,6 +432,7 @@ def main():
     ap.add_argument("--sem-busca", action="store_true")
     ap.add_argument("--refazer", action="store_true", help="procura de novo todos os pôsteres automáticos")
     ap.add_argument("--paralelo", type=int, default=6)
+    ap.add_argument("--falhas", action="store_true", help="tenta já de novo os filmes sem pôster (sem esperar 30 dias)")
     ap.add_argument("--completar-dados", action="store_true", help="atualiza a ficha (elenco, equipe…) dos filmes já casados")
     args = ap.parse_args()
 
@@ -423,7 +455,7 @@ def main():
 
     posteres = {} if args.refazer else ler_json("posteres.json", {})
     dados = ler_json("dados.json", {})
-    falhas = {} if args.refazer else ler_json("posteres-falhas.json", {})
+    falhas = {} if args.refazer or args.falhas else ler_json("posteres-falhas.json", {})
     posteres = {k: v for k, v in posteres.items() if k in ids}
     dados = {k: v for k, v in dados.items() if k in ids}
     falhas = {k: v for k, v in falhas.items() if k in ids}
@@ -438,7 +470,7 @@ def main():
                 return True
 
         fila = [f for f in filmes if f["id"] not in posteres and (f["id"] not in falhas or vencida(f["id"]))][: args.limite]
-        print(f"Procurando {len(fila)} pôsteres (TMDB, depois IMDb)…", flush=True)
+        print(f"Procurando {len(fila)} pôsteres (TMDB, IMDb e ingresso.com)…", flush=True)
         with ThreadPoolExecutor(args.paralelo) as ex:
             for i, (f, (r, d)) in enumerate(zip(fila, ex.map(procurar, fila)), 1):
                 if d:
