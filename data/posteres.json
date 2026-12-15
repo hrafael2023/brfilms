@@ -23529,6 +23529,15 @@
   "u": "https://image.tmdb.org/t/p/w342/fMaSaWJlDHFzMgAd8cYWuYPYIJH.jpg",
   "y": 2022
  },
+ "nordeste-cordel-repente-e-cancao-1975": {
+  "conf": 1.0,
+  "fonte": "tmdb",
+  "imdb": "tt0307236",
+  "tit": "Nordeste: Cordel, Repente e Canção",
+  "tmdb": 333175,
+  "u": "https://image.tmdb.org/t/p/w342/LoIduXSEqTU4315AcweMb9dpYY.jpg",
+  "y": 1975
+ },
  "nordeste-sangrento-1963": {
   "conf": 1.0,
   "fonte": "letterboxd",
