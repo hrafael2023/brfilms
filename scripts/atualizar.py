@@ -144,6 +144,7 @@ def ler_planilha():
     cab = [c.strip().upper() for c in linhas[0]]
     i_ano, i_tit, i_dur, i_res = (cab.index(c) for c in ("ANO", "TITLE", "DURATION", "RESOLUTION"))
     i_dirs = [i for i, c in enumerate(cab) if c.startswith("DIRECTOR")]
+    i_merge = cab.index("MERGE") if "MERGE" in cab else None   # coluna M: filme em vários arquivos (tempos já somados)
     filmes, usados = [], {}
     for l in linhas[1:]:
         l += [""] * (len(cab) - len(l))
@@ -163,7 +164,10 @@ def ler_planilha():
                 fid = f"{base}-{n}"
                 n += 1
         usados[fid] = True
-        filmes.append({"id": fid, "t": titulo, "a": ano, "d": dirs, "m": minutos(l[i_dur]), "dur": l[i_dur].strip(), "r": l[i_res].strip()})
+        f = {"id": fid, "t": titulo, "a": ano, "d": dirs, "m": minutos(l[i_dur]), "dur": l[i_dur].strip(), "r": l[i_res].strip()}
+        if i_merge is not None and l[i_merge].upper() == "TRUE":
+            f["mg"] = True   # o plex.py liga ao primeiro arquivo
+        filmes.append(f)
     filmes.sort(key=lambda f: (f["a"] or 9999, norm(f["t"])))
     return filmes
 
