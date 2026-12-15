@@ -69,7 +69,8 @@
       porId.set(f.id, f);
     }
     novosIds = new Set(ultima.novos || []);
-    document.querySelector(`.menu [data-pg="${CATALOGO ? "catalogo" : NUMEROS ? "numeros" : "home"}"]`)?.setAttribute("aria-current", "page");
+    { const pg = CATALOGO ? "catalogo" : NUMEROS ? "numeros" : "home";
+      document.querySelectorAll(`.menu [data-pg="${pg}"], .menu-movel [data-pg="${pg}"]`).forEach((a) => a.setAttribute("aria-current", "page")); }
     document.title = CATALOGO ? "Catálogo · brfilms" : NUMEROS ? "Números · brfilms" : "brfilms · Filmografia Brasileira";
     if (CATALOGO) {
       montarFiltros();

@@ -1,5 +1,23 @@
 // brfilms — peças usadas na ficha (app.js) e na página de cada filme (filme.js)
 window.brfilms = (() => {
+  // ---------- topo: menu do celular e busca ----------
+  document.addEventListener("DOMContentLoaded", () => {
+    // menu do celular (<details>, como no brstamps): fecha ao tocar fora ou com Esc
+    const movel = document.querySelector(".menu-movel");
+    if (movel) {
+      document.addEventListener("click", (e) => { if (movel.open && !movel.contains(e.target)) movel.open = false; });
+      document.addEventListener("keydown", (e) => { if (e.key === "Escape") movel.open = false; });
+    }
+    // no catálogo, a busca do topo filtra na hora (espelha o campo da página); nas outras páginas, leva ao catálogo
+    const form = document.getElementById("busca-topo"), campo = document.getElementById("q-topo"), q = document.getElementById("q");
+    if (form && campo && q && document.documentElement.classList.contains("pg-catalogo")) {
+      campo.value = new URLSearchParams(location.search).get("q") || "";
+      campo.addEventListener("input", () => { q.value = campo.value; q.dispatchEvent(new Event("input")); });
+      q.addEventListener("input", (e) => { if (e.isTrusted) campo.value = q.value; });
+      form.addEventListener("submit", (e) => { e.preventDefault(); campo.blur(); });
+    }
+  });
+
   // ---------- Configurações (ícone no alto à direita, painel lateral), como no brstamps ----------
   document.addEventListener("DOMContentLoaded", () => {
     const painel = document.getElementById("ajustes"), abre = document.getElementById("ajustes-abre");
