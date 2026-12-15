@@ -1,6 +1,6 @@
 {
  "com_poster": 4443,
- "em": "2026-12-15T21:23:46+00:00",
+ "em": "2026-12-15T21:34:11+00:00",
  "fontes": {
   "embauba": 38,
   "imdb": 568,
@@ -10,21 +10,8 @@
   "tmdb": 2702,
   "vertentes": 7
  },
- "novos": [
-  "a-noite-2007",
-  "azul-2007",
-  "fulo-de-kuroyama-2007",
-  "um-raio-de-sol-2007",
-  "anymore-2008",
-  "cartaz-2008",
-  "casa-da-vovo-2008",
-  "la-fora-cantam-os-passarinhos-2008",
-  "vaidade-2009",
-  "perto-demais-2010",
-  "raimundo-dos-queijos-2010",
-  "supermemorias-2010"
- ],
- "posteres_achados": 1,
+ "novos": [],
+ "posteres_achados": 0,
  "removidos": 0,
  "total": 5183
 }
