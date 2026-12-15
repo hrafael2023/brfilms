@@ -144,6 +144,11 @@ def main():
         if i["pasta"]:
             por_pasta.setdefault(i["pasta"], []).append(i)
 
+    # itens que o Fix Match automático (plex_match.py) ligou: o título no Plex passa a ser o do catálogo dele
+    por_k = {i["k"]: i for i in itens}
+    arq_match = RAIZ / "data/plex-match.json"
+    do_match = {r["id"]: por_k.get(int(r["chave"])) for r in (json.loads(arq_match.read_text())["itens"] if arq_match.exists() else []) if r.get("aplicado")}
+
     saida, slugs, usados = {}, {}, set()
     for f in filmes:
         pp = por_pasta.get((norm(f["t"]), f.get("a"))) or []
@@ -154,6 +159,8 @@ def main():
         achado = pp[0] if len(pp) == 1 else None
         if f.get("mg") and pp and len({i["pnome"] for i in pp}) == 1:
             achado = primeiro_arquivo(pp)
+        if not achado:
+            achado = do_match.get(f["id"])
         imdb = (posteres.get(f["id"]) or {}).get("imdb")
         if not achado and imdb:
             achado = por_imdb.get(imdb)
