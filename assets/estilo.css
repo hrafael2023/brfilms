@@ -259,17 +259,24 @@ button, input, select { font: inherit; color: inherit; }
 .num:hover { background: var(--tile); }
 .num:hover .seta { color: var(--ink); transform: translate(3px, -50%); }
 @media (max-width: 760px) { .numeros { grid-template-columns: 1fr 1fr; } .num:nth-child(3) { border-left: 0; } .num:nth-child(n+3) { border-top: 1px solid var(--line); } }
-/* home como no brmusic: os números colados no box da abertura, com fontes menores */
-.capa.so-home { margin-bottom: 0; }
+/* home: números colados no box da abertura; altura total igual à do brstamps */
+.capa.so-home { margin: 16px 0 0; }
+.capa.so-home h1.h1-medio { line-height: .9; }
 .numeros.so-home { border-top: 0; }
-.so-home .num { padding: 20px 44px 18px 24px; }
-.so-home .num b { font-size: 30px; line-height: 1.1; }
-.so-home .num span { font-size: 14px; font-weight: 400; margin-top: 0; color: var(--ink-2); }
-.so-home .num small { font-size: 12px; }
-@media (max-width: 1024px), (pointer: coarse) and (max-width: 1366px) { .so-home .num b { font-size: 24px; } }
+.so-home .num { gap: 0; padding: 13px 40px 13px clamp(16px, 2.5vw, 28px); }
+.so-home .num b { font-size: 28px; line-height: 1.1; letter-spacing: -.03em; }
+.so-home .num span { font-size: 13px; font-weight: 600; margin-top: 2px; line-height: 1.3; color: var(--ink-2); }
+.so-home .num small { font-size: 12px; line-height: 1.3; }
 .so-home .busca-grande input { font-size: 16px; }
 .so-home .busca-grande button { font-size: 14px; }
-@media (max-width: 760px) { .so-home .num { padding: 16px 30px 16px 16px; } .so-home .num .seta { right: 12px; } }
+@media (max-width: 560px) {
+  .capa.so-home { padding: 24px 20px; }
+  .so-home .num { padding: 10px 24px 10px 12px; }
+  .so-home .num .seta { right: 10px; }
+  .so-home .num b { font-size: 20px; }
+  .so-home .num span { font-size: 12px; line-height: 1.25; margin-top: 3px; }
+  .so-home .num small { display: none; }
+}
 .secao-topo { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 0 0 16px; }
 .vazio { padding: 48px 0; text-align: center; color: var(--muted); }
 
