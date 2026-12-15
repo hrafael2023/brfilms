@@ -102,12 +102,18 @@ def procurar():
     usados = {x.get("guid") for x in itens if x.get("guid", "").startswith("plex://")}
     alvos = [x for x in itens if not x.get("guid", "").startswith("plex://") and por_chave.get(str(x["ratingKey"])) in filmes]
     print(f"{len(alvos)} itens sem correspondência ligados a filmes do catálogo", flush=True)
-    feito = {}
+    feito, guardados = {}, []
     if SAIDA.exists():
-        feito = {r["chave"]: r for r in json.loads(SAIDA.read_text())["itens"]}
-    res, cache_det = [], {}
+        anteriores = json.loads(SAIDA.read_text())["itens"]
+        feito = {r["chave"]: r for r in anteriores}
+        # o histórico dos matches aplicados ou desfeitos fica (o plex.py usa para ligar os filmes)
+        guardados = [r for r in anteriores if r.get("aplicado") or r.get("desfeito")]
+    res, cache_det = list(guardados), {}
+    ja = {r["chave"] for r in guardados}
     for n, x in enumerate(alvos, 1):
         k = str(x["ratingKey"])
+        if k in ja:
+            continue
         if k in feito:
             res.append(feito[k]); continue
         f = filmes[por_chave[k]]

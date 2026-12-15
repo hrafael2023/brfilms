@@ -22719,15 +22719,27 @@
    "titulo": "Ajude os Menor",
    "ano": 2025,
    "diretores": [
-    "Rafaela Camelo"
+    "Janderson Felipe",
+    "Lucas Litrento"
    ],
    "plex_titulo": "2025 Ajude Os Menor, De Rafaela Camelo",
-   "melhor": null,
-   "nivel": "duvidoso",
+   "melhor": {
+    "guid": "plex://movie/68b37afebf25740c28b967f7",
+    "nome": "Ajude Os Menor",
+    "ano": 2025,
+    "diretores": [
+     "Janderson Felipe",
+     "Lucas Litrento"
+    ],
+    "slug": "help-a-brother-out-2025",
+    "nivel": "certo"
+   },
+   "nivel": "certo",
    "primeiro": {
     "nome": "Ajude Os Menor",
     "ano": 2025
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212658",
@@ -28377,6 +28389,133 @@
    "primeiro": {
     "nome": "Zoom",
     "ano": 2016
+   },
+   "aplicado": true
+  },
+  {
+   "chave": "208140",
+   "id": "o-auto-da-compadecida-tv-1999",
+   "titulo": "O Auto da Compadecida (TV)",
+   "ano": 1999,
+   "diretores": [
+    "Guel Arraes"
+   ],
+   "plex_titulo": "1 O Testamento Da Cachorra-017",
+   "melhor": null,
+   "nivel": "duvidoso",
+   "primeiro": {
+    "nome": "O Auto da Compadecida",
+    "ano": 2000
+   }
+  },
+  {
+   "chave": "339478",
+   "id": "cosmococa-2-1973",
+   "titulo": "Cosmococa 2",
+   "ano": 1973,
+   "diretores": [
+    "Hélio Oiticica",
+    "Neville de Almeida"
+   ],
+   "plex_titulo": "Cosmococa 2 (1973) - Experimental - Dir_ Neville De Almeida E Hélio Oiticica",
+   "melhor": null,
+   "nivel": "duvidoso",
+   "primeiro": {
+    "nome": "Cosmococa",
+    "ano": 1973
+   }
+  },
+  {
+   "chave": "339481",
+   "id": "cosmococa-5-1973",
+   "titulo": "Cosmococa 5",
+   "ano": 1973,
+   "diretores": [
+    "Hélio Oiticica",
+    "Neville de Almeida"
+   ],
+   "plex_titulo": "Cosmococa 5 (1973) - Experimental - Dir_ Neville De Almeida E Hélio Oiticica",
+   "melhor": null,
+   "nivel": "duvidoso",
+   "primeiro": {
+    "nome": "Cosmococa",
+    "ano": 1973
+   }
+  },
+  {
+   "chave": "339479",
+   "id": "cosmococa-3-1973",
+   "titulo": "Cosmococa 3",
+   "ano": 1973,
+   "diretores": [
+    "Hélio Oiticica",
+    "Neville de Almeida"
+   ],
+   "plex_titulo": "COSMOCOCA_3_(1973)_Experimental_dir_Neville_de_Almeida_e_Hélio_Oiticica",
+   "melhor": null,
+   "nivel": "duvidoso",
+   "primeiro": {
+    "nome": "Cosmococa",
+    "ano": 1973
+   }
+  },
+  {
+   "chave": "339480",
+   "id": "cosmococa-4-1973",
+   "titulo": "Cosmococa 4",
+   "ano": 1973,
+   "diretores": [
+    "Hélio Oiticica",
+    "Neville de Almeida"
+   ],
+   "plex_titulo": "COSMOCOCA_4_(1973)_Experimental_dir_Neville_de_Almeida_e_Helio_Hoiticica",
+   "melhor": null,
+   "nivel": "duvidoso",
+   "primeiro": {
+    "nome": "Cosmococa",
+    "ano": 1973
+   }
+  },
+  {
+   "chave": "209061",
+   "id": "festa-do-divino-espirito-santo-paraty-rj-1975",
+   "titulo": "Festa do Divino Espírito Santo, Paraty, RJ",
+   "ano": 1975,
+   "diretores": [
+    "José Almeida Mauro",
+    "Paulo Jorge de Souza"
+   ],
+   "plex_titulo": "Festa do Divino Espírito Santo - Paraty, RJ (1975, dir. José Almeida Mauro e Paulo Jorge de Souza) [wbqaEe31fI8]",
+   "melhor": null,
+   "nivel": "duvidoso",
+   "primeiro": {
+    "nome": "Festa do Divino Espírito Santo",
+    "ano": 1975
+   }
+  },
+  {
+   "chave": "339483",
+   "id": "kuarup-1963",
+   "titulo": "Kuarup",
+   "ano": 1963,
+   "diretores": [
+    "Heinz Forthmann"
+   ],
+   "plex_titulo": "Kuarup",
+   "melhor": {
+    "guid": "plex://movie/5d776efdfb0d55001f5d5462",
+    "nome": "Kuarup",
+    "ano": 1963,
+    "diretores": [
+     "Heinz Forthmann"
+    ],
+    "slug": "kuarup-1963",
+    "nivel": "certo"
+   },
+   "nivel": "certo",
+   "primeiro": {
+    "nome": "Kuarup",
+    "ano": 1963
    },
    "aplicado": true
   }
