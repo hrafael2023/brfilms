@@ -91,6 +91,8 @@ def gerar_filmes():
     topo = re.sub(r'\s*<button type="button" class="icone-btn" id="atualizar-abre".*?</button>', "", topo, flags=re.S)
     css = re.search(r'assets/estilo\.css\?v=\d+', base).group(0)
     comum = re.search(r'assets/comum\.js\?v=\d+', base).group(0)
+    gaveta = re.search(r'<dialog class="gaveta" id="ajustes".*?</dialog>', base, re.S).group(0)
+    tema = re.search(r'<script>\(function\(\)\{try\{if\(localStorage\.getItem\("brfilms-tema"\).*?</script>', base).group(0)
     comp = re.search(r'<div class="compartilha">.*?</div>\s*</div>', base, re.S).group(0)
     filmes, auto, manuais, extras = (_ler("filmes.json", []), _ler("posteres.json", {}),
                                      _ler("posteres-manuais.json", {}), _ler("dados.json", {}))
@@ -156,6 +158,7 @@ def gerar_filmes():
 <meta property="og:image:alt" content="{e('Pôster de ' + t if og else 'brfilms')}">
 <meta name="twitter:card" content="{'summary' if og else 'summary_large_image'}">
 <link rel="icon" href="assets/logo-pb.svg" type="image/svg+xml">
+{tema}
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="assets/icones/apple-touch-icon.png">
 <meta name="theme-color" content="#ffffff">
@@ -184,6 +187,7 @@ def gerar_filmes():
     </div>
   </article>
 </main>
+{gaveta}
 <script src="{comum}"></script>
 <script src="assets/filme.js?v=2"></script>
 </body>

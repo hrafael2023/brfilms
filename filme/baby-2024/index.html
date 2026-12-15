@@ -18,13 +18,14 @@
 <meta property="og:image:alt" content="Pôster de Baby">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="assets/logo-pb.svg" type="image/svg+xml">
+<script>(function(){try{if(localStorage.getItem("brfilms-tema")==="escuro")document.documentElement.dataset.tema="escuro"}catch(e){}})()</script>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="assets/icones/apple-touch-icon.png">
 <meta name="theme-color" content="#ffffff">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&display=swap">
-<link rel="stylesheet" href="assets/estilo.css?v=21">
+<link rel="stylesheet" href="assets/estilo.css?v=23">
 </head>
 <body>
 <header class="topo"><div class="wrap">
@@ -36,6 +37,7 @@
   <button type="button" class="icone-btn instalar" id="instalar" hidden title="Instalar o brfilms como app" aria-label="Instalar o brfilms como app">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Instalar</span>
   </button>
+  <button type="button" class="ajustes-btn" id="ajustes-abre" aria-label="Configurações" aria-haspopup="dialog" aria-expanded="false" title="Configurações"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></button>
 </div></header>
 
 <main class="wrap">
@@ -61,7 +63,29 @@
     </div>
   </article>
 </main>
-<script src="assets/comum.js?v=4"></script>
+<dialog class="gaveta" id="ajustes" aria-labelledby="ajustes-titulo">
+  <div class="gaveta-topo">
+    <b id="ajustes-titulo">Configurações</b>
+    <button type="button" class="ajustes-btn" id="ajustes-x" aria-label="Fechar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  </div>
+  <div class="gaveta-itens">
+    <button type="button" class="gv-item" id="f-sem" role="switch" aria-checked="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18"/><path d="M5 3l14 18" stroke-dasharray="2 2"/></svg>
+      <span><b>Sem pôster</b><small>Mostra só os filmes que ainda não têm pôster</small></span>
+      <i class="liga" aria-hidden="true"></i>
+    </button>
+    <button type="button" class="gv-item" id="atualizar-abre">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.6-4.5M4 4v4h4M4 13a8 8 0 0 0 14.6 4.5M20 20v-4h-4"/></svg>
+      <span><b>Atualizar</b><small>Lê a planilha de novo e atualiza o catálogo (administrador)</small></span>
+    </button>
+  </div>
+  <button type="button" class="gv-item gaveta-tema" id="aj-tema" role="switch" aria-checked="false">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+    <span><b>Modo escuro</b><small>Deixa o fundo do site escuro</small></span>
+    <i class="liga" aria-hidden="true"></i>
+  </button>
+</dialog>
+<script src="assets/comum.js?v=5"></script>
 <script src="assets/filme.js?v=2"></script>
 </body>
 </html>

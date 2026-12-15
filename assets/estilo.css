@@ -486,3 +486,96 @@ main.wrap { padding-bottom: calc(clamp(48px, 6vw, 80px) + env(safe-area-inset-bo
   .anos-in { min-width: 900px; }
   .anos-rolagem { margin: 0 -24px; padding: 0 24px 6px; }
 }
+
+/* ---------- Configurações: ícone no alto à direita + painel lateral (copiado do brstamps) */
+.ajustes-btn {
+  width: 40px; height: 40px; flex: 0 0 auto; display: grid; place-items: center; padding: 0;
+  border: 1px solid var(--line); background: var(--paper); color: var(--ink); cursor: pointer;
+}
+.ajustes-btn:hover { border-color: var(--ink); }
+.ajustes-btn svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.gaveta {
+  position: fixed; inset: 0 0 0 auto; margin: 0; height: 100%; max-height: none; width: min(340px, 88vw);
+  padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom); border: 0; border-left: 1px solid var(--line);
+  background: var(--paper); color: var(--ink); box-shadow: -18px 0 50px rgba(10, 20, 15, .16);
+}
+.gaveta[open] { display: flex; flex-direction: column; animation: gaveta-entra .24s cubic-bezier(.2, .8, .2, 1); }
+.gaveta::backdrop { background: rgba(15, 23, 22, .4); }
+@keyframes gaveta-entra { from { transform: translateX(100%); } to { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .gaveta[open] { animation: none; } }
+.gaveta-topo { display: flex; align-items: center; justify-content: space-between; padding: 16px 16px 12px 22px; border-bottom: 1px solid var(--line); }
+.gaveta-topo b { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .14em; color: var(--muted); }
+.gaveta-topo .ajustes-btn { width: 34px; height: 34px; }
+.gaveta-itens { display: flex; flex-direction: column; overflow-y: auto; }
+.gv-item {
+  display: flex; align-items: center; gap: 14px; width: 100%; padding: 15px 22px; border: 0; border-bottom: 1px solid var(--line);
+  background: none; color: var(--ink); text-align: left; cursor: pointer; font: inherit;
+}
+.gv-item:hover { background: var(--tile); }
+.gv-item:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+.gv-item > svg { width: 20px; height: 20px; flex: 0 0 auto; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linejoin: round; color: var(--ink-2); }
+.gv-item > span { display: grid; gap: 2px; min-width: 0; flex: 1; }
+.gv-item b { font-size: 15px; font-weight: 600; }
+.gv-item small { font-size: 12.5px; color: var(--muted); }
+.gv-item b { display: flex; align-items: center; gap: 6px; }
+.gv-info { display: inline-flex; width: 26px; height: 26px; margin: -4px 0; align-items: center; justify-content: center; border-radius: 50%; color: var(--muted); }
+.gv-info:hover { color: var(--ink); background: var(--line); }
+.gv-info:focus-visible { outline: 2px solid var(--ink); outline-offset: 0; }
+.gv-info svg { width: 17px; height: 17px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+.gv-item .liga { position: relative; width: 38px; height: 22px; flex: 0 0 auto; border-radius: 99px; background: var(--line); transition: background .2s; }
+.gv-item .liga::after {
+  content: ""; position: absolute; top: 3px; left: 3px; width: 16px; height: 16px; border-radius: 50%;
+  background: var(--paper); box-shadow: 0 1px 2px rgba(0, 0, 0, .25); transition: transform .2s;
+}
+.gv-item[aria-checked="true"] .liga { background: var(--ink); }
+.gv-item[aria-checked="true"] .liga::after { transform: translateX(16px); }
+.gaveta-pe { margin: auto 0 0; padding: 16px 22px calc(16px + env(safe-area-inset-bottom)); border-top: 1px solid var(--line); font-size: 12.5px; color: var(--muted); }
+.gaveta-pe b { color: var(--ink); font-weight: 600; font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 12px; }
+.gaveta-tema { margin-top: auto; border-top: 1px solid var(--line); border-bottom: 0; }
+.topo .ajustes-btn { margin-left: auto; }
+.instalar:not([hidden]) + .ajustes-btn { margin-left: 8px; }
+.gv-item > svg { stroke-linecap: round; }
+
+/* ---------- tema escuro: html[data-tema="escuro"], ligado pela chave Modo escuro das Configurações (como no brstamps) ---------- */
+:root[data-tema="escuro"] {
+  color-scheme: dark;
+  --ink: #e9ecea;
+  --ink-2: #c3cac7;
+  --muted: #8e9894;
+  --line: #2b3330;
+  --paper: #111715;
+  --tile: #1a211f;
+  --tile-2: #222a27;
+  --accent: #5fc9a0;
+  --accent-soft: #19302a;
+  --topo: rgba(17, 23, 21, .9);
+  --placeholder: #66706c;
+  --sombra: rgba(0, 0, 0, .55);
+  --sombra-painel: rgba(0, 0, 0, .45);
+}
+:root[data-tema="escuro"] dialog.ficha::backdrop, :root[data-tema="escuro"] dialog::backdrop { background: rgba(0, 0, 0, .7); }
+:root[data-tema="escuro"] .gaveta::backdrop { background: rgba(0, 0, 0, .55); }
+:root[data-tema="escuro"] .poster { box-shadow: 0 4px 12px rgba(0, 0, 0, .5); }
+:root[data-tema="escuro"] .poster.falta { border-color: #3a4440; }
+:root[data-tema="escuro"] .paginas button[aria-current],
+:root[data-tema="escuro"] .btn,
+:root[data-tema="escuro"] .dica { color: var(--paper); }
+:root[data-tema="escuro"] .grafico .alvo:hover + .barra, :root[data-tema="escuro"] .grafico g.ativo .barra { fill: #8ee0bf; }
+:root[data-tema="escuro"] .grafico .ponto { stroke: var(--paper); }
+:root[data-tema="escuro"] .ed-msg.erro { color: #ff8a78; }
+:root[data-tema="escuro"] .assistir:hover { background: #fff; }
+/* logo: o quadro preto ganha um contorno claro para não sumir no fundo escuro */
+:root[data-tema="escuro"] .marca-icone rect { stroke: #e9ecea; stroke-width: 1.2; }
+/* setas e lupas em SVG: versão clara no tema escuro */
+:root[data-tema="escuro"] .filtros-busca input { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e9ecea' stroke-width='2'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E"); }
+:root[data-tema="escuro"] .filtros-campos select { background: no-repeat right 4px center / 14px
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e9ecea' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E"); }
+:root[data-tema="escuro"] .combo-botao { background: no-repeat right 4px center / 14px
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e9ecea' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E"); }
+:root[data-tema="escuro"] .ordenar select, :root[data-tema="escuro"] .ordenar .combo-botao { background: no-repeat right 2px center / 14px
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e9ecea' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E"); }
+:root[data-tema="escuro"] .busca-grande input { background: var(--paper) no-repeat 22px 50% / 20px
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e9ecea' stroke-width='2'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E"); }
+/* home: botão Buscar na cor do fim do gradiente do título (como no brstamps) */
+:root[data-tema="escuro"] .busca-grande button { background: #f7931e; color: #111715; }
+:root[data-tema="escuro"] .busca-grande button:hover { background: #ffa53a; }

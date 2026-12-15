@@ -1,5 +1,35 @@
 // brfilms — peças usadas na ficha (app.js) e na página de cada filme (filme.js)
 window.brfilms = (() => {
+  // ---------- Configurações (ícone no alto à direita, painel lateral), como no brstamps ----------
+  document.addEventListener("DOMContentLoaded", () => {
+    const painel = document.getElementById("ajustes"), abre = document.getElementById("ajustes-abre");
+    if (!painel || !abre) return;
+    abre.addEventListener("click", () => { painel.showModal(); abre.setAttribute("aria-expanded", "true"); });
+    painel.addEventListener("close", () => abre.setAttribute("aria-expanded", "false"));
+    document.getElementById("ajustes-x").addEventListener("click", () => painel.close());
+    // clique no fundo escuro (fora do painel) fecha; a área vazia do próprio painel, não
+    painel.addEventListener("click", (e) => {
+      if (e.target !== painel) return;
+      const r = painel.getBoundingClientRect();
+      if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) painel.close();
+    });
+    // modo escuro: o padrão é sempre o claro (mesmo com o sistema no escuro); só liga pela chave, e a escolha fica salva
+    const chave = document.getElementById("aj-tema"), raiz = document.documentElement;
+    const mostra = () => chave.setAttribute("aria-checked", String(raiz.dataset.tema === "escuro"));
+    chave.addEventListener("click", () => {
+      const escuro = raiz.dataset.tema !== "escuro";
+      if (escuro) raiz.dataset.tema = "escuro"; else delete raiz.dataset.tema;
+      try { localStorage.setItem("brfilms-tema", escuro ? "escuro" : "claro"); } catch (e) {}
+      mostra();
+    });
+    mostra();
+    // página de filme (sem app.js): Sem pôster abre o catálogo filtrado; Atualizar só no app
+    if (!window.brfilmsApp) {
+      document.getElementById("f-sem")?.addEventListener("click", () => { location.href = "catalogo/?sem=1"; });
+      document.getElementById("atualizar-abre")?.remove();
+    }
+  });
+
   // ---------- app instalável (PWA, como no Music BR) ----------
   if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));
   // o navegador avisa quando dá para instalar: mostra o botão "Instalar" no topo

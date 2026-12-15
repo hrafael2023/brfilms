@@ -1,6 +1,7 @@
 /* brfilms — catálogo: busca, filtros (ano, direção, metragem), ficha e troca de pôster. */
 (() => {
   "use strict";
+  window.brfilmsApp = true;   // comum.js: aqui há o Atualizar e o filtro Sem pôster
   const $ = (s) => document.querySelector(s);
   const REPO = "hrafael2023/brfilms";
   const ARQ_MANUAIS = "data/posteres-manuais.json";
@@ -521,7 +522,13 @@
   $("#f-metragem").addEventListener("change", (e) => { estado.metragem = e.target.value; aplicar(); });
   $("#f-genero").addEventListener("change", (e) => { estado.genero = e.target.value; aplicar(); });
   $("#ordem").addEventListener("change", (e) => { estado.ordem = e.target.value; aplicar(); });
-  $("#f-sem").addEventListener("click", (e) => { estado.sem = !estado.sem; e.currentTarget.setAttribute("aria-checked", String(estado.sem)); aplicar(); });
+  // Sem pôster (Configurações): no catálogo filtra na hora; nas outras páginas abre o catálogo filtrado
+  $("#f-sem").addEventListener("click", (e) => {
+    estado.sem = !estado.sem;
+    e.currentTarget.setAttribute("aria-checked", String(estado.sem));
+    if (!document.documentElement.classList.contains("pg-catalogo")) { location.href = estado.sem ? "catalogo/?sem=1" : "catalogo/"; return; }
+    aplicar();
+  });
   $("#f-diretor").addEventListener("change", (e) => { estado.diretor = e.target.value; aplicar(); });
   function definirDiretor(v) { estado.diretor = v; $("#f-diretor").value = v; aplicar(); }
   // × dos campos: volta para "Todos"
@@ -839,6 +846,7 @@
     return r;
   }
   $("#atualizar-abre").addEventListener("click", () => {
+    $("#ajustes").close();
     $("#at-token-box").hidden = !!tokenGH();
     mensagemEd("", "", "#at-msg");
     $("#dlg-atualizar").showModal();
