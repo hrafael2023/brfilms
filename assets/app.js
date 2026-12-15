@@ -83,28 +83,54 @@
 
   function montarFiltros() {
     const anos = [...new Set(filmes.map((f) => f.a).filter(Boolean))].sort((a, b) => a - b);
-    const decadas = new Map();
-    for (const a of anos) { const d = Math.floor(a / 10) * 10; if (!decadas.has(d)) decadas.set(d, []); decadas.get(d).push(a); }
-    const contaAno = new Map(); for (const f of filmes) contaAno.set(f.a, (contaAno.get(f.a) || 0) + 1);
-    let h = "";
-    for (const [d, lst] of decadas) {
-      const n = lst.reduce((s, a) => s + contaAno.get(a), 0);
-      h += `<optgroup label="Anos ${d}"><option value="${d}s">Anos ${d} — todos (${fmt(n)})</option>${lst.map((a) => `<option value="${a}">${a} (${contaAno.get(a)})</option>`).join("")}</optgroup>`;
-    }
-    $("#f-ano").insertAdjacentHTML("beforeend", h);
-    const conta = new Map();
-    for (const f of filmes) for (const d of f.d) conta.set(d, (conta.get(d) || 0) + 1);
-    $("#f-diretor").insertAdjacentHTML("beforeend", [...conta].sort((a, b) => a[0].localeCompare(b[0], "pt")).map(([d, n]) => `<option value="${esc(d)}">${esc(d)} (${n})</option>`).join(""));
-    // Gênero (do TMDB): nome e quantidade
-    const gens = new Map();
-    for (const f of filmes) for (const g of f.g || []) gens.set(g, (gens.get(g) || 0) + 1);
-    $("#f-genero").insertAdjacentHTML("beforeend", [...gens].sort((a, b) => a[0].localeCompare(b[0], "pt")).map(([g, n]) => `<option value="${esc(g)}">${esc(g)} (${fmt(n)})</option>`).join(""));
-    // Metragem: nome e quantidade, como Ano e Direção
-    for (const o of $("#f-metragem").options) if (o.value) o.textContent = `${NOME_METRAGEM[o.value]} (${fmt(filmes.filter((f) => f.k === o.value).length)})`;
+    const conta = new Set(); for (const f of filmes) for (const d of f.d) conta.add(d);
+    poeOpcoes(() => true);
     const comPoster = filmes.filter((f) => poster(f)).length;
     const ini = anos[0], fim = anos[anos.length - 1];
     $("#rotulo").textContent = `Catálogo · ${ini}–${fim}`;
     $("#sub").textContent = `Filmes brasileiros de ${fmt(conta.size)} diretores. ${fmt(comPoster)} com pôster.`;
+  }
+
+  // ---------- filtros contextuais (como no brstamps) ----------
+  // Cada filtro só oferece o que existe com os OUTROS filtros aplicados, com a contagem certa.
+  // A opção escolhida fica sempre na lista (mesmo com 0), para dar para trocar ou limpar.
+  function poeOpcoes(passa) {
+    const contaAno = new Map(), contaDir = new Map(), contaGen = new Map(), contaMet = new Map();
+    for (const f of filmes) {
+      if (f.a && passa(f, "ano")) contaAno.set(f.a, (contaAno.get(f.a) || 0) + 1);
+      if (passa(f, "diretor")) for (const d of f.d) contaDir.set(d, (contaDir.get(d) || 0) + 1);
+      if (passa(f, "genero")) for (const g of f.g || []) contaGen.set(g, (contaGen.get(g) || 0) + 1);
+      if (f.k && passa(f, "metragem")) contaMet.set(f.k, (contaMet.get(f.k) || 0) + 1);
+    }
+    // Ano: agrupado por década, com "Anos 19x0 — todos"
+    const selAno = $("#f-ano"), atualAno = estado.ano;
+    const decadas = new Map();
+    for (const a of [...contaAno.keys()].sort((x, y) => x - y)) { const d = Math.floor(a / 10) * 10; if (!decadas.has(d)) decadas.set(d, []); decadas.get(d).push(a); }
+    if (/^\d{4}s$/.test(atualAno) && !decadas.has(+atualAno.slice(0, 4))) decadas.set(+atualAno.slice(0, 4), []);
+    if (/^\d{4}$/.test(atualAno) && !contaAno.has(+atualAno)) {
+      const d = Math.floor(atualAno / 10) * 10; if (!decadas.has(d)) decadas.set(d, []); decadas.get(d).push(+atualAno);
+    }
+    let h = `<option value="">Todos</option>`;
+    for (const [d, lst] of [...decadas].sort((x, y) => x[0] - y[0])) {
+      const n = lst.reduce((t, a) => t + (contaAno.get(a) || 0), 0);
+      h += `<optgroup label="Anos ${d}"><option value="${d}s">Anos ${d} — todos (${fmt(n)})</option>${lst.sort((x, y) => x - y).map((a) => `<option value="${a}">${a} (${fmt(contaAno.get(a) || 0)})</option>`).join("")}</optgroup>`;
+    }
+    trocaOpcoes(selAno, h, atualAno);
+    const lista_ = (mapa, atual) => {
+      if (atual && !mapa.has(atual)) mapa.set(atual, 0);
+      return [...mapa].sort((x, y) => x[0].localeCompare(y[0], "pt")).map(([v, n]) => `<option value="${esc(v)}">${esc(v)} (${fmt(n)})</option>`).join("");
+    };
+    trocaOpcoes($("#f-diretor"), `<option value="">Todos</option>` + lista_(contaDir, estado.diretor), estado.diretor);
+    trocaOpcoes($("#f-genero"), `<option value="">Todos</option>` + lista_(contaGen, estado.genero), estado.genero);
+    const mets = ["curta", "media", "longa"].filter((k) => contaMet.has(k) || k === estado.metragem);
+    trocaOpcoes($("#f-metragem"), `<option value="">Todas</option>` + mets.map((k) => `<option value="${k}">${NOME_METRAGEM[k]} (${fmt(contaMet.get(k) || 0)})</option>`).join(""), estado.metragem);
+  }
+  function trocaOpcoes(sel, html, valor) {
+    if (sel.dataset.html === html) return;
+    sel.dataset.html = html;
+    sel.innerHTML = html;
+    sel.value = valor;
+    sel.dispatchEvent(new Event("opcoes"));   // a caixa de opções (computador) se atualiza
   }
 
   // ---------- caixas de opções (como no brstamps) ----------
@@ -131,7 +157,10 @@
       sel.after(caixa);
       const botao = caixa.querySelector(".combo-botao"), painel = caixa.querySelector(".combo-painel");
       const filtro = caixa.querySelector(".combo-filtro"), lista = caixa.querySelector(".combo-lista");
-      const opcoes = [...sel.options].map((o) => ({ v: o.value, t: o.textContent, n: norm(o.textContent) }));
+      let opcoes = [];
+      const leOpcoes = () => { opcoes = [...sel.options].map((o) => ({ v: o.value, t: o.textContent, n: norm(o.textContent) })); };
+      leOpcoes();
+      sel.addEventListener("opcoes", () => { leOpcoes(); mostra(); if (!painel.hidden) desenhaLista(); });
       mostra = () => {
         marcaValor();
         const o = sel.options[sel.selectedIndex];
@@ -216,15 +245,17 @@
     const dir = norm(estado.diretor);
     const dec = /^\d{4}s$/.test(estado.ano) ? +estado.ano.slice(0, 4) : null;
     const ano = !dec && estado.ano ? +estado.ano : null;
-    lista = filmes.filter((f) =>
-      (!dec || (f.a >= dec && f.a < dec + 10)) &&
-      (!ano || f.a === ano) &&
-      (!dir || f.d.some((d) => norm(d) === dir)) &&
-      (!estado.metragem || f.k === estado.metragem) &&
-      (!estado.genero || (f.g || []).includes(estado.genero)) &&
+    // passa(f, menos): o filme passa em todos os filtros, menos o indicado (para os filtros contextuais)
+    const passa = (f, menos) =>
+      (menos === "ano" || ((!dec || (f.a >= dec && f.a < dec + 10)) && (!ano || f.a === ano))) &&
+      (menos === "diretor" || !dir || f.d.some((d) => norm(d) === dir)) &&
+      (menos === "metragem" || !estado.metragem || f.k === estado.metragem) &&
+      (menos === "genero" || !estado.genero || (f.g || []).includes(estado.genero)) &&
       (!estado.sem || !poster(f)) &&
       (!estado.novos || novosIds.has(f.id)) &&
-      termos.every((t) => f.n.includes(t)));
+      termos.every((t) => f.n.includes(t));
+    lista = filmes.filter((f) => passa(f));
+    poeOpcoes(passa);
     const titulo = (a, b) => norm(a.t).localeCompare(norm(b.t));
     const ord = {
       // últimos adicionados; no mesmo dia, o filme mais recente primeiro
@@ -248,6 +279,7 @@
     const filtrado = estado.q || estado.ano || estado.diretor || estado.genero || estado.metragem || estado.sem || estado.novos;
     $("#limpar").hidden = !filtrado;
     $("#titulo").classList.toggle("com-filtros", !!filtrado);
+    $("#sub").hidden = !!filtrado;   // com filtro, só o título (que já diz o recorte)
     if (!filtrado) { $("#titulo").textContent = `Todos os ${fmt(filmes.length)} filmes`; return; }
     const n = lista.length;
     const partes = [];
