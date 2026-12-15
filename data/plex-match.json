@@ -55,7 +55,8 @@
    "primeiro": {
     "nome": "Documentário",
     "ano": 1966
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213201",
@@ -80,7 +81,8 @@
    "primeiro": {
     "nome": "24 Horas",
     "ano": 1987
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208057",
@@ -121,7 +123,8 @@
    "primeiro": {
     "nome": "Mato Eles?",
     "ano": 1983
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "336626",
@@ -146,7 +149,8 @@
    "primeiro": {
     "nome": "Estado Itinerante",
     "ano": 2016
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211455",
@@ -219,7 +223,8 @@
    "primeiro": {
     "nome": "Henrique Oswald",
     "ano": 1942
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208297",
@@ -244,7 +249,8 @@
    "primeiro": {
     "nome": "Barão do Rio Branco",
     "ano": 1945
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208317",
@@ -333,7 +339,8 @@
    "primeiro": {
     "nome": "Alberto Nepomuceno",
     "ano": 1950
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208335",
@@ -358,7 +365,8 @@
    "primeiro": {
     "nome": "Aviso aos Navegantes",
     "ano": 1950
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208345",
@@ -396,7 +404,8 @@
    "primeiro": {
     "nome": "O Comprador de Fazendas",
     "ano": 1951
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208350",
@@ -421,7 +430,8 @@
    "primeiro": {
     "nome": "Presença de Anita",
     "ano": 1951
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208357",
@@ -462,7 +472,8 @@
    "primeiro": {
     "nome": "O Canto do Mar",
     "ano": 1953
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208370",
@@ -487,7 +498,8 @@
    "primeiro": {
     "nome": "Esquina da Ilusão",
     "ano": 1953
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208377",
@@ -544,7 +556,8 @@
    "primeiro": {
     "nome": "Ana",
     "ano": 1955
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "339100",
@@ -569,7 +582,8 @@
    "primeiro": {
     "nome": "Com Água na Boca",
     "ano": 1956
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208408",
@@ -594,7 +608,8 @@
    "primeiro": {
     "nome": "O João de Barro",
     "ano": 1956
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208412",
@@ -619,7 +634,8 @@
    "primeiro": {
     "nome": "Sai de Baixo",
     "ano": 1956
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208416",
@@ -644,7 +660,8 @@
    "primeiro": {
     "nome": "Belo Horizonte",
     "ano": 1958
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "339099",
@@ -669,7 +686,8 @@
    "primeiro": {
     "nome": "De Pernas Pro Ar",
     "ano": 1957
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "339098",
@@ -694,7 +712,8 @@
    "primeiro": {
     "nome": "Metido a Bacana",
     "ano": 1957
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "339097",
@@ -719,7 +738,8 @@
    "primeiro": {
     "nome": "...E o Bicho Não Deu",
     "ano": 1958
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208432",
@@ -760,7 +780,8 @@
    "primeiro": {
     "nome": "Estranho Encontro",
     "ano": 1958
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208437",
@@ -785,7 +806,8 @@
    "primeiro": {
     "nome": "No Mundo da Lua",
     "ano": 1958
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208445",
@@ -810,7 +832,8 @@
    "primeiro": {
     "nome": "São João Del Rei",
     "ano": 1958
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208454",
@@ -835,7 +858,8 @@
    "primeiro": {
     "nome": "Fronteiras do Inferno",
     "ano": 1959
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "339096",
@@ -860,7 +884,8 @@
    "primeiro": {
     "nome": "Mulheres à Vista",
     "ano": 1959
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208461",
@@ -901,7 +926,8 @@
    "primeiro": {
     "nome": "Bahia de Todos os Santos",
     "ano": 1961
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208474",
@@ -942,7 +968,8 @@
    "primeiro": {
     "nome": "Jeca Tatu",
     "ano": 1959
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208478",
@@ -967,7 +994,8 @@
    "primeiro": {
     "nome": "Na Garganta do Diabo",
     "ano": 1960
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "339095",
@@ -992,7 +1020,8 @@
    "primeiro": {
     "nome": "O Dono da Bola",
     "ano": 1961
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "339094",
@@ -1017,7 +1046,8 @@
    "primeiro": {
     "nome": "Um Candango na Belacap",
     "ano": 1961
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208485",
@@ -1042,7 +1072,8 @@
    "primeiro": {
     "nome": "A Ilha",
     "ano": 1963
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208488",
@@ -1067,7 +1098,8 @@
    "primeiro": {
     "nome": "Bom Mesmo É Carnaval",
     "ano": 1962
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208494",
@@ -1124,7 +1156,8 @@
    "primeiro": {
     "nome": "Marimbás",
     "ano": 1963
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208512",
@@ -1149,7 +1182,8 @@
    "primeiro": {
     "nome": "Nordeste Sangrento",
     "ano": 1963
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208513",
@@ -1174,7 +1208,8 @@
    "primeiro": {
     "nome": "O Cabeleira",
     "ano": 1963
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208518",
@@ -1231,7 +1266,8 @@
    "primeiro": {
     "nome": "O Lamparina",
     "ano": 1964
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208523",
@@ -1290,7 +1326,8 @@
    "primeiro": {
     "nome": "Grande Sertão",
     "ano": 1965
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208535",
@@ -1315,7 +1352,8 @@
    "primeiro": {
     "nome": "Menino de Engenho",
     "ano": 1965
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208541",
@@ -1340,7 +1378,8 @@
    "primeiro": {
     "nome": "Vereda da Salvação",
     "ano": 1965
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208559",
@@ -1369,7 +1408,8 @@
    "primeiro": {
     "nome": "O Diabo de Vila Velha",
     "ano": 1966
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208563",
@@ -1427,7 +1467,8 @@
    "primeiro": {
     "nome": "Uma Alegria Selvagem",
     "ano": 1966
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208572",
@@ -1452,7 +1493,8 @@
    "primeiro": {
     "nome": "Quando os Brutos Se Defrontam",
     "ano": 1967
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208583",
@@ -1477,7 +1519,8 @@
    "primeiro": {
     "nome": "Na Mira do Assassino",
     "ano": 1967
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208585",
@@ -1502,7 +1545,8 @@
    "primeiro": {
     "nome": "O Velho e o Novo",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208593",
@@ -1527,7 +1571,8 @@
    "primeiro": {
     "nome": "Apocalipopótese",
     "ano": 1969
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208600",
@@ -1560,7 +1605,8 @@
    "primeiro": {
     "nome": "Como Vai, Vai Bem?",
     "ano": 1968
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208604",
@@ -1585,7 +1631,8 @@
    "primeiro": {
     "nome": "Dois na Lona",
     "ano": 1968
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208635",
@@ -1610,7 +1657,8 @@
    "primeiro": {
     "nome": "Viagem ao Fim do Mundo",
     "ano": 1968
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208641",
@@ -1635,7 +1683,8 @@
    "primeiro": {
     "nome": "Anjos e Demônios",
     "ano": 1969
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208644",
@@ -1660,7 +1709,8 @@
    "primeiro": {
     "nome": "Brasil Ano 2000",
     "ano": 1969
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208647",
@@ -1685,7 +1735,8 @@
    "primeiro": {
     "nome": "Carmen Santos",
     "ano": 1969
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208677",
@@ -1710,7 +1761,8 @@
    "primeiro": {
     "nome": "Velocidade",
     "ano": 1969
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208678",
@@ -1736,7 +1788,8 @@
    "primeiro": {
     "nome": "1922 – A Exposição da Independência",
     "ano": 1970
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208679",
@@ -1761,7 +1814,8 @@
    "primeiro": {
     "nome": "A Família do Barulho",
     "ano": 1970
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208685",
@@ -1786,7 +1840,8 @@
    "primeiro": {
     "nome": "A Vingança Dos Doze",
     "ano": 1970
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208696",
@@ -1811,7 +1866,8 @@
    "primeiro": {
     "nome": "Cuidado Madame",
     "ano": 1970
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208700",
@@ -1836,7 +1892,8 @@
    "primeiro": {
     "nome": "Mauro, Humberto",
     "ano": 1975
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208705",
@@ -1861,7 +1918,8 @@
    "primeiro": {
     "nome": "Meio-Dia",
     "ano": 1969
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208711",
@@ -1902,7 +1960,8 @@
    "primeiro": {
     "nome": "O Palácio dos Anjos",
     "ano": 1970
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208742",
@@ -1927,7 +1986,8 @@
    "primeiro": {
     "nome": "Vida Nova... Por Acaso",
     "ano": 1970
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208748",
@@ -1952,7 +2012,8 @@
    "primeiro": {
     "nome": "A Volta Pela Estrada da Violência",
     "ano": 1971
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208757",
@@ -1993,7 +2054,8 @@
    "primeiro": {
     "nome": "Em Ritmo Jovem",
     "ano": 1970
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208764",
@@ -2034,7 +2096,8 @@
    "primeiro": {
     "nome": "Helô e Dirce - Mangú Bangue",
     "ano": 1972
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208772",
@@ -2091,7 +2154,8 @@
    "primeiro": {
     "nome": "Rua Descalça",
     "ano": 1971
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208795",
@@ -2148,7 +2212,8 @@
    "primeiro": {
     "nome": "Conversa de Botequim",
     "ano": 1972
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208815",
@@ -2303,7 +2368,8 @@
    "primeiro": {
     "nome": "Cosmococa",
     "ano": 1973
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208882",
@@ -2326,11 +2392,13 @@
     "slug": "cosmococa-1973",
     "nivel": "certo"
    },
-   "nivel": "certo",
+   "nivel": "duvidoso",
    "primeiro": {
     "nome": "Cosmococa",
     "ano": 1973
-   }
+   },
+   "aplicado": false,
+   "desfeito": "o Plex juntou com outro item do mesmo match; separado (split) e desfeito (unmatch)"
   },
   {
    "chave": "208883",
@@ -2353,11 +2421,13 @@
     "slug": "cosmococa-1973",
     "nivel": "certo"
    },
-   "nivel": "certo",
+   "nivel": "duvidoso",
    "primeiro": {
     "nome": "Cosmococa",
     "ano": 1973
-   }
+   },
+   "aplicado": false,
+   "desfeito": "o Plex juntou com outro item do mesmo match; separado (split) e desfeito (unmatch)"
   },
   {
    "chave": "208884",
@@ -2380,11 +2450,13 @@
     "slug": "cosmococa-1973",
     "nivel": "certo"
    },
-   "nivel": "certo",
+   "nivel": "duvidoso",
    "primeiro": {
     "nome": "Cosmococa",
     "ano": 1973
-   }
+   },
+   "aplicado": false,
+   "desfeito": "o Plex juntou com outro item do mesmo match; separado (split) e desfeito (unmatch)"
   },
   {
    "chave": "208885",
@@ -2407,11 +2479,13 @@
     "slug": "cosmococa-1973",
     "nivel": "certo"
    },
-   "nivel": "certo",
+   "nivel": "duvidoso",
    "primeiro": {
     "nome": "Cosmococa",
     "ano": 1973
-   }
+   },
+   "aplicado": false,
+   "desfeito": "o Plex juntou com outro item do mesmo match; separado (split) e desfeito (unmatch)"
   },
   {
    "chave": "208888",
@@ -2501,7 +2575,8 @@
    "primeiro": {
     "nome": "New York, Anos 70",
     "ano": 1973
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208905",
@@ -2542,7 +2617,8 @@
    "primeiro": {
     "nome": "O Descarte",
     "ano": 1973
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208909",
@@ -2583,7 +2659,8 @@
    "primeiro": {
     "nome": "O Negrinho do Pastoreio",
     "ano": 1973
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208914",
@@ -2624,7 +2701,8 @@
    "primeiro": {
     "nome": "Os Homens Que eu Tive",
     "ano": 1973
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208931",
@@ -2972,7 +3050,8 @@
    "primeiro": {
     "nome": "A Extorsão",
     "ano": 1975
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209039",
@@ -3013,7 +3092,8 @@
    "primeiro": {
     "nome": "As Aventuras Amorosas de um Padeiro",
     "ano": 1975
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209049",
@@ -3038,7 +3118,8 @@
    "primeiro": {
     "nome": "Cerâmica do Vale do Jequitinhonha",
     "ano": 1975
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209053",
@@ -3077,11 +3158,13 @@
     "slug": "festa-do-divino-espirito-santo-1975",
     "nivel": "certo"
    },
-   "nivel": "certo",
+   "nivel": "duvidoso",
    "primeiro": {
     "nome": "Festa do Divino Espírito Santo",
     "ano": 1975
-   }
+   },
+   "aplicado": false,
+   "desfeito": "o Plex juntou com outro item do mesmo match; separado (split) e desfeito (unmatch)"
   },
   {
    "chave": "209071",
@@ -3154,7 +3237,8 @@
    "primeiro": {
     "nome": "Quem Tem Medo de Lobisomem?",
     "ano": 1975
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209095",
@@ -3292,7 +3376,8 @@
    "primeiro": {
     "nome": "Vida, Vida",
     "ano": 1977
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209220",
@@ -3333,7 +3418,8 @@
    "primeiro": {
     "nome": "As Filhas do Fogo",
     "ano": 1978
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209237",
@@ -3358,7 +3444,8 @@
    "primeiro": {
     "nome": "Damas do Prazer",
     "ano": 1978
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209243",
@@ -3431,7 +3518,8 @@
    "primeiro": {
     "nome": "Ninfas Diabólicas",
     "ano": 1978
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209266",
@@ -3504,7 +3592,8 @@
    "primeiro": {
     "nome": "Samba da Criação do Mundo",
     "ano": 1979
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209294",
@@ -3547,7 +3636,8 @@
    "primeiro": {
     "nome": "Trabalhadoras Metalúrgicas",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209297",
@@ -3574,7 +3664,8 @@
    "primeiro": {
     "nome": "Trindade: Curto Caminho Longo",
     "ano": 1978
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209304",
@@ -3599,7 +3690,8 @@
    "primeiro": {
     "nome": "A Morte Transparente",
     "ano": 1978
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209305",
@@ -3624,7 +3716,8 @@
    "primeiro": {
     "nome": "A Mulher Que Inventou o Amor",
     "ano": 1980
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209307",
@@ -3649,7 +3742,8 @@
    "primeiro": {
     "nome": "Abertura",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209310",
@@ -3675,7 +3769,8 @@
    "primeiro": {
     "nome": "Anna Letycia",
     "ano": 1979
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209320",
@@ -3716,7 +3811,8 @@
    "primeiro": {
     "nome": "Cinemas Fechados",
     "ano": 1980
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209325",
@@ -3741,7 +3837,8 @@
    "primeiro": {
     "nome": "E Agora, José?",
     "ano": 1979
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209346",
@@ -3766,7 +3863,8 @@
    "primeiro": {
     "nome": "Mundo, Mercado do Sexo",
     "ano": 1979
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209351",
@@ -3807,7 +3905,8 @@
    "primeiro": {
     "nome": "Plantar nas Estrelas",
     "ano": 1978
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209365",
@@ -3868,7 +3967,8 @@
    "primeiro": {
     "nome": "A, B, C, Brasil",
     "ano": 1980
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212820",
@@ -4021,7 +4121,8 @@
    "primeiro": {
     "nome": "O Fotógrafo",
     "ano": 1980
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212855",
@@ -4110,7 +4211,8 @@
    "primeiro": {
     "nome": "A Estória de Clara Crocodilo",
     "ano": 1981
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212872",
@@ -4135,7 +4237,8 @@
    "primeiro": {
     "nome": "A Filha de Calígula",
     "ano": 1981
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "336662",
@@ -4192,7 +4295,8 @@
    "primeiro": {
     "nome": "Jânio a 24 Quadros",
     "ano": 1982
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212909",
@@ -4217,7 +4321,8 @@
    "primeiro": {
     "nome": "Morte e Vida Severina",
     "ano": 1981
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212913",
@@ -4356,7 +4461,8 @@
    "primeiro": {
     "nome": "Ao Sul do Meu Corpo",
     "ano": 1982
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212952",
@@ -4562,7 +4668,8 @@
    "primeiro": {
     "nome": "Só no Carnaval...",
     "ano": 1982
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213012",
@@ -4587,7 +4694,8 @@
    "primeiro": {
     "nome": "Tchau, Amor",
     "ano": 1983
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213017",
@@ -4676,7 +4784,8 @@
    "primeiro": {
     "nome": "Uma Estranha Mulher",
     "ano": 1982
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213040",
@@ -4701,7 +4810,8 @@
    "primeiro": {
     "nome": "Frei Tito",
     "ano": 1983
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213044",
@@ -4742,7 +4852,8 @@
    "primeiro": {
     "nome": "Longa Noite do Prazer",
     "ano": 1983
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213049",
@@ -4783,7 +4894,8 @@
    "primeiro": {
     "nome": "O Bom Burguês",
     "ano": 1983
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213054",
@@ -4808,7 +4920,8 @@
    "primeiro": {
     "nome": "O Médium",
     "ano": 1983
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213061",
@@ -4881,7 +4994,8 @@
    "primeiro": {
     "nome": "Bete Balanço",
     "ano": 1984
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213077",
@@ -4955,7 +5069,8 @@
    "primeiro": {
     "nome": "Garota Dourada",
     "ano": 1983
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213086",
@@ -5046,7 +5161,8 @@
    "primeiro": {
     "nome": "O Pagode de Amarante",
     "ano": 1984
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213102",
@@ -5088,7 +5204,8 @@
    "primeiro": {
     "nome": "Aqueles Dois",
     "ano": 1985
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213116",
@@ -5211,7 +5328,8 @@
    "primeiro": {
     "nome": "Frente Negra Brasileira",
     "ano": 1985
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213136",
@@ -5252,7 +5370,8 @@
    "primeiro": {
     "nome": "Jogo Duro",
     "ano": 1986
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213138",
@@ -5439,7 +5558,8 @@
    "primeiro": {
     "nome": "A Humilhação e a Dor",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213170",
@@ -5498,7 +5618,8 @@
    "primeiro": {
     "nome": "Brasília, Uma Sinfonia",
     "ano": 1986
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213176",
@@ -5560,7 +5681,8 @@
    "primeiro": {
     "nome": "O Filme do MASP",
     "ano": 1986
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213187",
@@ -5585,7 +5707,8 @@
    "primeiro": {
     "nome": "O Homem da Capa Preta",
     "ano": 1986
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213195",
@@ -5626,7 +5749,8 @@
    "primeiro": {
     "nome": "Tempo de Ensaio",
     "ano": 1986
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213198",
@@ -5716,7 +5840,8 @@
    "primeiro": {
     "nome": "Demônios e Maravilhas",
     "ano": 1987
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213220",
@@ -5741,7 +5866,8 @@
    "primeiro": {
     "nome": "É Miquelina, Minha Mulher",
     "ano": 1987
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213222",
@@ -5766,7 +5892,8 @@
    "primeiro": {
     "nome": "Eternamente Pagu",
     "ano": 1987
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213227",
@@ -5855,7 +5982,8 @@
    "primeiro": {
     "nome": "Os Trapalhões no Auto da Compadecida",
     "ano": 1987
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213245",
@@ -5896,7 +6024,8 @@
    "primeiro": {
     "nome": "Romance da Empregada",
     "ano": 1988
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213250",
@@ -5921,7 +6050,8 @@
    "primeiro": {
     "nome": "Santa Marta: Duas Semanas no Morro",
     "ano": 1987
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213255",
@@ -5962,7 +6092,8 @@
    "primeiro": {
     "nome": "Uakti – Oficina Instrumental",
     "ano": 1987
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213260",
@@ -6035,7 +6166,8 @@
    "primeiro": {
     "nome": "Abolição",
     "ano": 1988
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213266",
@@ -6076,7 +6208,8 @@
    "primeiro": {
     "nome": "Mulheres: Uma Outra História",
     "ano": 1988
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213284",
@@ -6183,7 +6316,8 @@
    "primeiro": {
     "nome": "Festa",
     "ano": 1989
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213303",
@@ -6204,11 +6338,13 @@
     "slug": "kuarup-1989",
     "nivel": "certo"
    },
-   "nivel": "certo",
+   "nivel": "duvidoso",
    "primeiro": {
     "nome": "Kuarup",
     "ano": 1989
-   }
+   },
+   "aplicado": false,
+   "desfeito": "o Plex juntou com outro item do mesmo match; separado (split) e desfeito (unmatch)"
   },
   {
    "chave": "213308",
@@ -6233,7 +6369,8 @@
    "primeiro": {
     "nome": "Musika",
     "ano": 1989
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213310",
@@ -6274,7 +6411,8 @@
    "primeiro": {
     "nome": "O Mundo de Aron Feldman",
     "ano": 1988
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213314",
@@ -6299,7 +6437,8 @@
    "primeiro": {
     "nome": "Sermões: A História de Antônio Vieira",
     "ano": 1989
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213315",
@@ -6340,7 +6479,8 @@
    "primeiro": {
     "nome": "Uma Avenida Chamada Brasil",
     "ano": 1989
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213317",
@@ -6366,7 +6506,8 @@
    "primeiro": {
     "nome": "Volta Redonda – Memorial Da Greve",
     "ano": 1989
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209379",
@@ -6391,7 +6532,8 @@
    "primeiro": {
     "nome": "1930 - Tempo de Revolução",
     "ano": 1990
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209382",
@@ -6416,7 +6558,8 @@
    "primeiro": {
     "nome": "Anônimo e Incomum",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209384",
@@ -6489,7 +6632,8 @@
    "primeiro": {
     "nome": "Benedita da Silva",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209408",
@@ -6546,7 +6690,8 @@
    "primeiro": {
     "nome": "Santhion Nunca Morre",
     "ano": 1991
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209419",
@@ -6571,7 +6716,8 @@
    "primeiro": {
     "nome": "A Serpente",
     "ano": 1992
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209420",
@@ -6597,7 +6743,8 @@
    "primeiro": {
     "nome": "Abá",
     "ano": 1992
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209421",
@@ -6622,7 +6769,8 @@
    "primeiro": {
     "nome": "Amazônia como Metáfora",
     "ano": 1992
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209422",
@@ -6679,7 +6827,8 @@
    "primeiro": {
     "nome": "Infernalário: Logodédalo – Galáxia Dark",
     "ano": 1993
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209432",
@@ -6706,7 +6855,8 @@
    "primeiro": {
     "nome": "João & Antônio",
     "ano": 1992
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209435",
@@ -6731,7 +6881,8 @@
    "primeiro": {
     "nome": "O Vigilante",
     "ano": 1992
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209440",
@@ -6757,7 +6908,8 @@
    "primeiro": {
     "nome": "A TV que Virou Estrela",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209446",
@@ -6798,7 +6950,8 @@
    "primeiro": {
     "nome": "Inferno no Gama",
     "ano": 1993
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209458",
@@ -6823,7 +6976,8 @@
    "primeiro": {
     "nome": "Sant'Anna dos Pescadores",
     "ano": 1993
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209463",
@@ -6848,7 +7002,8 @@
    "primeiro": {
     "nome": "Vênus de Fogo",
     "ano": 1993
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209464",
@@ -6921,7 +7076,8 @@
    "primeiro": {
     "nome": "Gringo Não Perdoa, Mata",
     "ano": 1995
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209471",
@@ -6946,7 +7102,8 @@
    "primeiro": {
     "nome": "Images",
     "ano": 1994
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209477",
@@ -6987,7 +7144,8 @@
    "primeiro": {
     "nome": "Olhar e Sensação",
     "ano": 1994
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209484",
@@ -7012,7 +7170,8 @@
    "primeiro": {
     "nome": "São Paulo: Sinfonia e Cacofonia",
     "ano": 1994
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209494",
@@ -7070,7 +7229,8 @@
    "primeiro": {
     "nome": "O Monstro Legume do Espaço",
     "ano": 1995
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209507",
@@ -7095,7 +7255,8 @@
    "primeiro": {
     "nome": "Todos os Corações do Mundo",
     "ano": 1995
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209518",
@@ -7153,7 +7314,8 @@
    "primeiro": {
     "nome": "A Ostra e o Vento",
     "ano": 1997
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209539",
@@ -7178,7 +7340,8 @@
    "primeiro": {
     "nome": "Enjaulado",
     "ano": 1997
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209547",
@@ -7203,7 +7366,8 @@
    "primeiro": {
     "nome": "No Eixo da Morte",
     "ano": 1998
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209556",
@@ -7228,7 +7392,8 @@
    "primeiro": {
     "nome": "A Hora Vagabunda",
     "ano": 1998
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209569",
@@ -7253,7 +7418,8 @@
    "primeiro": {
     "nome": "Paixão Perdida",
     "ano": 1999
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209570",
@@ -7278,7 +7444,8 @@
    "primeiro": {
     "nome": "Pastinha! Uma Vida Pela Capoeira",
     "ano": 1998
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209575",
@@ -7335,7 +7502,8 @@
    "primeiro": {
     "nome": "Mauá - O Imperador e o Rei",
     "ano": 1999
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209594",
@@ -7376,7 +7544,8 @@
    "primeiro": {
     "nome": "Caramuru: A invenção do Brasil",
     "ano": 2001
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209608",
@@ -7401,7 +7570,8 @@
    "primeiro": {
     "nome": "Ana Carolina no País do Cinema",
     "ano": 2001
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209610",
@@ -7426,7 +7596,8 @@
    "primeiro": {
     "nome": "Bossa Nova",
     "ano": 2000
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209612",
@@ -7451,7 +7622,8 @@
    "primeiro": {
     "nome": "Cerrar a Porta",
     "ano": 2000
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209613",
@@ -7476,7 +7648,8 @@
    "primeiro": {
     "nome": "Chico e as Cidades",
     "ano": 1999
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209619",
@@ -7535,7 +7708,8 @@
    "primeiro": {
     "nome": "O Sanduíche",
     "ano": 2000
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209645",
@@ -7560,7 +7734,8 @@
    "primeiro": {
     "nome": "Tortura Selvagem - A Grade",
     "ano": 2001
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209649",
@@ -7617,7 +7792,8 @@
    "primeiro": {
     "nome": "Amores Possíveis",
     "ano": 2001
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209655",
@@ -7642,7 +7818,8 @@
    "primeiro": {
     "nome": "Barra 68 - Sem Perder a Ternura",
     "ano": 2001
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209670",
@@ -7667,7 +7844,8 @@
    "primeiro": {
     "nome": "Françoise",
     "ano": 2001
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209672",
@@ -7772,7 +7950,8 @@
    "primeiro": {
     "nome": "A Paixão de Jacobina",
     "ano": 2002
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209691",
@@ -7816,7 +7995,8 @@
    "primeiro": {
     "nome": "Beijo na Santa",
     "ano": 2002
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209694",
@@ -7841,7 +8021,8 @@
    "primeiro": {
     "nome": "Castanho",
     "ano": 2002
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209697",
@@ -7866,7 +8047,8 @@
    "primeiro": {
     "nome": "Encomenda ao Ganso",
     "ano": 2002
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209698",
@@ -7907,7 +8089,8 @@
    "primeiro": {
     "nome": "Samba-Canção",
     "ano": 2002
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209715",
@@ -7932,7 +8115,8 @@
    "primeiro": {
     "nome": "Uma Onda no Ar",
     "ano": 2002
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209717",
@@ -7958,7 +8142,8 @@
    "primeiro": {
     "nome": "A Menina do Algodão",
     "ano": 2002
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209719",
@@ -7983,7 +8168,8 @@
    "primeiro": {
     "nome": "Alma nua",
     "ano": 2003
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209723",
@@ -8008,7 +8194,8 @@
    "primeiro": {
     "nome": "De Passagem",
     "ano": 2003
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209725",
@@ -8049,7 +8236,8 @@
    "primeiro": {
     "nome": "Hablar de Sueños",
     "ano": 2004
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209732",
@@ -8074,7 +8262,8 @@
    "primeiro": {
     "nome": "Informação H. J. Koellreutter",
     "ano": 2003
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209733",
@@ -8115,7 +8304,8 @@
    "primeiro": {
     "nome": "Nada com Ninguém",
     "ano": 2003
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209738",
@@ -8175,7 +8365,8 @@
    "primeiro": {
     "nome": "Por Dentro de Uma Gota Dágua",
     "ano": 2003
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209753",
@@ -8200,7 +8391,8 @@
    "primeiro": {
     "nome": "Rua da Amargura",
     "ano": 2003
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209813",
@@ -8225,7 +8417,8 @@
    "primeiro": {
     "nome": "A Idade do Homem",
     "ano": 2004
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209816",
@@ -8250,7 +8443,8 @@
    "primeiro": {
     "nome": "Araguaya - A Conspiração do Silêncio",
     "ano": 2004
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209819",
@@ -8277,7 +8471,8 @@
    "primeiro": {
     "nome": "Biografia do Tempo",
     "ano": 2004
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209821",
@@ -8302,7 +8497,8 @@
    "primeiro": {
     "nome": "Capital Circulante",
     "ano": 2004
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209825",
@@ -8343,7 +8539,8 @@
    "primeiro": {
     "nome": "Dona Helena",
     "ano": 2004
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209831",
@@ -8368,7 +8565,8 @@
    "primeiro": {
     "nome": "Fui!!!",
     "ano": 2005
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209832",
@@ -8409,7 +8607,8 @@
    "primeiro": {
     "nome": "Meu Tio Matou um Cara",
     "ano": 2004
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209838",
@@ -8434,7 +8633,8 @@
    "primeiro": {
     "nome": "O Fim do Homem Cordial",
     "ano": 2004
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209842",
@@ -8461,7 +8661,8 @@
    "primeiro": {
     "nome": "O Nome Dele (O Clóvis)",
     "ano": 2004
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209846",
@@ -8536,7 +8737,8 @@
    "primeiro": {
     "nome": "Acossada",
     "ano": 2006
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209861",
@@ -8577,7 +8779,8 @@
    "primeiro": {
     "nome": "Chico Buarque - Estação Derradeira",
     "ano": 2005
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209876",
@@ -8600,7 +8803,8 @@
    "primeiro": {
     "nome": "Chico Buarque - Uma Palavra",
     "ano": 2005
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209885",
@@ -8625,7 +8829,8 @@
    "primeiro": {
     "nome": "Eu Me Lembro",
     "ano": 2005
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209895",
@@ -8682,7 +8887,8 @@
    "primeiro": {
     "nome": "O Buraco",
     "ano": 2005
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209902",
@@ -8707,7 +8913,8 @@
    "primeiro": {
     "nome": "O Maior Espetáculo da Terra",
     "ano": 2005
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209903",
@@ -8732,7 +8939,8 @@
    "primeiro": {
     "nome": "O Monstro",
     "ano": 2006
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209904",
@@ -8773,7 +8981,8 @@
    "primeiro": {
     "nome": "Samba no Trem",
     "ano": 2005
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209915",
@@ -8814,7 +9023,8 @@
    "primeiro": {
     "nome": "A Chuva nos Telhados Antigos",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209925",
@@ -8855,7 +9065,8 @@
    "primeiro": {
     "nome": "À margem",
     "ano": 2006
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209927",
@@ -8880,7 +9091,8 @@
    "primeiro": {
     "nome": "Milky Way",
     "ano": 2007
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209931",
@@ -8905,7 +9117,8 @@
    "primeiro": {
     "nome": "Boleiros 2: Vencedores e Vencidos",
     "ano": 2006
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209932",
@@ -8930,7 +9143,8 @@
    "primeiro": {
     "nome": "Brasília 18%",
     "ano": 2006
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209935",
@@ -9035,7 +9249,8 @@
    "primeiro": {
     "nome": "O Livro Multicolorido de Karnak",
     "ano": 2006
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209969",
@@ -9062,7 +9277,8 @@
    "primeiro": {
     "nome": "Schenberguianas",
     "ano": 2007
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209970",
@@ -9087,7 +9303,8 @@
    "primeiro": {
     "nome": "Silencio",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209971",
@@ -9112,7 +9329,8 @@
    "primeiro": {
     "nome": "Sonhos e Desejos",
     "ano": 2006
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209974",
@@ -9138,7 +9356,8 @@
    "primeiro": {
     "nome": "Trecho",
     "ano": 2006
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209976",
@@ -9179,7 +9398,8 @@
    "primeiro": {
     "nome": "Veias e Vinhos - Uma História Brasileira",
     "ano": 2006
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209991",
@@ -9204,7 +9424,8 @@
    "primeiro": {
     "nome": "Ainda Orangotangos",
     "ano": 2007
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209992",
@@ -9262,7 +9483,8 @@
    "primeiro": {
     "nome": "Bombadeira",
     "ano": 2007
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210003",
@@ -9306,7 +9528,8 @@
    "primeiro": {
     "nome": "Cruzamento",
     "ano": 2007
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210012",
@@ -9331,7 +9554,8 @@
    "primeiro": {
     "nome": "Dub Echoes",
     "ano": 2008
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210013",
@@ -9391,7 +9615,8 @@
    "primeiro": {
     "nome": "Encanto",
     "ano": 2007
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210017",
@@ -9418,7 +9643,8 @@
    "primeiro": {
     "nome": "Espuma e Osso",
     "ano": 2007
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210018",
@@ -9463,7 +9689,8 @@
    "primeiro": {
     "nome": "Eu vou de volta",
     "ano": 2007
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210025",
@@ -9521,7 +9748,8 @@
    "primeiro": {
     "nome": "Mercúrio",
     "ano": 2007
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210035",
@@ -9546,7 +9774,8 @@
    "primeiro": {
     "nome": "Meu Mundo em Perigo",
     "ano": 2007
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210036",
@@ -9571,7 +9800,8 @@
    "primeiro": {
     "nome": "Meu Nome é Dindi",
     "ano": 2007
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210039",
@@ -9596,7 +9826,8 @@
    "primeiro": {
     "nome": "Nação Mulambo",
     "ano": 2007
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210038",
@@ -9621,7 +9852,8 @@
    "primeiro": {
     "nome": "Não por Acaso",
     "ano": 2007
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210044",
@@ -9711,7 +9943,8 @@
    "primeiro": {
     "nome": "Sentinela",
     "ano": 2007
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210068",
@@ -9740,7 +9973,8 @@
    "primeiro": {
     "nome": "Sete Minutos",
     "ano": 2007
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210071",
@@ -9765,7 +9999,8 @@
    "primeiro": {
     "nome": "1958 - O Ano Em Que O Mundo Descobriu O Brasil",
     "ano": 2008
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210072",
@@ -9790,7 +10025,8 @@
    "primeiro": {
     "nome": "A arquitetura do corpo",
     "ano": 2008
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210076",
@@ -9816,7 +10052,8 @@
    "primeiro": {
     "nome": "Amapô",
     "ano": 2008
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210077",
@@ -9841,7 +10078,8 @@
    "primeiro": {
     "nome": "Amolador",
     "ano": 2008
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210078",
@@ -9946,7 +10184,8 @@
    "primeiro": {
     "nome": "Engano",
     "ano": 2008
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210106",
@@ -9971,7 +10210,8 @@
    "primeiro": {
     "nome": "Estrada Real da Cachaça",
     "ano": 2008
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210107",
@@ -9996,7 +10236,8 @@
    "primeiro": {
     "nome": "Eu Sou um Pequeno Panda",
     "ano": 2009
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210112",
@@ -10021,7 +10262,8 @@
    "primeiro": {
     "nome": "Guerrilha do Araguaia - As Faces Ocultas da História",
     "ano": 2008
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210114",
@@ -10064,7 +10306,8 @@
    "primeiro": {
     "nome": "KFZ-1348",
     "ano": 2008
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210125",
@@ -10106,7 +10349,8 @@
    "primeiro": {
     "nome": "O Fim da Picada",
     "ano": 2009
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210131",
@@ -10131,7 +10375,8 @@
    "primeiro": {
     "nome": "O Homem Que Engarrafava Nuvens",
     "ano": 2009
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210139",
@@ -10156,7 +10401,8 @@
    "primeiro": {
     "nome": "Passos no Silêncio",
     "ano": 2008
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210141",
@@ -10183,7 +10429,8 @@
    "primeiro": {
     "nome": "Pretinho Babylon",
     "ano": 2007
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210142",
@@ -10224,7 +10471,8 @@
    "primeiro": {
     "nome": "SuperBarroco",
     "ano": 2008
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210156",
@@ -10249,7 +10497,8 @@
    "primeiro": {
     "nome": "Um",
     "ano": 2008
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210157",
@@ -10274,7 +10523,8 @@
    "primeiro": {
     "nome": "Verônica",
     "ano": 2009
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210159",
@@ -10316,7 +10566,8 @@
    "primeiro": {
     "nome": "Vidigal",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210165",
@@ -10341,7 +10592,8 @@
    "primeiro": {
     "nome": "A Falta Que Me Faz",
     "ano": 2009
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210171",
@@ -10382,7 +10634,8 @@
    "primeiro": {
     "nome": "Balada para futebol",
     "ano": 2009
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210180",
@@ -10424,7 +10677,8 @@
    "primeiro": {
     "nome": "Domingos",
     "ano": 2009
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210186",
@@ -10449,7 +10703,8 @@
    "primeiro": {
     "nome": "Embarque Imediato",
     "ano": 2009
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210187",
@@ -10474,7 +10729,8 @@
    "primeiro": {
     "nome": "Ensaio de Cinema",
     "ano": 2009
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210189",
@@ -10499,7 +10755,8 @@
    "primeiro": {
     "nome": "Epox",
     "ano": 2009
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210191",
@@ -10525,7 +10782,8 @@
    "primeiro": {
     "nome": "Faço de Mim O Que Quero",
     "ano": 2009
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210195",
@@ -10550,7 +10808,8 @@
    "primeiro": {
     "nome": "Flash Happy Society",
     "ano": 2009
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210202",
@@ -10593,7 +10852,8 @@
    "primeiro": {
     "nome": "Insolação",
     "ano": 2010
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210210",
@@ -10618,7 +10878,8 @@
    "primeiro": {
     "nome": "Manassés",
     "ano": 2009
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210213",
@@ -10643,7 +10904,8 @@
    "primeiro": {
     "nome": "Morro do Céu",
     "ano": 2009
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210217",
@@ -10684,7 +10946,8 @@
    "primeiro": {
     "nome": "Notas Flanantes",
     "ano": 2009
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210221",
@@ -10709,7 +10972,8 @@
    "primeiro": {
     "nome": "O Homem Mau Dorme Bem",
     "ano": 2009
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210222",
@@ -10750,7 +11014,8 @@
    "primeiro": {
     "nome": "O Milagre de Santa Luzia",
     "ano": 2008
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210225",
@@ -10791,7 +11056,8 @@
    "primeiro": {
     "nome": "Os Inquilinos",
     "ano": 2009
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210231",
@@ -10832,7 +11098,8 @@
    "primeiro": {
     "nome": "Pode me Chamar de Nadí",
     "ano": 2009
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210236",
@@ -10857,7 +11124,8 @@
    "primeiro": {
     "nome": "Recordações de um Presídio de Meninos",
     "ano": 2009
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210238",
@@ -10914,7 +11182,8 @@
    "primeiro": {
     "nome": "Sonhos Roubados",
     "ano": 2009
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210243",
@@ -10939,7 +11208,8 @@
    "primeiro": {
     "nome": "Sweet Karolynne",
     "ano": 2009
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210244",
@@ -10964,7 +11234,8 @@
    "primeiro": {
     "nome": "Tchau e Bênção",
     "ano": 2010
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210247",
@@ -10989,7 +11260,8 @@
    "primeiro": {
     "nome": "Último Retrato",
     "ano": 2009
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210250",
@@ -11030,7 +11302,8 @@
    "primeiro": {
     "nome": "Utopia e Barbárie",
     "ano": 2009
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210252",
@@ -11056,7 +11329,8 @@
    "primeiro": {
     "nome": "Várias vidas de Joana",
     "ano": 2009
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210255",
@@ -11081,7 +11355,8 @@
    "primeiro": {
     "nome": "Waldick, Sempre no Meu Coração",
     "ano": 2009
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210258",
@@ -11122,7 +11397,8 @@
    "primeiro": {
     "nome": "A Anunciação",
     "ano": 2010
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210269",
@@ -11147,7 +11423,8 @@
    "primeiro": {
     "nome": "As Aventuras de Paulo Bruscky",
     "ano": 2010
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210270",
@@ -11172,7 +11449,8 @@
    "primeiro": {
     "nome": "As Batidas do Samba",
     "ano": 2010
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210275",
@@ -11197,7 +11475,8 @@
    "primeiro": {
     "nome": "Avenida Brasília Formosa",
     "ano": 2010
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210278",
@@ -11238,7 +11517,8 @@
    "primeiro": {
     "nome": "Casa vazia",
     "ano": 2010
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210280",
@@ -11279,7 +11559,8 @@
    "primeiro": {
     "nome": "Como Esquecer",
     "ano": 2010
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210282",
@@ -11306,7 +11587,8 @@
    "primeiro": {
     "nome": "Contagem",
     "ano": 2010
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210283",
@@ -11331,7 +11613,8 @@
    "primeiro": {
     "nome": "Cores & Botas",
     "ano": 2010
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210287",
@@ -11356,7 +11639,8 @@
    "primeiro": {
     "nome": "Doce Brasil Holandês",
     "ano": 2010
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210289",
@@ -11397,7 +11681,8 @@
    "primeiro": {
     "nome": "Eu, Turista",
     "ano": 2010
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210294",
@@ -11422,7 +11707,8 @@
    "primeiro": {
     "nome": "Federal",
     "ano": 2010
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210301",
@@ -11466,7 +11752,8 @@
    "primeiro": {
     "nome": "Náufragos",
     "ano": 2010
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210306",
@@ -11523,7 +11810,8 @@
    "primeiro": {
     "nome": "O Sarcófago",
     "ano": 2010
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210319",
@@ -11564,7 +11852,8 @@
    "primeiro": {
     "nome": "Reflexões de um Liquidificador",
     "ano": 2010
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210331",
@@ -11589,7 +11878,8 @@
    "primeiro": {
     "nome": "Taba",
     "ano": 2010
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210332",
@@ -11630,7 +11920,8 @@
    "primeiro": {
     "nome": "Um Dia na Vida",
     "ano": 2010
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210339",
@@ -11657,7 +11948,8 @@
    "primeiro": {
     "nome": "A Dama do Peixoto",
     "ano": 2011
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210341",
@@ -11682,7 +11974,8 @@
    "primeiro": {
     "nome": "Febre do Rato",
     "ano": 2012
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210345",
@@ -11707,7 +12000,8 @@
    "primeiro": {
     "nome": "A Noite do Chupacabras",
     "ano": 2011
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210346",
@@ -11732,7 +12026,8 @@
    "primeiro": {
     "nome": "A Poeira e o Vento",
     "ano": 2011
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210348",
@@ -11757,7 +12052,8 @@
    "primeiro": {
     "nome": "Adormecidos",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210354",
@@ -11782,7 +12078,8 @@
    "primeiro": {
     "nome": "Boca do Lixo",
     "ano": 2010
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210355",
@@ -11841,7 +12138,8 @@
    "primeiro": {
     "nome": "Daquele Instante em Diante",
     "ano": 2011
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210371",
@@ -11866,7 +12164,8 @@
    "primeiro": {
     "nome": "Dia Estrelado",
     "ano": 2011
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210372",
@@ -11925,7 +12224,8 @@
    "primeiro": {
     "nome": "Estudo para o Vento",
     "ano": 2011
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210383",
@@ -11965,7 +12265,8 @@
    "primeiro": {
     "nome": "Incêndio",
     "ano": 2011
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210391",
@@ -11990,7 +12291,8 @@
    "primeiro": {
     "nome": "L",
     "ano": 2011
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210392",
@@ -12048,7 +12350,8 @@
    "primeiro": {
     "nome": "Mãe e Filha",
     "ano": 2012
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210396",
@@ -12111,7 +12414,8 @@
    "primeiro": {
     "nome": "No Lugar Errado",
     "ano": 2011
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210411",
@@ -12136,7 +12440,8 @@
    "primeiro": {
     "nome": "O Palhaço",
     "ano": 2011
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210413",
@@ -12164,7 +12469,8 @@
    "primeiro": {
     "nome": "Olho da Rua",
     "ano": 2011
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210414",
@@ -12189,7 +12495,8 @@
    "primeiro": {
     "nome": "Os 3",
     "ano": 2011
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210416",
@@ -12214,7 +12521,8 @@
    "primeiro": {
     "nome": "Os Últimos Cangaceiros",
     "ano": 2011
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210417",
@@ -12239,7 +12547,8 @@
    "primeiro": {
     "nome": "Ovos de Dinossauro na Sala de Estar",
     "ano": 2011
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210420",
@@ -12281,7 +12590,8 @@
    "primeiro": {
     "nome": "Pulsações",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210427",
@@ -12342,7 +12652,8 @@
    "primeiro": {
     "nome": "Um Sentido Bélico para as Coisas Belas",
     "ano": 2011
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210436",
@@ -12367,7 +12678,8 @@
    "primeiro": {
     "nome": "Uma Primavera",
     "ano": 2011
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210437",
@@ -12392,7 +12704,8 @@
    "primeiro": {
     "nome": "Versão Francesa",
     "ano": 2011
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210447",
@@ -12419,7 +12732,8 @@
    "primeiro": {
     "nome": "A guerra dos gibis",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210449",
@@ -12444,7 +12758,8 @@
    "primeiro": {
     "nome": "A Memória Que Me Contam",
     "ano": 2013
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210451",
@@ -12485,7 +12800,8 @@
    "primeiro": {
     "nome": "A Onda Traz, O Vento Leva",
     "ano": 2012
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210454",
@@ -12542,7 +12858,8 @@
    "primeiro": {
     "nome": "Dizem que os Cães Veem Coisas",
     "ano": 2012
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210470",
@@ -12569,7 +12886,8 @@
    "primeiro": {
     "nome": "Duas, uma",
     "ano": 2012
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210471",
@@ -12594,7 +12912,8 @@
    "primeiro": {
     "nome": "Eles Voltam",
     "ano": 2012
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210476",
@@ -12619,7 +12938,8 @@
    "primeiro": {
     "nome": "Esse Amor Que Nos Consome",
     "ano": 2012
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210482",
@@ -12661,7 +12981,8 @@
    "primeiro": {
     "nome": "How to Irritate Hardcore Dandies",
     "ano": 2012
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210486",
@@ -12686,7 +13007,8 @@
    "primeiro": {
     "nome": "Jaula",
     "ano": 2012
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210494",
@@ -12711,7 +13033,8 @@
    "primeiro": {
     "nome": "Mauro em Caiena",
     "ano": 2012
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210496",
@@ -12752,7 +13075,8 @@
    "primeiro": {
     "nome": "Na Sua Companhia",
     "ano": 2011
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210500",
@@ -12793,7 +13117,8 @@
    "primeiro": {
     "nome": "O Membro Decaído",
     "ano": 2012
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210505",
@@ -12818,7 +13143,8 @@
    "primeiro": {
     "nome": "O Riso dos Outros",
     "ano": 2012
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210506",
@@ -12843,7 +13169,8 @@
    "primeiro": {
     "nome": "O Velho E O Novo",
     "ano": 2012
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210507",
@@ -12872,7 +13199,8 @@
    "primeiro": {
     "nome": "Odete",
     "ano": 2012
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210508",
@@ -12899,7 +13227,8 @@
    "primeiro": {
     "nome": "Onde a Coruja Dorme",
     "ano": 2012
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210510",
@@ -12926,7 +13255,8 @@
    "primeiro": {
     "nome": "orwo foma",
     "ano": 2012
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210511",
@@ -12951,7 +13281,8 @@
    "primeiro": {
     "nome": "Os Mortos-Vivos",
     "ano": 2012
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210514",
@@ -12976,7 +13307,8 @@
    "primeiro": {
     "nome": "Paraísos Artificiais",
     "ano": 2012
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210516",
@@ -13001,7 +13333,8 @@
    "primeiro": {
     "nome": "Piove, il film di Pio",
     "ano": 2012
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210528",
@@ -13042,7 +13375,8 @@
    "primeiro": {
     "nome": "Sudoeste",
     "ano": 2011
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210533",
@@ -13067,7 +13401,8 @@
    "primeiro": {
     "nome": "Um, Dois, Três, Vulcão",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210538",
@@ -13092,7 +13427,8 @@
    "primeiro": {
     "nome": "Zahy: Uma Fábula do Maracanã",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210539",
@@ -13119,7 +13455,8 @@
    "primeiro": {
     "nome": "100% Boliviano, Mano",
     "ano": 2013
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210540",
@@ -13176,7 +13513,8 @@
    "primeiro": {
     "nome": "A Ópera do Cemitério",
     "ano": 2013
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210548",
@@ -13203,7 +13541,8 @@
    "primeiro": {
     "nome": "A que deve a honra da ilustre visita este simples marquês?",
     "ano": 2013
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210549",
@@ -13244,7 +13583,8 @@
    "primeiro": {
     "nome": "Almoço na Relva",
     "ano": 2013
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210552",
@@ -13269,7 +13609,8 @@
    "primeiro": {
     "nome": "Aquele Cara",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210556",
@@ -13294,7 +13635,8 @@
    "primeiro": {
     "nome": "Caixa D'Água",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210557",
@@ -13336,7 +13678,8 @@
    "primeiro": {
     "nome": "Casa Forte",
     "ano": 2013
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210562",
@@ -13361,7 +13704,8 @@
    "primeiro": {
     "nome": "Chapada do Apodi, Morte e Vida",
     "ano": 2013
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210566",
@@ -13402,7 +13746,8 @@
    "primeiro": {
     "nome": "Coisas nossas",
     "ano": 2013
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210570",
@@ -13429,7 +13774,8 @@
    "primeiro": {
     "nome": "Como Se Fosse da Família",
     "ano": 2013
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210571",
@@ -13454,7 +13800,8 @@
    "primeiro": {
     "nome": "Contos da Maré",
     "ano": 2013
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210573",
@@ -13495,7 +13842,8 @@
    "primeiro": {
     "nome": "Delete Deleite",
     "ano": 2013
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210577",
@@ -13520,7 +13868,8 @@
    "primeiro": {
     "nome": "Desagradável",
     "ano": 2013
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210587",
@@ -13545,7 +13894,8 @@
    "primeiro": {
     "nome": "Em Trânsito",
     "ano": 2013
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210588",
@@ -13570,7 +13920,8 @@
    "primeiro": {
     "nome": "Erivaldo, o Astronauta Místico",
     "ano": 2013
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210590",
@@ -13595,7 +13946,8 @@
    "primeiro": {
     "nome": "Estudo em Vermelho",
     "ano": 2013
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210599",
@@ -13622,7 +13974,8 @@
    "primeiro": {
     "nome": "Lição de Esqui",
     "ano": 2013
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210605",
@@ -13647,7 +14000,8 @@
    "primeiro": {
     "nome": "Matéria de Composição",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210613",
@@ -13688,7 +14042,8 @@
    "primeiro": {
     "nome": "No Interior da Minha Mãe",
     "ano": 2013
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210616",
@@ -13713,7 +14068,8 @@
    "primeiro": {
     "nome": "O canto da lona",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210622",
@@ -13740,7 +14096,8 @@
    "primeiro": {
     "nome": "O Ouvido de Vinicius",
     "ano": 2013
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210623",
@@ -13771,7 +14128,8 @@
    "primeiro": {
     "nome": "Ponto Morto",
     "ano": 2014
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210627",
@@ -13798,7 +14156,8 @@
    "primeiro": {
     "nome": "O Sol nos Meus Olhos",
     "ano": 2013
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210637",
@@ -13823,7 +14182,8 @@
    "primeiro": {
     "nome": "Para Sempre Nunca Mais",
     "ano": 2014
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210636",
@@ -13848,7 +14208,8 @@
    "primeiro": {
     "nome": "Pátio",
     "ano": 2013
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210639",
@@ -13924,7 +14285,8 @@
    "primeiro": {
     "nome": "Ruido Branco",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210653",
@@ -13950,7 +14312,8 @@
    "primeiro": {
     "nome": "Salomão",
     "ano": 2013
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210656",
@@ -13977,7 +14340,8 @@
    "primeiro": {
     "nome": "Semana Santa",
     "ano": 2013
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210663",
@@ -14034,7 +14398,8 @@
    "primeiro": {
     "nome": "Verona",
     "ano": 2013
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210674",
@@ -14061,7 +14426,8 @@
    "primeiro": {
     "nome": "A Era de Ouro",
     "ano": 2014
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210675",
@@ -14086,7 +14452,8 @@
    "primeiro": {
     "nome": "A Família de Elizabeth Teixeira",
     "ano": 2014
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210678",
@@ -14111,7 +14478,8 @@
    "primeiro": {
     "nome": "A História da Eternidade",
     "ano": 2014
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210681",
@@ -14138,7 +14506,8 @@
    "primeiro": {
     "nome": "A Vida Privada dos Hipopótamos",
     "ano": 2015
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210682",
@@ -14179,7 +14548,8 @@
    "primeiro": {
     "nome": "Ameaçados",
     "ano": 2014
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210708",
@@ -14204,7 +14574,8 @@
    "primeiro": {
     "nome": "Cloro",
     "ano": 2014
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210710",
@@ -14233,7 +14604,8 @@
    "primeiro": {
     "nome": "Com os Punhos Cerrados",
     "ano": 2014
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210711",
@@ -14258,7 +14630,8 @@
    "primeiro": {
     "nome": "Como Era Gostoso Meu Cafuçu",
     "ano": 2015
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210713",
@@ -14303,7 +14676,8 @@
    "primeiro": {
     "nome": "Domínio Público",
     "ano": 2014
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210717",
@@ -14332,7 +14706,8 @@
    "primeiro": {
     "nome": "E",
     "ano": 2014
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210738",
@@ -14357,7 +14732,8 @@
    "primeiro": {
     "nome": "Infância",
     "ano": 2014
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210741",
@@ -14382,7 +14758,8 @@
    "primeiro": {
     "nome": "Jogo de Xadrez",
     "ano": 2014
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210745",
@@ -14423,7 +14800,8 @@
    "primeiro": {
     "nome": "Let's Play Jazz",
     "ano": 2014
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210749",
@@ -14450,7 +14828,8 @@
    "primeiro": {
     "nome": "Mater Dolorosa",
     "ano": 2014
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210751",
@@ -14475,7 +14854,8 @@
    "primeiro": {
     "nome": "Mundo Incrível Remix",
     "ano": 2014
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210752",
@@ -14516,7 +14896,8 @@
    "primeiro": {
     "nome": "Nada É",
     "ano": 2014
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210755",
@@ -14541,7 +14922,8 @@
    "primeiro": {
     "nome": "Nova Dubai",
     "ano": 2014
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210756",
@@ -14566,7 +14948,8 @@
    "primeiro": {
     "nome": "O Clube",
     "ano": 2014
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210757",
@@ -14591,7 +14974,8 @@
    "primeiro": {
     "nome": "O Completo Estranho",
     "ano": 2014
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210764",
@@ -14616,7 +15000,8 @@
    "primeiro": {
     "nome": "O Rei",
     "ano": 2014
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210776",
@@ -14657,7 +15042,8 @@
    "primeiro": {
     "nome": "Quando se sonha tão grande, a realidade aprende",
     "ano": 2014
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210783",
@@ -14682,7 +15068,8 @@
    "primeiro": {
     "nome": "Quinze",
     "ano": 2014
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210785",
@@ -14707,7 +15094,8 @@
    "primeiro": {
     "nome": "Ressurgentes — Um Filme de Ação Direta",
     "ano": 2014
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210787",
@@ -14732,7 +15120,8 @@
    "primeiro": {
     "nome": "Retratos de Identificação",
     "ano": 2014
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210789",
@@ -14773,7 +15162,8 @@
    "primeiro": {
     "nome": "Sandra Espera",
     "ano": 2014
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210792",
@@ -14830,7 +15220,8 @@
    "primeiro": {
     "nome": "Sinfonia da Necrópole",
     "ano": 2014
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210796",
@@ -14871,7 +15262,8 @@
    "primeiro": {
     "nome": "Tarja Branca",
     "ano": 2014
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210802",
@@ -14912,7 +15304,8 @@
    "primeiro": {
     "nome": "Todo Mundo Tem Sua Cachaça",
     "ano": 2014
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210804",
@@ -14943,7 +15336,8 @@
    "primeiro": {
     "nome": "Tribuna de Honra",
     "ano": 2014
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210813",
@@ -14984,7 +15378,8 @@
    "primeiro": {
     "nome": "A Seita",
     "ano": 2015
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210816",
@@ -15011,7 +15406,8 @@
    "primeiro": {
     "nome": "A Última das Minas",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210819",
@@ -15036,7 +15432,8 @@
    "primeiro": {
     "nome": "Aluguel: O Filme",
     "ano": 2015
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210855",
@@ -15077,7 +15474,8 @@
    "primeiro": {
     "nome": "Digitaria Ex Machina",
     "ano": 2015
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210859",
@@ -15102,7 +15500,8 @@
    "primeiro": {
     "nome": "Dois Casamentos",
     "ano": 2014
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210862",
@@ -15143,7 +15542,8 @@
    "primeiro": {
     "nome": "Feio, Velho e Ruim",
     "ano": 2015
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210869",
@@ -15168,7 +15568,8 @@
    "primeiro": {
     "nome": "Fome",
     "ano": 2015
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210875",
@@ -15193,7 +15594,8 @@
    "primeiro": {
     "nome": "História de Uma Pena",
     "ano": 2015
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210877",
@@ -15234,7 +15636,8 @@
    "primeiro": {
     "nome": "Intervenção",
     "ano": 2015
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210882",
@@ -15275,7 +15678,8 @@
    "primeiro": {
     "nome": "Mains propres",
     "ano": 2015
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210887",
@@ -15300,7 +15704,8 @@
    "primeiro": {
     "nome": "Metanoia",
     "ano": 2015
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210888",
@@ -15359,7 +15764,8 @@
    "primeiro": {
     "nome": "O dia que ele decidiu sair",
     "ano": 2015
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210905",
@@ -15384,7 +15790,8 @@
    "primeiro": {
     "nome": "O Tempo Não Existe no Lugar em que Estamos",
     "ano": 2015
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210907",
@@ -15411,7 +15818,8 @@
    "primeiro": {
     "nome": "Outubro Acabou",
     "ano": 2015
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210910",
@@ -15454,7 +15862,8 @@
    "primeiro": {
     "nome": "Procura-se Irenice",
     "ano": 2016
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210916",
@@ -15479,7 +15888,8 @@
    "primeiro": {
     "nome": "Prova de Coragem",
     "ano": 2016
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210923",
@@ -15504,7 +15914,8 @@
    "primeiro": {
     "nome": "Rapsódia Para o Homem Negro",
     "ano": 2015
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210925",
@@ -15546,7 +15957,8 @@
    "primeiro": {
     "nome": "Sabotage - Maestro do canão",
     "ano": 2015
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210930",
@@ -15573,7 +15985,8 @@
    "primeiro": {
     "nome": "Satan Satie",
     "ano": 2016
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210931",
@@ -15649,7 +16062,8 @@
    "primeiro": {
     "nome": "Talvez Deserto Talvez Universo",
     "ano": 2015
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210942",
@@ -15675,7 +16089,8 @@
    "primeiro": {
     "nome": "Toré",
     "ano": 2015
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210943",
@@ -15700,7 +16115,8 @@
    "primeiro": {
     "nome": "Trago Seu Amor",
     "ano": 2015
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210947",
@@ -15725,7 +16141,8 @@
    "primeiro": {
     "nome": "Um Filme Francês",
     "ano": 2015
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210949",
@@ -15750,7 +16167,8 @@
    "primeiro": {
     "nome": "Virgindade",
     "ano": 2015
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210952",
@@ -15777,7 +16195,8 @@
    "primeiro": {
     "nome": "A Bruta Flor do Querer",
     "ano": 2016
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210956",
@@ -15802,7 +16221,8 @@
    "primeiro": {
     "nome": "A Grávida da Cinemateca",
     "ano": 2016
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210960",
@@ -15829,7 +16249,8 @@
    "primeiro": {
     "nome": "A maldição tropical",
     "ano": 2016
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210968",
@@ -15872,7 +16293,8 @@
    "primeiro": {
     "nome": "As Ondas",
     "ano": 2016
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210975",
@@ -15943,7 +16365,8 @@
    "primeiro": {
     "nome": "Ava Yvy Verá - Terra do Povo do Raio",
     "ano": 2017
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210981",
@@ -15968,7 +16391,8 @@
    "primeiro": {
     "nome": "Barulho Feio",
     "ano": 2016
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210985",
@@ -16059,7 +16483,8 @@
    "primeiro": {
     "nome": "Confident",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211008",
@@ -16084,7 +16509,8 @@
    "primeiro": {
     "nome": "Constelações",
     "ano": 2016
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211009",
@@ -16107,7 +16533,8 @@
    "primeiro": {
     "nome": "As Crianças Fantasmas",
     "ano": 2016
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211012",
@@ -16132,7 +16559,8 @@
    "primeiro": {
     "nome": "Da Janela Pra Consolação",
     "ano": 2016
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211017",
@@ -16157,7 +16585,8 @@
    "primeiro": {
     "nome": "Do Corpo da Terra",
     "ano": 2017
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211018",
@@ -16182,7 +16611,8 @@
    "primeiro": {
     "nome": "Eclipse Solar",
     "ano": 2016
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211021",
@@ -16207,7 +16637,8 @@
    "primeiro": {
     "nome": "Encontro",
     "ano": 2016
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211034",
@@ -16248,7 +16679,8 @@
    "primeiro": {
     "nome": "Fala Comigo",
     "ano": 2016
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211039",
@@ -16306,7 +16738,8 @@
    "primeiro": {
     "nome": "Hector",
     "ano": 2016
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211047",
@@ -16348,7 +16781,8 @@
    "primeiro": {
     "nome": "Interlúdio",
     "ano": 2016
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211053",
@@ -16373,7 +16807,8 @@
    "primeiro": {
     "nome": "Jovens Ofensores",
     "ano": 2016
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211054",
@@ -16398,7 +16833,8 @@
    "primeiro": {
     "nome": "Kappa Crucis",
     "ano": 2016
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211064",
@@ -16423,7 +16859,8 @@
    "primeiro": {
     "nome": "Meu Amigo Hindu",
     "ano": 2015
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211073",
@@ -16452,7 +16889,8 @@
    "primeiro": {
     "nome": "Na Missão, com Kadu",
     "ano": 2016
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211078",
@@ -16477,7 +16915,8 @@
    "primeiro": {
     "nome": "O Cinema de Seu Duca",
     "ano": 2016
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211082",
@@ -16502,7 +16941,8 @@
    "primeiro": {
     "nome": "O Porteiro do Dia",
     "ano": 2016
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211075",
@@ -16527,7 +16967,8 @@
    "primeiro": {
     "nome": "Ótimo Amarelo",
     "ano": 2016
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211108",
@@ -16552,7 +16993,8 @@
    "primeiro": {
     "nome": "Remixcracho",
     "ano": 2016
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211110",
@@ -16577,7 +17019,8 @@
    "primeiro": {
     "nome": "Resiliência",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211112",
@@ -16602,7 +17045,8 @@
    "primeiro": {
     "nome": "Ruína",
     "ano": 2016
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211116",
@@ -16627,7 +17071,8 @@
    "primeiro": {
     "nome": "Solon",
     "ano": 2016
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211118",
@@ -16652,7 +17097,8 @@
    "primeiro": {
     "nome": "Super Orquestra Arcoverdense de Ritmos Americanos",
     "ano": 2016
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211119",
@@ -16677,7 +17123,8 @@
    "primeiro": {
     "nome": "Sutís Interferências",
     "ano": 2016
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211122",
@@ -16735,7 +17182,8 @@
    "primeiro": {
     "nome": "Vidas Partidas",
     "ano": 2016
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211127",
@@ -16760,7 +17208,8 @@
    "primeiro": {
     "nome": "Xale",
     "ano": 2016
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211132",
@@ -16803,7 +17252,8 @@
    "primeiro": {
     "nome": "A Filosofia na Alcova",
     "ano": 2017
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211137",
@@ -16830,7 +17280,8 @@
    "primeiro": {
     "nome": "A Nova Melancolia",
     "ano": 2017
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211140",
@@ -16855,7 +17306,8 @@
    "primeiro": {
     "nome": "A Retirada para um Coração Bruto",
     "ano": 2017
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211142",
@@ -16896,7 +17348,8 @@
    "primeiro": {
     "nome": "Baunilha",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211174",
@@ -16921,7 +17374,8 @@
    "primeiro": {
     "nome": "Carneiro de Ouro",
     "ano": 2017
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211177",
@@ -16946,7 +17400,8 @@
    "primeiro": {
     "nome": "Cinema é cachoeira",
     "ano": 2017
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211196",
@@ -16971,7 +17426,8 @@
    "primeiro": {
     "nome": "Eles Sempre Falam por Nós",
     "ano": 2017
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211197",
@@ -16996,7 +17452,8 @@
    "primeiro": {
     "nome": "Em Busca de Lélia",
     "ano": 2017
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211215",
@@ -17021,7 +17478,8 @@
    "primeiro": {
     "nome": "Inocentes",
     "ano": 2017
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211221",
@@ -17046,7 +17504,8 @@
    "primeiro": {
     "nome": "Mamata",
     "ano": 2017
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211222",
@@ -17119,7 +17578,8 @@
    "primeiro": {
     "nome": "NoirBLUE",
     "ano": 2018
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211247",
@@ -17144,7 +17604,8 @@
    "primeiro": {
     "nome": "O Homem-Peixe",
     "ano": 2017
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211250",
@@ -17169,7 +17630,8 @@
    "primeiro": {
     "nome": "O Que Nos Olha",
     "ano": 2017
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211255",
@@ -17194,7 +17656,8 @@
    "primeiro": {
     "nome": "Orquestra Invisível Let’s Dance",
     "ano": 2016
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211259",
@@ -17219,7 +17682,8 @@
    "primeiro": {
     "nome": "Paulo Autran – O Senhor dos Palcos",
     "ano": 2017
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211269",
@@ -17244,7 +17708,8 @@
    "primeiro": {
     "nome": "Refugiados",
     "ano": 2017
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211273",
@@ -17269,7 +17734,8 @@
    "primeiro": {
     "nome": "Sem Raiz",
     "ano": 2017
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211274",
@@ -17294,7 +17760,8 @@
    "primeiro": {
     "nome": "Semente Exterminadora",
     "ano": 2017
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211278",
@@ -17338,7 +17805,8 @@
    "primeiro": {
     "nome": "Terremoto Santo",
     "ano": 2017
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211281",
@@ -17379,7 +17847,8 @@
    "primeiro": {
     "nome": "Vazante",
     "ano": 2017
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211293",
@@ -17440,7 +17909,8 @@
    "primeiro": {
     "nome": "A Chinesa de Riad",
     "ano": 2018
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211310",
@@ -17465,7 +17935,8 @@
    "primeiro": {
     "nome": "As Núpcias de Drácula",
     "ano": 2018
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211315",
@@ -17492,7 +17963,8 @@
    "primeiro": {
     "nome": "Baixo Centro",
     "ano": 2018
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211317",
@@ -17517,7 +17989,8 @@
    "primeiro": {
     "nome": "Bardo do sonho",
     "ano": 2018
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211320",
@@ -17544,7 +18017,8 @@
    "primeiro": {
     "nome": "Bixa Travesty",
     "ano": 2018
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211321",
@@ -17569,7 +18043,8 @@
    "primeiro": {
     "nome": "Bup",
     "ano": 2018
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211322",
@@ -17613,7 +18088,8 @@
    "primeiro": {
     "nome": "Chão de Fábrica",
     "ano": 2018
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211454",
@@ -17638,7 +18114,8 @@
    "primeiro": {
     "nome": "(in)consciência",
     "ano": 2018
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211336",
@@ -17669,7 +18146,8 @@
    "primeiro": {
     "nome": "Conte Isso Aqueles Que Dizem Que Fomos Derrotados",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211347",
@@ -17694,7 +18172,8 @@
    "primeiro": {
     "nome": "Escuro Horizonte",
     "ano": 2018
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211349",
@@ -17719,7 +18198,8 @@
    "primeiro": {
     "nome": "Esperando Magrão",
     "ano": 2018
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211366",
@@ -17744,7 +18224,8 @@
    "primeiro": {
     "nome": "Lembro Mais dos Corvos",
     "ano": 2018
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211368",
@@ -17785,7 +18266,8 @@
    "primeiro": {
     "nome": "Mormaço",
     "ano": 2018
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211385",
@@ -17812,7 +18294,8 @@
    "primeiro": {
     "nome": "Num País Estrangeiro",
     "ano": 2018
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211401",
@@ -17872,7 +18355,8 @@
    "primeiro": {
     "nome": "Os Que se Vão",
     "ano": 2018
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211414",
@@ -17897,7 +18381,8 @@
    "primeiro": {
     "nome": "Quebranto",
     "ano": 2018
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211424",
@@ -17922,7 +18407,8 @@
    "primeiro": {
     "nome": "Méndigo Ruido",
     "ano": 2018
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211427",
@@ -17947,7 +18433,8 @@
    "primeiro": {
     "nome": "Sair do Armário",
     "ano": 2018
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211435",
@@ -17972,7 +18459,8 @@
    "primeiro": {
     "nome": "Super Estrela Prateada",
     "ano": 2018
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211436",
@@ -17999,7 +18487,8 @@
    "primeiro": {
     "nome": "Teko Haxy - ser imperfeita",
     "ano": 2018
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211437",
@@ -18024,7 +18513,8 @@
    "primeiro": {
     "nome": "Temporada",
     "ano": 2018
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211443",
@@ -18067,7 +18557,8 @@
    "primeiro": {
     "nome": "Tsunami Guanabara",
     "ano": 2018
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211450",
@@ -18092,7 +18583,8 @@
    "primeiro": {
     "nome": "Verde Limão",
     "ano": 2018
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211451",
@@ -18117,7 +18609,8 @@
    "primeiro": {
     "nome": "Videotape",
     "ano": 2018
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211469",
@@ -18142,7 +18635,8 @@
    "primeiro": {
     "nome": "2704km",
     "ano": 2019
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211483",
@@ -18167,7 +18661,8 @@
    "primeiro": {
     "nome": "A Torre",
     "ano": 2019
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211488",
@@ -18194,7 +18689,8 @@
    "primeiro": {
     "nome": "Afeto",
     "ano": 2018
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211492",
@@ -18235,7 +18731,8 @@
    "primeiro": {
     "nome": "Animal Indireto",
     "ano": 2019
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211499",
@@ -18260,7 +18757,8 @@
    "primeiro": {
     "nome": "Aos Nossos Filhos",
     "ano": 2019
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211504",
@@ -18349,7 +18847,8 @@
    "primeiro": {
     "nome": "Casa",
     "ano": 2019
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211539",
@@ -18374,7 +18873,8 @@
    "primeiro": {
     "nome": "Desvio",
     "ano": 2019
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211555",
@@ -18399,7 +18899,8 @@
    "primeiro": {
     "nome": "Estado de Neblina",
     "ano": 2019
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211557",
@@ -18424,7 +18925,8 @@
    "primeiro": {
     "nome": "Estranho Animal",
     "ano": 2019
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211561",
@@ -18451,7 +18953,8 @@
    "primeiro": {
     "nome": "Fausto de Octávio III",
     "ano": 2019
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211565",
@@ -18476,7 +18979,8 @@
    "primeiro": {
     "nome": "Filho de Boi",
     "ano": 2020
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211567",
@@ -18503,7 +19007,8 @@
    "primeiro": {
     "nome": "Flores do Cárcere",
     "ano": 2019
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211573",
@@ -18560,7 +19065,8 @@
    "primeiro": {
     "nome": "Looping",
     "ano": 2019
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211603",
@@ -18588,7 +19094,8 @@
    "primeiro": {
     "nome": "Ma'e Mimiu Haw – A História Dos Cantos",
     "ano": 2019
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211597",
@@ -18615,7 +19122,8 @@
    "primeiro": {
     "nome": "Makota Valdina",
     "ano": 2019
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211598",
@@ -18640,7 +19148,8 @@
    "primeiro": {
     "nome": "Malandro, termo civilizado",
     "ano": 2019
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211596",
@@ -18665,7 +19174,8 @@
    "primeiro": {
     "nome": "Máquina de Sonhos",
     "ano": 2019
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211608",
@@ -18755,7 +19265,8 @@
    "primeiro": {
     "nome": "O Último Sonho",
     "ano": 2019
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211647",
@@ -18780,7 +19291,8 @@
    "primeiro": {
     "nome": "Pattaki",
     "ano": 2019
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211653",
@@ -18805,7 +19317,8 @@
    "primeiro": {
     "nome": "Querencia",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211657",
@@ -18830,7 +19343,8 @@
    "primeiro": {
     "nome": "Remanescente",
     "ano": 2020
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211659",
@@ -18857,7 +19371,8 @@
    "primeiro": {
     "nome": "Reviver",
     "ano": 2019
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211673",
@@ -18882,7 +19397,8 @@
    "primeiro": {
     "nome": "Seus Ossos e Seus Olhos",
     "ano": 2019
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211682",
@@ -18909,7 +19425,8 @@
    "primeiro": {
     "nome": "Topawa",
     "ano": 2020
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211685",
@@ -18934,7 +19451,8 @@
    "primeiro": {
     "nome": "Travelling Adiante",
     "ano": 2019
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211688",
@@ -18975,7 +19493,8 @@
    "primeiro": {
     "nome": "Um cinema caligráfico",
     "ano": 2019
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211698",
@@ -19016,7 +19535,8 @@
    "primeiro": {
     "nome": "Ver a China",
     "ano": 2019
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211703",
@@ -19041,7 +19561,8 @@
    "primeiro": {
     "nome": "Vigilia",
     "ano": 2019
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211721",
@@ -19066,7 +19587,8 @@
    "primeiro": {
     "nome": "A Flecha e a Farda",
     "ano": 2020
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "336655",
@@ -19092,7 +19614,8 @@
    "primeiro": {
     "nome": "A Guerra de Michael",
     "ano": 2020
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211725",
@@ -19135,7 +19658,8 @@
    "primeiro": {
     "nome": "Abjetas 288",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211749",
@@ -19160,7 +19684,8 @@
    "primeiro": {
     "nome": "Ar",
     "ano": 2020
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211753",
@@ -19185,7 +19710,8 @@
    "primeiro": {
     "nome": "As vezes que não estou lá",
     "ano": 2020
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211762",
@@ -19210,7 +19736,8 @@
    "primeiro": {
     "nome": "Belos Carnavais",
     "ano": 2020
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211771",
@@ -19235,7 +19762,8 @@
    "primeiro": {
     "nome": "Casa de Antiguidades",
     "ano": 2020
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211775",
@@ -19260,7 +19788,8 @@
    "primeiro": {
     "nome": "Celularrr",
     "ano": 2020
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211784",
@@ -19285,7 +19814,8 @@
    "primeiro": {
     "nome": "Contos do Amanhã",
     "ano": 2020
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211786",
@@ -19312,7 +19842,8 @@
    "primeiro": {
     "nome": "Coração Migrante",
     "ano": 2020
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211792",
@@ -19353,7 +19884,8 @@
    "primeiro": {
     "nome": "De um lado do Atlântico",
     "ano": 2020
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211805",
@@ -19378,7 +19910,8 @@
    "primeiro": {
     "nome": "Desvio",
     "ano": 2020
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211815",
@@ -19403,7 +19936,8 @@
    "primeiro": {
     "nome": "Efeito Zuvuya",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211812",
@@ -19444,7 +19978,8 @@
    "primeiro": {
     "nome": "Exercício de Arquivo #2",
     "ano": 2020
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211840",
@@ -19471,7 +20006,8 @@
    "primeiro": {
     "nome": "Grave Gavras",
     "ano": 2020
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211841",
@@ -19560,7 +20096,8 @@
    "primeiro": {
     "nome": "João por Inez",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211855",
@@ -19586,7 +20123,8 @@
    "primeiro": {
     "nome": "Lambada Estranha",
     "ano": 2020
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211866",
@@ -19629,7 +20167,8 @@
    "primeiro": {
     "nome": "Mata Teu Pai",
     "ano": 2020
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211907",
@@ -19654,7 +20193,8 @@
    "primeiro": {
     "nome": "O bem virá",
     "ano": 2020
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211929",
@@ -19712,7 +20252,8 @@
    "primeiro": {
     "nome": "PIETÀ",
     "ano": 2020
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211970",
@@ -19739,7 +20280,8 @@
    "primeiro": {
     "nome": "Quarentena Pra Quem?",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211977",
@@ -19765,7 +20307,8 @@
    "primeiro": {
     "nome": "Retrato Falado",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211978",
@@ -19794,7 +20337,8 @@
    "primeiro": {
     "nome": "Rodson ou (Onde o Sol Não Tem Dó)",
     "ano": 2020
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211995",
@@ -19819,7 +20363,8 @@
    "primeiro": {
     "nome": "Subterrânea",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211996",
@@ -19860,7 +20405,8 @@
    "primeiro": {
     "nome": "Urubus",
     "ano": 2020
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212025",
@@ -19885,7 +20431,8 @@
    "primeiro": {
     "nome": "Vil, Má",
     "ano": 2020
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212032",
@@ -19910,7 +20457,8 @@
    "primeiro": {
     "nome": "Won't You Come Out to Play?",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212038",
@@ -19937,7 +20485,8 @@
    "primeiro": {
     "nome": "Zona Abissal",
     "ano": 2020
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212041",
@@ -19978,7 +20527,8 @@
    "primeiro": {
     "nome": "A Bolsa ou a Vida",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212049",
@@ -20003,7 +20553,8 @@
    "primeiro": {
     "nome": "A Busca do Eu e o Silêncio",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212050",
@@ -20046,7 +20597,8 @@
    "primeiro": {
     "nome": "A Cidade dos Abismos",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212052",
@@ -20071,7 +20623,8 @@
    "primeiro": {
     "nome": "A Culpa Não é Nossa",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212054",
@@ -20144,7 +20697,8 @@
    "primeiro": {
     "nome": "A gente acaba aqui",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212059",
@@ -20169,7 +20723,8 @@
    "primeiro": {
     "nome": "A Lei",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212060",
@@ -20194,7 +20749,8 @@
    "primeiro": {
     "nome": "A Máquina Infernal",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212061",
@@ -20219,7 +20775,8 @@
    "primeiro": {
     "nome": "A Matéria Noturna",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212066",
@@ -20244,7 +20801,8 @@
    "primeiro": {
     "nome": "A Nuvem Rosa",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212077",
@@ -20282,7 +20840,8 @@
    "primeiro": {
     "nome": "A Praia do Fim do Mundo",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212073",
@@ -20323,7 +20882,8 @@
    "primeiro": {
     "nome": "A Terra De Frente",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212081",
@@ -20348,7 +20908,8 @@
    "primeiro": {
     "nome": "Anamnese",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212082",
@@ -20405,7 +20966,8 @@
    "primeiro": {
     "nome": "Aquela Mesma Estação",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212088",
@@ -20430,7 +20992,8 @@
    "primeiro": {
     "nome": "Aragem",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212090",
@@ -20457,7 +21020,8 @@
    "primeiro": {
     "nome": "As Faces do Mao",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212091",
@@ -20548,7 +21112,8 @@
    "primeiro": {
     "nome": "Casa dos Amigos",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212113",
@@ -20592,7 +21157,8 @@
    "primeiro": {
     "nome": "Cemitérios Gerais: Sobre Poemas de João Cabral de Melo Neto",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212116",
@@ -20617,7 +21183,8 @@
    "primeiro": {
     "nome": "Cena do Crime",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212117",
@@ -20642,7 +21209,8 @@
    "primeiro": {
     "nome": "Chão de Fábrica",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212121",
@@ -20683,7 +21251,8 @@
    "primeiro": {
     "nome": "Circo Esperança",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212129",
@@ -20726,7 +21295,8 @@
    "primeiro": {
     "nome": "Deus tem AIDS",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212148",
@@ -20751,7 +21321,8 @@
    "primeiro": {
     "nome": "Ela e Eu",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212149",
@@ -20842,7 +21413,8 @@
    "primeiro": {
     "nome": "Me Cuidem-se!",
     "ano": 2020
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212192",
@@ -20867,7 +21439,8 @@
    "primeiro": {
     "nome": "Memória Sufocada",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212193",
@@ -20892,7 +21465,8 @@
    "primeiro": {
     "nome": "Meu Tio José",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212198",
@@ -20917,7 +21491,8 @@
    "primeiro": {
     "nome": "Mundo Novo",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212197",
@@ -20974,7 +21549,8 @@
    "primeiro": {
     "nome": "Nós",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212211",
@@ -20999,7 +21575,8 @@
    "primeiro": {
     "nome": "Nunca Mais Serei a Mesma",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212214",
@@ -21024,7 +21601,8 @@
    "primeiro": {
     "nome": "O Bom Cinema",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212215",
@@ -21053,7 +21631,8 @@
    "primeiro": {
     "nome": "O Cinema é Minha Vida",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212216",
@@ -21078,7 +21657,8 @@
    "primeiro": {
     "nome": "O Circo Voltou",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212217",
@@ -21103,7 +21683,8 @@
    "primeiro": {
     "nome": "O Dia da Posse",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212226",
@@ -21128,7 +21709,8 @@
    "primeiro": {
     "nome": "O Sonho do Inútil",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212227",
@@ -21153,7 +21735,8 @@
    "primeiro": {
     "nome": "O Suposto Filme",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212235",
@@ -21194,7 +21777,8 @@
    "primeiro": {
     "nome": "Esqueceram de Nós",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212241",
@@ -21219,7 +21803,8 @@
    "primeiro": {
     "nome": "Os Primeiros Soldados",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212245",
@@ -21244,7 +21829,8 @@
    "primeiro": {
     "nome": "Palavra Grande",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212250",
@@ -21285,7 +21871,8 @@
    "primeiro": {
     "nome": "Perto de Você",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212266",
@@ -21326,7 +21913,8 @@
    "primeiro": {
     "nome": "Rio Doce",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212274",
@@ -21351,7 +21939,8 @@
    "primeiro": {
     "nome": "Segunda Natureza",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212277",
@@ -21393,7 +21982,8 @@
    "primeiro": {
     "nome": "Sombra",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212307",
@@ -21453,7 +22043,8 @@
    "primeiro": {
     "nome": "Boa Vizinhança",
     "ano": 2022
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212358",
@@ -21478,7 +22069,8 @@
    "primeiro": {
     "nome": "Corpo Em Guerra",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212365",
@@ -21503,7 +22095,8 @@
    "primeiro": {
     "nome": "Espectro Restauración",
     "ano": 2022
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212368",
@@ -21592,7 +22185,8 @@
    "primeiro": {
     "nome": "O Nosso Pai",
     "ano": 2022
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212415",
@@ -21665,7 +22259,8 @@
    "primeiro": {
     "nome": "Taiguara – Onde Andará Teu Sabiá?",
     "ano": 2022
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212446",
@@ -21708,7 +22303,8 @@
    "primeiro": {
     "nome": "Viva Canosa!",
     "ano": 2022
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212462",
@@ -21749,7 +22345,8 @@
    "primeiro": {
     "nome": "Amizade",
     "ano": 2023
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212470",
@@ -21774,7 +22371,8 @@
    "primeiro": {
     "nome": "Atriz",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212483",
@@ -21849,7 +22447,8 @@
    "primeiro": {
     "nome": "Ideograma",
     "ano": 2023
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212508",
@@ -21890,7 +22489,8 @@
    "primeiro": {
     "nome": "Mais Pesado é o Céu",
     "ano": 2023
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212514",
@@ -21933,7 +22533,8 @@
    "primeiro": {
     "nome": "Camera",
     "ano": 2024
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212560",
@@ -22042,7 +22643,8 @@
    "primeiro": {
     "nome": "Kasa Branca",
     "ano": 2025
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212604",
@@ -22150,7 +22752,8 @@
    "primeiro": {
     "nome": "Arame Farpado",
     "ano": 2025
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212663",
@@ -22175,7 +22778,8 @@
    "primeiro": {
     "nome": "Capitão Astúcia",
     "ano": 2025
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212682",
@@ -22202,7 +22806,8 @@
    "primeiro": {
     "nome": "Maremoto",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212696",
@@ -22227,7 +22832,8 @@
    "primeiro": {
     "nome": "Presépio",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212701",
@@ -22252,7 +22858,8 @@
    "primeiro": {
     "nome": "Seu Vô e a Baleia",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211210",
@@ -22277,7 +22884,8 @@
    "primeiro": {
     "nome": "Guarnieri",
     "ano": 2017
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209811",
@@ -22320,7 +22928,8 @@
    "primeiro": {
     "nome": "Salto no Vazio",
     "ano": 2019
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209033",
@@ -22345,7 +22954,8 @@
    "primeiro": {
     "nome": "A Dupla Jornada",
     "ano": 1975
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212316",
@@ -22370,7 +22980,8 @@
    "primeiro": {
     "nome": "A Espera de Liz",
     "ano": 2022
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212015",
@@ -22412,7 +23023,8 @@
    "primeiro": {
     "nome": "Onde a Terra Acaba",
     "ano": 2001
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210347",
@@ -22453,7 +23065,8 @@
    "primeiro": {
     "nome": "Adam",
     "ano": 2024
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210265",
@@ -22478,7 +23091,8 @@
    "primeiro": {
     "nome": "Aeroporto",
     "ano": 2010
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212876",
@@ -22519,7 +23133,8 @@
    "primeiro": {
     "nome": "Ajuricaba, o Rebelde da Amazônia",
     "ano": 1977
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210551",
@@ -22605,7 +23220,8 @@
    "primeiro": {
     "nome": "Anjos da Noite",
     "ano": 1987
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211498",
@@ -22630,7 +23246,8 @@
    "primeiro": {
     "nome": "Anna: O Perigo Tem Nome",
     "ano": 2019
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209609",
@@ -22671,7 +23288,8 @@
    "primeiro": {
     "nome": "Ao Redor do Brasil",
     "ano": 1932
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211308",
@@ -22698,7 +23316,8 @@
    "primeiro": {
     "nome": "Aquarela",
     "ano": 2018
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208415",
@@ -22723,7 +23342,8 @@
    "primeiro": {
     "nome": "Arara Vermelha",
     "ano": 1957
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211154",
@@ -22796,7 +23416,8 @@
    "primeiro": {
     "nome": "As Cegas",
     "ano": 1982
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210555",
@@ -22821,7 +23442,8 @@
    "primeiro": {
     "nome": "Au Revoir",
     "ano": 2013
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212471",
@@ -22848,7 +23470,8 @@
    "primeiro": {
     "nome": "Audição",
     "ano": 2023
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210701",
@@ -22873,7 +23496,8 @@
    "primeiro": {
     "nome": "Ausencia",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209229",
@@ -22898,7 +23522,8 @@
    "primeiro": {
     "nome": "As Aventuras de Robinson Crusoé",
     "ano": 1978
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213207",
@@ -22955,7 +23580,8 @@
    "primeiro": {
     "nome": "Babilônia 2000",
     "ano": 2001
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209513",
@@ -23028,7 +23654,8 @@
    "primeiro": {
     "nome": "A Batalha Esquecida",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210841",
@@ -23055,7 +23682,8 @@
    "primeiro": {
     "nome": "À Beira Mar",
     "ano": 2015
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208298",
@@ -23080,7 +23708,8 @@
    "primeiro": {
     "nome": "Berlim na Batucada",
     "ano": 1944
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210084",
@@ -23107,7 +23736,8 @@
    "primeiro": {
     "nome": "Buraco Negro",
     "ano": 2008
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210703",
@@ -23132,7 +23762,8 @@
    "primeiro": {
     "nome": "Boa Sorte",
     "ano": 2014
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210986",
@@ -23173,7 +23804,8 @@
    "primeiro": {
     "nome": "Boleiros: Era uma Vez o Futebol...",
     "ano": 1998
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212104",
@@ -23214,7 +23846,8 @@
    "primeiro": {
     "nome": "Cabana",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210990",
@@ -23239,7 +23872,8 @@
    "primeiro": {
     "nome": "Cabelo Bom",
     "ano": 2017
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209233",
@@ -23296,7 +23930,8 @@
    "primeiro": {
     "nome": "Cama de Gato",
     "ano": 2002
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210358",
@@ -23321,7 +23956,8 @@
    "primeiro": {
     "nome": "Câmara Escura",
     "ano": 2012
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208663",
@@ -23346,7 +23982,8 @@
    "primeiro": {
     "nome": "O Cangaceiro Sanguinário",
     "ano": 1969
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210086",
@@ -23403,7 +24040,8 @@
    "primeiro": {
     "nome": "A Casa de Sandro",
     "ano": 2008
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208549",
@@ -23428,7 +24066,8 @@
    "primeiro": {
     "nome": "Casqueiro",
     "ano": 1966
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210707",
@@ -23453,7 +24092,8 @@
    "primeiro": {
     "nome": "Catarina – A Lenda da Loira do Banheiro",
     "ano": 2014
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208221",
@@ -23494,7 +24134,8 @@
    "primeiro": {
     "nome": "Certas Palavras com Chico Buarque",
     "ano": 1980
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209234",
@@ -23519,7 +24160,8 @@
    "primeiro": {
     "nome": "Chapéu de Couro",
     "ano": 1978
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208397",
@@ -23544,7 +24186,8 @@
    "primeiro": {
     "nome": "Chico Viola Não Morreu",
     "ano": 1955
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212119",
@@ -23569,7 +24212,8 @@
    "primeiro": {
     "nome": "Ciclo",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208229",
@@ -23642,7 +24286,8 @@
    "primeiro": {
     "nome": "Matar ou Morrer - O Caso Thabata, o Bebê Refém",
     "ano": 1997
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210465",
@@ -23669,7 +24314,8 @@
    "primeiro": {
     "nome": "Coração",
     "ano": 2012
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210367",
@@ -23711,7 +24357,8 @@
    "primeiro": {
     "nome": "O Craque",
     "ano": 1953
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210092",
@@ -23754,7 +24401,8 @@
    "primeiro": {
     "nome": "Dancing Queen",
     "ano": 1999
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210856",
@@ -23811,7 +24459,8 @@
    "primeiro": {
     "nome": "Dias Felizes",
     "ano": 2020
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213219",
@@ -23869,7 +24518,8 @@
    "primeiro": {
     "nome": "A Doutora é Muito Viva",
     "ano": 1956
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210583",
@@ -23892,7 +24542,8 @@
    "primeiro": {
     "nome": "Eden",
     "ano": 2014
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208891",
@@ -23933,7 +24584,8 @@
    "primeiro": {
     "nome": "Casa Grande & Senzala",
     "ano": 2001
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208568",
@@ -23958,7 +24610,8 @@
    "primeiro": {
     "nome": "A Espiã que Entrou em Fria",
     "ano": 1967
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213083",
@@ -23983,7 +24636,8 @@
    "primeiro": {
     "nome": "Estranho Desejo",
     "ano": 1984
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210477",
@@ -24024,7 +24678,8 @@
    "primeiro": {
     "nome": "Eu Te Amo",
     "ano": 2006
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210381",
@@ -24049,7 +24704,8 @@
    "primeiro": {
     "nome": "Europa",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208997",
@@ -24074,7 +24730,8 @@
    "primeiro": {
     "nome": "O Exorcista de Mulheres",
     "ano": 1974
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210723",
@@ -24115,7 +24772,8 @@
    "primeiro": {
     "nome": "Fantasmas",
     "ano": 2010
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209493",
@@ -24143,7 +24801,8 @@
    "primeiro": {
     "nome": "Felicidade É...",
     "ano": 1995
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208576",
@@ -24168,7 +24827,8 @@
    "primeiro": {
     "nome": "Férias No Sul",
     "ano": 1967
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209036",
@@ -24193,7 +24853,8 @@
    "primeiro": {
     "nome": "A filha do padre",
     "ano": 1975
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212370",
@@ -24218,7 +24879,8 @@
    "primeiro": {
     "nome": "Filhos da Noite",
     "ano": 2022
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212899",
@@ -24275,7 +24937,8 @@
    "primeiro": {
     "nome": "Força",
     "ano": 1969
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208698",
@@ -24332,7 +24995,8 @@
    "primeiro": {
     "nome": "Gehenna",
     "ano": 2025
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208980",
@@ -24357,7 +25021,8 @@
    "primeiro": {
     "nome": "História do Brasil",
     "ano": 1974
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208036",
@@ -24382,7 +25047,8 @@
    "primeiro": {
     "nome": "Theodorico, o Imperador do Sertão",
     "ano": 1978
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209272",
@@ -24408,7 +25074,8 @@
    "primeiro": {
     "nome": "O Grande Desbum...",
     "ano": 1978
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210343",
@@ -24433,7 +25100,8 @@
    "primeiro": {
     "nome": "A Grande Viagem",
     "ano": 2011
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211044",
@@ -24462,7 +25130,8 @@
    "primeiro": {
     "nome": "GRIN",
     "ano": 2016
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211356",
@@ -24503,7 +25172,8 @@
    "primeiro": {
     "nome": "Guru das Sete Cidades",
     "ano": 1972
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211576",
@@ -24560,7 +25230,8 @@
    "primeiro": {
     "nome": "O Homem de Areia",
     "ano": 1982
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209244",
@@ -24601,7 +25272,8 @@
    "primeiro": {
     "nome": "Imhotep",
     "ano": 2015
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208520",
@@ -24642,7 +25314,8 @@
    "primeiro": {
     "nome": "Ingrid",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209393",
@@ -24667,7 +25340,8 @@
    "primeiro": {
     "nome": "Ivampirismo - O Cinema em Pânico",
     "ano": 1990
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212675",
@@ -24692,7 +25366,8 @@
    "primeiro": {
     "nome": "Jacaré",
     "ano": 2025
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212383",
@@ -24750,7 +25425,8 @@
    "primeiro": {
     "nome": "Jango Bravo",
     "ano": 2006
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210744",
@@ -24775,7 +25451,8 @@
    "primeiro": {
     "nome": "Karioka",
     "ano": 2014
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208507",
@@ -24800,7 +25477,8 @@
    "primeiro": {
     "nome": "Katu - No Mundo do Nudismo",
     "ano": 1963
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209522",
@@ -24825,7 +25503,8 @@
    "primeiro": {
     "nome": "O Lado Certo da Vida Errada",
     "ano": 1996
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209068",
@@ -24850,7 +25529,8 @@
    "primeiro": {
     "nome": "Ladrão de Bagdá",
     "ano": 1976
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209622",
@@ -24875,7 +25555,8 @@
    "primeiro": {
     "nome": "Latitude Zero",
     "ano": 2001
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212178",
@@ -24900,7 +25581,8 @@
    "primeiro": {
     "nome": "Lavanda",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208455",
@@ -24925,7 +25607,8 @@
    "primeiro": {
     "nome": "Le téléphone",
     "ano": 1959
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212385",
@@ -24966,7 +25649,8 @@
    "primeiro": {
     "nome": "O Levante das Saias",
     "ano": 1967
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209249",
@@ -24991,7 +25675,8 @@
    "primeiro": {
     "nome": "Lição de Piano",
     "ano": 1979
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208339",
@@ -25034,7 +25719,8 @@
    "primeiro": {
     "nome": "Luta Pela Terra",
     "ano": 2022
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208746",
@@ -25059,7 +25745,8 @@
    "primeiro": {
     "nome": "A Luz",
     "ano": 1971
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212606",
@@ -25100,7 +25787,8 @@
    "primeiro": {
     "nome": "Maior Que o Ódio",
     "ano": 1951
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210602",
@@ -25125,7 +25813,8 @@
    "primeiro": {
     "nome": "Malária",
     "ano": 2013
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211062",
@@ -25150,7 +25839,8 @@
    "primeiro": {
     "nome": "Manual",
     "ano": 2016
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208384",
@@ -25175,7 +25865,8 @@
    "primeiro": {
     "nome": "Mãos Sangrentas",
     "ano": 1955
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210748",
@@ -25200,7 +25891,8 @@
    "primeiro": {
     "nome": "Mar de Fogo",
     "ano": 2014
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208582",
@@ -25225,7 +25917,8 @@
    "primeiro": {
     "nome": "Marajó, Barreira do Mar",
     "ano": 1967
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212512",
@@ -25250,7 +25943,8 @@
    "primeiro": {
     "nome": "Mar.ia",
     "ano": 2024
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208311",
@@ -25323,7 +26017,8 @@
    "primeiro": {
     "nome": "Me Beija",
     "ano": 1984
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208902",
@@ -25348,7 +26043,8 @@
    "primeiro": {
     "nome": "Megalópolis",
     "ano": 1973
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212854",
@@ -25389,7 +26085,8 @@
    "primeiro": {
     "nome": "Speed Racer",
     "ano": 2008
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209253",
@@ -25414,7 +26111,8 @@
    "primeiro": {
     "nome": "Meus Homens, Meus Amores",
     "ano": 1978
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211068",
@@ -25456,7 +26154,8 @@
    "primeiro": {
     "nome": "Miragem",
     "ano": 2019
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211611",
@@ -25483,7 +26182,8 @@
    "primeiro": {
     "nome": "Mona",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208456",
@@ -25508,7 +26208,8 @@
    "primeiro": {
     "nome": "Moral em Concordata",
     "ano": 1959
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208537",
@@ -25533,7 +26234,8 @@
    "primeiro": {
     "nome": "Morte Para Um Covarde",
     "ano": 1964
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208776",
@@ -25558,7 +26260,8 @@
    "primeiro": {
     "nome": "Movimento",
     "ano": 1971
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210214",
@@ -25615,7 +26318,8 @@
    "primeiro": {
     "nome": "No Rio Vale Tudo",
     "ano": 1987
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208947",
@@ -25640,7 +26344,8 @@
    "primeiro": {
     "nome": "A Noite do Espantalho",
     "ano": 1974
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208554",
@@ -25665,7 +26370,8 @@
    "primeiro": {
     "nome": "Noturno",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209193",
@@ -25690,7 +26396,8 @@
    "primeiro": {
     "nome": "O Fundo do Mar",
     "ano": 1977
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209588",
@@ -25711,11 +26418,13 @@
     "slug": "a-dogs-will-2000",
     "nivel": "certo"
    },
-   "nivel": "certo",
+   "nivel": "duvidoso",
    "primeiro": {
     "nome": "O Auto da Compadecida",
     "ano": 2000
-   }
+   },
+   "aplicado": false,
+   "desfeito": "o Plex juntou com outro item do mesmo match; separado (split) e desfeito (unmatch)"
   },
   {
    "chave": "210896",
@@ -25761,7 +26470,8 @@
    "primeiro": {
     "nome": "O Fim da Noite",
     "ano": 2018
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211632",
@@ -25802,7 +26512,8 @@
    "primeiro": {
     "nome": "O Impostor",
     "ano": 2014
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209955",
@@ -25827,7 +26538,8 @@
    "primeiro": {
     "nome": "O Maior Amor do Mundo",
     "ano": 2006
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210312",
@@ -25900,7 +26612,8 @@
    "primeiro": {
     "nome": "O Segredo das Asas",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212230",
@@ -25925,7 +26638,8 @@
    "primeiro": {
     "nome": "O Último Jogo",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210632",
@@ -25950,7 +26664,8 @@
    "primeiro": {
     "nome": "O Velho Rei",
     "ano": 2013
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210906",
@@ -26007,7 +26722,8 @@
    "primeiro": {
     "nome": "O Faz-Tudo",
     "ano": 2025
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212406",
@@ -26032,7 +26748,8 @@
    "primeiro": {
     "nome": "O Amor dá Voltas",
     "ano": 2022
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213280",
@@ -26075,7 +26792,8 @@
    "primeiro": {
     "nome": "Oceano",
     "ano": 2018
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "207926",
@@ -26100,7 +26818,8 @@
    "primeiro": {
     "nome": "O Duplo",
     "ano": 2012
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211926",
@@ -26125,7 +26844,8 @@
    "primeiro": {
     "nome": "Okinawa/Santos",
     "ano": 2020
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209845",
@@ -26150,7 +26870,8 @@
    "primeiro": {
     "nome": "Olga",
     "ano": 2004
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211404",
@@ -26175,7 +26896,8 @@
    "primeiro": {
     "nome": "Os Sonâmbulos",
     "ano": 2018
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212530",
@@ -26223,7 +26945,8 @@
    "primeiro": {
     "nome": "Os Monstros",
     "ano": 2011
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211947",
@@ -26250,7 +26973,8 @@
    "primeiro": {
     "nome": "Ouro Velho, Mundo Novo",
     "ano": 2020
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212718",
@@ -26277,7 +27001,8 @@
    "primeiro": {
     "nome": "Padre Cícero",
     "ano": 1971
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210054",
@@ -26319,7 +27044,8 @@
    "primeiro": {
     "nome": "Pão de Açúcar",
     "ano": 1964
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212247",
@@ -26344,7 +27070,8 @@
    "primeiro": {
     "nome": "Park Slope",
     "ano": 2022
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212252",
@@ -26370,7 +27097,8 @@
    "primeiro": {
     "nome": "Pelé",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212256",
@@ -26395,7 +27123,8 @@
    "primeiro": {
     "nome": "Planetário",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208398",
@@ -26452,7 +27181,8 @@
    "primeiro": {
     "nome": "O Preço da Vitória",
     "ano": 1959
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211265",
@@ -26477,7 +27207,8 @@
    "primeiro": {
     "nome": "Primavera",
     "ano": 2017
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213283",
@@ -26502,7 +27233,8 @@
    "primeiro": {
     "nome": "Príncipe Natan e a Princesinha Curiosa",
     "ano": 1988
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209106",
@@ -26528,7 +27260,8 @@
    "primeiro": {
     "nome": "A Queda",
     "ano": 1976
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208409",
@@ -26553,7 +27286,8 @@
    "primeiro": {
     "nome": "Quem Sabe... Sabe!",
     "ano": 1956
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209438",
@@ -26594,7 +27328,8 @@
    "primeiro": {
     "nome": "Raquel 1:1",
     "ano": 2023
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210520",
@@ -26619,7 +27354,8 @@
    "primeiro": {
     "nome": "Reconstrução",
     "ano": 2012
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208322",
@@ -26644,7 +27380,8 @@
    "primeiro": {
     "nome": "Reino Sangrento",
     "ano": 1948
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208241",
@@ -26667,7 +27404,8 @@
    "primeiro": {
     "nome": "Jornal Carioca",
     "ano": 1935
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208228",
@@ -26690,7 +27428,8 @@
    "primeiro": {
     "nome": "A Santa de Coqueiros",
     "ano": 1931
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211421",
@@ -26731,7 +27470,8 @@
    "primeiro": {
     "nome": "Retrato de Classe",
     "ano": 1977
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212930",
@@ -26756,7 +27496,8 @@
    "primeiro": {
     "nome": "Rio de Janeiro Antigo",
     "ano": 1981
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "211422",
@@ -26798,7 +27539,8 @@
    "primeiro": {
     "nome": "Roma",
     "ano": null
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209599",
@@ -26823,7 +27565,8 @@
    "primeiro": {
     "nome": "Rota de Colisão",
     "ano": 1999
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208328",
@@ -26848,7 +27591,8 @@
    "primeiro": {
     "nome": "Ruy Barbosa",
     "ano": 1949
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210063",
@@ -26873,7 +27617,8 @@
    "primeiro": {
     "nome": "Sábado À Noite",
     "ano": 2007
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210426",
@@ -26932,7 +27677,8 @@
    "primeiro": {
     "nome": "Santa Monica",
     "ano": 2015
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208850",
@@ -26973,7 +27719,8 @@
    "primeiro": {
     "nome": "O Sarcófago Macabro",
     "ano": 2005
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209019",
@@ -27064,7 +27811,8 @@
    "primeiro": {
     "nome": "Silo Trincheira",
     "ano": 1955
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213252",
@@ -27105,7 +27853,8 @@
    "primeiro": {
     "nome": "Dormir de olhos abertos",
     "ano": 2024
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210173",
@@ -27132,7 +27881,8 @@
    "primeiro": {
     "nome": "As Sombras",
     "ano": 2009
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "213010",
@@ -27189,7 +27939,8 @@
    "primeiro": {
     "nome": "Sonhos",
     "ano": 2022
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212636",
@@ -27230,7 +27981,8 @@
    "primeiro": {
     "nome": "Tarô",
     "ano": 1985
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209098",
@@ -27271,7 +28023,8 @@
    "primeiro": {
     "nome": "Temporada de Caça",
     "ano": 1988
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212291",
@@ -27296,7 +28049,8 @@
    "primeiro": {
     "nome": "Terremoto",
     "ano": 2021
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208948",
@@ -27321,7 +28075,8 @@
    "primeiro": {
     "nome": "A Nova Mulher",
     "ano": 1974
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208232",
@@ -27398,7 +28153,8 @@
    "primeiro": {
     "nome": "A Última Valsa",
     "ano": 2024
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208340",
@@ -27441,7 +28197,8 @@
    "primeiro": {
     "nome": "Um Ramo",
     "ano": 2007
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "212864",
@@ -27482,7 +28239,8 @@
    "primeiro": {
     "nome": "Uma Aventura aos 40",
     "ano": 1947
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "209806",
@@ -27509,7 +28267,8 @@
    "primeiro": {
     "nome": "Vale a Pena Sonhar",
     "ano": 2003
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210670",
@@ -27550,7 +28309,8 @@
    "primeiro": {
     "nome": "Vestida",
     "ano": 2008
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "208226",
@@ -27591,7 +28351,8 @@
    "primeiro": {
     "nome": "Vou Te Contá...",
     "ano": 1958
-   }
+   },
+   "aplicado": true
   },
   {
    "chave": "210950",
@@ -27616,7 +28377,8 @@
    "primeiro": {
     "nome": "Zoom",
     "ano": 2016
-   }
+   },
+   "aplicado": true
   }
  ]
 }
