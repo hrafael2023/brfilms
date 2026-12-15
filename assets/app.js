@@ -573,11 +573,12 @@
     campo.value = "";
     campo.dispatchEvent(new Event("change", { bubbles: true }));
   });
-  $("#limpar").addEventListener("click", () => {
+  function zerarFiltros() {
     Object.assign(estado, { q: "", ano: "", diretor: "", genero: "", metragem: "", sem: false, novos: false });
     $("#q").value = ""; $("#f-ano").value = ""; $("#f-diretor").value = ""; $("#f-genero").value = ""; $("#f-metragem").value = ""; $("#f-sem").setAttribute("aria-checked", "false");
-    aplicar();
-  });
+    const topo = document.getElementById("q-topo"); if (topo) topo.value = "";
+  }
+  $("#limpar").addEventListener("click", () => { zerarFiltros(); aplicar(); });
 
   // ---------- ficha ----------
   let atual = null, contexto = null;
@@ -681,7 +682,9 @@
       location.href = `catalogo/?${q}`;
       return;
     }
-    if (b.dataset.diretor) { estado.ano = ""; $("#f-ano").value = ""; definirDiretor(b.dataset.diretor); }
+    // link da ficha: começa do zero e aplica só esse filtro (somar filtros é nos próprios campos)
+    zerarFiltros();
+    if (b.dataset.diretor) definirDiretor(b.dataset.diretor);
     else if (b.dataset.ano) { estado.ano = b.dataset.ano; $("#f-ano").value = b.dataset.ano; aplicar(); }
     else if (b.dataset.genero) { estado.genero = b.dataset.genero; $("#f-genero").value = b.dataset.genero; aplicar(); }
     else { estado.metragem = b.dataset.metragem; $("#f-metragem").value = b.dataset.metragem; aplicar(); }
