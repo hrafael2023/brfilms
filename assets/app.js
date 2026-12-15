@@ -638,7 +638,7 @@
       ["Metragem", f.k ? `<button type="button" class="link" data-metragem="${f.k}">${NOME_METRAGEM[f.k]}-metragem</button>` : "—"],
       ["Resolução", esc(f.r) || "—"],
     ];
-    if (f.e) dados.push(["No catálogo", new Date(f.e + "T12:00:00").toLocaleDateString("pt-BR")]);
+    if (f.e) dados.push(["No catálogo", f.e.length > 10 ? new Date(f.e).toLocaleString("pt-BR", { dateStyle: "short", timeStyle: "short" }) : new Date(f.e + "T12:00:00").toLocaleDateString("pt-BR")]);
     const x = fichaDe(f.id);
     const nomes = (l) => (l || []).map(esc).join(", ");
     if (x.to && norm(x.to) !== norm(f.t)) dados.splice(1, 0, ["Título original", `<i>${esc(x.to)}</i>`]);

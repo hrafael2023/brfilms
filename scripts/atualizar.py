@@ -504,11 +504,12 @@ def main():
     ids = {f["id"] for f in filmes}
     novos = [f for f in filmes if f["id"] not in antes]
     removidos = len(antes - ids) if antes else 0
-    # data em que cada filme apareceu na planilha pela primeira vez ("últimos adicionados")
+    # data e hora em que cada filme apareceu na planilha pela primeira vez ("últimos adicionados":
+    # o mais recente primeiro). Os mais antigos guardam só a data (AAAA-MM-DD), que ordena antes.
     entradas = ler_json("entradas.json", {})
-    hoje = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    agora_e = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     for f in filmes:
-        entradas.setdefault(f["id"], hoje)
+        entradas.setdefault(f["id"], agora_e)
         f["e"] = entradas[f["id"]]
     gravar_json("entradas.json", {k: v for k, v in entradas.items() if k in ids})
     gravar_json("filmes.json", filmes, compacto=True)
