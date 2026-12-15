@@ -616,3 +616,6 @@ main.wrap { padding-bottom: calc(clamp(48px, 6vw, 80px) + env(safe-area-inset-bo
   .busca-topo input { width: 100%; padding-left: 30px; background-position: 9px 50%; }
   .instalar span { display: none; }
 }
+
+/* home: botão do catálogo depois dos 12 últimos filmes */
+.ver-catalogo { display: flex; justify-content: center; margin: 28px 0 8px; }
