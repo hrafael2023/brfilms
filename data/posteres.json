@@ -35862,6 +35862,15 @@
   "u": "https://image.tmdb.org/t/p/w342/sFPg6wQVvBNLmLoMVL7yOCMcU8P.jpg",
   "y": 1964
  },
+ "supermemorias-2010": {
+  "conf": 1.0,
+  "fonte": "tmdb",
+  "imdb": null,
+  "tit": "Supermemórias",
+  "tmdb": 476385,
+  "u": "https://image.tmdb.org/t/p/w342/o5sJOZgOho7biTfIgr0F49opUA1.jpg",
+  "y": 2010
+ },
  "superoutro-1989": {
   "conf": 1.0,
   "fonte": "ingresso",
