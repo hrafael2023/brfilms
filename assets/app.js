@@ -63,7 +63,7 @@
     const json = (u, padrao) => fetch(u, { cache: "no-cache" }).then((r) => (r.ok ? r.json() : padrao)).catch(() => padrao);
     // dados do TMDB (sinopse, elenco…) só são usados na ficha: carregam sem atrasar a grade
     if (brfilms.temPlex()) json("data/plex.json", null).then((d) => { plex = d; if ($("#ficha").open && atual) abrirFicha(atual); });
-    Promise.all([json("data/dados.json", {}), json("data/dados-plex.json", {})]).then(([d, dp]) => { extras = d; dadosPlex = dp; if ($("#ficha").open && atual) abrirFicha(atual); });
+    const dadosProntos = Promise.all([json("data/dados.json", {}), json("data/dados-plex.json", {})]).then(([d, dp]) => { extras = d; dadosPlex = dp; if ($("#ficha").open && atual) abrirFicha(atual); });
     [filmes, auto, manuais, ultima] = await Promise.all([json("data/filmes.json", []), json("data/posteres.json", {}), json(ARQ_MANUAIS, {}), json("data/atualizacao.json", {})]);
     for (const f of filmes) {
       f.k = metragem(f.m);
@@ -71,6 +71,14 @@
       porId.set(f.id, f);
     }
     novosIds = new Set(ultima.novos || []);
+    // busca ampla: sinopse, elenco e título original entram quando os dados chegam
+    dadosProntos.then(() => {
+      for (const f of filmes) {
+        const x = fichaDe(f.id) || {};
+        f.x = " " + norm(`${x.to || ""} ${x.sin || ""} ${(x.elenco || []).map((e) => (Array.isArray(e) ? e[0] : e)).join(" ")}`);
+      }
+      if (CATALOGO && estado.q) aplicar(true);
+    });
     { const pg = CATALOGO ? "catalogo" : NUMEROS ? "numeros" : "home";
       document.querySelectorAll(`.menu [data-pg="${pg}"], .menu-movel [data-pg="${pg}"]`).forEach((a) => a.setAttribute("aria-current", "page")); }
     document.title = CATALOGO ? "Catálogo · brfilms" : NUMEROS ? "Números · brfilms" : "brfilms · Filmografia Brasileira";
@@ -256,7 +264,7 @@
       (menos === "genero" || !estado.genero || (f.g || []).includes(estado.genero)) &&
       (!estado.sem || !poster(f)) &&
       (!estado.novos || novosIds.has(f.id)) &&
-      termos.every((t) => f.n.includes(t));
+      termos.every((t) => f.n.includes(t) || (f.x && f.x.includes(" " + t)));
     lista = filmes.filter((f) => passa(f));
     poeOpcoes(passa);
     const titulo = (a, b) => norm(a.t).localeCompare(norm(b.t));
@@ -270,6 +278,11 @@
       "-duracao": (a, b) => (b.m ?? -1) - (a.m ?? -1),
     }[estado.ordem] || titulo;
     lista.sort(ord);
+    // achados no título, direção ou ano vêm antes dos achados só na sinopse ou no elenco
+    if (termos.length) {
+      const direto = (f) => termos.every((t) => f.n.includes(t));
+      lista = [...lista.filter(direto), ...lista.filter((f) => !direto(f))];
+    }
     gravarEndereco();
     titular();
     diretoresDaBusca(termos);
