@@ -1,16 +1,18 @@
 {
- "com_poster": 4435,
- "em": "2026-12-15T00:26:51+00:00",
+ "com_poster": 4436,
+ "em": "2026-12-15T00:52:37+00:00",
  "fontes": {
   "embauba": 38,
   "imdb": 616,
   "ingresso": 50,
   "letterboxd": 184,
   "makingoff": 150,
-  "tmdb": 3397
+  "tmdb": 3398
  },
- "novos": [],
- "posteres_achados": 0,
- "removidos": 0,
+ "novos": [
+  "mazzaropi-faces-de-um-artista-popular-2022"
+ ],
+ "posteres_achados": 1,
+ "removidos": 1,
  "total": 5168
 }

@@ -20915,6 +20915,15 @@
   "u": "https://image.tmdb.org/t/p/w342/6Hjz8BhdKCzTEaLsa4G92oZ1U7a.jpg",
   "y": 2013
  },
+ "mazzaropi-faces-de-um-artista-popular-2022": {
+  "conf": 1.0,
+  "fonte": "tmdb",
+  "imdb": null,
+  "tit": "Mazzaropi: Faces de um Artista Popular",
+  "tmdb": 1499903,
+  "u": "https://image.tmdb.org/t/p/w342/598MLhfU0e5k8PPATAXoxwiA9Vs.jpg",
+  "y": 2022
+ },
  "me-beija-1984": {
   "conf": 1.0,
   "fonte": "tmdb",
