@@ -1831,12 +1831,6 @@
   "u": "https://m.media-amazon.com/images/M/MV5BZDM2NGNkYmItODdhYy00ZjRlLWJkNmMtMjhkZWYxZDk2YTFhXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 2022
  },
- "a-maldicao-tropical-2016": {
-  "fonte": "embauba",
-  "orig": "https://www.embaubaplay.com/wp-media/uploads/2020/11/cartaz_maldicao2.jpg",
-  "pag": "https://www.embaubaplay.com/filmes/449476346",
-  "u": "posteres/embauba/a-maldicao-tropical-2016.webp"
- },
  "a-maldita-2007": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -4831,15 +4825,6 @@
   "u": "posteres/makingoff/animal-indireto-2019.webp",
   "y": 2019
  },
- "animal-sonhado-2015": {
-  "conf": 0.98,
-  "fonte": "tmdb",
-  "imdb": "tt4367918",
-  "tit": "O Animal Sonhado",
-  "tmdb": 326983,
-  "u": "https://image.tmdb.org/t/p/w342/6y5JFyM818gM3kNA6WBEqFzPkug.jpg",
-  "y": 2015
- },
  "anjo-loiro-1973": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -4925,15 +4910,6 @@
   "tit": "Luz, Câmera, 50 Anos: Anos Dourados - O Filme",
   "u": "https://a.ltrbxd.com/resized/film-poster/7/5/3/3/1/0/753310-luz-camera-50-anos-anos-dourados-o-filme-0-2000-0-3000-crop.jpg?v=91194eaed8",
   "y": 2015
- },
- "anos-jk-uma-trajetoria-politica-1980": {
-  "conf": 0.98,
-  "fonte": "tmdb",
-  "imdb": "tt0270833",
-  "tit": "Os Anos JK: Uma Trajetória Política",
-  "tmdb": 272399,
-  "u": "https://image.tmdb.org/t/p/w342/daq7OuwrfFXDxuEw8Mn4iy7SsAG.jpg",
-  "y": 1980
  },
  "antena-da-raca-2020": {
   "conf": 1.0,
@@ -10078,15 +10054,6 @@
   "u": "https://image.tmdb.org/t/p/w342/sU0P3lBpGAuf845htgpNb0vJ0UN.jpg",
   "y": 2012
  },
- "cinema-1974": {
-  "conf": 1.0,
-  "fonte": "tmdb",
-  "imdb": "tt14064400",
-  "tit": "Cinema",
-  "tmdb": 586879,
-  "u": "https://image.tmdb.org/t/p/w342/xy4rQI9mfLYTdFSaG8tBQ6L4mKv.jpg",
-  "y": 1974
- },
  "cinema-aspirinas-e-urubus-2005": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -13253,15 +13220,6 @@
   "u": "https://image.tmdb.org/t/p/w342/ty4YKhm5GjhCCKfrHd7cYqJda7f.jpg",
   "y": 1959
  },
- "eagoraoque-2020": {
-  "conf": 1.0,
-  "fonte": "tmdb",
-  "imdb": "tt13368114",
-  "tit": "#eagoraoque",
-  "tmdb": 752652,
-  "u": "https://image.tmdb.org/t/p/w342/pxLHtMGnLf22iBmmwtCvVlHdjDR.jpg",
-  "y": 2020
- },
  "eagoraoque-2021": {
   "conf": 0.85,
   "fonte": "tmdb",
@@ -14784,15 +14742,6 @@
  },
  "eu-empresa-2020": {
   "conf": 0.85,
-  "fonte": "tmdb",
-  "imdb": "tt13792534",
-  "tit": "Eu. Empresa",
-  "tmdb": 788040,
-  "u": "https://image.tmdb.org/t/p/w342/p4SIXOGw6DTEyEbpwPrqqr5wmTE.jpg",
-  "y": 2021
- },
- "eu-empresa-2021": {
-  "conf": 1.0,
   "fonte": "tmdb",
   "imdb": "tt13792534",
   "tit": "Eu. Empresa",
@@ -16776,14 +16725,6 @@
   "u": "https://image.tmdb.org/t/p/w342/gSLs5WirukXy6UK2Pq0UOWOUW3K.jpg",
   "y": 1979
  },
- "greve-de-marco-1979": {
-  "conf": 0.9,
-  "fonte": "letterboxd",
-  "letterboxd": "que-ninguem-nunca-mais-ouse-duvidar-da-capacidade-de-luta-dos-trabalhadores",
-  "tit": "Que Ninguém, Nunca Mais, Ouse Duvidar da Capacidade de Luta dos Trabalhadores",
-  "u": "https://a.ltrbxd.com/resized/film-poster/4/4/6/4/0/7/446407-greve-de-marco-0-2000-0-3000-crop.jpg?v=e0131885bd",
-  "y": 1979
- },
  "grin-2016": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -17292,15 +17233,6 @@
   "u": "https://image.tmdb.org/t/p/w342/9KVorYRPb6tYxgtAWeBoSllUtaj.jpg",
   "y": 1992
  },
- "homem-mau-dorme-bem-2009": {
-  "conf": 0.98,
-  "fonte": "tmdb",
-  "imdb": "tt2071544",
-  "tit": "O Homem Mau Dorme Bem",
-  "tmdb": 464662,
-  "u": "https://image.tmdb.org/t/p/w342/9Rxtnk4kwBFKRFcD6DIqWChVQma.jpg",
-  "y": 2009
- },
  "homem-onca-2021": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -17529,15 +17461,6 @@
   "tmdb": 259677,
   "u": "https://image.tmdb.org/t/p/w342/PNd5zD9MGygpOO9qSs23nU9U5S.jpg",
   "y": 2007
- },
- "imagens-1972": {
-  "conf": 1.0,
-  "fonte": "tmdb",
-  "imdb": "tt0359455",
-  "tit": "Imagens",
-  "tmdb": 306725,
-  "u": "https://image.tmdb.org/t/p/w342/rcGDcywifKOZQw1of7hA2hEan4u.jpg",
-  "y": 1972
  },
  "imagens-do-estado-novo-1937-1945-2016": {
   "conf": 0.98,
@@ -18555,15 +18478,6 @@
   "tmdb": 680353,
   "u": "https://image.tmdb.org/t/p/w342/m3MEa8pXcWsV646XQKnZMuFcpsl.jpg",
   "y": 1968
- },
- "jouez-encore-payez-encore-1975": {
-  "conf": 1.0,
-  "fonte": "tmdb",
-  "imdb": "tt0204422",
-  "tit": "Jouez Encore, Payez Encore",
-  "tmdb": 451113,
-  "u": "https://image.tmdb.org/t/p/w342/lcchXiXy8O4mEJNpDf4DKXA1OtF.jpg",
-  "y": 1975
  },
  "jovens-polacas-2019": {
   "conf": 0.85,
@@ -21789,15 +21703,6 @@
   "tit": "Milton Nascimento: A Última Sessão de Música",
   "u": "https://a.ltrbxd.com/resized/film-poster/9/4/5/2/5/2/945252-milton-nascimento-a-ultima-sessao-de-musica-0-2000-0-3000-crop.jpg?v=4dcd976067",
   "y": 2022
- },
- "milton-santos-pensador-do-brasil-2001": {
-  "conf": 1.0,
-  "fonte": "tmdb",
-  "imdb": null,
-  "tit": "Milton Santos, Pensador do Brasil",
-  "tmdb": 1106631,
-  "u": "https://image.tmdb.org/t/p/w342/2CWy44sQHPUJn2huwKnQdg9gENx.jpg",
-  "y": 2001
  },
  "minami-em-close-up-a-boca-em-revista-2008": {
   "conf": 1.0,
@@ -25259,14 +25164,6 @@
   "tmdb": 185642,
   "u": "https://image.tmdb.org/t/p/w342/jlXsjNuf08S2IQ9BxCkXFEMFLjg.jpg",
   "y": 1946
- },
- "o-elogio-da-graca-2011": {
-  "conf": 0.98,
-  "fonte": "imdb",
-  "imdb": "tt3791992",
-  "tit": "Elogio da Graça",
-  "u": "https://m.media-amazon.com/images/M/MV5BN2JmNzI2ODktZWM5Mi00OWMzLWIzYzYtNzAyNDdkMGZlYWY2XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
-  "y": 2011
  },
  "o-embrolho-2019": {
   "conf": 0.8,
@@ -34537,15 +34434,6 @@
   "u": "https://image.tmdb.org/t/p/w342/2r6kvAwauymYbLkyLcnFGTG0S5m.jpg",
   "y": 2009
  },
- "simplemente-jenny-1978": {
-  "conf": 0.85,
-  "fonte": "tmdb",
-  "imdb": "tt12281098",
-  "tit": "Simplemente Jenny",
-  "tmdb": 516493,
-  "u": "https://image.tmdb.org/t/p/w342/msAJclkeDsKiC4kfb20jdDkDF9F.jpg",
-  "y": 1977
- },
  "simplesmente-jenny-1977": {
   "conf": 0.99,
   "fonte": "tmdb",
@@ -35044,15 +34932,6 @@
  },
  "sonhos-roubados-2009": {
   "conf": 1.0,
-  "fonte": "tmdb",
-  "imdb": "tt1513914",
-  "tit": "Sonhos Roubados",
-  "tmdb": 45170,
-  "u": "https://image.tmdb.org/t/p/w342/4ysoZ1Bsjbo12cqe2vtgjX6JA3g.jpg",
-  "y": 2009
- },
- "sonhos-roubados-2010": {
-  "conf": 0.85,
   "fonte": "tmdb",
   "imdb": "tt1513914",
   "tit": "Sonhos Roubados",
