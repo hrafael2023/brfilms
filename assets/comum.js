@@ -114,11 +114,9 @@ window.brfilms = (() => {
     if (!k) return null;
     const slug = plex.watch?.[id];
     if (matchMedia("(pointer: coarse)").matches) {
+      // com página no watch.plex.tv, o Android abre o app do Plex direto no filme
       if (slug) return `https://watch.plex.tv/movie/${slug}`;
-      // TESTE: só o Vampiro Carioca usa o link do app.plex.tv no celular
-      if (id === "vampiro-carioca-2010") return `https://app.plex.tv/desktop/#!/server/${plex.servidor}/details?key=${encodeURIComponent("/library/metadata/" + k)}`;
-      // sem página no watch.plex.tv: link direto do app (plex://, não documentado pelo Plex)
-      return `plex://preplay/?metadataKey=${encodeURIComponent("/library/metadata/" + k)}&metadataType=1&server=${plex.servidor}`;
+      // sem ela, o app não tem link para o item (plex:// cai na home): vai para o Plex Web, logado, abaixo
     }
     return `https://app.plex.tv/desktop/#!/server/${plex.servidor}/details?key=${encodeURIComponent("/library/metadata/" + k)}`;
   }
