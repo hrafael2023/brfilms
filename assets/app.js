@@ -985,11 +985,19 @@
         const m = await plexGet(base, `/library/metadata/${chave}`, tk);
         if (m.ok) return (await m.json()).MediaContainer.Metadata[0];
       }
-      const b = await plexGet(base, `/search?type=1&query=${encodeURIComponent(f.t)}`, tk);
-      const achados = b.ok ? ((await b.json()).MediaContainer.Metadata || []) : [];
+      // a busca do Plex falha quando a pontuação difere (planilha "A, B" × Plex "A: B"):
+      // tenta o título inteiro e depois as palavras mais longas, conferindo sempre pela pasta
       const pasta = (m) => (m.Media?.[0]?.Part?.[0]?.file || "").replace(/\\/g, "/").split("/").slice(-2, -1)[0] || "";
       const t = norm(f.t);
-      const bons = achados.filter((m) => norm(pasta(m)).includes(t) && (!f.a || pasta(m).includes(String(f.a))));
+      const palavras = [...new Set(t.split(" ").filter((p) => p.length >= 4))].sort((a, b) => b.length - a.length).slice(0, 3);
+      let bons = [];
+      for (const q of [f.t, ...palavras]) {
+        const b = await plexGet(base, `/search?type=1&query=${encodeURIComponent(q)}`, tk);
+        const achados = b.ok ? ((await b.json()).MediaContainer.Metadata || []) : [];
+        bons = achados.filter((m) => norm(pasta(m)).includes(t) && (!f.a || pasta(m).includes(String(f.a))));
+        bons = [...new Map(bons.map((m) => [m.ratingKey, m])).values()];
+        if (bons.length) break;
+      }
       if (bons.length === 1) return bons[0];
       throw new Error(bons.length ? "Achei mais de um item com esse título no Plex." : "Não achei este filme no Plex.");
     }
