@@ -1,27 +1,4 @@
 {
- "vampiro-carioca-2010": {
-  "gen": [
-   "Comédia",
-   "Drama"
-  ],
-  "elenco": [
-   [
-    "Fausto Fawcett",
-    "Vampiro carioca"
-   ],
-   [
-    "Veronica Basile",
-    "Mulher"
-   ]
-  ],
-  "rot": [
-   "Henrique torres"
-  ],
-  "prod": [
-   "Daniel Tendler"
-  ],
-  "em": "2026-12-15"
- },
  "ajude-os-menor-2025": {
   "sin": "At a construction site, a delivery man lunches with his bricklayer friends and watches a crossfire between the engineer and the foreman.",
   "gen": [
@@ -69,6 +46,70 @@
   ],
   "prod": [
    "Céu Vermelho Fogo Filmes"
+  ],
+  "em": "2026-12-15"
+ },
+ "o-homem-que-viu-ze-limeira-2013": {
+  "sin": "Produção documental da TV Senado sobre a vida e a obra do poeta paraibano Orlando Tejo, autor do livro Zé Limeira, o poeta do absurdo, considerado um ícone da cultura popular nordestina.",
+  "gen": [
+   "Documentário"
+  ],
+  "elenco": [
+   [
+    "Orlando Tejo",
+    "Ele mesmo"
+   ],
+   [
+    "Maurício Melo Júnior",
+    "Apresentador"
+   ],
+   [
+    "Ivanildo Vila Nova",
+    "Ele mesmo"
+   ],
+   [
+    "Vladimir Carvalho",
+    "Ele mesmo"
+   ],
+   [
+    "Ariano Suassuna",
+    "Ele mesmo"
+   ],
+   [
+    "Jessier Quirino",
+    "Ele mesmo"
+   ],
+   [
+    "Siba",
+    "Ele mesmo"
+   ],
+   [
+    "Chico Assis",
+    "Interpretação de Zé Limeira"
+   ]
+  ],
+  "em": "2026-12-15"
+ },
+ "vampiro-carioca-2010": {
+  "gen": [
+   "Comédia",
+   "Drama"
+  ],
+  "elenco": [
+   [
+    "Fausto Fawcett",
+    "Vampiro carioca"
+   ],
+   [
+    "Veronica Basile",
+    "Mulher"
+   ]
+  ],
+  "rot": [
+   "Henrique torres"
+  ],
+  "prod": [
+   "Daniel Tendler"
   ],
   "em": "2026-12-15"
  }
