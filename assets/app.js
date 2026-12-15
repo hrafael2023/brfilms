@@ -657,6 +657,7 @@
     if (x.wd) links.push(`<a class="passo" target="_blank" rel="noopener" href="https://www.wikidata.org/wiki/${esc(x.wd)}">Wikidata ↗</a>`);
     $("#fi-links").innerHTML = links.join("");
     $("#fi-assistir").innerHTML = brfilms.botaoPlex(plex, f.id);
+    $("#fi-plex").hidden = !brfilms.temPlex();
     if (location.hash !== "#" + f.id) history.replaceState(null, "", location.pathname + location.search + "#" + f.id);   // caminho inteiro: o <base> do catálogo mandaria "#id" para a home
     $("#ficha .compartilha").fecha?.();
     const o = ordem(), pos = o.indexOf(f.id);
@@ -693,6 +694,7 @@
   function abrirDoHash() { const id = decodeURIComponent(location.hash.slice(1)); if (id && porId.has(id)) abrirFicha(porId.get(id)); }
   addEventListener("hashchange", abrirDoHash);
   $("#fi-trocar").addEventListener("click", () => abrirEditor(atual));
+  $("#fi-plex").addEventListener("click", () => abrirPlex(atual));
 
   // ---------- troca de pôster (administrador) ----------
   // O navegador grava a escolha em data/posteres-manuais.json pela API do GitHub,
@@ -933,6 +935,123 @@
       if (err.token) { $("#at-token-box").hidden = false; try { localStorage.removeItem(CHAVE_TOKEN); } catch { /* idem */ } }
       mensagemEd(err.message, "erro", "#at-msg");
     } finally { $("#at-rodar").disabled = false; }
+  });
+
+  // ---------- atualizar um filme pelo Plex (administrador) ----------
+  // Depois de um Match no Plex, o item ganha página no watch.plex.tv (que abre no app do Android).
+  // O navegador fala direto com o servidor Plex (no próprio computador ou pelos endereços que o
+  // plex.tv informa) e grava o link novo em data/plex.json pela API do GitHub.
+  const CHAVE_PLEX = "brfilms-plex-token";
+  const tokenPlex = () => { try { return localStorage.getItem(CHAVE_PLEX) || ""; } catch { return ""; } };
+  let filmePlex = null;
+  function abrirPlex(f) {
+    filmePlex = f;
+    $("#px-filme").textContent = `${f.t}${f.a ? ` (${f.a})` : ""}`;
+    $("#px-plex-box").hidden = !!tokenPlex();
+    $("#px-token-box").hidden = !!tokenGH();
+    mensagemEd("", "", "#px-msg");
+    $("#dlg-plex").showModal();
+  }
+  $("#px-cancelar").addEventListener("click", () => $("#dlg-plex").close());
+  async function plexGet(base, caminho, tk) {
+    const ctl = new AbortController(), t = setTimeout(() => ctl.abort(), 6000);
+    try {
+      const r = await fetch(`${base}${caminho}${caminho.includes("?") ? "&" : "?"}X-Plex-Token=${encodeURIComponent(tk)}`, { headers: { Accept: "application/json" }, signal: ctl.signal, cache: "no-store" });
+      if (r.status === 401) throw Object.assign(new Error("O Plex recusou o token."), { plexToken: true });
+      return r;
+    } finally { clearTimeout(t); }
+  }
+  // endereços do servidor: o próprio computador primeiro, depois os que o plex.tv conhece (rede local antes)
+  async function enderecosPlex(servidor, tk) {
+    const lista = ["http://127.0.0.1:32400"];
+    try {
+      const r = await fetch("https://plex.tv/api/v2/resources?includeHttps=1", { headers: { Accept: "application/json", "X-Plex-Token": tk, "X-Plex-Client-Identifier": "brfilms-site" } });
+      if (r.status === 401) throw Object.assign(new Error("O Plex recusou o token."), { plexToken: true });
+      const srv = (await r.json()).find((x) => x.clientIdentifier === servidor);
+      for (const c of (srv?.connections || []).sort((a, b) => (b.local - a.local) || (a.relay - b.relay))) lista.push(c.uri);
+    } catch (err) { if (err.plexToken) throw err; }
+    return lista;
+  }
+  async function itemPlex(f, servidor, chave, tk) {
+    for (const base of await enderecosPlex(servidor, tk)) {
+      let r;
+      try { r = await plexGet(base, `/identity`, tk); } catch (err) { if (err.plexToken) throw err; continue; }
+      if (!r.ok) continue;
+      if ((await r.json()).MediaContainer?.machineIdentifier !== servidor) continue;
+      // a chave do item não muda com o Match; se sumiu (item refeito), procura pelo título
+      if (chave) {
+        const m = await plexGet(base, `/library/metadata/${chave}`, tk);
+        if (m.ok) return (await m.json()).MediaContainer.Metadata[0];
+      }
+      const b = await plexGet(base, `/search?type=1&query=${encodeURIComponent(f.t)}`, tk);
+      const achados = b.ok ? ((await b.json()).MediaContainer.Metadata || []) : [];
+      const pasta = (m) => (m.Media?.[0]?.Part?.[0]?.file || "").replace(/\\/g, "/").split("/").slice(-2, -1)[0] || "";
+      const t = norm(f.t);
+      const bons = achados.filter((m) => norm(pasta(m)).includes(t) && (!f.a || pasta(m).includes(String(f.a))));
+      if (bons.length === 1) return bons[0];
+      throw new Error(bons.length ? "Achei mais de um item com esse título no Plex." : "Não achei este filme no Plex.");
+    }
+    throw new Error("Não consegui falar com o servidor Plex (ele está ligado? se o navegador perguntar, permita o acesso à rede local).");
+  }
+  // mesmo formato do json.dumps(indent=0, sort_keys=True) do scripts/plex.py: uma entrada por linha
+  function jsonIndent0(v) {
+    if (v && typeof v === "object" && !Array.isArray(v)) {
+      const ks = Object.keys(v).sort((a, b) => (a < b ? -1 : a > b ? 1 : 0));
+      return ks.length ? "{\n" + ks.map((k) => JSON.stringify(k) + ": " + jsonIndent0(v[k])).join(",\n") + "\n}" : "{}";
+    }
+    return JSON.stringify(v);
+  }
+  async function gravarPlexJson(id, chave, slug, token, mensagem) {
+    for (let tentativa = 0; tentativa < 4; tentativa++) {
+      const r = await ghApi(`contents/data/plex.json?ref=main&t=${Date.now()}`, token);
+      if (r.status === 403) throw Object.assign(new Error("O token do GitHub não tem permissão para gravar."), { token: true });
+      if (!r.ok) throw new Error(`GitHub respondeu ${r.status}`);
+      const j = await r.json();
+      const d = JSON.parse(deB64(j.content));
+      d.filmes[id] = chave;
+      if (slug) d.watch[id] = slug; else delete d.watch[id];
+      const ord = (o) => Object.fromEntries(Object.entries(o).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0)));
+      const novo = { filmes: ord(d.filmes), servidor: d.servidor, watch: ord(d.watch) };
+      const p = await ghApi("contents/data/plex.json", token, { method: "PUT", body: JSON.stringify({ message: mensagem, branch: "main", content: b64(jsonIndent0(novo)), sha: j.sha }) });
+      if (p.ok) return novo;
+      if (p.status === 403) throw Object.assign(new Error("O token do GitHub não tem permissão para gravar."), { token: true });
+      if (p.status !== 409 && p.status !== 422) throw new Error(`GitHub respondeu ${p.status}`);
+    }
+    throw new Error("o arquivo mudou várias vezes seguidas; tente de novo");
+  }
+  $("#dlg-plex form").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const f = filmePlex; if (!f) return;
+    const tkPlex = tokenPlex() || $("#px-plex").value.trim();
+    const tkGH = tokenGH() || $("#px-token").value.trim();
+    if (!tkPlex) { $("#px-plex-box").hidden = false; $("#px-plex").focus(); return mensagemEd("Cole o token do Plex para continuar.", "erro", "#px-msg"); }
+    if (!tkGH) { $("#px-token-box").hidden = false; $("#px-token").focus(); return mensagemEd("Cole o token do GitHub para continuar.", "erro", "#px-msg"); }
+    $("#px-rodar").disabled = true;
+    try {
+      mensagemEd("Procurando o filme no Plex…", "", "#px-msg");
+      const base = plex || await json("data/plex.json", null);
+      if (!base?.servidor) throw new Error("Não consegui ler data/plex.json.");
+      const m = await itemPlex(f, base.servidor, base.filmes?.[f.id], tkPlex);
+      try { localStorage.setItem(CHAVE_PLEX, tkPlex); } catch { /* pede de novo da próxima vez */ }
+      $("#px-plex-box").hidden = true;
+      const chave = Number(m.ratingKey);
+      const slug = String(m.guid || "").startsWith("plex://") ? (m.slug || null) : null;
+      if (base.filmes?.[f.id] === chave && (base.watch?.[f.id] || null) === slug) {
+        mensagemEd(slug ? "Já estava atualizado: abre no app do Plex." : "Nada mudou: o Plex ainda não reconheceu este filme (faça o Match e tente de novo).", "ok", "#px-msg");
+        return;
+      }
+      mensagemEd("Gravando no site…", "", "#px-msg");
+      const novo = await gravarPlexJson(f.id, chave, slug, tkGH, `Plex: atualiza ${f.t}${f.a ? ` (${f.a})` : ""} pelo site`);
+      try { localStorage.setItem(CHAVE_TOKEN, tkGH); } catch { /* idem */ }
+      $("#px-token-box").hidden = true;
+      plex = novo;
+      if (atual && atual.id === f.id) $("#fi-assistir").innerHTML = brfilms.botaoPlex(plex, f.id);
+      mensagemEd(slug ? "Pronto: agora o botão abre direto no app do Plex. O site publicado muda em 1 ou 2 minutos." : "Pronto: link atualizado (o Plex ainda não reconheceu o filme, então abre pelo Plex Web). O site publicado muda em 1 ou 2 minutos.", "ok", "#px-msg");
+    } catch (err) {
+      if (err.plexToken) { $("#px-plex-box").hidden = false; try { localStorage.removeItem(CHAVE_PLEX); } catch { /* idem */ } }
+      if (err.token) { $("#px-token-box").hidden = false; try { localStorage.removeItem(CHAVE_TOKEN); } catch { /* idem */ } }
+      mensagemEd(err.message, "erro", "#px-msg");
+    } finally { $("#px-rodar").disabled = false; }
   });
 
   // fecha diálogos clicando fora
