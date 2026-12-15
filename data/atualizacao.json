@@ -1,6 +1,6 @@
 {
  "com_poster": 4436,
- "em": "2026-12-15T03:03:24+00:00",
+ "em": "2026-12-15T14:27:26+00:00",
  "fontes": {
   "embauba": 38,
   "imdb": 616,
@@ -9,8 +9,10 @@
   "makingoff": 150,
   "tmdb": 3398
  },
- "novos": [],
+ "novos": [
+  "o-homem-que-viu-ze-limeira-2013"
+ ],
  "posteres_achados": 0,
  "removidos": 0,
- "total": 5168
+ "total": 5169
 }
