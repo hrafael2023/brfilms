@@ -3,6 +3,9 @@
 
 1. Baixa a aba "Full List" da planilha em CSV e gera data/filmes.json.
 2. Para cada filme sem pôster, procura nesta ordem:
+   0. ingresso.com, só o pôster (o acervo mais correto; catálogo em
+      data/ingresso.json, feito por scripts/ingresso.py). A ficha continua
+      vindo do TMDB/IMDb, abaixo.
    a. TMDB (precisa da chave TMDB_API_KEY): busca por título e ano e só aceita
       filme com o Brasil entre os países de produção. Guarda pôster, sinopse,
       título original e os códigos TMDB/IMDb.
@@ -391,7 +394,7 @@ INGRESSO_API = "https://api-content.ingresso.com/v0/events/url-key/{}/partnershi
 
 
 def procurar_ingresso(f):
-    """Terceira opção: o cartaz do ingresso.com (filmes lançados ou relançados em cinema).
+    """Pelo endereço do filme no site: o cartaz do ingresso.com (filmes lançados ou relançados em cinema).
     Só aceita filme brasileiro, de título igual, e do mesmo ano (±1) ou do mesmo diretor."""
     base = slug(f["t"])
     for chave in dict.fromkeys([base, f"{base}-{f['a']}" if f["a"] else base]):
@@ -456,7 +459,40 @@ def procurar_letterboxd(f, dados):
     return None
 
 
+_CATALOGO_INGRESSO = None
+
+
+def cartaz_ingresso(f):
+    """Primeira opção de PÔSTER: o cartaz do ingresso.com (o acervo mais correto).
+    Procura no catálogo guardado por scripts/ingresso.py e, se não achar, tenta o endereço
+    do filme no site. A ficha não vem daqui: continua vindo do TMDB/IMDb."""
+    global _CATALOGO_INGRESSO
+    import ingresso
+    if _CATALOGO_INGRESSO is None:
+        cat = ler_json("ingresso.json", {})
+        _CATALOGO_INGRESSO = (cat.get("img_ok", {}), *ingresso.indice(cat))
+    img_ok, itens, por_palavra = _CATALOGO_INGRESSO
+    for r in (ingresso.casar(f, itens, por_palavra), procurar_ingresso(f)):
+        # só vale se o cartaz abre (muitos endereços antigos do ingresso.com dão 404)
+        if r and (img_ok[r["u"]] if r["u"] in img_ok else ingresso.imagem_existe(r["u"])):
+            return r
+    return None
+
+
 def procurar(f):
+    """Pôster: ingresso.com primeiro; depois TMDB, IMDb e Letterboxd.
+    Dados (ficha, códigos TMDB/IMDb): sempre do TMDB/IMDb."""
+    ing = cartaz_ingresso(f)
+    r, dados = procurar_dados_e_poster(f)
+    if ing:
+        for k in ("tmdb", "imdb"):
+            if (r or {}).get(k) or (dados or {}).get(k):
+                ing[k] = (r or {}).get(k) or dados[k]
+        return ing, dados
+    return r, dados
+
+
+def procurar_dados_e_poster(f):
     r, dados, estrangeiro = procurar_tmdb(f)
     # o TMDB só tem cartaz em outro idioma: o do IMDb costuma ser o mesmo, então vai direto ao ingresso.com
     if not r and not estrangeiro:
@@ -468,8 +504,6 @@ def procurar(f):
                 caminho, _ = poster_de(det)   # o TMDB tem o cartaz em português? então fica com ele
                 if caminho:
                     r = {**r, "u": TMDB_IMG + caminho, "fonte": "tmdb", "tmdb": det["id"]}
-    if not r:
-        r = procurar_ingresso(f)
     if not r:
         r = procurar_letterboxd(f, dados)
     return r, dados
@@ -534,7 +568,7 @@ def main():
                 return True
 
         fila = [f for f in filmes if f["id"] not in posteres and (f["id"] not in falhas or vencida(f["id"]))][: args.limite]
-        print(f"Procurando {len(fila)} pôsteres (TMDB, IMDb, ingresso.com e Letterboxd)…", flush=True)
+        print(f"Procurando {len(fila)} pôsteres (ingresso.com, TMDB, IMDb e Letterboxd)…", flush=True)
         with ThreadPoolExecutor(args.paralelo) as ex:
             for i, (f, (r, d)) in enumerate(zip(fila, ex.map(procurar, fila)), 1):
                 if d:
@@ -553,6 +587,15 @@ def main():
         gravar_json("posteres.json", posteres)
         gravar_json("posteres-falhas.json", falhas)
         gravar_json("dados.json", dados)
+
+        # filmes novos no ingresso.com: o cartaz de lá passa na frente do pôster que o filme já tinha
+        try:
+            import ingresso
+            ingresso.aplicar(ingresso.varrer(ler_json("ingresso.json", {})))
+            posteres = ler_json("posteres.json", {})
+            falhas = ler_json("posteres-falhas.json", {})
+        except Exception as e:  # noqa: BLE001  (o ingresso.com fora do ar não impede o resto)
+            print(f"Aviso: ingresso.com não respondeu ({e}).", file=sys.stderr)
 
     # completa a ficha dos filmes casados que ainda não têm todos os campos
     if CHAVE and (not args.sem_busca or args.completar_dados):
