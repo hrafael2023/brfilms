@@ -1,16 +1,18 @@
 {
- "com_poster": 4436,
- "em": "2026-12-15T14:28:25+00:00",
+ "com_poster": 4437,
+ "em": "2026-12-15T14:46:58+00:00",
  "fontes": {
   "embauba": 38,
   "imdb": 616,
   "ingresso": 50,
-  "letterboxd": 184,
+  "letterboxd": 185,
   "makingoff": 150,
   "tmdb": 3398
  },
- "novos": [],
- "posteres_achados": 0,
+ "novos": [
+  "na-estrada-com-ze-limeira-2011"
+ ],
+ "posteres_achados": 1,
  "removidos": 0,
- "total": 5169
+ "total": 5170
 }

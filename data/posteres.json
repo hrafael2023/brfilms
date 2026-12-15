@@ -22504,6 +22504,14 @@
   "u": "https://a.ltrbxd.com/resized/film-poster/1/6/6/9/4/5/166945-na-corda-bamba-0-2000-0-3000-crop.jpg?v=683c3adac6",
   "y": 1958
  },
+ "na-estrada-com-ze-limeira-2011": {
+  "conf": 0.9,
+  "fonte": "letterboxd",
+  "letterboxd": "na-estrada-com-ze-limeira",
+  "tit": "Na Estrada com Zé Limeira",
+  "u": "https://a.ltrbxd.com/resized/film-poster/3/5/3/7/4/8/353748-na-estrada-com-ze-limeira-0-2000-0-3000-crop.jpg?v=c97ef07a63",
+  "y": 2011
+ },
  "na-garganta-do-diabo-1960": {
   "conf": 1.0,
   "fonte": "tmdb",
