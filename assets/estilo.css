@@ -619,3 +619,8 @@ main.wrap { padding-bottom: calc(clamp(48px, 6vw, 80px) + env(safe-area-inset-bo
 
 /* home: botão do catálogo depois dos 12 últimos filmes */
 .ver-catalogo { display: flex; justify-content: center; margin: 28px 0 8px; }
+
+/* home no celular: campo grande de busca sem texto de exemplo (não cabia e ficava cortado) */
+@media (max-width: 640px) {
+  .busca-grande input::placeholder { color: transparent; opacity: 0; }
+}
