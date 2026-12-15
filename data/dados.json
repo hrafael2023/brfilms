@@ -4031,6 +4031,9 @@
   "v": 2,
   "y": 1981
  },
+ "a-estrada-da-vida-1983": {
+  "v": 2
+ },
  "a-estranha-hospedaria-dos-prazeres-1976": {
   "elenco": [
    [
@@ -6632,6 +6635,9 @@
   "to": "A Hora do Diabo",
   "v": 2,
   "y": 1971
+ },
+ "a-hora-e-a-vez-de-augusto-matraga-1968": {
+  "v": 2
  },
  "a-hora-magica-1999": {
   "elenco": [
@@ -21850,6 +21856,9 @@
   "v": 2,
   "y": 2024
  },
+ "antonio-un-dois-tres-2017": {
+  "v": 2
+ },
  "antonioni-hitchcock-a-imagem-em-fuga-1993": {
   "sin": "Fragmentos de seis películas de cada um dos dois diretores, em uma montagem que revela semelhanças como uma coincidência de opostos. Exibido na Cinemateca do MAM.",
   "tit": "Antonioni e Hitchcock - A Imagem em Fuga",
@@ -27092,6 +27101,9 @@
   "to": "Através da Cidade Invisível",
   "v": 2,
   "y": 2022
+ },
+ "atraves-das-sombra-2016": {
+  "v": 2
  },
  "atraves-de-ti-2017": {
   "imdb": "tt7685034",
@@ -49288,8 +49300,8 @@
    ]
   ],
   "fot": [
-   "Marcelo Coutinho",
-   "Antonio Penido"
+   "Antonio Penido",
+   "Marcelo Coutinho"
   ],
   "gen": [
    "Comédia"
@@ -49300,8 +49312,8 @@
   ],
   "rot": [
    "Sérgio Bianchi",
-   "Gustavo Steinberg",
-   "Beatriz Bracher"
+   "Beatriz Bracher",
+   "Gustavo Steinberg"
   ],
   "sin": "O filme mostra trechos das histórias de 6 personagens, mostrando a dificuldade de sobrevivência mental e física em meio ao caos da sociedade brasileira, que atinge a todos independentemente da posição social ou da postura assumida.",
   "tit": "Cronicamente Inviável",
@@ -86469,9 +86481,9 @@
    "Edson Secco"
   ],
   "rot": [
-   "Melanie Dimantas",
+   "Rafael Cardoso",
    "Marcos Guttmann",
-   "Rafael Cardoso"
+   "Melanie Dimantas"
   ],
   "sin": "Um perito de arte, obcecado por um pintor mítico desaparecido há cinquenta anos, recebe a visita de um velho misterioso que diz ter conhecido o artista na juventude e apresenta um quadro para autenticação. Este encontro embaralha passado e presente, falso e verdadeiro.",
   "tit": "Maresia",
@@ -101533,6 +101545,9 @@
   "wd": "Q3282983",
   "y": 2000
  },
+ "o-auto-da-compadecida-tv-1999": {
+  "v": 2
+ },
  "o-baiano-fantasma-1984": {
   "elenco": [
    [
@@ -112217,6 +112232,9 @@
   "v": 2,
   "y": 2009
  },
+ "o-menino-que-matou-os-pais-2021": {
+  "v": 2
+ },
  "o-mentiroso-1988": {
   "elenco": [
    [
@@ -114139,6 +114157,9 @@
   "v": 2,
   "wd": "Q3421359",
   "y": 2007
+ },
+ "o-pastor-e-o-guerilheiro-2022": {
+  "v": 2
  },
  "o-pequeno-exercito-louco-1984": {
   "fot": [
@@ -132275,8 +132296,8 @@
    "Vega Filmes"
   ],
   "rot": [
-   "José Celso Martinez Corrêa",
-   "André Faria"
+   "André Faria",
+   "José Celso Martinez Corrêa"
   ],
   "tit": "Prata Palomares",
   "tmdb": 256122,
