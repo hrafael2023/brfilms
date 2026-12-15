@@ -1,0 +1,45 @@
+name: Dados do Plex
+
+# O botão "Atualizar pelo Plex" da ficha grava data/dados-plex.json (sinopse, gêneros,
+# elenco...). Aqui o catálogo é refeito sem procurar pôsteres: os gêneros entram no filtro
+# e a página do filme (filme/<id>/) passa a mostrar os dados novos.
+on:
+  push:
+    branches: [main]
+    paths: [data/dados-plex.json]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: escreve-no-repo
+  cancel-in-progress: false
+
+jobs:
+  paginas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Refazer catálogo e páginas de filme
+        run: python3 scripts/atualizar.py --sem-busca
+      - name: Commit se mudou
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
+          for tentativa in 1 2 3; do
+            if git diff --quiet -- data && [ -z "$(git status --porcelain -- filme)" ]; then echo "Nada mudou."; exit 0; fi
+            git add data filme
+            git commit -q -m "Páginas com os dados do Plex ($(date -u +'%Y-%m-%d %H:%M') UTC)"
+            if git pull --rebase -q origin main && git push; then exit 0; fi
+            git rebase --abort 2>/dev/null || true
+            git fetch -q origin main && git reset -q --hard origin/main
+            python3 scripts/atualizar.py --sem-busca
+          done
+          exit 1

@@ -570,8 +570,9 @@ def main():
             gravar_json("dados.json", dados)
 
     # gênero vai junto com o filme (o catálogo filtra por ele sem carregar dados.json)
+    dados_plex = ler_json("dados-plex.json", {})
     for f in filmes:
-        g = (dados.get(f["id"]) or {}).get("gen")
+        g = (dados.get(f["id"]) or {}).get("gen") or (dados_plex.get(f["id"]) or {}).get("gen")
         if g:
             f["g"] = g
         else:

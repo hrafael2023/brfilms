@@ -96,6 +96,12 @@ def gerar_filmes():
     comp = re.search(r'<div class="compartilha">.*?</div>\s*</div>', base, re.S).group(0)
     filmes, auto, manuais, extras = (_ler("filmes.json", []), _ler("posteres.json", {}),
                                      _ler("posteres-manuais.json", {}), _ler("dados.json", {}))
+    # dados trazidos do Plex pelo botão da ficha: completam o que o TMDB não tem
+    for fid, dp in _ler("dados-plex.json", {}).items():
+        x = extras.setdefault(fid, {})
+        for k, v in dp.items():
+            if k != "em" and v and not x.get(k):
+                x[k] = v
     e = lambda x: H.escape(str(x), quote=True)
     pasta = RAIZ / "filme"
     ids, mudou = set(), 0

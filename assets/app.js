@@ -24,7 +24,9 @@
     return t >= 60 ? `${Math.floor(t / 60)}h${String(t % 60).padStart(2, "0")}` : `${t} min`;
   };
 
-  let filmes = [], porId = new Map(), auto = {}, manuais = {}, extras = {}, ultima = {}, plex = null;
+  let filmes = [], porId = new Map(), auto = {}, manuais = {}, extras = {}, dadosPlex = {}, ultima = {}, plex = null;
+  // ficha: dados do TMDB (dados.json) completados pelos do Plex (dados-plex.json, botão Atualizar pelo Plex)
+  const fichaDe = (id) => { const x = { ...(extras[id] || {}) }; for (const [k, v] of Object.entries(dadosPlex[id] || {})) if (k !== "em" && v && (!x[k] || !x[k].length)) x[k] = v; return x; };
 
   let lista = [];
 
@@ -61,7 +63,7 @@
     const json = (u, padrao) => fetch(u, { cache: "no-cache" }).then((r) => (r.ok ? r.json() : padrao)).catch(() => padrao);
     // dados do TMDB (sinopse, elenco…) só são usados na ficha: carregam sem atrasar a grade
     if (brfilms.temPlex()) json("data/plex.json", null).then((d) => { plex = d; if ($("#ficha").open && atual) abrirFicha(atual); });
-    json("data/dados.json", {}).then((d) => { extras = d; if ($("#ficha").open && atual) abrirFicha(atual); });
+    Promise.all([json("data/dados.json", {}), json("data/dados-plex.json", {})]).then(([d, dp]) => { extras = d; dadosPlex = dp; if ($("#ficha").open && atual) abrirFicha(atual); });
     [filmes, auto, manuais, ultima] = await Promise.all([json("data/filmes.json", []), json("data/posteres.json", {}), json(ARQ_MANUAIS, {}), json("data/atualizacao.json", {})]);
     for (const f of filmes) {
       f.k = metragem(f.m);
@@ -637,7 +639,7 @@
       ["Resolução", esc(f.r) || "—"],
     ];
     if (f.e) dados.push(["No catálogo", new Date(f.e + "T12:00:00").toLocaleDateString("pt-BR")]);
-    const x = extras[f.id] || {};
+    const x = fichaDe(f.id);
     const nomes = (l) => (l || []).map(esc).join(", ");
     if (x.to && norm(x.to) !== norm(f.t)) dados.splice(1, 0, ["Título original", `<i>${esc(x.to)}</i>`]);
     if (x.gen) dados.push(["Gêneros", x.gen.map((g) => `<button type="button" class="link" data-genero="${esc(g)}">${esc(g)}</button>`).join(", ")]);
@@ -1019,6 +1021,35 @@
     }
     throw new Error("o arquivo mudou várias vezes seguidas; tente de novo");
   }
+  async function gravarDadosPlex(id, entrada, token, mensagem) {
+    for (let tentativa = 0; tentativa < 4; tentativa++) {
+      const r = await ghApi(`contents/data/dados-plex.json?ref=main&t=${Date.now()}`, token);
+      if (r.status === 403) throw Object.assign(new Error("O token do GitHub não tem permissão para gravar."), { token: true });
+      let sha, d = {};
+      if (r.ok) { const j = await r.json(); sha = j.sha; d = JSON.parse(deB64(j.content) || "{}"); }
+      else if (r.status !== 404) throw new Error(`GitHub respondeu ${r.status}`);
+      d[id] = entrada;
+      const ord = Object.fromEntries(Object.entries(d).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0)));
+      const p = await ghApi("contents/data/dados-plex.json", token, { method: "PUT", body: JSON.stringify({ message: mensagem, branch: "main", content: b64(JSON.stringify(ord, null, 1) + "\n"), ...(sha ? { sha } : {}) }) });
+      if (p.ok) return ord;
+      if (p.status === 403) throw Object.assign(new Error("O token do GitHub não tem permissão para gravar."), { token: true });
+      if (p.status !== 409 && p.status !== 422) throw new Error(`GitHub respondeu ${p.status}`);
+    }
+    throw new Error("o arquivo mudou várias vezes seguidas; tente de novo");
+  }
+  // o que a ficha mostra, tirado do item do Plex (sinopse, gêneros, elenco, roteiro, produção)
+  function dadosDoPlex(m) {
+    const tags = (l) => (l || []).map((x) => x.tag).filter(Boolean);
+    const d = {
+      sin: (m.summary || "").trim() || undefined,
+      gen: tags(m.Genre),
+      elenco: (m.Role || []).slice(0, 8).map((r) => [r.tag, r.role || ""]),
+      rot: tags(m.Writer),
+      prod: m.studio ? [m.studio] : tags(m.Producer),
+    };
+    for (const k of Object.keys(d)) if (!d[k] || !d[k].length) delete d[k];
+    return d;
+  }
   $("#dlg-plex form").addEventListener("submit", async (e) => {
     e.preventDefault();
     const f = filmePlex; if (!f) return;
@@ -1036,17 +1067,31 @@
       $("#px-plex-box").hidden = true;
       const chave = Number(m.ratingKey);
       const slug = String(m.guid || "").startsWith("plex://") ? (m.slug || null) : null;
-      if (base.filmes?.[f.id] === chave && (base.watch?.[f.id] || null) === slug) {
-        mensagemEd(slug ? "Já estava atualizado: abre no app do Plex." : "Nada mudou: o Plex ainda não reconheceu este filme (faça o Match e tente de novo).", "ok", "#px-msg");
-        return;
+      const rotulo = `${f.t}${f.a ? ` (${f.a})` : ""}`;
+      const feito = [];
+      // 1) link do botão Assistir (watch.plex.tv quando o Plex reconheceu o filme)
+      if (base.filmes?.[f.id] !== chave || (base.watch?.[f.id] || null) !== slug) {
+        mensagemEd("Gravando o link do Plex…", "", "#px-msg");
+        plex = await gravarPlexJson(f.id, chave, slug, tkGH, `Plex: atualiza o link de ${rotulo} pelo site`);
+        feito.push(slug ? "o botão agora abre direto no app do Plex" : "link atualizado (abre pelo Plex Web)");
       }
-      mensagemEd("Gravando no site…", "", "#px-msg");
-      const novo = await gravarPlexJson(f.id, chave, slug, tkGH, `Plex: atualiza ${f.t}${f.a ? ` (${f.a})` : ""} pelo site`);
+      // 2) sinopse, gêneros, elenco etc. (só de filme reconhecido: os locais não têm dados)
+      const dp = dadosDoPlex(m);
+      const antes = JSON.stringify({ ...(dadosPlex[f.id] || {}), em: undefined });
+      if (Object.keys(dp).length && JSON.stringify({ ...dp, em: undefined }) !== antes) {
+        mensagemEd("Gravando os dados do filme…", "", "#px-msg");
+        dadosPlex = await gravarDadosPlex(f.id, { ...dp, em: new Date().toISOString().slice(0, 10) }, tkGH, `Plex: dados de ${rotulo} pelo site`);
+        const nomesCampos = { sin: "sinopse", gen: "gêneros", elenco: "elenco", rot: "roteiro", prod: "produção" };
+        feito.push(`dados trazidos do Plex: ${Object.keys(dp).map((k) => nomesCampos[k]).join(", ")}`);
+      }
       try { localStorage.setItem(CHAVE_TOKEN, tkGH); } catch { /* idem */ }
       $("#px-token-box").hidden = true;
-      plex = novo;
-      if (atual && atual.id === f.id) $("#fi-assistir").innerHTML = brfilms.botaoPlex(plex, f.id);
-      mensagemEd(slug ? "Pronto: agora o botão abre direto no app do Plex. O site publicado muda em 1 ou 2 minutos." : "Pronto: link atualizado (o Plex ainda não reconheceu o filme, então abre pelo Plex Web). O site publicado muda em 1 ou 2 minutos.", "ok", "#px-msg");
+      if (atual && atual.id === f.id) abrirFicha(atual);
+      if (!feito.length) {
+        mensagemEd(slug ? "Já estava tudo atualizado." : "Nada mudou: o Plex ainda não reconheceu este filme (faça o Match e tente de novo).", "ok", "#px-msg");
+        return;
+      }
+      mensagemEd(`Pronto: ${feito.join("; ")}. Os dados que o TMDB já tinha continuam valendo. O site publicado muda em 1 ou 2 minutos.`, "ok", "#px-msg");
     } catch (err) {
       if (err.plexToken) { $("#px-plex-box").hidden = false; try { localStorage.removeItem(CHAVE_PLEX); } catch { /* idem */ } }
       if (err.token) { $("#px-token-box").hidden = false; try { localStorage.removeItem(CHAVE_TOKEN); } catch { /* idem */ } }
