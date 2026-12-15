@@ -1084,6 +1084,22 @@
         const nomesCampos = { sin: "sinopse", gen: "gêneros", elenco: "elenco", rot: "roteiro", prod: "produção" };
         feito.push(`dados trazidos do Plex: ${Object.keys(dp).map((k) => nomesCampos[k]).join(", ")}`);
       }
+      // 3) pôster: só para filme sem pôster (não troca o que já existe nem o "sem pôster" escolhido no lápis)
+      if (slug && !poster(f) && !manuais[f.id]?.nenhum) {
+        mensagemEd("Procurando o pôster no Plex…", "", "#px-msg");
+        const gid = String(m.guid).split("/").pop();
+        let url = null;
+        try {
+          const r = await fetch(`https://metadata.provider.plex.tv/library/metadata/${gid}`, { headers: { Accept: "application/json", "X-Plex-Token": tkPlex } });
+          const md = r.ok ? (await r.json()).MediaContainer?.Metadata?.[0] : null;
+          url = (md?.Image || []).find((i) => i.type === "coverPoster")?.url || md?.thumb || null;
+        } catch { /* sem pôster no catálogo do Plex */ }
+        if (url && /^https:\/\//.test(url)) {
+          manuais = await gravarManual(f.id, { url, em: agora() }, tkGH, `Pôster: ${f.t} (${f.a || "s/ano"}) — do Plex`);
+          atualizarCartao(f);
+          feito.push("pôster do Plex (a imagem é baixada em 1 ou 2 minutos)");
+        }
+      }
       try { localStorage.setItem(CHAVE_TOKEN, tkGH); } catch { /* idem */ }
       $("#px-token-box").hidden = true;
       if (atual && atual.id === f.id) abrirFicha(atual);
