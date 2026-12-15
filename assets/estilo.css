@@ -231,7 +231,8 @@ button, input, select { font: inherit; color: inherit; }
   background: linear-gradient(90deg, #a5101a 0%, #d7261b 38%, #ee5a1d 70%, #f7931e 100%);
   -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent;
 }
-.so-home .sub { max-width: 52ch; }
+.so-home .sub { max-width: 52ch; font-size: 17px; margin-top: 16px; }
+@media (max-width: 560px) { .so-home .sub { font-size: 15px; margin-top: 12px; } }
 @media (max-width: 560px) { .capa h1.h1-gradiente { font-size: 12vw; } }
 
 /* home x catálogo (mesmo HTML; a classe vem do endereço) */
