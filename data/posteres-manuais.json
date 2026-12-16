@@ -65,7 +65,9 @@
  },
  "a-morte-habita-a-noite-2022": {
   "url": "https://upload.wikimedia.org/wikipedia/pt/d/d3/A_Morte_Habita_%C3%A0_Noite.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "em": "2026-12-16T21:33:50Z"
+  "em": "2026-12-16T21:33:50Z",
+  "arquivo": "posteres/manual/a-morte-habita-a-noite-2022.webp",
+  "de": "https://upload.wikimedia.org/wikipedia/pt/d/d3/A_Morte_Habita_%C3%A0_Noite.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
  },
  "a-natureza-das-coisas-invisiveis-2025": {
   "arquivo": "posteres/manual/a-natureza-das-coisas-invisiveis-2025.webp",
@@ -571,7 +573,9 @@
  },
  "sonhos-2022": {
   "url": "https://m.media-amazon.com/images/M/MV5BODQ3N2M0MmUtNDljYy00NmZmLTkxZWItNWMwMGIyNjM0ZjJlXkEyXkFqcGc@._V1_QL80_UX600_.jpg",
-  "em": "2026-12-16T21:49:06Z"
+  "em": "2026-12-16T21:49:06Z",
+  "arquivo": "posteres/manual/sonhos-2022.webp",
+  "de": "https://m.media-amazon.com/images/M/MV5BODQ3N2M0MmUtNDljYy00NmZmLTkxZWItNWMwMGIyNjM0ZjJlXkEyXkFqcGc@._V1_QL80_UX600_.jpg"
  },
  "tenta-louvar-o-mundo-mutilado-2024": {
   "nenhum": true,
