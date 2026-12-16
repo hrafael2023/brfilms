@@ -453,7 +453,9 @@
  },
  "celularrr-2020": {
   "url": "https://image.tmdb.org/t/p/w500/z1kBZGxQr4TYwzfTjE04h48fCeX.jpg",
-  "em": "2026-12-16T23:50:40Z"
+  "em": "2026-12-16T23:50:40Z",
+  "arquivo": "posteres/manual/celularrr-2020.webp",
+  "de": "https://image.tmdb.org/t/p/w500/z1kBZGxQr4TYwzfTjE04h48fCeX.jpg"
  },
  "chato-o-rei-do-brasil-2015": {
   "url": "https://upload.wikimedia.org/wikipedia/pt/0/06/Chat%C3%B4%2C_o_Rei_do_Brasil.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
