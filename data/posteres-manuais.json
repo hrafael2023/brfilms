@@ -1239,7 +1239,9 @@
  },
  "idade-da-agua-2018": {
   "url": "https://image.tmdb.org/t/p/w500/p0iJ4QQ6zKqzgeP9cZtcr7HE1du.jpg",
-  "em": "2026-12-17T03:10:46Z"
+  "em": "2026-12-17T03:10:46Z",
+  "arquivo": "posteres/manual/idade-da-agua-2018.webp",
+  "de": "https://image.tmdb.org/t/p/w500/p0iJ4QQ6zKqzgeP9cZtcr7HE1du.jpg"
  },
  "ideograma-2023": {
   "nenhum": true,
