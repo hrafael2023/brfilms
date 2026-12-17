@@ -935,7 +935,9 @@
  },
  "medida-provisoria-2020": {
   "url": "https://ingresso-a.akamaihd.net/prd/img/movie/medida-provisoria/d6d3da2f-0582-49d7-bad7-7984db7f9ef4.jpg",
-  "em": "2026-12-17T00:42:38Z"
+  "em": "2026-12-17T00:42:38Z",
+  "arquivo": "posteres/manual/medida-provisoria-2020.webp",
+  "de": "https://ingresso-a.akamaihd.net/prd/img/movie/medida-provisoria/d6d3da2f-0582-49d7-bad7-7984db7f9ef4.jpg"
  },
  "meu-amigo-pedro-mixtape-2024": {
   "nenhum": true,
