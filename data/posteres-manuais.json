@@ -207,7 +207,9 @@
  },
  "a-morte-de-jp-cuenca-2015": {
   "url": "https://image.tmdb.org/t/p/w500/dajdUPAvWXqrbcdcXVej4JqqFs1.jpg",
-  "em": "2026-12-17T05:18:16Z"
+  "em": "2026-12-17T05:18:16Z",
+  "arquivo": "posteres/manual/a-morte-de-jp-cuenca-2015.webp",
+  "de": "https://image.tmdb.org/t/p/w500/dajdUPAvWXqrbcdcXVej4JqqFs1.jpg"
  },
  "a-morte-habita-a-noite-2022": {
   "url": "https://upload.wikimedia.org/wikipedia/pt/d/d3/A_Morte_Habita_%C3%A0_Noite.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
