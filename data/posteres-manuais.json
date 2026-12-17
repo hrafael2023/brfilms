@@ -1763,7 +1763,9 @@
  },
  "virar-mar-2020": {
   "url": "https://ingresso-a.akamaihd.net/prd/img/movie/virar-mar/290debb8-24e3-41c9-bfbe-7a12f824d8ad.jpg",
-  "em": "2026-12-17T01:32:08Z"
+  "em": "2026-12-17T01:32:08Z",
+  "arquivo": "posteres/manual/virar-mar-2020.webp",
+  "de": "https://ingresso-a.akamaihd.net/prd/img/movie/virar-mar/290debb8-24e3-41c9-bfbe-7a12f824d8ad.jpg"
  },
  "voce-nao-e-um-soldado-2021": {
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvYK8nZGGET0CH6gJ8zACvZQsG24ssowkD4RNtGB7iTOGX8dbNA2rZZ6uZ&s=10",
@@ -1773,6 +1775,8 @@
  },
  "volume-morto-2020": {
   "url": "https://m.media-amazon.com/images/M/MV5BYTI0OTcyMjgtNWY4ZC00MWMxLTk1MzItZTBmZTdkNDNlZTFiXkEyXkFqcGc@._V1_QL80_UX600_.jpg",
-  "em": "2026-12-17T01:32:27Z"
+  "em": "2026-12-17T01:32:27Z",
+  "arquivo": "posteres/manual/volume-morto-2020.webp",
+  "de": "https://m.media-amazon.com/images/M/MV5BYTI0OTcyMjgtNWY4ZC00MWMxLTk1MzItZTBmZTdkNDNlZTFiXkEyXkFqcGc@._V1_QL80_UX600_.jpg"
  }
 }
