@@ -6841,13 +6841,12 @@
   "y": 2019
  },
  "bacurau-no-mapa-2019": {
-  "cartaz": 1,
   "conf": 1.0,
   "fonte": "tmdb",
   "imdb": "tt11986052",
   "tit": "Bacurau on the Map",
   "tmdb": 681616,
-  "u": "https://image.tmdb.org/t/p/w342/cLj6ZcCVSm3wgSEhwa5efLrbqgW.jpg",
+  "u": "https://image.tmdb.org/t/p/w342/x4VxrCJSuQtFrZ5bdCEBw5saiLR.jpg",
   "y": 2019
  },
  "bahia-1999": {
@@ -32304,12 +32303,12 @@
   "y": 2020
  },
  "proxy-reverso-2015": {
-  "cartaz": 1,
-  "fonte": "tmdb",
+  "fonte": "makingoff",
   "imdb": "tt9715708",
+  "orig": "https://image.tmdb.org/t/p/w500/6jOkZQqSMEAVMnMvTApLAXSgbAn.jpg",
+  "pag": "https://www.makingoff.org/topicos/proxy-reverso-2015.65773/",
   "tit": "Proxy Reverso",
-  "tmdb": 370816,
-  "u": "https://image.tmdb.org/t/p/w342/1x1ztsD6VQEjhZFl4JL7ZaUClCJ.jpg",
+  "u": "posteres/makingoff/proxy-reverso-2015.webp",
   "y": 2015
  },
  "psicose-4-48-2023": {

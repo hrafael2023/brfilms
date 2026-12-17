@@ -571,7 +571,8 @@
   "novo": "/jNImAmp1GqY0FGxavrM72lt6zkC.jpg",
   "outros": 2,
   "tmdb": 799516,
-  "u": "posteres/manual/a-cidade-dos-abismos-2021.webp"
+  "u": "posteres/manual/a-cidade-dos-abismos-2021.webp",
+  "aplicado": 1
  },
  "a-cidade-onde-envelheco-2016": {
   "antes": {
@@ -1051,7 +1052,8 @@
   "novo": "/knmqclEqSNcVH0avUeR8xyKdbMu.jpg",
   "outros": 7,
   "tmdb": 466188,
-  "u": "posteres/manual/a-fera-na-selva-2017.webp"
+  "u": "posteres/manual/a-fera-na-selva-2017.webp",
+  "aplicado": 1
  },
  "a-festa-da-menina-morta-2009": {
   "atual": null,
@@ -1366,7 +1368,8 @@
   "novo": "/giIftFD5ek3a4LgR80IdkxTYysM.jpg",
   "outros": 6,
   "tmdb": 76816,
-  "u": "posteres/manual/a-idade-da-terra-1980.webp"
+  "u": "posteres/manual/a-idade-da-terra-1980.webp",
+  "aplicado": 1
  },
  "a-idade-do-homem-2004": {
   "antes": {
@@ -1534,7 +1537,8 @@
   "novo": "https://m.media-amazon.com/images/M/MV5BZjczMzMyNjctMDc3Yy00ZmIyLWE0MjgtNTU0ZWNmOWFlOTU5XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "outros": 2,
   "tmdb": 344896,
-  "u": "posteres/manual/a-loucura-entre-nos-2016.webp"
+  "u": "posteres/manual/a-loucura-entre-nos-2016.webp",
+  "aplicado": 1
  },
  "a-luneta-do-tempo-2014": {
   "aplicado": 1,
@@ -2045,7 +2049,8 @@
   "novo": "/rrNpTzPTNZSmPncxyEfSlpPa41F.jpg",
   "outros": 9,
   "tmdb": 1403855,
-  "u": "posteres/manual/a-natureza-das-coisas-invisiveis-2025.webp"
+  "u": "posteres/manual/a-natureza-das-coisas-invisiveis-2025.webp",
+  "aplicado": 1
  },
  "a-nau-dos-loucos-mergulho-e-decolagem-de-pazucus-2021": {
   "antes": {
@@ -2271,7 +2276,8 @@
   "novo": "/macqEjm083i5dBjuxbInHTshJWO.jpg",
   "outros": 5,
   "tmdb": 528356,
-  "u": "posteres/manual/a-pedra-da-serpente-2021.webp"
+  "u": "posteres/manual/a-pedra-da-serpente-2021.webp",
+  "aplicado": 1
  },
  "a-penultima-donzela-1969": {
   "atual": null,
@@ -2962,7 +2968,8 @@
   "novo": "/1ZqekgY9yIwatop7kF67gt192Nm.jpg",
   "outros": 2,
   "tmdb": 643307,
-  "u": "posteres/manual/abrindo-as-janelas-do-tempo-2017.webp"
+  "u": "posteres/manual/abrindo-as-janelas-do-tempo-2017.webp",
+  "aplicado": 1
  },
  "absolutamente-certo-1957": {
   "aplicado": 1,
@@ -5054,7 +5061,8 @@
   "novo": "/jn6Hq8NTZgBuC1ykWYpjnpNimEo.jpg",
   "outros": 4,
   "tmdb": 565252,
-  "u": "posteres/manual/as-nupcias-de-dracula-2018.webp"
+  "u": "posteres/manual/as-nupcias-de-dracula-2018.webp",
+  "aplicado": 1
  },
  "as-ondas-2016": {
   "antes": {
@@ -5363,7 +5371,8 @@
   "novo": "/zzdUh9DTRg0fgH3DLq9vVIjZZW8.jpg",
   "outros": 4,
   "tmdb": 1324371,
-  "u": "posteres/manual/atriz-2023.webp"
+  "u": "posteres/manual/atriz-2023.webp",
+  "aplicado": 1
  },
  "au-revoir-2013": {
   "antes": {
@@ -5612,12 +5621,11 @@
   "u": "https://image.tmdb.org/t/p/w342/8kFtiME8fSBrwj1e7UiLWUoKqKn.jpg"
  },
  "bacurau-no-mapa-2019": {
-  "aplicado": 1,
   "atual": 0,
   "letras": 312,
-  "novo": "/cLj6ZcCVSm3wgSEhwa5efLrbqgW.jpg",
   "outros": 2,
-  "u": "https://image.tmdb.org/t/p/w342/x4VxrCJSuQtFrZ5bdCEBw5saiLR.jpg"
+  "u": "https://image.tmdb.org/t/p/w342/x4VxrCJSuQtFrZ5bdCEBw5saiLR.jpg",
+  "recusado": 1
  },
  "bahia-1999": {
   "atual": null,
@@ -5870,7 +5878,8 @@
   "novo": "/aufVDZG04EbZ6nymZ3kqVu1UROO.jpg",
   "outros": 3,
   "tmdb": 638234,
-  "u": "posteres/manual/barretao-2019.webp"
+  "u": "posteres/manual/barretao-2019.webp",
+  "aplicado": 1
  },
  "barulho-na-universidade-1943": {
   "atual": null,
@@ -6741,7 +6750,8 @@
   "novo": "https://m.media-amazon.com/images/M/MV5BY2RjZjVmYjQtZmQ5OC00MDUxLWE3ZTAtNGY0MGY3NTIyZGExXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "outros": 5,
   "tmdb": 667241,
-  "u": "posteres/manual/cabeca-de-nego-2020.webp"
+  "u": "posteres/manual/cabeca-de-nego-2020.webp",
+  "aplicado": 1
  },
  "cabecas-cortadas-1970": {
   "atual": 101,
@@ -7522,7 +7532,8 @@
   "novo": "https://m.media-amazon.com/images/M/MV5BNzZiMTE2NDktZjg4MC00ZDg4LTljYTMtMjNlOGQ5Y2U3NzI4XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "outros": 3,
   "tmdb": 632903,
-  "u": "posteres/manual/carta-para-alem-dos-muros-2019.webp"
+  "u": "posteres/manual/carta-para-alem-dos-muros-2019.webp",
+  "aplicado": 1
  },
  "cartao-vermelho-1994": {
   "antes": {
@@ -7810,7 +7821,8 @@
   "novo": "/aLd7wPdI7ca8AMtcO9lib9E3pwl.jpg",
   "outros": 3,
   "tmdb": 857392,
-  "u": "posteres/manual/cavalo-de-santo-2021.webp"
+  "u": "posteres/manual/cavalo-de-santo-2021.webp",
+  "aplicado": 1
  },
  "cavalo-marinho-1979": {
   "atual": null,
@@ -9910,7 +9922,8 @@
   "novo": "https://m.media-amazon.com/images/M/MV5BZDY3YjdhYzgtNTE0Yi00ZmUzLThlOTUtODA4NGU1NzkwNGY0XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "outros": 4,
   "tmdb": 291211,
-  "u": "posteres/manual/de-onde-eu-te-vejo-2016.webp"
+  "u": "posteres/manual/de-onde-eu-te-vejo-2016.webp",
+  "aplicado": 1
  },
  "de-passagem-2003": {
   "atual": null,
@@ -10053,7 +10066,8 @@
   "novo": "/hrpL7VJW6jHW7cDilpRINLIPzg9.jpg",
   "outros": 4,
   "tmdb": 566221,
-  "u": "posteres/manual/democracia-em-vertigem-2019.webp"
+  "u": "posteres/manual/democracia-em-vertigem-2019.webp",
+  "aplicado": 1
  },
  "demonia-melodrama-em-3-atos-2016": {
   "antes": {
@@ -10978,7 +10992,8 @@
   "novo": "/72qhJ2EILWcaPD41axRf1Igj0cK.jpg",
   "outros": 1,
   "tmdb": 950599,
-  "u": "posteres/manual/e-nada-mais-disse-2023.webp"
+  "u": "posteres/manual/e-nada-mais-disse-2023.webp",
+  "aplicado": 1
  },
  "e-noite-na-america-2022": {
   "antes": {
@@ -11716,7 +11731,8 @@
   "novo": "https://m.media-amazon.com/images/M/MV5BMDAwYmUzMWMtNjJiZC00YjRlLWJmODgtZmRlNDg5YTc4NWZjXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "outros": 2,
   "tmdb": 417544,
-  "u": "posteres/manual/era-o-hotel-cambridge-2016.webp"
+  "u": "posteres/manual/era-o-hotel-cambridge-2016.webp",
+  "aplicado": 1
  },
  "era-uma-vez-diversiones-2025": {
   "atual": 764,
@@ -13194,7 +13210,8 @@
   "novo": "https://m.media-amazon.com/images/M/MV5BYzI2OTk4YzUtMWRiNi00Zjk0LTgxNWMtMWY3YjZlODg1NTZiXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "outros": 4,
   "tmdb": 650040,
-  "u": "posteres/manual/fim-de-festa-2020.webp"
+  "u": "posteres/manual/fim-de-festa-2020.webp",
+  "aplicado": 1
  },
  "fim-de-semana-1976": {
   "atual": null,
@@ -14031,7 +14048,8 @@
   "novo": "https://m.media-amazon.com/images/M/MV5BMTE1NTkxY2ItZjZlZi00ZmUwLTk1NjYtMzQzNDgzN2IzYzA3XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "outros": 2,
   "tmdb": 670383,
-  "u": "posteres/manual/grin-2016.webp"
+  "u": "posteres/manual/grin-2016.webp",
+  "aplicado": 1
  },
  "gringo-nao-perdoa-mata-1994": {
   "antes": {
@@ -14082,7 +14100,8 @@
   "novo": "https://m.media-amazon.com/images/M/MV5BN2Q2MDc0YTQtZmQ1OS00ZDM0LWE4NGItZDVlMjJhYjMxOGZhXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "outros": 3,
   "tmdb": 530392,
-  "u": "posteres/manual/guaxuma-2018.webp"
+  "u": "posteres/manual/guaxuma-2018.webp",
+  "aplicado": 1
  },
  "guenzo-2005": {
   "atual": null,
@@ -14478,7 +14497,8 @@
   "novo": "https://m.media-amazon.com/images/M/MV5BOTY5OGNlMjQtNDUzMC00YWJkLTg1MzEtZTU2MTBhODllMTYzXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "outros": 2,
   "tmdb": 721934,
-  "u": "posteres/manual/homens-invisiveis-2019.webp"
+  "u": "posteres/manual/homens-invisiveis-2019.webp",
+  "aplicado": 1
  },
  "horas-fatais-cabecas-trocadas-1987": {
   "antes": {
@@ -16633,7 +16653,8 @@
   "novo": "https://m.media-amazon.com/images/M/MV5BMGExODg4YzMtMjNlYi00YWIyLTk5MDUtZDY4ZWUyNzQwZjE5XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "outros": 3,
   "tmdb": 665406,
-  "u": "posteres/manual/luz-nos-tropicos-2020.webp"
+  "u": "posteres/manual/luz-nos-tropicos-2020.webp",
+  "aplicado": 1
  },
  "luzia-homem-1988": {
   "atual": 0,
@@ -18617,7 +18638,8 @@
   "novo": "https://m.media-amazon.com/images/M/MV5BYWI0YTBkYjYtODRkMS00YjAzLWFlNmItNmU2ODU0NjVjOGFlXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "outros": 4,
   "tmdb": 643286,
-  "u": "posteres/manual/musica-para-morrer-de-amor-2020.webp"
+  "u": "posteres/manual/musica-para-morrer-de-amor-2020.webp",
+  "aplicado": 1
  },
  "musica-para-ninar-dinossauros-2019": {
   "antes": {
@@ -18645,7 +18667,8 @@
   "novo": "https://m.media-amazon.com/images/M/MV5BOTUxMjc4NTUtMjczMi00YzRkLThjMGYtZTdkMjNiNDY5MmY0XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "outros": 4,
   "tmdb": 469950,
-  "u": "posteres/manual/musica-para-quando-as-luzes-se-apagam-2017.webp"
+  "u": "posteres/manual/musica-para-quando-as-luzes-se-apagam-2017.webp",
+  "aplicado": 1
  },
  "musika-1989": {
   "atual": 0,
@@ -18865,7 +18888,8 @@
   "novo": "https://m.media-amazon.com/images/M/MV5BYjc1ZGI3YTItNWIyMC00NzBiLThkOWYtNmFmNWRiYTZhZjVhXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "outros": 3,
   "tmdb": 626312,
-  "u": "posteres/manual/nao-moro-mais-aqui-2019.webp"
+  "u": "posteres/manual/nao-moro-mais-aqui-2019.webp",
+  "aplicado": 1
  },
  "nao-por-acaso-2007": {
   "aplicado": 1,
@@ -20834,7 +20858,8 @@
   "novo": "/9Aad0iEIZXz2oazDXF7O1Ikn0NR.jpg",
   "outros": 9,
   "tmdb": 74349,
-  "u": "posteres/manual/o-dragao-da-maldade-contra-o-santo-guerreiro-1969.webp"
+  "u": "posteres/manual/o-dragao-da-maldade-contra-o-santo-guerreiro-1969.webp",
+  "aplicado": 1
  },
  "o-dragaozinho-manso-1942": {
   "atual": 0,
@@ -21395,7 +21420,8 @@
   "novo": "https://m.media-amazon.com/images/M/MV5BMmE1NTkxZDEtZmM0OS00MjU0LTkxMzQtNjExNjhjNmY1YTMxXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "outros": 8,
   "tmdb": 74432,
-  "u": "posteres/manual/o-homem-do-pau-brasil-1982.webp"
+  "u": "posteres/manual/o-homem-do-pau-brasil-1982.webp",
+  "aplicado": 1
  },
  "o-homem-do-sputnik-1959": {
   "aplicado": 1,
@@ -21524,7 +21550,8 @@
   "novo": "https://m.media-amazon.com/images/M/MV5BYzM3NjIxM2ItMzhhYi00MjZiLThhNmUtYTY1YTczZGNhM2QyXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "outros": 4,
   "tmdb": 163252,
-  "u": "posteres/manual/o-imperio-do-desejo-1981.webp"
+  "u": "posteres/manual/o-imperio-do-desejo-1981.webp",
+  "aplicado": 1
  },
  "o-incrivel-monstro-trapalhao-1981": {
   "atual": 0,
@@ -21572,7 +21599,8 @@
   "novo": "/8p73w6KMDLFChjebpTWIVVkoeGY.jpg",
   "outros": 4,
   "tmdb": 693765,
-  "u": "posteres/manual/o-jardim-fantastico-2020.webp"
+  "u": "posteres/manual/o-jardim-fantastico-2020.webp",
+  "aplicado": 1
  },
  "o-jardim-que-surge-2024": {
   "antes": {
@@ -22030,7 +22058,8 @@
   "novo": "/73ZDAR4y9KlDlv2B3OSURd3ZOv4.jpg",
   "outros": 4,
   "tmdb": 1106065,
-  "u": "posteres/manual/o-nosso-pai-2022.webp"
+  "u": "posteres/manual/o-nosso-pai-2022.webp",
+  "aplicado": 1
  },
  "o-olho-magico-do-amor-1982": {
   "atual": 0,
@@ -22119,7 +22148,8 @@
   "novo": "https://m.media-amazon.com/images/M/MV5BOTlmNWI3N2EtY2IzZS00YmE0LWJlMjctYzY2ZTEzNDJjYjNlXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "outros": 2,
   "tmdb": 637616,
-  "u": "posteres/manual/o-paradoxo-da-democracia-2020.webp"
+  "u": "posteres/manual/o-paradoxo-da-democracia-2020.webp",
+  "aplicado": 1
  },
  "o-passado-2007": {
   "atual": null,
@@ -22464,7 +22494,8 @@
   "novo": "/7dczCNQNR2W9nM1Tnc7WqDdKMo.jpg",
   "outros": 3,
   "tmdb": 546561,
-  "u": "posteres/manual/o-que-resta-2018.webp"
+  "u": "posteres/manual/o-que-resta-2018.webp",
+  "aplicado": 1
  },
  "o-que-se-move-2013": {
   "aplicado": 1,
@@ -23171,7 +23202,8 @@
   "novo": "/jsGL1kSZYChSFXbJryo7kxdmceS.jpg",
   "outros": 3,
   "tmdb": 248549,
-  "u": "posteres/manual/o-vendedor-de-passados-2015.webp"
+  "u": "posteres/manual/o-vendedor-de-passados-2015.webp",
+  "aplicado": 1
  },
  "o-verbo-se-fez-carne-2019": {
   "atual": null,
@@ -23651,7 +23683,8 @@
   "novo": "https://m.media-amazon.com/images/M/MV5BNDkyYTI4ZTQtMTYzZi00NjZjLTk5Y2QtZWNhNTNlN2RmNWY4XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "outros": 2,
   "tmdb": 810209,
-  "u": "posteres/manual/os-arrependidos-2021.webp"
+  "u": "posteres/manual/os-arrependidos-2021.webp",
+  "aplicado": 1
  },
  "os-bons-tempos-voltaram-vamos-gozar-outra-vez-1985": {
   "atual": null,
@@ -23724,7 +23757,8 @@
   "novo": "https://m.media-amazon.com/images/M/MV5BZjI1MWIxNmQtMTQ1Ni00ODQxLWI1OTYtMDkwMTIwMjhkMzFlXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "outros": 2,
   "tmdb": 845188,
-  "u": "posteres/manual/os-donos-da-casa-2021.webp"
+  "u": "posteres/manual/os-donos-da-casa-2021.webp",
+  "aplicado": 1
  },
  "os-fuzis-1964": {
   "atual": 0,
@@ -24180,7 +24214,8 @@
   "novo": "https://m.media-amazon.com/images/M/MV5BNzc0NzU3ZWEtN2U1Ny00YzA1LWJkNDMtMTk1M2NmOTEzOGY1XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "outros": 2,
   "tmdb": 745894,
-  "u": "posteres/manual/ouro-para-o-bem-do-brasil-2020.webp"
+  "u": "posteres/manual/ouro-para-o-bem-do-brasil-2020.webp",
+  "aplicado": 1
  },
  "ouro-velho-mundo-novo-2020": {
   "antes": {
@@ -24207,7 +24242,8 @@
   "novo": "https://m.media-amazon.com/images/M/MV5BODg2NmYxYmQtNDJkYi00ZGE5LWJjMzMtZDgwZDY5MmZlODdmXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "outros": 1,
   "tmdb": null,
-  "u": "posteres/manual/ouroboros-2017.webp"
+  "u": "posteres/manual/ouroboros-2017.webp",
+  "aplicado": 1
  },
  "outras-2018": {
   "antes": {
@@ -24579,7 +24615,8 @@
   "novo": "/bRhVx6Xy1aKuGJaiow1tGmmI8bl.jpg",
   "outros": 4,
   "tmdb": 810216,
-  "u": "posteres/manual/paraiso-2021.webp"
+  "u": "posteres/manual/paraiso-2021.webp",
+  "aplicado": 1
  },
  "paraiso-juarez-1971": {
   "atual": null,
@@ -25707,7 +25744,8 @@
   "novo": "/mZh23y22zDUMx9fQkfIvTXyOu0M.jpg",
   "outros": 2,
   "tmdb": 788904,
-  "u": "posteres/manual/preces-precipitadas-de-um-lugar-sagrado-que-nao-existe-mais-2020.webp"
+  "u": "posteres/manual/preces-precipitadas-de-um-lugar-sagrado-que-nao-existe-mais-2020.webp",
+  "aplicado": 1
  },
  "preciso-te-contar-uma-coisa-2024": {
   "atual": null,
@@ -25727,7 +25765,8 @@
   "novo": "/zgECV48f7B7PVkuV9o6lYs46v46.jpg",
   "outros": 3,
   "tmdb": 620545,
-  "u": "posteres/manual/preme-quase-lindo-2015.webp"
+  "u": "posteres/manual/preme-quase-lindo-2015.webp",
+  "aplicado": 1
  },
  "presenca-de-anita-1951": {
   "atual": null,
@@ -25801,7 +25840,8 @@
   "novo": "/ibKqScZhRgLRvfy5eF1wQLTljNa.jpg",
   "outros": 1,
   "tmdb": 556896,
-  "u": "posteres/manual/princesa-morta-do-jacui-2018.webp"
+  "u": "posteres/manual/princesa-morta-do-jacui-2018.webp",
+  "aplicado": 1
  },
  "principe-da-encantaria-2018": {
   "atual": null,
@@ -25944,7 +25984,8 @@
   "novo": "https://m.media-amazon.com/images/M/MV5BYzE2NWQxODUtNWE1MS00NTcyLTgxNmItYjc3Zjc2MjI1NWM0XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "outros": 2,
   "tmdb": 880952,
-  "u": "posteres/manual/prova-escrita-2020.webp"
+  "u": "posteres/manual/prova-escrita-2020.webp",
+  "aplicado": 1
  },
  "proxy-reverso-2015": {
   "antes": {
@@ -25956,13 +25997,12 @@
    "u": "posteres/makingoff/proxy-reverso-2015.webp",
    "y": 2015
   },
-  "aplicado": 1,
   "atual": 0,
   "letras": 58,
-  "novo": "/1x1ztsD6VQEjhZFl4JL7ZaUClCJ.jpg",
   "outros": 2,
   "tmdb": 370816,
-  "u": "posteres/makingoff/proxy-reverso-2015.webp"
+  "u": "posteres/makingoff/proxy-reverso-2015.webp",
+  "recusado": 1
  },
  "psicose-4-48-2023": {
   "atual": 22,
@@ -26205,7 +26245,8 @@
   "novo": "https://m.media-amazon.com/images/M/MV5BOTJmMThhZGQtZWQyNC00YzAwLWIxOGYtNzlmMjA3MTQ1NmQ4XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "outros": 3,
   "tmdb": 367432,
-  "u": "posteres/manual/quanto-tempo-o-tempo-tem-2015.webp"
+  "u": "posteres/manual/quanto-tempo-o-tempo-tem-2015.webp",
+  "aplicado": 1
  },
  "quanto-vale-ou-e-por-quilo-2005": {
   "atual": 0,
@@ -26510,7 +26551,8 @@
   "novo": "https://m.media-amazon.com/images/M/MV5BY2EyNjJiMjMtNzMxZC00NGYxLTg2ZTYtMTQwNzZhYTFkMTJkXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "outros": 3,
   "tmdb": 363269,
-  "u": "posteres/manual/rale-2016.webp"
+  "u": "posteres/manual/rale-2016.webp",
+  "aplicado": 1
  },
  "ramal-2023": {
   "antes": {
@@ -26595,7 +26637,8 @@
   "novo": "https://m.media-amazon.com/images/M/MV5BZDMwZWQ2NDQtOWE1NC00OTBlLWI3NzUtODViY2FmZDBjY2Q1XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "outros": 2,
   "tmdb": 555590,
-  "u": "posteres/manual/rasga-coracao-2018.webp"
+  "u": "posteres/manual/rasga-coracao-2018.webp",
+  "aplicado": 1
  },
  "ratoeira-2020": {
   "atual": null,
@@ -27276,7 +27319,8 @@
   "novo": "https://m.media-amazon.com/images/M/MV5BZTEzODQzMGItZGM4Zi00YzAxLWFkNDAtZGRlZDMwN2EyYWVjXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "outros": 3,
   "tmdb": 430135,
-  "u": "posteres/manual/rogerio-duarte-o-tropikaoslista-2017.webp"
+  "u": "posteres/manual/rogerio-duarte-o-tropikaoslista-2017.webp",
+  "aplicado": 1
  },
  "roma-1938": {
   "atual": null,
@@ -27361,7 +27405,8 @@
   "novo": "https://m.media-amazon.com/images/M/MV5BYTQ3ZjQ0MmItZmExNS00OWE1LWI4MDEtMDVlY2EyMDY5Mzg4XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "outros": 2,
   "tmdb": 428701,
-  "u": "posteres/manual/rondon-o-desbravador-2016.webp"
+  "u": "posteres/manual/rondon-o-desbravador-2016.webp",
+  "aplicado": 1
  },
  "rosa-azul-de-novalis-2018": {
   "antes": {
@@ -27702,7 +27747,8 @@
   "novo": "https://m.media-amazon.com/images/M/MV5BOWE3MWNlNWQtNTA3Zi00MDVmLWFhNzktZjEyMzczYzQwZDg0XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "outros": 3,
   "tmdb": 471005,
-  "u": "posteres/manual/salto-no-vazio-2019.webp"
+  "u": "posteres/manual/salto-no-vazio-2019.webp",
+  "aplicado": 1
  },
  "salve-geral-2009": {
   "atual": 0,
@@ -27982,7 +28028,8 @@
   "novo": "https://m.media-amazon.com/images/M/MV5BM2Y5MGNhNmUtNmVjYS00MGM0LTk4ZjctOTE3Mzg5ZDZkNjkxXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "outros": 3,
   "tmdb": 370638,
-  "u": "posteres/manual/sao-paulo-com-daniel-2015.webp"
+  "u": "posteres/manual/sao-paulo-com-daniel-2015.webp",
+  "aplicado": 1
  },
  "sao-paulo-em-hi-fi-2013": {
   "atual": null,
@@ -28775,7 +28822,8 @@
   "novo": "/keODf4p1NtpbUYy5fpHySyMGAu3.jpg",
   "outros": 5,
   "tmdb": 950573,
-  "u": "posteres/manual/sinfonia-de-um-homem-comum-2022.webp"
+  "u": "posteres/manual/sinfonia-de-um-homem-comum-2022.webp",
+  "aplicado": 1
  },
  "sinfonia-de-um-homem-so-2012": {
   "antes": {
@@ -31948,7 +31996,8 @@
   "novo": "/dpnKT1OmUTbZeRkX5z6z359Rore.jpg",
   "outros": 1,
   "tmdb": 520384,
-  "u": "posteres/manual/videotape-2018.webp"
+  "u": "posteres/manual/videotape-2018.webp",
+  "aplicado": 1
  },
  "vidigal-2008": {
   "atual": null,
