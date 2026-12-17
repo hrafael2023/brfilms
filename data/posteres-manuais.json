@@ -1905,7 +1905,9 @@
  },
  "homem-comum-2015": {
   "url": "https://m.media-amazon.com/images/M/MV5BMGFjYzZhNzMtZDlhYS00MzIxLThjNTctY2FlODZjYTBkMTQ4XkEyXkFqcGc@._V1_QL80_UX600_.jpg",
-  "em": "2026-12-17T14:16:05Z"
+  "em": "2026-12-17T14:16:05Z",
+  "arquivo": "posteres/manual/homem-comum-2015.webp",
+  "de": "https://m.media-amazon.com/images/M/MV5BMGFjYzZhNzMtZDlhYS00MzIxLThjNTctY2FlODZjYTBkMTQ4XkEyXkFqcGc@._V1_QL80_UX600_.jpg"
  },
  "homens-invisiveis-2019": {
   "url": "https://image.tmdb.org/t/p/w500/bftmeauvIehgdTdkhNsSB8qNi30.jpg",
@@ -1937,7 +1939,9 @@
  },
  "imhotep-2015": {
   "url": "https://m.media-amazon.com/images/M/MV5BMjYzMzNhZmUtN2JiNS00Zjg4LWI1OWItZDBmYmI0YjcyMzgwXkEyXkFqcGc@._V1_QL80_UX600_.jpg",
-  "em": "2026-12-17T14:16:18Z"
+  "em": "2026-12-17T14:16:18Z",
+  "arquivo": "posteres/manual/imhotep-2015.webp",
+  "de": "https://m.media-amazon.com/images/M/MV5BMjYzMzNhZmUtN2JiNS00Zjg4LWI1OWItZDBmYmI0YjcyMzgwXkEyXkFqcGc@._V1_QL80_UX600_.jpg"
  },
  "impavido-colosso-2018": {
   "nenhum": true,
