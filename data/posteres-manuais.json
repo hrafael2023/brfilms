@@ -129,7 +129,9 @@
  },
  "a-idade-da-terra-1980": {
   "url": "https://upload.wikimedia.org/wikipedia/pt/1/1f/A_Idade_da_Terra.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "em": "2026-12-17T12:52:45Z"
+  "em": "2026-12-17T12:52:45Z",
+  "arquivo": "posteres/manual/a-idade-da-terra-1980.webp",
+  "de": "https://upload.wikimedia.org/wikipedia/pt/1/1f/A_Idade_da_Terra.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
  },
  "a-ilha-2016": {
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHw2n9Ag0bott9LMADZXSyHrv0qI4TdSAs02UhXN4jbEvlU7ZNextS-M8&s=10",
@@ -3235,7 +3237,9 @@
  },
  "sermoes-a-historia-de-antonio-vieira-1989": {
   "url": "https://image.tmdb.org/t/p/w500/neZIR21N96EHmayA79x4IId5XOk.jpg",
-  "em": "2026-12-17T13:16:34Z"
+  "em": "2026-12-17T13:16:34Z",
+  "arquivo": "posteres/manual/sermoes-a-historia-de-antonio-vieira-1989.webp",
+  "de": "https://image.tmdb.org/t/p/w500/neZIR21N96EHmayA79x4IId5XOk.jpg"
  },
  "sertania-2018": {
   "url": "https://m.media-amazon.com/images/M/MV5BMDgxMGI1MjEtZTRhZi00NTI1LWE4MWEtNjM2NTYwMTY0Zjc2XkEyXkFqcGc@._V1_.jpg",
