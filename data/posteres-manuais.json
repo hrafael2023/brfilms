@@ -1675,7 +1675,9 @@
  },
  "um-dia-qualquer-2020": {
   "url": "https://image.tmdb.org/t/p/w500/Ynf3xyzltOHwCHIRozq6ZmEWXK.jpg",
-  "em": "2026-12-17T01:28:01Z"
+  "em": "2026-12-17T01:28:01Z",
+  "arquivo": "posteres/manual/um-dia-qualquer-2020.webp",
+  "de": "https://image.tmdb.org/t/p/w500/Ynf3xyzltOHwCHIRozq6ZmEWXK.jpg"
  },
  "um-vestido-para-ver-a-mamae-2023": {
   "nenhum": true,
