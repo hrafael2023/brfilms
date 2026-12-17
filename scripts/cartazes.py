@@ -89,7 +89,7 @@ def conferir(fid, p, pasta, tid=None):
     urls = {x["file_path"]: "https://image.tmdb.org/t/p/w780" + x["file_path"] for x in outros[:MAX_OUTROS]}
     # pôster de outro site: o cartaz principal do IMDb também concorre
     tt = p.get("imdb")
-    if tt and p.get("fonte") not in ("tmdb", "imdb"):
+    if tt and p.get("fonte") not in ("tmdb", "imdb"):   # (inclui os escolhidos à mão)
         for c in sugestoes(tt):
             if c.get("id") == tt and c.get("i", {}).get("imageUrl"):
                 urls[imagem_imdb(c["i"]["imageUrl"])] = maior(c["i"]["imageUrl"])
@@ -133,6 +133,7 @@ def main():
     ap.add_argument("--paralelo", type=int, default=6)
     ap.add_argument("--desde", type=int, default=0, help="posição no catálogo já conferida à mão")
     ap.add_argument("--outras-fontes", action="store_true", help="pôsteres que não vieram do TMDB")
+    ap.add_argument("--manuais", action="store_true", help="pôsteres escolhidos à mão: só sugere, nunca troca")
     ap.add_argument("--so-mostrar", action="store_true", help="confere e lista, sem trocar os pôsteres")
     args = ap.parse_args()
     compilar()
@@ -153,6 +154,16 @@ def main():
     fila = [(k, posteres[k]) for k in ordem
             if isinstance(posteres.get(k), dict) and bool(posteres[k].get("tmdb")) != args.outras_fontes
             and posteres[k].get("u") and posteres[k].get("fonte") != "ingresso" and k not in manuais and k not in feitos][: args.limite]
+    if args.manuais:
+        fila = []
+        for k in ordem:
+            m = manuais.get(k) or {}
+            if k in feitos or m.get("nenhum") or not m.get("arquivo") or not (RAIZ / m["arquivo"]).exists():
+                continue
+            d = dados.get(k) or {}
+            a = posteres.get(k) if isinstance(posteres.get(k), dict) else {}
+            fila.append((k, {"u": m["arquivo"], "fonte": "manual", "tmdb": d.get("tmdb") or a.get("tmdb"), "imdb": d.get("imdb") or a.get("imdb")}))
+        fila = fila[: args.limite]
     print(f"{len(fila)} pôsteres para conferir ({len(feitos)} já conferidos)")
 
     def codigo(k, p):
@@ -166,7 +177,9 @@ def main():
     with ThreadPoolExecutor(args.paralelo) as ex:
         for (fid, p), reg in zip(fila, ex.map(lambda kv: conferir(kv[0], kv[1], pasta, codigo(*kv)), fila)):
             feitos[fid] = {**reg, "u": p["u"]}
-            if args.outras_fontes:
+            if args.manuais:
+                feitos[fid]["manual"] = 1
+            if args.outras_fontes or args.manuais:
                 feitos[fid]["antes"] = dict(p)   # o registro inteiro, para poder desfazer
                 if reg.get("novo"):
                     feitos[fid]["tmdb"] = codigo(fid, p)
