@@ -1001,19 +1001,30 @@
       }
       // a busca do Plex falha quando a pontuação difere (planilha "A, B" × Plex "A: B"):
       // tenta o título inteiro e depois as palavras mais longas, conferindo sempre pela pasta
-      const pasta = (m) => (m.Media?.[0]?.Part?.[0]?.file || "").replace(/\\/g, "/").split("/").slice(-2, -1)[0] || "";
+      // pastas de todos os arquivos do item ("2020 - Desterro, de Taciano Valério")
+      const pastas = (m) => [...new Set((m.Media || []).flatMap((md) => (md.Part || []).map((p) => (p.file || "").replace(/\\/g, "/").split("/").slice(-2, -1)[0] || "")))];
       const t = norm(f.t);
+      const ehDele = (p) => norm(p).includes(t) && (!f.a || p.includes(String(f.a)));
+      // mesmo título e ano (Desterro, 2020): desempata pelo diretor escrito na pasta
+      const doDiretor = (p) => {
+        const de = " " + norm(p.split(/, de /i).slice(1).join(" ")) + " ";
+        return f.d.some((d) => de.includes(" " + norm(d) + " ") || de.includes(" " + norm(d).split(" ").pop() + " "));
+      };
       const palavras = [...new Set(t.split(" ").filter((p) => p.length >= 4))].sort((a, b) => b.length - a.length).slice(0, 3);
       let bons = [];
       for (const q of [f.t, ...palavras]) {
         const b = await plexGet(base, `/search?type=1&query=${encodeURIComponent(q)}`, tk);
         const achados = b.ok ? ((await b.json()).MediaContainer.Metadata || []) : [];
-        bons = achados.filter((m) => norm(pasta(m)).includes(t) && (!f.a || pasta(m).includes(String(f.a))));
-        bons = [...new Map(bons.map((m) => [m.ratingKey, m])).values()];
+        bons = [...new Map(achados.filter((m) => pastas(m).some(ehDele)).map((m) => [m.ratingKey, m])).values()];
         if (bons.length) break;
       }
-      if (bons.length === 1) return bons[0];
-      throw new Error(bons.length ? "Achei mais de um item com esse título no Plex." : "Não achei este filme no Plex.");
+      if (bons.length > 1) bons = bons.filter((m) => pastas(m).some((p) => ehDele(p) && doDiretor(p)));
+      if (bons.length === 1) {
+        // o Plex junta num item só dois filmes que receberam o mesmo Match
+        if (pastas(bons[0]).length > 1 && pastas(bons[0]).some((p) => !doDiretor(p))) throw new Error("O Plex juntou este filme com outro num item só. No Plex, use “Dividir” nesse item e tente de novo.");
+        return bons[0];
+      }
+      throw new Error(bons.length ? "Achei mais de um item deste filme no Plex (mesmo título, ano e direção)." : "Não achei este filme no Plex.");
     }
     throw new Error("Não consegui falar com o servidor Plex (ele está ligado? se o navegador perguntar, permita o acesso à rede local).");
   }
