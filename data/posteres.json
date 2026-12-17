@@ -927,12 +927,12 @@
   "y": 2013
  },
  "a-dupla-jornada-1975": {
-  "fonte": "makingoff",
+  "cartaz": 1,
+  "fonte": "tmdb",
   "imdb": "tt0359187",
-  "orig": "https://i.imgur.com/sZQDVn8.jpg",
-  "pag": "https://www.makingoff.org/topicos/a-dupla-jornada-double-day-1976.66852/",
   "tit": "A Dupla Jornada",
-  "u": "posteres/makingoff/a-dupla-jornada-1975.webp",
+  "tmdb": 516491,
+  "u": "https://image.tmdb.org/t/p/w342/n1hJvVGcC2qZzjKsew92KhQIWs6.jpg",
   "y": 1976
  },
  "a-ecologia-dos-orixas-2024": {
@@ -3590,11 +3590,13 @@
   "y": 2024
  },
  "abaixando-a-maquina-etica-e-dor-no-fotojornalismo-carioca-2007": {
+  "cartaz": 1,
   "conf": 1.0,
-  "fonte": "imdb",
+  "fonte": "tmdb",
   "imdb": "tt6226704",
   "tit": "Abaixando a Máquina: Ética e Dor no Fotojornalismo Carioca",
-  "u": "https://m.media-amazon.com/images/M/MV5BYzhiOGVkYmItYTE3MC00M2JhLWJiNDEtMWFkZDg3Njg4OThmXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "tmdb": 532554,
+  "u": "https://image.tmdb.org/t/p/w342/x1Ci3n2veTmacDt8A8ZU8FJ4so7.jpg",
   "y": 2007
  },
  "abaixo-a-gravidade-2017": {
@@ -6112,12 +6114,12 @@
   "y": 2011
  },
  "as-maos-de-meu-filho-2010": {
-  "fonte": "makingoff",
+  "cartaz": 1,
+  "fonte": "tmdb",
   "imdb": "tt11724124",
-  "orig": "https://imagizer.imageshack.com/img924/637/fWfaiL.jpg",
-  "pag": "https://www.makingoff.org/topicos/as-maos-de-meu-filho-2010.68194/",
   "tit": "As Mãos de Meu Filho",
-  "u": "posteres/makingoff/as-maos-de-meu-filho-2010.webp",
+  "tmdb": 676650,
+  "u": "https://image.tmdb.org/t/p/w342/3SrtBdrxBeXS1EdBMubvYJ6Flyw.jpg",
   "y": 2010
  },
  "as-massagistas-profissionais-1976": {
@@ -12914,12 +12916,12 @@
   "y": 2018
  },
  "dicionario-2012": {
-  "fonte": "makingoff",
+  "cartaz": 1,
+  "fonte": "imdb",
   "imdb": "tt4896250",
-  "orig": "https://image.tmdb.org/t/p/w500/m7Lt9pYLUxuTLh7JxU78yxhF1SL.jpg",
-  "pag": "https://www.makingoff.org/topicos/dicionario-2012.64841/",
   "tit": "Dicionário",
-  "u": "posteres/makingoff/dicionario-2012.webp",
+  "tmdb": 348815,
+  "u": "https://m.media-amazon.com/images/M/MV5BNTY5ZWU4MzItOGRhYS00ZmNhLWI4N2QtZTZhODEyOTMyY2M4XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 2012
  },
  "dinheiro-na-mao-e-2021": {
@@ -14690,12 +14692,12 @@
   "y": 2012
  },
  "escalada-da-violencia-1982": {
-  "fonte": "makingoff",
+  "cartaz": 1,
+  "fonte": "imdb",
   "imdb": "tt0457880",
-  "orig": "https://image.tmdb.org/t/p/w500/fHlKX9XHtLEuPLf27CEVASDZayl.jpg",
-  "pag": "https://www.makingoff.org/topicos/escalada-da-violencia-1982.56787/",
   "tit": "Escalada da Violência",
-  "u": "posteres/makingoff/escalada-da-violencia-1982.webp",
+  "tmdb": 359109,
+  "u": "https://m.media-amazon.com/images/M/MV5BMjhmYmViNGEtNDdjZS00OWIwLTlkMzAtZjJlZGViNmE2YWM3XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 1982
  },
  "escape-from-my-eyes-fuja-dos-meus-olhos-2015": {
@@ -16798,12 +16800,12 @@
   "y": 1972
  },
  "gaijin-os-caminhos-da-liberdade-1980": {
-  "fonte": "makingoff",
+  "cartaz": 1,
+  "fonte": "imdb",
   "imdb": "tt0132989",
-  "orig": "https://m.media-amazon.com/images/M/MV5BMjlkZjA4NWYtYzQ4Yi00Y2FiLWExM2EtYTAwMDc0ZjBmZTczXkEyXkFqcGc@._V1_UX500_.jpg",
-  "pag": "https://www.makingoff.org/topicos/gaijin-os-caminhos-da-liberdade-1980.39053/",
   "tit": "Gaijin: Os Caminhos da Liberdade",
-  "u": "posteres/makingoff/gaijin-os-caminhos-da-liberdade-1980.webp",
+  "tmdb": 200663,
+  "u": "https://m.media-amazon.com/images/M/MV5BMjlkZjA4NWYtYzQ4Yi00Y2FiLWExM2EtYTAwMDc0ZjBmZTczXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 1980
  },
  "gaiola-da-morte-1992": {
@@ -19311,12 +19313,12 @@
   "y": null
  },
  "kenoma-1998": {
-  "fonte": "makingoff",
+  "cartaz": 1,
+  "fonte": "tmdb",
   "imdb": "tt0145026",
-  "orig": "https://images-na.ssl-images-amazon.com/images/M/MV5BNDRhNjZiNGItZDE2NS00NWYzLTliMjktOGJiNmJhZmNlMTgyXkEyXkFqcGdeQXVyMTkzODUwNzk@._V1_.jpg",
-  "pag": "https://www.makingoff.org/topicos/kenoma-1998.28525/",
   "tit": "Kenoma",
-  "u": "posteres/makingoff/kenoma-1998.webp",
+  "tmdb": 204351,
+  "u": "https://image.tmdb.org/t/p/w342/ee5H6H1r8IKDWQHbNh7Gr1JU9v3.jpg",
   "y": 1998
  },
  "ketwaje-2023": {
@@ -19632,12 +19634,12 @@
   "y": 2015
  },
  "lampiao-o-rei-do-cangaco-1965": {
-  "fonte": "makingoff",
+  "cartaz": 1,
+  "fonte": "imdb",
   "imdb": "tt0184659",
-  "orig": "https://i.imgur.com/CSOh57l.jpg",
-  "pag": "https://www.makingoff.org/topicos/lampiao-o-rei-do-cangaco-1964.44941/",
   "tit": "Lampião, o Rei do Cangaço",
-  "u": "posteres/makingoff/lampiao-o-rei-do-cangaco-1965.webp",
+  "tmdb": 327353,
+  "u": "https://m.media-amazon.com/images/M/MV5BZGY1NmUxZDYtZGY3Yy00MWQxLWExMWQtZjgyOGFkNDg3YTIxXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 1964
  },
  "lance-maior-1968": {
@@ -20278,11 +20280,13 @@
   "y": 1977
  },
  "lua-cambara-nas-escadarias-do-palacio-2002": {
+  "cartaz": 1,
   "conf": 1.0,
-  "fonte": "imdb",
+  "fonte": "tmdb",
   "imdb": "tt0870165",
   "tit": "Lua Cambará - Nas Escadarias do Palácio",
-  "u": "https://m.media-amazon.com/images/M/MV5BMGI5ZDhiOTktMzExOS00OTdkLWI3ZWQtNDkzMTkyNzViMThiXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "tmdb": 507797,
+  "u": "https://image.tmdb.org/t/p/w342/9F2fDHkrvAJIdgqIKiehJKxfUjG.jpg",
   "y": 2002
  },
  "lua-de-mel-e-amendoim-1971": {
@@ -20655,11 +20659,13 @@
   "y": 2020
  },
  "magoas-de-caboclo-1970": {
+  "cartaz": 1,
   "conf": 1.0,
-  "fonte": "imdb",
+  "fonte": "tmdb",
   "imdb": "tt0254595",
   "tit": "Mágoas de Caboclo",
-  "u": "https://m.media-amazon.com/images/M/MV5BYmZmZjAyMTUtMDNhNC00MGZmLWE3OTUtOTQxNDE3Yjk5YjRkXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "tmdb": 499583,
+  "u": "https://image.tmdb.org/t/p/w342/jrTw1gdV8vZriruPu1lgztx7PX6.jpg",
   "y": 1970
  },
  "maior-que-o-mundo-2022": {
@@ -30894,11 +30900,13 @@
   "y": 1998
  },
  "patativa-do-assare-ave-poesia-2007": {
+  "cartaz": 1,
   "conf": 0.6,
-  "fonte": "imdb",
+  "fonte": "tmdb",
   "imdb": "tt14449732",
   "tit": "Patativa do Assaré - Ave Poesia",
-  "u": "https://m.media-amazon.com/images/M/MV5BMTM5NTEyN2EtZDA1OC00OGFhLWI0YTAtMzA0ZTI3YWRiZDZlXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "tmdb": 320002,
+  "u": "https://image.tmdb.org/t/p/w342/mv0OzgCAmyMkesuYcEch2WEF4SW.jpg",
   "y": 2009
  },
  "patio-1959": {
@@ -31326,11 +31334,13 @@
   "y": 2014
  },
  "permanencias-2011": {
+  "cartaz": 1,
   "conf": 1.0,
-  "fonte": "imdb",
+  "fonte": "tmdb",
   "imdb": "tt2375409",
   "tit": "Permanências",
-  "u": "https://m.media-amazon.com/images/M/MV5BNTE4YjE4YmUtOWQ3OC00ODMwLWJkOTktMjVhZGIxOThkYTk4XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "tmdb": 435374,
+  "u": "https://image.tmdb.org/t/p/w342/Ain740zWNdBJ2aBrFvIQ2CdSE2Y.jpg",
   "y": 2011
  },
  "perola-negra-1979": {
@@ -34567,11 +34577,13 @@
   "y": 2019
  },
  "santo-e-jesus-metalurgicos-1983": {
+  "cartaz": 1,
   "conf": 1.0,
-  "fonte": "imdb",
+  "fonte": "tmdb",
   "imdb": "tt0308846",
   "tit": "Santo e Jesus, Metalúrgicos",
-  "u": "https://m.media-amazon.com/images/M/MV5BN2UwY2NmYTAtNWI3ZS00ZjQ4LTkzNjctYTQ5ZjFjZjQ3ZjVlXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "tmdb": 450288,
+  "u": "https://image.tmdb.org/t/p/w342/xwLLgCSDO0VA89TX360dFJNTpkV.jpg",
   "y": 1983
  },
  "santo-forte-1999": {
