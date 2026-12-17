@@ -3713,7 +3713,9 @@
  },
  "terra-cabocla-2015": {
   "url": "https://image.tmdb.org/t/p/original/eS6aB7P59umUO1DnGVSf6dJAhfP.jpg",
-  "em": "2026-12-17T14:36:17Z"
+  "em": "2026-12-17T14:36:17Z",
+  "arquivo": "posteres/manual/terra-cabocla-2015.webp",
+  "de": "https://image.tmdb.org/t/p/original/eS6aB7P59umUO1DnGVSf6dJAhfP.jpg"
  },
  "terra-em-transe-1967": {
   "url": "https://upload.wikimedia.org/wikipedia/pt/e/e8/Terra_em_Transe_cartaz.png?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
