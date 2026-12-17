@@ -1,6 +1,6 @@
 {
  "com_poster": 4451,
- "em": "2026-12-17T14:00:31+00:00",
+ "em": "2026-12-17T14:04:56+00:00",
  "fontes": {
   "embauba": 38,
   "imdb": 568,
@@ -10,18 +10,8 @@
   "tmdb": 2708,
   "vertentes": 7
  },
- "novos": [
-  "o-gigante-de-pedra-1953",
-  "pega-ladrao-1962",
-  "lima-barreto-trajetoria-1966",
-  "trilogia-de-terror-1968",
-  "a-fada-do-oriente-1972",
-  "irani-1983",
-  "a-luz-do-tom-2013",
-  "ainda-estou-aqui-2024",
-  "ritmo-2024"
- ],
- "posteres_achados": 8,
+ "novos": [],
+ "posteres_achados": 0,
  "removidos": 0,
  "total": 5192
 }
