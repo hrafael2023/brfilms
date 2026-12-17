@@ -1,0 +1,157 @@
+{
+ "os-mucker-1978": {
+  "antes": {
+   "conf": 0.85,
+   "fonte": "tmdb",
+   "imdb": "tt0077764",
+   "tit": "Os Mucker",
+   "tmdb": 567289,
+   "u": "https://image.tmdb.org/t/p/w342/sijxeANo3ZQmgwG7jBDRFwIIK1B.jpg",
+   "y": 1979
+  },
+  "depois": "https://image.tmdb.org/t/p/w342/wA3bRx6bhxmx0ySVP5JcN2hwjaa.jpg",
+  "fonte": "TMDB"
+ },
+ "o-padre-e-a-moca-1965": {
+  "antes": {
+   "url": "https://upload.wikimedia.org/wikipedia/pt/1/1d/O_Padre_e_a_Mo%C3%A7a.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "em": "2026-12-17T12:38:06Z",
+   "arquivo": "posteres/manual/o-padre-e-a-moca-1965.webp",
+   "de": "https://upload.wikimedia.org/wikipedia/pt/1/1d/O_Padre_e_a_Mo%C3%A7a.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "manual": 1,
+  "depois": "https://image.tmdb.org/t/p/w780/xuB0xCl2luLjXXIn1F4qhoZz6N1.jpg",
+  "fonte": "TMDB"
+ },
+ "em-ritmo-jovem-1971": {
+  "antes": {
+   "conf": 0.85,
+   "fonte": "tmdb",
+   "imdb": "tt0261678",
+   "tit": "Em Ritmo Jovem",
+   "tmdb": 916061,
+   "u": "https://image.tmdb.org/t/p/w342/cFPQfSgYip929JvzsTZMpRpxVz4.jpg",
+   "y": 1970
+  },
+  "depois": "https://image.tmdb.org/t/p/w342/tbZ96ZKMB5t7lVPvzkFtTcDGst2.jpg",
+  "fonte": "TMDB"
+ },
+ "o-craque-1953": {
+  "antes": {
+   "conf": 1.0,
+   "fonte": "tmdb",
+   "imdb": "tt0182019",
+   "tit": "O Craque",
+   "tmdb": 397726,
+   "u": "https://image.tmdb.org/t/p/w342/ttqtXF1WomtSSHAfy9gJwtaCrpN.jpg",
+   "y": 1953
+  },
+  "depois": "https://image.tmdb.org/t/p/w342/d43SdXsAiyDQg8C2h8uA8HmnmuI.jpg",
+  "fonte": "TMDB"
+ },
+ "uma-pulga-na-balanca-1953": {
+  "antes": {
+   "conf": 1.0,
+   "fonte": "tmdb",
+   "imdb": "tt0199110",
+   "tit": "Uma Pulga na Balança",
+   "tmdb": 197974,
+   "u": "https://image.tmdb.org/t/p/w342/rVoz6VltidTcZGLTMiwj8yOtuqG.jpg",
+   "y": 1953
+  },
+  "depois": "https://m.media-amazon.com/images/M/MV5BMmI5ZGU5ODItY2IzMS00OGMyLWI2ZWItMjE0M2NjMjNmNTczXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "fonte": "IMDb"
+ },
+ "rua-sem-sol-1954": {
+  "antes": {
+   "conf": 1.0,
+   "fonte": "tmdb",
+   "imdb": "tt0201898",
+   "tit": "Rua sem Sol",
+   "tmdb": 700633,
+   "u": "https://image.tmdb.org/t/p/w342/xTsI4kLlAfliHTLHcOySg7h2DqX.jpg",
+   "y": 1954
+  },
+  "depois": "https://m.media-amazon.com/images/M/MV5BYzk3OTFiMjUtM2JjNS00YWQ4LTljZDctMWYyYTA0MGVmZGEzXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "fonte": "IMDb"
+ },
+ "a-lira-do-delirio-1978": {
+  "antes": {
+   "conf": 1.0,
+   "fonte": "ingresso",
+   "imdb": "tt0074804",
+   "ingresso": "a-lira-do-delirio",
+   "tit": "A Lira Do Delírio",
+   "tmdb": 194849,
+   "u": "https://ingresso-a.akamaihd.net/prd/img/movie/a-lira-do-delirio/231ec7ba-d5a2-4ae5-930a-54c46c855fb6.webp",
+   "y": 978
+  },
+  "depois": "https://m.media-amazon.com/images/M/MV5BNDFlYzNjODQtZjQ1NS00N2JlLWJkNjQtOGRkMGZjNTNkMWE2XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "fonte": "IMDb"
+ },
+ "coracoes-a-mil-1983": {
+  "antes": {
+   "conf": 0.6,
+   "fonte": "imdb",
+   "imdb": "tt0273509",
+   "tit": "Corações a Mil",
+   "u": "https://m.media-amazon.com/images/M/MV5BMWU2ZTcyMmYtM2I5Yi00OTFmLTgwOTktYjZhMTRmY2JmN2E1XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+   "y": 1981
+  },
+  "depois": "https://image.tmdb.org/t/p/w342/ztAYIHFyyWQiCBDqOSiQec52i2H.jpg",
+  "fonte": "TMDB"
+ },
+ "os-senhores-da-terra-1970": {
+  "antes": {
+   "conf": 1.0,
+   "fonte": "tmdb",
+   "imdb": "tt0201078",
+   "tit": "Os Senhores da Terra",
+   "tmdb": 239808,
+   "u": "https://image.tmdb.org/t/p/w342/jSAeXxReA88fLy7BGDeDHeZRTXX.jpg",
+   "y": 1970
+  },
+  "depois": "https://m.media-amazon.com/images/M/MV5BNzcwYjcwYTctMzZlNC00ODhlLWIxNWEtN2I4NDg2ZGU1OGJmXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "fonte": "IMDb"
+ },
+ "boi-de-prata-1981": {
+  "antes": {
+   "cartaz": 1,
+   "conf": 1.0,
+   "fonte": "tmdb",
+   "imdb": "tt0377528",
+   "tit": "Boi de Prata",
+   "tmdb": 680174,
+   "u": "https://image.tmdb.org/t/p/w342/A0DgyUdKQTHjGtYHp2nzYx3DmGb.jpg",
+   "y": 1981
+  },
+  "depois": "https://image.tmdb.org/t/p/w342/erSWhmVKG97qOxwRnTDVupkA3rk.jpg",
+  "fonte": "TMDB"
+ },
+ "simao-o-caolho-1952": {
+  "antes": {
+   "conf": 1.0,
+   "fonte": "tmdb",
+   "imdb": "tt0184905",
+   "tit": "Simão, o Caolho",
+   "tmdb": 197252,
+   "u": "https://image.tmdb.org/t/p/w342/eTtbkSIKuDtew6rq7QqzRpiRzMP.jpg",
+   "y": 1952
+  },
+  "depois": "https://image.tmdb.org/t/p/w342/dN2sdO9SWShGoIOmdDRj3YS9yim.jpg",
+  "fonte": "TMDB"
+ },
+ "pistoleiro-bossa-nova-1960": {
+  "antes": {
+   "conf": 0.85,
+   "fonte": "tmdb",
+   "imdb": "tt0194252",
+   "tit": "Pistoleiro Bossa Nova",
+   "tmdb": 260991,
+   "u": "https://image.tmdb.org/t/p/w342/nwgs039Q5P4ZpUhEXzVzKShrGcn.jpg",
+   "y": 1959
+  },
+  "depois": "https://m.media-amazon.com/images/M/MV5BMjJhYmE5YTEtYjhiNC00MzQ5LWE3YzktYThjMzc5ZDUzMGYyXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "fonte": "IMDb"
+ }
+}

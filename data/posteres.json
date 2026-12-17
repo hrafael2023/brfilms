@@ -1793,13 +1793,13 @@
  },
  "a-lira-do-delirio-1978": {
   "conf": 1.0,
-  "fonte": "ingresso",
+  "fonte": "imdb",
   "imdb": "tt0074804",
-  "ingresso": "a-lira-do-delirio",
   "tit": "A Lira Do Delírio",
   "tmdb": 194849,
-  "u": "https://ingresso-a.akamaihd.net/prd/img/movie/a-lira-do-delirio/231ec7ba-d5a2-4ae5-930a-54c46c855fb6.webp",
-  "y": 978
+  "u": "https://m.media-amazon.com/images/M/MV5BNDFlYzNjODQtZjQ1NS00N2JlLWJkNjQtOGRkMGZjNTNkMWE2XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "y": 978,
+  "cartaz": 1
  },
  "a-longa-viagem-1984": {
   "conf": 1.0,
@@ -7825,7 +7825,7 @@
   "imdb": "tt0377528",
   "tit": "Boi de Prata",
   "tmdb": 680174,
-  "u": "https://image.tmdb.org/t/p/w342/A0DgyUdKQTHjGtYHp2nzYx3DmGb.jpg",
+  "u": "https://image.tmdb.org/t/p/w342/erSWhmVKG97qOxwRnTDVupkA3rk.jpg",
   "y": 1981
  },
  "boi-neon-2015": {
@@ -11446,11 +11446,12 @@
  },
  "coracoes-a-mil-1983": {
   "conf": 0.6,
-  "fonte": "imdb",
+  "fonte": "tmdb",
   "imdb": "tt0273509",
   "tit": "Corações a Mil",
-  "u": "https://m.media-amazon.com/images/M/MV5BMWU2ZTcyMmYtM2I5Yi00OTFmLTgwOTktYjZhMTRmY2JmN2E1XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
-  "y": 1981
+  "u": "https://image.tmdb.org/t/p/w342/ztAYIHFyyWQiCBDqOSiQec52i2H.jpg",
+  "y": 1981,
+  "cartaz": 1
  },
  "coracoes-marinhos-1981": {
   "conf": 0.8,
@@ -14146,8 +14147,9 @@
   "imdb": "tt0261678",
   "tit": "Em Ritmo Jovem",
   "tmdb": 916061,
-  "u": "https://image.tmdb.org/t/p/w342/cFPQfSgYip929JvzsTZMpRpxVz4.jpg",
-  "y": 1970
+  "u": "https://image.tmdb.org/t/p/w342/tbZ96ZKMB5t7lVPvzkFtTcDGst2.jpg",
+  "y": 1970,
+  "cartaz": 1
  },
  "em-teu-nome-2009": {
   "cartaz": 1,
@@ -25617,8 +25619,9 @@
   "imdb": "tt0182019",
   "tit": "O Craque",
   "tmdb": 397726,
-  "u": "https://image.tmdb.org/t/p/w342/ttqtXF1WomtSSHAfy9gJwtaCrpN.jpg",
-  "y": 1953
+  "u": "https://image.tmdb.org/t/p/w342/d43SdXsAiyDQg8C2h8uA8HmnmuI.jpg",
+  "y": 1953,
+  "cartaz": 1
  },
  "o-crime-da-imagem-1992": {
   "conf": 1.0,
@@ -29803,8 +29806,9 @@
   "imdb": "tt0077764",
   "tit": "Os Mucker",
   "tmdb": 567289,
-  "u": "https://image.tmdb.org/t/p/w342/sijxeANo3ZQmgwG7jBDRFwIIK1B.jpg",
-  "y": 1979
+  "u": "https://image.tmdb.org/t/p/w342/wA3bRx6bhxmx0ySVP5JcN2hwjaa.jpg",
+  "y": 1979,
+  "cartaz": 1
  },
  "os-musculos-superficiais-do-corpo-humano-1936": {
   "conf": 1.0,
@@ -29976,12 +29980,13 @@
  },
  "os-senhores-da-terra-1970": {
   "conf": 1.0,
-  "fonte": "tmdb",
+  "fonte": "imdb",
   "imdb": "tt0201078",
   "tit": "Os Senhores da Terra",
   "tmdb": 239808,
-  "u": "https://image.tmdb.org/t/p/w342/jSAeXxReA88fLy7BGDeDHeZRTXX.jpg",
-  "y": 1970
+  "u": "https://m.media-amazon.com/images/M/MV5BNzcwYjcwYTctMzZlNC00ODhlLWIxNWEtN2I4NDg2ZGU1OGJmXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "y": 1970,
+  "cartaz": 1
  },
  "os-sete-gatinhos-1980": {
   "cartaz": 1,
@@ -31517,12 +31522,13 @@
  },
  "pistoleiro-bossa-nova-1960": {
   "conf": 0.85,
-  "fonte": "tmdb",
+  "fonte": "imdb",
   "imdb": "tt0194252",
   "tit": "Pistoleiro Bossa Nova",
   "tmdb": 260991,
-  "u": "https://image.tmdb.org/t/p/w342/nwgs039Q5P4ZpUhEXzVzKShrGcn.jpg",
-  "y": 1959
+  "u": "https://m.media-amazon.com/images/M/MV5BMjJhYmE5YTEtYjhiNC00MzQ5LWE3YzktYThjMzc5ZDUzMGYyXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "y": 1959,
+  "cartaz": 1
  },
  "pitanga-2016": {
   "conf": 0.9,
@@ -34147,12 +34153,13 @@
  },
  "rua-sem-sol-1954": {
   "conf": 1.0,
-  "fonte": "tmdb",
+  "fonte": "imdb",
   "imdb": "tt0201898",
   "tit": "Rua sem Sol",
   "tmdb": 700633,
-  "u": "https://image.tmdb.org/t/p/w342/xTsI4kLlAfliHTLHcOySg7h2DqX.jpg",
-  "y": 1954
+  "u": "https://m.media-amazon.com/images/M/MV5BYzk3OTFiMjUtM2JjNS00YWQ4LTljZDctMWYyYTA0MGVmZGEzXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "y": 1954,
+  "cartaz": 1
  },
  "ruas-da-gloria-2024": {
   "conf": 1.0,
@@ -35504,8 +35511,9 @@
   "imdb": "tt0184905",
   "tit": "Simão, o Caolho",
   "tmdb": 197252,
-  "u": "https://image.tmdb.org/t/p/w342/eTtbkSIKuDtew6rq7QqzRpiRzMP.jpg",
-  "y": 1952
+  "u": "https://image.tmdb.org/t/p/w342/dN2sdO9SWShGoIOmdDRj3YS9yim.jpg",
+  "y": 1952,
+  "cartaz": 1
  },
  "simbad-o-marujo-trapalhao-1975": {
   "conf": 0.85,
@@ -38598,12 +38606,13 @@
  },
  "uma-pulga-na-balanca-1953": {
   "conf": 1.0,
-  "fonte": "tmdb",
+  "fonte": "imdb",
   "imdb": "tt0199110",
   "tit": "Uma Pulga na Balança",
   "tmdb": 197974,
-  "u": "https://image.tmdb.org/t/p/w342/rVoz6VltidTcZGLTMiwj8yOtuqG.jpg",
-  "y": 1953
+  "u": "https://m.media-amazon.com/images/M/MV5BMmI5ZGU5ODItY2IzMS00OGMyLWI2ZWItMjE0M2NjMjNmNTczXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "y": 1953,
+  "cartaz": 1
  },
  "uma-questao-de-fe-2020": {
   "conf": 0.8,
