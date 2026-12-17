@@ -775,12 +775,72 @@
     const busca = async (extra) => (await (await fetch(`https://api.themoviedb.org/3/search/movie?language=pt-BR&include_adult=true&query=${encodeURIComponent(termo)}${extra}${chave}`, auth)).json()).results || [];
     const res = [...(ano ? await busca(`&year=${ano}`) : []), ...(await busca(""))];
     // os resultados não trazem o país: o original em português vem primeiro
-    return res.filter((r) => r.poster_path).map((r) => ({
+    const lista = res.filter((r) => r.poster_path).map((r) => ({
       mini: `https://image.tmdb.org/t/p/w185${r.poster_path}`, grande: `https://image.tmdb.org/t/p/w500${r.poster_path}`,
       titulo: r.title + (r.original_title && r.original_title !== r.title ? ` (${r.original_title})` : ""), ano: (r.release_date || "").slice(0, 4),
       fonte: "TMDB", extra: r.original_language === "pt" ? "em português" : `idioma: ${r.original_language}`, pt: r.original_language === "pt",
     }));
+    // o cartaz principal do TMDB costuma ser a arte de divulgação (sem créditos): traz também os outros
+    // cartazes do filme do mesmo ano, onde em geral está o cartaz de cinema
+    const certo = res.find((r) => r.original_language === "pt" && (!ano || Math.abs(+(r.release_date || "").slice(0, 4) - ano) <= 1));
+    if (certo) {
+      try {
+        const im = await (await fetch(`https://api.themoviedb.org/3/movie/${certo.id}/images?include_image_language=pt,null,en${chave}`, auth)).json();
+        const ordem = { pt: 0, null: 1, en: 2 };
+        const outros = (im.posters || []).filter((x) => x.file_path !== certo.poster_path)
+          .sort((a, b) => (ordem[a.iso_639_1] ?? 3) - (ordem[b.iso_639_1] ?? 3) || (b.vote_average || 0) - (a.vote_average || 0)).slice(0, 24)
+          .map((x) => ({ ...lista.find((c) => c.grande.endsWith(certo.poster_path)),
+            mini: `https://image.tmdb.org/t/p/w185${x.file_path}`, grande: `https://image.tmdb.org/t/p/w780${x.file_path}`,
+            extra: `outro cartaz${x.iso_639_1 ? " · " + x.iso_639_1 : " · sem idioma"}` }));
+        lista.push(...outros);
+      } catch { /* fica só com o principal */ }
+    }
+    return lista;
   }
+  // ingresso.com (catálogo varrido pelo scripts/ingresso.py): é sempre o cartaz de cinema
+  let catIngresso;
+  async function candidatasIngresso(termo, ano) {
+    catIngresso ??= fetch("data/ingresso.json").then((r) => r.json()).catch(() => ({}));
+    const cat = await catIngresso, t = norm(termo);
+    if (!t) return [];
+    return Object.values(cat.filmes || {}).filter((e) => e.img && cat.img_ok?.[e.img] !== false
+      && [e.t, e.to].some((x) => x && norm(x) === t) && (!ano || !e.a?.length || e.a.some((y) => Math.abs(y - ano) <= 1)))
+      .map((e) => ({ mini: e.img, grande: e.img, titulo: e.t, ano: e.a?.[0] || "", fonte: "ingresso.com", extra: e.d || "", cartaz: true }));
+  }
+
+  // cartaz de cinema x arte de divulgação: o cartaz tem o bloco de créditos (linhas finas de letra miúda) no pé.
+  // Conta essas linhas na imagem; só funciona com imagens que liberam a leitura (TMDB, IMDb, Wikipédia).
+  function linhasDeCreditos(img) {
+    const W = 600, H = Math.round(img.naturalHeight * W / img.naturalWidth);
+    const cv = document.createElement("canvas"); cv.width = W; cv.height = H;
+    const cx = cv.getContext("2d", { willReadFrequently: true }); cx.drawImage(img, 0, 0, W, H);
+    const y0 = Math.floor(H * 0.7), alt = H - 2 - y0;
+    const px = cx.getImageData(8, y0, W - 16, alt).data, larg = W - 16;
+    const tr = [];
+    for (let y = 0; y < alt; y++) {
+      let n = 0, ant = -1;
+      for (let x = 0; x < larg; x++) {
+        const i = (y * larg + x) * 4, g = (px[i] * 299 + px[i + 1] * 587 + px[i + 2] * 114) / 1000;
+        if (ant >= 0 && Math.abs(g - ant) > 28) n++;
+        ant = g;
+      }
+      tr.push(n / (larg - 1));
+    }
+    let linhas = 0;
+    for (let y = 0; y < alt;) {
+      if (tr[y] > 0.06) {
+        const ini = y;
+        while (y < alt && tr[y] >= 0.025) y++;
+        if (y - ini >= 2 && y - ini <= 14 && ini > 0 && tr[ini - 1] < 0.025 && y < alt) linhas++;
+      } else y++;
+    }
+    return linhas;
+  }
+  const lerImagem = (u) => new Promise((ok) => {
+    const i = new Image(); i.crossOrigin = "anonymous"; i.decoding = "async";
+    i.onload = () => { try { ok(linhasDeCreditos(i)); } catch { ok(0); } };
+    i.onerror = () => ok(0); i.src = u;
+  });
   async function candidatasWiki(termo, lingua) {
     const r = await fetch(`https://${lingua}.wikipedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrlimit=8&gsrsearch=${encodeURIComponent(termo + (lingua === "pt" ? " filme" : " film"))}&prop=pageimages&piprop=thumbnail&pithumbsize=600`);
     const d = await r.json();
@@ -795,7 +855,7 @@
     const caixa = $("#ed-opcoes");
     const termo = $("#ed-termo").value.trim() || f.t;
     caixa.innerHTML = `<p class="ed-carregando">Procurando pôsteres…</p>`;
-    const fontes = await Promise.allSettled([candidatasTmdb(termo, f.a), candidatasImdb(termo), candidatasImdb(`${termo} ${f.a || ""}`), candidatasWiki(termo, "pt")]);
+    const fontes = await Promise.allSettled([candidatasIngresso(termo, f.a), candidatasTmdb(termo, f.a), candidatasImdb(termo), candidatasImdb(`${termo} ${f.a || ""}`), candidatasWiki(termo, "pt")]);
     if (id !== buscaId) return;
     const vistas = new Set();
     candidatas = [];
@@ -807,12 +867,21 @@
     // ano mais próximo primeiro; no TMDB, filmes em português antes
     const dist = (c) => (c.ano ? Math.abs(c.ano - f.a) : 50) + (c.fonte === "TMDB" && !c.pt ? 20 : 0);
     candidatas.sort((a, b) => dist(a) - dist(b));
+    desenharCandidatas(f);
+    // depois confere quais são cartaz de cinema (com créditos no pé) e passa esses para a frente
+    await Promise.all(candidatas.filter((c) => !c.cartaz).map(async (c) => { c.cartaz = (await lerImagem(c.grande)) >= 2; }));
+    if (id !== buscaId) return;
+    candidatas.sort((a, b) => (b.cartaz ? 1 : 0) - (a.cartaz ? 1 : 0) || dist(a) - dist(b));
+    desenharCandidatas(f);
+  }
+  function desenharCandidatas(f) {
+    const caixa = $("#ed-opcoes");
     // o pôster em uso, se aparecer entre os resultados, vem marcado (mesma imagem, em qualquer tamanho)
     const chave = (u) => decodeURIComponent((u || "").split("?")[0].split("/").pop()).replace(/\._V1_.*$/, "").replace(/^\d+px-/, "").replace(/\.(jpe?g|png|webp)$/i, "").toLowerCase();
     const pa = poster(f);
     const usadas = new Set([pa?.src, pa?.fonte, manuais[f.id]?.url, auto[f.id]?.u].filter(Boolean).map(chave).filter((k) => k.length > 6));
     caixa.innerHTML = candidatas.length
-      ? candidatas.map((c, i) => `<button type="button" class="ed-op${[c.mini, c.grande].some((u) => usadas.has(chave(u))) ? " em-uso" : ""}" data-i="${i}"><img src="${esc(c.mini)}" alt="" decoding="async"><span>${esc(c.titulo)}</span><small>${esc([c.ano, c.fonte].filter(Boolean).join(" · "))}${c.extra ? "<br>" + esc(c.extra) : ""}</small></button>`).join("")
+      ? candidatas.map((c, i) => `<button type="button" class="ed-op${[c.mini, c.grande].some((u) => usadas.has(chave(u))) ? " em-uso" : ""}" data-i="${i}"><img src="${esc(c.mini)}" alt="" decoding="async"><span>${esc(c.titulo)}</span><small>${c.cartaz ? "<b class=\"ed-cartaz\">cartaz de cinema</b><br>" : ""}${esc([c.ano, c.fonte].filter(Boolean).join(" · "))}${c.extra ? "<br>" + esc(c.extra) : ""}</small></button>`).join("")
       : `<p class="ed-nada">Nada encontrado. Tente outro termo acima, o Google Imagens ou cole o endereço de uma imagem.</p>`;
   }
 
