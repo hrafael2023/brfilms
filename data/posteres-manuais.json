@@ -711,7 +711,9 @@
  },
  "filme-de-domingo-2020": {
   "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXmuKFrXL6oQxMb7TN9g5l58zbSyMAnfOnB4_dmSVAsaK35R3GjXb-UwM1&s=10",
-  "em": "2026-12-17T00:25:48Z"
+  "em": "2026-12-17T00:25:48Z",
+  "arquivo": "posteres/manual/filme-de-domingo-2020.webp",
+  "de": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXmuKFrXL6oQxMb7TN9g5l58zbSyMAnfOnB4_dmSVAsaK35R3GjXb-UwM1&s=10"
  },
  "finado-taquari-2021": {
   "url": "https://image.tmdb.org/t/p/w500/8k0oIvLwKr1HlLTi18ZrCT3DSiI.jpg",
