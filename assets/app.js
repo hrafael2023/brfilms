@@ -823,7 +823,7 @@
     $("#ed-legenda").innerHTML = pa && (pa.manual || pa.nome === "Wikipédia")
       ? `atual · <a target="_blank" rel="noopener" href="${esc(pa.fonte)}">${pa.manual ? "Imagem" : "Wikipédia"} ↗</a>` : "atual";
     $("#ed-termo").value = f.t;
-    $("#ed-url").value = ""; $("#ed-nova").innerHTML = ""; $("#ed-manual").open = false; $("#ed-salvar").hidden = true;
+    $("#ed-url").value = ""; $("#ed-nova").innerHTML = ""; $("#ed-manual").open = true; $("#ed-salvar").hidden = true;
     $("#ed-token-box").hidden = !!tokenGH();
     $("#ed-tmdb").value = chaveTmdb();
     $("#ed-restaurar").hidden = !manuais[f.id];
@@ -834,6 +834,8 @@
     $("#ed-ingresso").href = `https://www.ingresso.com/busca?q=${encodeURIComponent(f.t)}`;
     mensagemEd("");
     if (!$("#editor").open) $("#editor").showModal();
+    // o campo do endereço já vem aberto e com o cursor: é só colar (Ctrl+V)
+    $("#ed-url").focus();
     mostrarCandidatas(f);
   }
 

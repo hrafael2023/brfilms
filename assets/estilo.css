@@ -361,9 +361,11 @@ dialog.ficha[open] { display: grid; grid-template-columns: minmax(0, 1fr); grid-
 .ed-fontes { display: flex; gap: 8px; flex-wrap: wrap; }
 .ed-fonte { display: inline-flex; align-items: center; padding: 6px 12px; border: 1px solid var(--line); background: var(--paper); font-size: 13px; font-weight: 500; text-decoration: none; cursor: pointer; }
 .ed-fonte:hover { border-color: var(--ink); }
-.ed-opcoes { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 12px; max-height: 46vh; overflow: auto; padding: 2px; }
+/* resultados numa linha só, rolando para o lado */
+.ed-opcoes { display: grid; grid-auto-flow: column; grid-auto-columns: 118px; gap: 12px; overflow-x: auto; overflow-y: hidden; padding: 2px 2px 8px; overscroll-behavior-x: contain; }
 .ed-opcoes:empty { display: none; }
 .ed-carregando, .ed-nada { grid-column: 1 / -1; margin: 0; color: var(--muted); font-size: 14px; }
+.ed-opcoes:has(> .ed-carregando:only-child), .ed-opcoes:has(> .ed-nada:only-child) { display: block; }
 .ed-op { border: 1px solid var(--line); background: var(--paper); padding: 6px; cursor: pointer; text-align: left; display: grid; gap: 4px; font-size: 12px; line-height: 1.25; }
 .ed-op:hover, .ed-op:focus-visible { border-color: var(--ink); }
 .ed-op img { aspect-ratio: 2 / 3; width: 100%; object-fit: cover; background: var(--tile); }
