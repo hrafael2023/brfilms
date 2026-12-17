@@ -1792,14 +1792,14 @@
   "y": 1966
  },
  "a-lira-do-delirio-1978": {
+  "cartaz": 1,
   "conf": 1.0,
   "fonte": "imdb",
   "imdb": "tt0074804",
   "tit": "A Lira Do Delírio",
   "tmdb": 194849,
   "u": "https://m.media-amazon.com/images/M/MV5BNDFlYzNjODQtZjQ1NS00N2JlLWJkNjQtOGRkMGZjNTNkMWE2XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
-  "y": 978,
-  "cartaz": 1
+  "y": 978
  },
  "a-longa-viagem-1984": {
   "conf": 1.0,
@@ -4086,12 +4086,13 @@
   "y": 1925
  },
  "ajude-os-menor-2025": {
+  "cartaz": 1,
   "conf": 1.0,
   "fonte": "tmdb",
   "imdb": null,
   "tit": "Ajude Os Menor",
   "tmdb": 1534495,
-  "u": "https://image.tmdb.org/t/p/w342/xfzbxjHbrVXTNsUcw8HF2YX5RZC.jpg",
+  "u": "https://image.tmdb.org/t/p/w342/rHwgwkaPhnYfGJiTf4Y32P3RXCy.jpg",
   "y": 2025
  },
  "albatroz-2019": {
@@ -5503,12 +5504,13 @@
   "y": 2021
  },
  "ar-2020": {
+  "cartaz": 1,
   "conf": 1.0,
   "fonte": "tmdb",
   "imdb": "tt32536066",
   "tit": "Ar",
   "tmdb": 763702,
-  "u": "https://image.tmdb.org/t/p/w342/4JV0StJYsL75ObSODM6QRdzbo0t.jpg",
+  "u": "https://image.tmdb.org/t/p/w342/u2QvJ6hLxoH7gfV19EdP6CR3Dxz.jpg",
   "y": 2020
  },
  "ara-pyau-primavera-guarani-2018": {
@@ -5564,12 +5566,13 @@
   "y": 2004
  },
  "arame-farpado-2025": {
+  "cartaz": 1,
   "conf": 1.0,
   "fonte": "tmdb",
   "imdb": "tt35441599",
   "tit": "Arame Farpado",
   "tmdb": 1418237,
-  "u": "https://image.tmdb.org/t/p/w342/o9w7j07MFSSvOWSr0dtFo0F3511.jpg",
+  "u": "https://image.tmdb.org/t/p/w342/zuP1ceOjJ43KfieGccBbvZsR9sg.jpg",
   "y": 2025
  },
  "arara-vermelha-1957": {
@@ -6838,12 +6841,13 @@
   "y": 2019
  },
  "bacurau-no-mapa-2019": {
+  "cartaz": 1,
   "conf": 1.0,
   "fonte": "tmdb",
   "imdb": "tt11986052",
   "tit": "Bacurau on the Map",
   "tmdb": 681616,
-  "u": "https://image.tmdb.org/t/p/w342/x4VxrCJSuQtFrZ5bdCEBw5saiLR.jpg",
+  "u": "https://image.tmdb.org/t/p/w342/cLj6ZcCVSm3wgSEhwa5efLrbqgW.jpg",
   "y": 2019
  },
  "bahia-1999": {
@@ -7345,12 +7349,13 @@
   "y": 1977
  },
  "belchior-apenas-um-coracao-selvagem-2022": {
+  "cartaz": 1,
   "conf": 1.0,
   "fonte": "tmdb",
   "imdb": "tt19387730",
   "tit": "Belchior: Apenas um Coração Selvagem",
   "tmdb": 958954,
-  "u": "https://image.tmdb.org/t/p/w342/1Vb7T7A4TS92eaHC6Zv5tPX1Nqm.jpg",
+  "u": "https://image.tmdb.org/t/p/w342/5vft4chBdNAZEl4s6TRkAdXYBEz.jpg",
   "y": 2022
  },
  "belinda-dos-orixas-na-praia-dos-desejos-1979": {
@@ -9531,12 +9536,13 @@
   "y": 2015
  },
  "cavalgada-dos-justos-2018": {
+  "cartaz": 1,
   "conf": 1.0,
   "fonte": "tmdb",
   "imdb": null,
   "tit": "Cavalcade of the Righteous",
   "tmdb": 1210133,
-  "u": "https://image.tmdb.org/t/p/w342/fe1sZIYRz7DJRAOp5NV8vTLh9ox.jpg",
+  "u": "https://image.tmdb.org/t/p/w342/i6SLyNttrotGCxTAjbEz3h7Mcel.jpg",
   "y": 2018
  },
  "cavalo-2020": {
@@ -10941,11 +10947,13 @@
   "y": 2018
  },
  "como-segurar-uma-nuvem-no-chao-2019": {
+  "cartaz": 1,
   "conf": 1.0,
-  "fonte": "imdb",
+  "fonte": "tmdb",
   "imdb": "tt11616776",
   "tit": "Como Segurar uma Nuvem no Chão",
-  "u": "https://m.media-amazon.com/images/M/MV5BNWNmODI0OTktYzg3My00Yjc1LWJhMzctNWUzODYxOWRhNDE1XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "tmdb": 706025,
+  "u": "https://image.tmdb.org/t/p/w342/ros62XabuCaEgXxQsO4WzcvB40P.jpg",
   "y": 2019
  },
  "como-ser-solteiro-1998": {
@@ -11198,12 +11206,13 @@
   "y": 2010
  },
  "conte-isso-aqueles-que-dizem-que-fomos-derrotados-2018": {
+  "cartaz": 1,
   "conf": 1.0,
   "fonte": "tmdb",
   "imdb": null,
   "tit": "Conte Isso Àqueles que Dizem que Fomos Derrotados",
   "tmdb": 540757,
-  "u": "https://image.tmdb.org/t/p/w342/wyOHEavWD0vjT5wJiYRd8NN5oJf.jpg",
+  "u": "https://image.tmdb.org/t/p/w342/gToUOfi6GDuL5sg0XgoZz8XJZA8.jpg",
   "y": 2018
  },
  "conterraneos-velhos-de-guerra-1991": {
@@ -11445,13 +11454,13 @@
   "y": 2015
  },
  "coracoes-a-mil-1983": {
+  "cartaz": 1,
   "conf": 0.6,
   "fonte": "tmdb",
   "imdb": "tt0273509",
   "tit": "Corações a Mil",
   "u": "https://image.tmdb.org/t/p/w342/ztAYIHFyyWQiCBDqOSiQec52i2H.jpg",
-  "y": 1981,
-  "cartaz": 1
+  "y": 1981
  },
  "coracoes-marinhos-1981": {
   "conf": 0.8,
@@ -11808,12 +11817,13 @@
   "y": 2022
  },
  "crescer-onde-nasce-o-sol-2021": {
+  "cartaz": 1,
   "conf": 0.5,
   "fonte": "tmdb",
   "imdb": null,
   "tit": "Crescer Onde Nasce o Sol",
   "tmdb": 869135,
-  "u": "https://image.tmdb.org/t/p/w342/kVanQXYjH6ea8EKO9Ve4POu8o5J.jpg",
+  "u": "https://image.tmdb.org/t/p/w342/u6WVPHXFK3kTn4tDdcD6Ze6lmdE.jpg",
   "y": null
  },
  "crime-de-honra-ensaio-para-intolerantes-2017": {
@@ -13609,12 +13619,12 @@
   "y": 2022
  },
  "e-noite-na-america-2022": {
-  "fonte": "makingoff",
+  "cartaz": 1,
+  "fonte": "tmdb",
   "imdb": "tt21228958",
-  "orig": "http://i.imgur.com/W2xAcp0.jpg",
-  "pag": "https://www.makingoff.org/topicos/it-is-night-in-america-e-noite-na-america-2022.69268/",
   "tit": "It Is Night In America",
-  "u": "posteres/makingoff/e-noite-na-america-2022.webp",
+  "tmdb": 997661,
+  "u": "https://image.tmdb.org/t/p/w342/6c9C6vjRiylrLlBGquXZR7LLr8W.jpg",
   "y": 2022
  },
  "e-o-bicho-nao-deu-1958": {
@@ -13815,12 +13825,13 @@
   "y": 1982
  },
  "eike-tudo-ou-nada-2022": {
+  "cartaz": 1,
   "conf": 1.0,
   "fonte": "tmdb",
   "imdb": "tt21182882",
   "tit": "Eike: Tudo ou Nada",
   "tmdb": 875295,
-  "u": "https://image.tmdb.org/t/p/w342/dmE2NwVAt6AczscW0lapuuCTghg.jpg",
+  "u": "https://image.tmdb.org/t/p/w342/mQPyTv5C9Z3L01DBZdZbwRG9wZl.jpg",
   "y": 2022
  },
  "el-justicero-1967": {
@@ -14142,14 +14153,14 @@
   "y": 1985
  },
  "em-ritmo-jovem-1971": {
+  "cartaz": 1,
   "conf": 0.85,
   "fonte": "tmdb",
   "imdb": "tt0261678",
   "tit": "Em Ritmo Jovem",
   "tmdb": 916061,
   "u": "https://image.tmdb.org/t/p/w342/tbZ96ZKMB5t7lVPvzkFtTcDGst2.jpg",
-  "y": 1970,
-  "cartaz": 1
+  "y": 1970
  },
  "em-teu-nome-2009": {
   "cartaz": 1,
@@ -17747,12 +17758,13 @@
   "y": 2005
  },
  "holocausto-brasileiro-2016": {
+  "cartaz": 1,
   "conf": 1.0,
   "fonte": "tmdb",
   "imdb": "tt6410688",
   "tit": "Holocausto Brasileiro",
   "tmdb": 417548,
-  "u": "https://image.tmdb.org/t/p/w342/rWqocW2kTdJf8WrGWQjH0L0RRrw.jpg",
+  "u": "https://image.tmdb.org/t/p/w342/76muwL3vWeojBD5N2ARsgFrtXPx.jpg",
   "y": 2016
  },
  "homem-com-h-2025": {
@@ -20037,12 +20049,13 @@
   "y": null
  },
  "lindos-de-morrer-2021": {
+  "cartaz": 1,
   "conf": 1.0,
   "fonte": "tmdb",
   "imdb": null,
   "tit": "Lindos de Morrer",
   "tmdb": 889045,
-  "u": "https://image.tmdb.org/t/p/w342/oaF1DZyYiEGzaJekpF2ebbhmSm.jpg",
+  "u": "https://image.tmdb.org/t/p/w342/tChWPoELD3sg1yQVAx9uJ8XbgkD.jpg",
   "y": 2021
  },
  "linguagem-2013": {
@@ -20427,12 +20440,13 @@
   "y": 2023
  },
  "lutar-lutar-lutar-2021": {
+  "cartaz": 1,
   "conf": 1.0,
   "fonte": "tmdb",
   "imdb": "tt14687192",
   "tit": "Lutar, Lutar, Lutar",
   "tmdb": 808734,
-  "u": "https://image.tmdb.org/t/p/w342/mSqDWnzKPq7hHOlcBWp6LRkGAj2.jpg",
+  "u": "https://image.tmdb.org/t/p/w342/9Xe2LJ7mHVlqEkD4uZanCw4XHdp.jpg",
   "y": 2021
  },
  "luz-anima-acao-2013": {
@@ -20843,12 +20857,13 @@
   "y": 2017
  },
  "manas-2025": {
+  "cartaz": 1,
   "conf": 1.0,
   "fonte": "tmdb",
   "imdb": "tt27911420",
   "tit": "Manas",
   "tmdb": 1256408,
-  "u": "https://image.tmdb.org/t/p/w342/sGLx3nUukO3ysgyuvuO8XrplTjV.jpg",
+  "u": "https://image.tmdb.org/t/p/w342/47Dvjuqk71vpt3lXzjx3aNn51a7.jpg",
   "y": 2025
  },
  "mandacaru-vermelho-1962": {
@@ -23738,12 +23753,13 @@
   "u": "posteres/vertentes/nervos-de-aco-2016.webp"
  },
  "nesta-data-querida-2025": {
+  "cartaz": 1,
   "conf": 1.0,
   "fonte": "tmdb",
   "imdb": "tt33350259",
   "tit": "Nesta Data Querida",
   "tmdb": 1440447,
-  "u": "https://image.tmdb.org/t/p/w342/2geSy7xsNnXwDgFCoGJ66kJq3f2.jpg",
+  "u": "https://image.tmdb.org/t/p/w342/bMlXXJM4jE9HA2yP4Et1QMxP5g0.jpg",
   "y": 2025
  },
  "neville-dalmeida-cronista-da-beleza-e-do-caos-2018": {
@@ -24335,11 +24351,13 @@
   "y": 1975
  },
  "nos-passarinhos-2021": {
+  "cartaz": 1,
   "conf": 1.0,
-  "fonte": "imdb",
+  "fonte": "tmdb",
   "imdb": "tt15908838",
   "tit": "Nós Passarinhos",
-  "u": "https://m.media-amazon.com/images/M/MV5BNGY1NTNmZWItNDE0Zi00ZjhhLWI4OTMtMzJhODg3MDVhZDg5XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "tmdb": 878204,
+  "u": "https://image.tmdb.org/t/p/w342/kfnOnPWDokFoH4caabJi2oo7iB9.jpg",
   "y": 2021
  },
  "nos-por-exemplo-1979": {
@@ -25614,14 +25632,14 @@
   "y": 1978
  },
  "o-craque-1953": {
+  "cartaz": 1,
   "conf": 1.0,
   "fonte": "tmdb",
   "imdb": "tt0182019",
   "tit": "O Craque",
   "tmdb": 397726,
   "u": "https://image.tmdb.org/t/p/w342/d43SdXsAiyDQg8C2h8uA8HmnmuI.jpg",
-  "y": 1953,
-  "cartaz": 1
+  "y": 1953
  },
  "o-crime-da-imagem-1992": {
   "conf": 1.0,
@@ -25971,12 +25989,12 @@
   "y": 2012
  },
  "o-duque-de-capuleto-2019": {
-  "fonte": "makingoff",
+  "cartaz": 1,
+  "fonte": "imdb",
   "imdb": "tt14033548",
-  "orig": "https://image.tmdb.org/t/p/w500/hIvpfUvSaDSlbeR4vXB4T3Y8oRa.jpg",
-  "pag": "https://www.makingoff.org/topicos/o-duque-de-capuleto-2019.64432/",
   "tit": "O Duque de Capuleto",
-  "u": "posteres/makingoff/o-duque-de-capuleto-2019.webp",
+  "tmdb": 813824,
+  "u": "https://m.media-amazon.com/images/M/MV5BNmM2ZDU4ODUtMDIwNy00Mzg3LThhMWYtZGRmNjRmOGY4YTliXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 2019
  },
  "o-ebrio-1946": {
@@ -26346,12 +26364,12 @@
   "y": 2004
  },
  "o-garoto-do-fim-do-mundo-2019": {
-  "fonte": "makingoff",
+  "cartaz": 1,
+  "fonte": "tmdb",
   "imdb": "tt13277374",
-  "orig": "https://image.tmdb.org/t/p/w500/xYrhODP8WTtYrBMND4Ck0vCcXHe.jpg",
-  "pag": "https://www.makingoff.org/topicos/o-garoto-do-fim-do-mundo-2019.62800/",
   "tit": "O Garoto do Fim do Mundo",
-  "u": "posteres/makingoff/o-garoto-do-fim-do-mundo-2019.webp",
+  "tmdb": 775401,
+  "u": "https://image.tmdb.org/t/p/w342/xYrhODP8WTtYrBMND4Ck0vCcXHe.jpg",
   "y": 2019
  },
  "o-gato-2019": {
@@ -27733,12 +27751,13 @@
   "y": 1970
  },
  "o-porteiro-do-dia-2016": {
+  "cartaz": 1,
   "conf": 1.0,
   "fonte": "tmdb",
   "imdb": "tt6236504",
   "tit": "O Porteiro do Dia",
   "tmdb": 430412,
-  "u": "https://image.tmdb.org/t/p/w342/AhBl1adNM94MGzIG7nEBVAD3pub.jpg",
+  "u": "https://image.tmdb.org/t/p/w342/jWOlcblihLTd1gPnXutUsAEPJGv.jpg",
   "y": 2016
  },
  "o-porto-2013": {
@@ -29801,14 +29820,14 @@
   "y": 2012
  },
  "os-mucker-1978": {
+  "cartaz": 1,
   "conf": 0.85,
   "fonte": "tmdb",
   "imdb": "tt0077764",
   "tit": "Os Mucker",
   "tmdb": 567289,
   "u": "https://image.tmdb.org/t/p/w342/wA3bRx6bhxmx0ySVP5JcN2hwjaa.jpg",
-  "y": 1979,
-  "cartaz": 1
+  "y": 1979
  },
  "os-musculos-superficiais-do-corpo-humano-1936": {
   "conf": 1.0,
@@ -29979,14 +29998,14 @@
   "y": 1981
  },
  "os-senhores-da-terra-1970": {
+  "cartaz": 1,
   "conf": 1.0,
   "fonte": "imdb",
   "imdb": "tt0201078",
   "tit": "Os Senhores da Terra",
   "tmdb": 239808,
   "u": "https://m.media-amazon.com/images/M/MV5BNzcwYjcwYTctMzZlNC00ODhlLWIxNWEtN2I4NDg2ZGU1OGJmXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
-  "y": 1970,
-  "cartaz": 1
+  "y": 1970
  },
  "os-sete-gatinhos-1980": {
   "cartaz": 1,
@@ -30470,12 +30489,13 @@
   "y": 1980
  },
  "palasito-2021": {
+  "cartaz": 1,
   "conf": 1.0,
   "fonte": "tmdb",
   "imdb": null,
   "tit": "Pallasite",
   "tmdb": 1210552,
-  "u": "https://image.tmdb.org/t/p/w342/wF3Lj6kjFOmLwLxCoAb3H23IG9X.jpg",
+  "u": "https://image.tmdb.org/t/p/w342/zoerRG4P1vfDIpHqoqUM6jDC8b4.jpg",
   "y": 2021
  },
  "palavra-en-cantada-2008": {
@@ -30626,12 +30646,13 @@
   "y": 2014
  },
  "para-sempre-teu-caio-f-2015": {
+  "cartaz": 1,
   "conf": 0.85,
   "fonte": "tmdb",
   "imdb": "tt11350136",
   "tit": "Para Sempre Teu, Caio F.",
   "tmdb": 359733,
-  "u": "https://image.tmdb.org/t/p/w342/1coMw9f0T4f3qSOX6FsmTZPjfgC.jpg",
+  "u": "https://image.tmdb.org/t/p/w342/zlNChvGrGD241AyPM9ro9hmKchz.jpg",
   "y": 2014
  },
  "para-ter-onde-ir-2016": {
@@ -31521,14 +31542,14 @@
   "y": 2017
  },
  "pistoleiro-bossa-nova-1960": {
+  "cartaz": 1,
   "conf": 0.85,
   "fonte": "imdb",
   "imdb": "tt0194252",
   "tit": "Pistoleiro Bossa Nova",
   "tmdb": 260991,
   "u": "https://m.media-amazon.com/images/M/MV5BMjJhYmE5YTEtYjhiNC00MzQ5LWE3YzktYThjMzc5ZDUzMGYyXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
-  "y": 1959,
-  "cartaz": 1
+  "y": 1959
  },
  "pitanga-2016": {
   "conf": 0.9,
@@ -32283,12 +32304,12 @@
   "y": 2020
  },
  "proxy-reverso-2015": {
-  "fonte": "makingoff",
+  "cartaz": 1,
+  "fonte": "tmdb",
   "imdb": "tt9715708",
-  "orig": "https://image.tmdb.org/t/p/w500/6jOkZQqSMEAVMnMvTApLAXSgbAn.jpg",
-  "pag": "https://www.makingoff.org/topicos/proxy-reverso-2015.65773/",
   "tit": "Proxy Reverso",
-  "u": "posteres/makingoff/proxy-reverso-2015.webp",
+  "tmdb": 370816,
+  "u": "https://image.tmdb.org/t/p/w342/1x1ztsD6VQEjhZFl4JL7ZaUClCJ.jpg",
   "y": 2015
  },
  "psicose-4-48-2023": {
@@ -34152,14 +34173,14 @@
   "y": 1976
  },
  "rua-sem-sol-1954": {
+  "cartaz": 1,
   "conf": 1.0,
   "fonte": "imdb",
   "imdb": "tt0201898",
   "tit": "Rua sem Sol",
   "tmdb": 700633,
   "u": "https://m.media-amazon.com/images/M/MV5BYzk3OTFiMjUtM2JjNS00YWQ4LTljZDctMWYyYTA0MGVmZGEzXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
-  "y": 1954,
-  "cartaz": 1
+  "y": 1954
  },
  "ruas-da-gloria-2024": {
   "conf": 1.0,
@@ -35506,14 +35527,14 @@
   "y": 2010
  },
  "simao-o-caolho-1952": {
+  "cartaz": 1,
   "conf": 1.0,
   "fonte": "tmdb",
   "imdb": "tt0184905",
   "tit": "Simão, o Caolho",
   "tmdb": 197252,
   "u": "https://image.tmdb.org/t/p/w342/dN2sdO9SWShGoIOmdDRj3YS9yim.jpg",
-  "y": 1952,
-  "cartaz": 1
+  "y": 1952
  },
  "simbad-o-marujo-trapalhao-1975": {
   "conf": 0.85,
@@ -36199,12 +36220,13 @@
   "y": 1995
  },
  "super-estrela-prateada-2018": {
+  "cartaz": 1,
   "conf": 1.0,
   "fonte": "tmdb",
   "imdb": null,
   "tit": "Super Estrela Prateada",
   "tmdb": 540913,
-  "u": "https://image.tmdb.org/t/p/w342/mzrcPxhvqUrf3R1PmaB2TA5nvPu.jpg",
+  "u": "https://image.tmdb.org/t/p/w342/d6neiakDE3GRVAbhmwUpqEhUDm5.jpg",
   "y": 2018
  },
  "super-herois-2022": {
@@ -37597,12 +37619,13 @@
   "u": "posteres/embauba/tribuna-de-honra-2014.webp"
  },
  "trilogia-de-terror-1968": {
+  "cartaz": 1,
   "conf": 1.0,
   "fonte": "tmdb",
   "imdb": "tt0063721",
   "tit": "Trilogia de Terror",
   "tmdb": 122926,
-  "u": "https://image.tmdb.org/t/p/w342/4PeKv87X6nGasQLSnRFJTLwOtPH.jpg",
+  "u": "https://image.tmdb.org/t/p/w342/xX9jgkowtK5TSYQfawVhywCqCZM.jpg",
   "y": 1968
  },
  "trincheira-2020": {
@@ -38160,12 +38183,12 @@
   "y": 1970
  },
  "um-ensaio-sobre-a-ausencia-2018": {
-  "fonte": "makingoff",
+  "cartaz": 1,
+  "fonte": "imdb",
   "imdb": "tt13475586",
-  "orig": "https://image.tmdb.org/t/p/w500/ucjqLVzLffdHrWiCIvT9uneiTCb.jpg",
-  "pag": "https://www.makingoff.org/topicos/um-ensaio-sobre-a-ausencia-2018.63221/",
   "tit": "Um Ensaio Sobre a Ausência",
-  "u": "posteres/makingoff/um-ensaio-sobre-a-ausencia-2018.webp",
+  "tmdb": 545736,
+  "u": "https://m.media-amazon.com/images/M/MV5BOTNhZTkxZGItNzJlMi00ZWJiLTg5N2ItODExMThmODg2YjRlXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 2018
  },
  "um-filme-100-brazileiro-1985": {
@@ -38605,14 +38628,14 @@
   "y": 2011
  },
  "uma-pulga-na-balanca-1953": {
+  "cartaz": 1,
   "conf": 1.0,
   "fonte": "imdb",
   "imdb": "tt0199110",
   "tit": "Uma Pulga na Balança",
   "tmdb": 197974,
   "u": "https://m.media-amazon.com/images/M/MV5BMmI5ZGU5ODItY2IzMS00OGMyLWI2ZWItMjE0M2NjMjNmNTczXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
-  "y": 1953,
-  "cartaz": 1
+  "y": 1953
  },
  "uma-questao-de-fe-2020": {
   "conf": 0.8,
