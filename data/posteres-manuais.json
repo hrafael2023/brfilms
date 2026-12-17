@@ -717,7 +717,9 @@
  },
  "fim-de-festa-2020": {
   "url": "https://upload.wikimedia.org/wikipedia/pt/d/dd/Fim_de_Festa_%282020%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-  "em": "2026-12-17T00:26:34Z"
+  "em": "2026-12-17T00:26:34Z",
+  "arquivo": "posteres/manual/fim-de-festa-2020.webp",
+  "de": "https://upload.wikimedia.org/wikipedia/pt/d/dd/Fim_de_Festa_%282020%29.jpg?utm_source=pt.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
  },
  "finado-taquari-2021": {
   "url": "https://image.tmdb.org/t/p/w500/8k0oIvLwKr1HlLTi18ZrCT3DSiI.jpg",
@@ -801,7 +803,9 @@
  },
  "irma-2020": {
   "url": "https://m.media-amazon.com/images/M/MV5BNmY2ZWVmMGMtYjcwNS00OWQ0LTk4MTAtNjI0ZmQ0OWRiZGZhXkEyXkFqcGc@._V1_QL80_UX600_.jpg",
-  "em": "2026-12-17T00:33:52Z"
+  "em": "2026-12-17T00:33:52Z",
+  "arquivo": "posteres/manual/irma-2020.webp",
+  "de": "https://m.media-amazon.com/images/M/MV5BNmY2ZWVmMGMtYjcwNS00OWQ0LTk4MTAtNjI0ZmQ0OWRiZGZhXkEyXkFqcGc@._V1_QL80_UX600_.jpg"
  },
  "ja-que-ninguem-me-tira-pra-dancar-2021": {
   "url": "https://m.media-amazon.com/images/M/MV5BMjYxZmFjNWEtOWNiOS00OGE1LTk3OTctMzA2NzI5MGU5ZmZmXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
