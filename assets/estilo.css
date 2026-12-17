@@ -368,6 +368,7 @@ dialog.ficha[open] { display: grid; grid-template-columns: minmax(0, 1fr); grid-
 .ed-opcoes:has(> .ed-carregando:only-child), .ed-opcoes:has(> .ed-nada:only-child) { display: block; }
 .ed-op { border: 1px solid var(--line); background: var(--paper); padding: 6px; cursor: pointer; text-align: left; display: grid; gap: 4px; font-size: 12px; line-height: 1.25; }
 .ed-op:hover, .ed-op:focus-visible { border-color: var(--ink); }
+.ed-op.em-uso { border: 2px solid var(--ink); padding: 5px; }
 .ed-op img { aspect-ratio: 2 / 3; width: 100%; object-fit: cover; background: var(--tile); }
 .ed-op small { color: var(--muted); }
 .ed-manual summary { cursor: pointer; font-size: 14px; font-weight: 500; }

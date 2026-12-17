@@ -807,8 +807,12 @@
     // ano mais próximo primeiro; no TMDB, filmes em português antes
     const dist = (c) => (c.ano ? Math.abs(c.ano - f.a) : 50) + (c.fonte === "TMDB" && !c.pt ? 20 : 0);
     candidatas.sort((a, b) => dist(a) - dist(b));
+    // o pôster em uso, se aparecer entre os resultados, vem marcado (mesma imagem, em qualquer tamanho)
+    const chave = (u) => decodeURIComponent((u || "").split("?")[0].split("/").pop()).replace(/\._V1_.*$/, "").replace(/^\d+px-/, "").replace(/\.(jpe?g|png|webp)$/i, "").toLowerCase();
+    const pa = poster(f);
+    const usadas = new Set([pa?.src, pa?.fonte, manuais[f.id]?.url, auto[f.id]?.u].filter(Boolean).map(chave).filter((k) => k.length > 6));
     caixa.innerHTML = candidatas.length
-      ? candidatas.map((c, i) => `<button type="button" class="ed-op" data-i="${i}"><img src="${esc(c.mini)}" alt="" decoding="async"><span>${esc(c.titulo)}</span><small>${esc([c.ano, c.fonte].filter(Boolean).join(" · "))}${c.extra ? "<br>" + esc(c.extra) : ""}</small></button>`).join("")
+      ? candidatas.map((c, i) => `<button type="button" class="ed-op${[c.mini, c.grande].some((u) => usadas.has(chave(u))) ? " em-uso" : ""}" data-i="${i}"><img src="${esc(c.mini)}" alt="" decoding="async"><span>${esc(c.titulo)}</span><small>${esc([c.ano, c.fonte].filter(Boolean).join(" · "))}${c.extra ? "<br>" + esc(c.extra) : ""}</small></button>`).join("")
       : `<p class="ed-nada">Nada encontrado. Tente outro termo acima, o Google Imagens ou cole o endereço de uma imagem.</p>`;
   }
 
