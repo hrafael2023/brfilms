@@ -7744,6 +7744,26 @@
   "v": 2,
   "y": 2020
  },
+ "a-luz-do-tom-2013": {
+  "fot": [
+   "Maritza Caneca"
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "imdb": "tt2737624",
+  "mon": [
+   "Luelane Corrêa",
+   "Alexandre Saggese"
+  ],
+  "sin": "A trajetória do maestro Tom Jobim é contada por vozes femininas. O registro conta com relatos de três mulheres importantes na vida do compositor: a irmã Helena Jobim e as esposas Thereza Hermanny e Ana Lontra Jobim.",
+  "tit": "A Luz do Tom",
+  "tmdb": 172266,
+  "to": "A Luz do Tom",
+  "v": 2,
+  "wd": "Q15052277",
+  "y": 2013
+ },
  "a-luz-incidiu-sobre-nos-como-a-palida-noite-2019": {
   "elenco": [
    [
@@ -16904,6 +16924,65 @@
   "v": 2,
   "wd": "Q9592837",
   "y": 2008
+ },
+ "ainda-estou-aqui-2024": {
+  "elenco": [
+   [
+    "Fernanda Torres",
+    "Eunice Paiva"
+   ],
+   [
+    "Fernanda Montenegro",
+    "Eunice Paiva (Older)"
+   ],
+   [
+    "Selton Mello",
+    "Rubens Paiva"
+   ],
+   [
+    "Valentina Herszage",
+    "Veroca"
+   ],
+   [
+    "Maria Manoella",
+    "Veroca"
+   ],
+   [
+    "Bárbara Luz",
+    "Nalu"
+   ]
+  ],
+  "fot": [
+   "Adrian Teijido"
+  ],
+  "gen": [
+   "Drama",
+   "História"
+  ],
+  "imdb": "tt14961016",
+  "mon": [
+   "Affonso Gonçalves"
+  ],
+  "mus": [
+   "Warren Ellis"
+  ],
+  "prod": [
+   "VideoFilmes",
+   "MACT Productions",
+   "RT Features",
+   "ARTE France Cinéma"
+  ],
+  "rot": [
+   "Murilo Hauser",
+   "Heitor Lorega"
+  ],
+  "sin": "No início da década de 1970, o Brasil enfrenta o endurecimento da ditadura militar. No Rio de Janeiro, a família Paiva – Rubens, Eunice e seus cinco filhos – vive à beira da praia em uma casa de portas abertas para os amigos. Um dia, Rubens Paiva é levado por militares à paisana e desaparece.",
+  "tit": "Ainda Estou Aqui",
+  "tmdb": 1000837,
+  "to": "Ainda Estou Aqui",
+  "v": 2,
+  "wd": "Q124262351",
+  "y": 2024
  },
  "ainda-me-sobra-eu-2016": {
   "elenco": [
@@ -75050,6 +75129,26 @@
   "wd": "Q10303531",
   "y": 1976
  },
+ "irani-1983": {
+  "fot": [
+   "José Sette de Barros"
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "imdb": "tt11974746",
+  "mon": [
+   "Rogério Sganzerla"
+  ],
+  "rot": [
+   "Rogério Sganzerla"
+  ],
+  "tit": "Irani",
+  "tmdb": 327944,
+  "to": "Irani",
+  "v": 2,
+  "y": 1983
+ },
  "irma-2020": {
   "elenco": [
    [
@@ -81448,6 +81547,38 @@
   "to": "Lima Barreto ao Terceiro Dia",
   "v": 2,
   "y": 2019
+ },
+ "lima-barreto-trajetoria-1966": {
+  "elenco": [
+   [
+    "Raul Cortez",
+    "Narrador"
+   ],
+   [
+    "Ferreira Gullar",
+    "Narrador"
+   ]
+  ],
+  "fot": [
+   "Affonso Beato",
+   "David Neves"
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "imdb": "tt0389112",
+  "mon": [
+   "Eduardo Escorel"
+  ],
+  "rot": [
+   "Júlio Bressane"
+  ],
+  "sin": "Curta sobre a vida e carreira do notório escritor brasileiro, Lima Barreto.",
+  "tit": "Lima Barreto: Trajetória",
+  "tmdb": 1163875,
+  "to": "Lima Barreto: Trajetória",
+  "v": 2,
+  "y": 1966
  },
  "limiar-2020": {
   "gen": [
@@ -108616,6 +108747,60 @@
   "wd": "Q10339187",
   "y": 1980
  },
+ "o-gigante-de-pedra-1953": {
+  "elenco": [
+   [
+    "Paulo Montel",
+    ""
+   ],
+   [
+    "Irene Kramer",
+    ""
+   ],
+   [
+    "Fernando Pereira",
+    ""
+   ],
+   [
+    "Sílvia Ortoff",
+    ""
+   ],
+   [
+    "Arnaud Andrade",
+    ""
+   ],
+   [
+    "Rafael Fabbi",
+    ""
+   ]
+  ],
+  "fot": [
+   "Danielo Alegri",
+   "Américo Pini",
+   "Rafael Fabbi"
+  ],
+  "imdb": "tt0189550",
+  "mon": [
+   "Walter Hugo Khouri"
+  ],
+  "mus": [
+   "Conrado Bernard"
+  ],
+  "prod": [
+   "Cast Cinematográfico Brasileiro Ltda"
+  ],
+  "rot": [
+   "Orlando Maia",
+   "Hilda Muniz Oliveira",
+   "Walter Hugo Khouri"
+  ],
+  "sin": "A trama se centra num triângulo amoroso entre dois operários de uma pedreira na Serra da Cantareira e a filha de um terceiro funcionário local. Em meio a condições insalubres e dificuldades de toda sorte, a tragédia se abate sobre os três e o embate entre os dois homens se torna inevitável.",
+  "tit": "O Gigante de Pedra",
+  "tmdb": 1163690,
+  "to": "O Gigante de Pedra",
+  "v": 2,
+  "y": 1954
+ },
  "o-gigante-do-papelao-2010": {
   "elenco": [
    [
@@ -128759,6 +128944,35 @@
   "wd": "Q10347419",
   "y": 1969
  },
+ "pega-ladrao-1962": {
+  "elenco": [
+   [
+    "Enrico Salvatore",
+    ""
+   ],
+   [
+    "Mario Pirri",
+    ""
+   ]
+  ],
+  "fot": [
+   "Roberto Forges Davanzati"
+  ],
+  "imdb": "tt0238013",
+  "mus": [
+   "Umberto Campagna"
+  ],
+  "rot": [
+   "Claudio Rispoli",
+   "Luiz Sérgio Person"
+  ],
+  "sin": "Durante seus estudos cinematográficos realizados na cidade de Roma (no Centro Sperimentale de Cinematografia), Person pôde filmar (em parceria com o aspirante a diretor Claudio Rispoli) o seu primeiro curta-metragem: 'Al Ladro' ( ou 'Pega Ladrão', em tradução informal), uma crônica urbana influenciada pelos princípios estéticos e ideológicois do neo-realismo italiano.",
+  "tit": "Al ladro",
+  "tmdb": 684933,
+  "to": "Al ladro",
+  "v": 2,
+  "y": 1962
+ },
  "pega-se-faccao-2020": {
   "gen": [
    "Documentário"
@@ -139338,6 +139552,23 @@
   "to": "Ritas",
   "v": 2,
   "y": 2025
+ },
+ "ritmo-2024": {
+  "gen": [
+   "Música",
+   "Documentário"
+  ],
+  "mon": [
+   "Júlio Bressane"
+  ],
+  "prod": [
+   "TB Produções"
+  ],
+  "tit": "Ritmo",
+  "tmdb": 1860455,
+  "to": "Ritmo",
+  "v": 2,
+  "y": 2024
  },
  "ritmo-alucinante-1975": {
   "elenco": [
@@ -154998,6 +155229,60 @@
  },
  "tribuna-de-honra-2014": {
   "v": 2
+ },
+ "trilogia-de-terror-1968": {
+  "elenco": [
+   [
+    "Mario Lima",
+    "Macabre Nightmare"
+   ],
+   [
+    "Jean Garrett",
+    "Macabre Nightmare"
+   ],
+   [
+    "Lima Duarte",
+    "Procession of the Dead"
+   ],
+   [
+    "Francisco Ribeiro",
+    "Procession of the Dead"
+   ],
+   [
+    "Pontes Santos",
+    "Procession of the Dead"
+   ],
+   [
+    "Wilson Júnior",
+    "Procession of the Dead"
+   ]
+  ],
+  "fot": [
+   "Oswaldo de Oliveira",
+   "Giorgio Attili"
+  ],
+  "gen": [
+   "Terror"
+  ],
+  "imdb": "tt0063721",
+  "prod": [
+   "Produções Galasy",
+   "Companhia Cinematográfica Franco-Brasileira",
+   "P.N.F."
+  ],
+  "rot": [
+   "Ozualdo Ribeiro Candeias",
+   "José Mojica Marins",
+   "Rubens Francisco Lucchetti",
+   "Luiz Sérgio Person"
+  ],
+  "sin": "Filme em 3 episódios:  1 \"O Acordo\" Dir. Ozualdo Candeias (40 minutos);  2 \"A Procissão dos Mortos\" Dir. Luís Sérgio Person (28 minutos);  3 \"Pesadelo Macabro\" Dir. José Mojica Marins (31 minutos) Um homem com a catalepsia é enterrado vivo por engano.",
+  "tit": "Trilogia de Terror",
+  "tmdb": 122926,
+  "to": "Trilogia de Terror",
+  "v": 2,
+  "wd": "Q7842095",
+  "y": 1968
  },
  "trincheira-2020": {
   "v": 2

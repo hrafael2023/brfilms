@@ -1,5 +1,5 @@
 {
- "ate": 34626,
+ "ate": 34632,
  "filmes": {
   "100": {
    "a": [
@@ -30874,7 +30874,8 @@
   },
   "33735": {
    "a": [
-    2026
+    2026,
+    2027
    ],
    "d": "Enock Carvalho, Matheus Farias",
    "img": "https://ingresso-a.akamaihd.net/prd/img/movie/a-margem-do-rio/4de939d9-9d26-4fed-bcbc-9b0de4cbe363.webp",
@@ -31512,13 +31513,24 @@
   },
   "34225": {
    "a": [
-    2026
+    2026,
+    2027
    ],
    "d": "Petrônio Lorena",
-   "img": "https://ingresso-a.akamaihd.net/prd/img/movie/o-homem-do-fraque-verde/f610442e-5161-4851-bf32-78dfac6e589d.webp",
+   "img": "https://ingresso-a.akamaihd.net/prd/img/movie/o-homem-do-fraque-verde/ba72cd26-9a0a-4c6c-af82-1944e697bf91.webp",
    "k": "o-homem-do-fraque-verde",
    "t": "O Homem Do Fraque Verde",
    "to": "O Homem Do Fraque Verde"
+  },
+  "34234": {
+   "a": [
+    2026
+   ],
+   "d": "Matheus Souza",
+   "img": "https://ingresso-a.akamaihd.net/prd/img/movie/cinco-julias/efe3b8fe-ee39-416f-b114-738f48aa5743.webp",
+   "k": "cinco-julias",
+   "t": "Cinco Julias",
+   "to": "Cinco Julias"
   },
   "34265": {
    "a": [
@@ -31871,6 +31883,16 @@
    "k": "s-bernardo",
    "t": "S. Bernardo",
    "to": "S. Bernardo"
+  },
+  "34627": {
+   "a": [
+    2023
+   ],
+   "d": "Alice Riff",
+   "img": "https://ingresso-a.akamaihd.net/prd/img/movie/o-policial-e-a-pastora/793e184b-092a-46da-8acd-23d1a71d829f.webp",
+   "k": "o-policial-e-a-pastora",
+   "t": "O Policial E A Pastora",
+   "to": "O Policial E A Pastora"
   },
   "4003": {
    "a": [
@@ -33376,6 +33398,7 @@
   "https://ingresso-a.akamaihd.net/img/cinema/cartaz/19021-cartaz.jpg": true,
   "https://ingresso-a.akamaihd.net/img/cinema/cartaz/19022-cartaz.jpg": true,
   "https://ingresso-a.akamaihd.net/img/cinema/cartaz/19026-cartaz.jpg": true,
+  "https://ingresso-a.akamaihd.net/img/cinema/cartaz/19040-cartaz.jpg": true,
   "https://ingresso-a.akamaihd.net/img/cinema/cartaz/19059-cartaz.jpg": true,
   "https://ingresso-a.akamaihd.net/img/cinema/cartaz/19060-cartaz.jpg": true,
   "https://ingresso-a.akamaihd.net/img/cinema/cartaz/19110-cartaz.jpg": true,
@@ -33747,6 +33770,7 @@
   "https://ingresso-a.akamaihd.net/prd/img/movie/a-ultima-floresta/59c63c8b-5d43-4787-ab83-80f81cf87c86.jpg": true,
   "https://ingresso-a.akamaihd.net/prd/img/movie/abraco-de-mae/bd74a471-12b1-428b-9034-4579ade1d7ee.webp": true,
   "https://ingresso-a.akamaihd.net/prd/img/movie/acqua-movie/d7af3a6d-9c49-4042-9f61-09cd5b6dfec4.jpg": true,
+  "https://ingresso-a.akamaihd.net/prd/img/movie/ainda-estou-aqui/caa28901-930e-44c1-b82d-5b26b83cc57f.webp": true,
   "https://ingresso-a.akamaihd.net/prd/img/movie/aldeotas/d111ad7d-eebd-49a6-9014-d7a891652c7d.jpg": true,
   "https://ingresso-a.akamaihd.net/prd/img/movie/aleluia-gretchen/05bb2a40-d43a-4396-99e5-b3a39bc8f643.webp": true,
   "https://ingresso-a.akamaihd.net/prd/img/movie/alemao-2/e5bc33c0-40d9-47d5-b9c0-84e1df862f7e.jpg": true,
@@ -34174,5 +34198,5 @@
   "https://ingresso-a.akamaihd.net/prd/img/movie/yamiyhex-as-mulheres-espirito/cc7b29f2-7595-49af-b741-7b87dc2b3f4e.jpg": true,
   "https://ingresso-a.akamaihd.net/prd/img/movie/zimba/4929839d-07cd-46e8-bfaa-9658038de9a2.jpg": true
  },
- "ultimo": 34626
+ "ultimo": 34632
 }

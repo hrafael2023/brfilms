@@ -1841,6 +1841,16 @@
   "u": "https://image.tmdb.org/t/p/w342/c3358oB256cm5x0p8rX3WfJeh5Z.jpg",
   "y": 2020
  },
+ "a-luz-do-tom-2013": {
+  "conf": 0.9,
+  "fonte": "ingresso",
+  "imdb": "tt2737624",
+  "ingresso": "a-luz-do-tom",
+  "tit": "A luz do tom",
+  "tmdb": 172266,
+  "u": "https://ingresso-a.akamaihd.net/img/cinema/cartaz/19040-cartaz.jpg",
+  "y": null
+ },
  "a-luz-incidiu-sobre-nos-como-a-palida-noite-2019": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -3959,6 +3969,16 @@
   "tmdb": 62895,
   "u": "https://image.tmdb.org/t/p/w342/iYSF0r3D7hEhUa0QGWhfuhM2MJG.jpg",
   "y": 2008
+ },
+ "ainda-estou-aqui-2024": {
+  "conf": 1.0,
+  "fonte": "ingresso",
+  "imdb": "tt14961016",
+  "ingresso": "ainda-estou-aqui",
+  "tit": "Ainda Estou Aqui",
+  "tmdb": 1000837,
+  "u": "https://ingresso-a.akamaihd.net/prd/img/movie/ainda-estou-aqui/caa28901-930e-44c1-b82d-5b26b83cc57f.webp",
+  "y": 2024
  },
  "ainda-me-sobra-eu-2016": {
   "conf": 1.0,
@@ -18199,6 +18219,15 @@
   "u": "https://ingresso-a.akamaihd.net/prd/img/movie/iracema-uma-transa-amazonica-relancamento/186f6120-69c4-4483-a831-204489fb2afd.webp",
   "y": 1974
  },
+ "irani-1983": {
+  "conf": 1.0,
+  "fonte": "tmdb",
+  "imdb": "tt11974746",
+  "tit": "Irani",
+  "tmdb": 327944,
+  "u": "https://image.tmdb.org/t/p/w342/6oRE1M1ARoaDd797sCxFB1VIpzX.jpg",
+  "y": 1983
+ },
  "irma-2020": {
   "conf": 1.0,
   "fonte": "letterboxd",
@@ -19768,6 +19797,15 @@
   "tmdb": 900706,
   "u": "https://ingresso-a.akamaihd.net/prd/img/movie/lima-barreto-ao-terceiro-dia/00f90411-386f-4cc0-95fb-a66546601ba8.jpg",
   "y": 2018
+ },
+ "lima-barreto-trajetoria-1966": {
+  "conf": 1.0,
+  "fonte": "tmdb",
+  "imdb": "tt0389112",
+  "tit": "Lima Barreto: Trajetória",
+  "tmdb": 1163875,
+  "u": "https://image.tmdb.org/t/p/w342/A0Af5IVtghZVAUV6WoWWLyePIUA.jpg",
+  "y": 1966
  },
  "limiar-2020": {
   "conf": 1.0,
@@ -26104,6 +26142,15 @@
   "u": "https://image.tmdb.org/t/p/w342/iuOWWNqWhfVZf3U11K3Do54G4H2.jpg",
   "y": 1978
  },
+ "o-gigante-de-pedra-1953": {
+  "conf": 0.85,
+  "fonte": "tmdb",
+  "imdb": "tt0189550",
+  "tit": "O Gigante de Pedra",
+  "tmdb": 1163690,
+  "u": "https://image.tmdb.org/t/p/w342/kTB5zwgUSA18NuWGJiay6yRDwCr.jpg",
+  "y": 1954
+ },
  "o-gigante-do-papelao-2010": {
   "conf": 1.0,
   "fonte": "imdb",
@@ -30759,6 +30806,15 @@
   "u": "https://image.tmdb.org/t/p/w342/5JvcNLfzwD9vCjPXIg5wlZZqGno.jpg",
   "y": 1969
  },
+ "pega-ladrao-1962": {
+  "conf": 0.87,
+  "fonte": "tmdb",
+  "imdb": "tt0238013",
+  "tit": "Al ladro",
+  "tmdb": 684933,
+  "u": "https://image.tmdb.org/t/p/w342/5lcM0walzaTYLxje0Z6O0beYNE9.jpg",
+  "y": 1962
+ },
  "pega-se-faccao-2020": {
   "conf": 1.0,
   "fonte": "imdb",
@@ -33395,6 +33451,15 @@
   "tmdb": 1444695,
   "u": "https://ingresso-a.akamaihd.net/prd/img/movie/ritas/ea88958c-84e4-4c04-b31d-d344c984de1a.webp",
   "y": 2025
+ },
+ "ritmo-2024": {
+  "conf": 1.0,
+  "fonte": "tmdb",
+  "imdb": null,
+  "tit": "Ritmo",
+  "tmdb": 1860455,
+  "u": "https://image.tmdb.org/t/p/w342/ekxp6HfkbpwhgayHdZydoHQzWE7.jpg",
+  "y": 2024
  },
  "ritmo-alucinante-1975": {
   "conf": 1.0,
@@ -37199,6 +37264,15 @@
   "orig": "https://www.embaubaplay.com/wp-media/uploads/2020/11/cartaz-1-1.jpg",
   "pag": "https://www.embaubaplay.com/filmes/445379016",
   "u": "posteres/embauba/tribuna-de-honra-2014.webp"
+ },
+ "trilogia-de-terror-1968": {
+  "conf": 1.0,
+  "fonte": "tmdb",
+  "imdb": "tt0063721",
+  "tit": "Trilogia de Terror",
+  "tmdb": 122926,
+  "u": "https://image.tmdb.org/t/p/w342/4PeKv87X6nGasQLSnRFJTLwOtPH.jpg",
+  "y": 1968
  },
  "trincheira-2020": {
   "fonte": "makingoff",
