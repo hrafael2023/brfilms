@@ -977,7 +977,9 @@
  },
  "escuro-horizonte-2018": {
   "url": "https://image.tmdb.org/t/p/w500/eaxPHWYTRmLu4D8laG4qAWZbfss.jpg",
-  "em": "2026-12-17T03:06:49Z"
+  "em": "2026-12-17T03:06:49Z",
+  "arquivo": "posteres/manual/escuro-horizonte-2018.webp",
+  "de": "https://image.tmdb.org/t/p/w500/eaxPHWYTRmLu4D8laG4qAWZbfss.jpg"
  },
  "espavento-2019": {
   "nenhum": true,
