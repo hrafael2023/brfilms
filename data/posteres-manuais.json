@@ -623,7 +623,9 @@
  },
  "arpoador-2014": {
   "url": "https://image.tmdb.org/t/p/original/dybEVcDouXyfBhBHLuHg4PyAVkD.jpg",
-  "em": "2026-12-17T15:08:19Z"
+  "em": "2026-12-17T15:08:19Z",
+  "arquivo": "posteres/manual/arpoador-2014.webp",
+  "de": "https://image.tmdb.org/t/p/original/dybEVcDouXyfBhBHLuHg4PyAVkD.jpg"
  },
  "arte-e-caos-2019": {
   "url": "https://image.tmdb.org/t/p/w500/8bL2ykM9aeGnrmYvWgg1Og2MGk2.jpg",
