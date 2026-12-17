@@ -1813,7 +1813,9 @@
  },
  "remanescente-2019": {
   "url": "https://image.tmdb.org/t/p/w500/13rCE7tSQQmOkmwNExwfqryQ26Y.jpg",
-  "em": "2026-12-17T02:37:08Z"
+  "em": "2026-12-17T02:37:08Z",
+  "arquivo": "posteres/manual/remanescente-2019.webp",
+  "de": "https://image.tmdb.org/t/p/w500/13rCE7tSQQmOkmwNExwfqryQ26Y.jpg"
  },
  "renascente-2023": {
   "nenhum": true,
@@ -1827,7 +1829,9 @@
  },
  "resplendor-2019": {
   "url": "https://m.media-amazon.com/images/M/MV5BNDdjNDVlYWUtNWE4OS00YjFlLTg4NzctOTY1NzZiMTQ4ZDNiXkEyXkFqcGc@._V1_QL80_UX600_.jpg",
-  "em": "2026-12-17T02:37:20Z"
+  "em": "2026-12-17T02:37:20Z",
+  "arquivo": "posteres/manual/resplendor-2019.webp",
+  "de": "https://m.media-amazon.com/images/M/MV5BNDdjNDVlYWUtNWE4OS00YjFlLTg4NzctOTY1NzZiMTQ4ZDNiXkEyXkFqcGc@._V1_QL80_UX600_.jpg"
  },
  "retratos-fantasmas-2023": {
   "url": "https://m.media-amazon.com/images/M/MV5BNGM0Yzc5MGMtYTMzYS00MDczLThlMmMtZmQ2M2NiNDgwMGIzXkEyXkFqcGc@._V1_QL80_UX600_.jpg",
@@ -1837,7 +1841,9 @@
  },
  "reviver-2019": {
   "url": "https://m.media-amazon.com/images/M/MV5BZjRkNWQxZDMtMGVjNi00NWRjLWIxYzYtMzg0ODBlYzlhNmM3XkEyXkFqcGc@._V1_QL80_UX600_.jpg",
-  "em": "2026-12-17T02:37:28Z"
+  "em": "2026-12-17T02:37:28Z",
+  "arquivo": "posteres/manual/reviver-2019.webp",
+  "de": "https://m.media-amazon.com/images/M/MV5BZjRkNWQxZDMtMGVjNi00NWRjLWIxYzYtMzg0ODBlYzlhNmM3XkEyXkFqcGc@._V1_QL80_UX600_.jpg"
  },
  "rompecabezas-2020": {
   "url": "https://image.tmdb.org/t/p/w500/dojcOcX30A5VSXJbpA9H6iI2dSl.jpg",
