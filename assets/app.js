@@ -42,6 +42,7 @@
     if (a.fonte === "embauba") return { src: a.u, fonte: a.pag, nome: "Embaúba Play" };
     if (a.fonte === "vertentes") return { src: a.u, fonte: a.pag, nome: "Vertentes do Cinema" };
     if (a.fonte === "ingresso") return { src: a.u, fonte: `https://www.ingresso.com/filme/${a.ingresso}`, nome: "ingresso.com" };
+    if (a.fonte === "plex") return { src: a.u, fonte: a.tmdb ? `https://www.themoviedb.org/movie/${a.tmdb}` : a.imdb ? `https://www.imdb.com/title/${a.imdb}/` : a.de, nome: "Plex" };
     return { src: a.u, nome: a.imdb ? "IMDb" : "Wikipédia", fonte: a.imdb ? `https://www.imdb.com/title/${a.imdb}/` : a.wiki ? `https://${a.wiki.split(":")[0]}.wikipedia.org/wiki/${encodeURIComponent(a.wiki.slice(3).replace(/ /g, "_"))}` : a.u };
   }
   function htmlPoster(f, carregar = "lazy") {
@@ -427,7 +428,7 @@
     }
     const top = [...diretores].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "pt")).slice(0, 25);
     // pôsteres
-    const fontes = { tmdb: 0, imdb: 0, makingoff: 0, embauba: 0, vertentes: 0, ingresso: 0, letterboxd: 0, manual: 0, wiki: 0 };
+    const fontes = { tmdb: 0, imdb: 0, makingoff: 0, embauba: 0, vertentes: 0, ingresso: 0, letterboxd: 0, manual: 0, wiki: 0, plex: 0 };
     let sem = 0;
     for (const f of filmes) {
       const m = manuais[f.id];
@@ -518,8 +519,8 @@
 
   function graficoPosteres(fontes, sem) {
     const total = filmes.length;
-    const outras = fontes.embauba + fontes.vertentes + fontes.manual + fontes.wiki;
-    const partes = [["TMDB", fontes.tmdb, "#257de0"], ["IMDb", fontes.imdb, "#f47230"], ["Letterboxd", fontes.letterboxd, "#00b894"], ["Making Off", fontes.makingoff, "#f2a600"], ["ingresso.com", fontes.ingresso, "#ee7fac"], ["Outras fontes", outras, "#008a17", `Embaúba Play ${fmt(fontes.embauba)}, Vertentes do Cinema ${fmt(fontes.vertentes)}, à mão ${fmt(fontes.manual)}, Wikipédia ${fmt(fontes.wiki)}`]].filter((p) => p[1]);
+    const outras = fontes.embauba + fontes.vertentes + fontes.manual + fontes.wiki + fontes.plex;
+    const partes = [["TMDB", fontes.tmdb, "#257de0"], ["IMDb", fontes.imdb, "#f47230"], ["Letterboxd", fontes.letterboxd, "#00b894"], ["Making Off", fontes.makingoff, "#f2a600"], ["ingresso.com", fontes.ingresso, "#ee7fac"], ["Outras fontes", outras, "#008a17", `Embaúba Play ${fmt(fontes.embauba)}, Vertentes do Cinema ${fmt(fontes.vertentes)}, à mão ${fmt(fontes.manual)}, Wikipédia ${fmt(fontes.wiki)}, Plex ${fmt(fontes.plex)}`]].filter((p) => p[1]);
     const com = partes.reduce((s, p) => s + p[1], 0);
     return `<p style="margin:0 0 6px;font-size:28px;font-weight:700;letter-spacing:-.03em">${Math.round((com / total) * 100)}% <span style="font-size:14px;font-weight:500;color:var(--muted);letter-spacing:0">com pôster</span></p>
       <div class="cobertura">${partes.map(([n, v, c, d]) => `<span style="width:${(v / total) * 100}%;background:${c}" data-dica="<b>${n}</b> · ${plural(v, "pôster", "pôsteres")}${d ? "<br>" + d : ""}"></span>`).join("")}<span style="flex:1;background:var(--tile-2)" data-dica="<b>Sem pôster</b> · ${plural(sem, "filme", "filmes")}"></span></div>
