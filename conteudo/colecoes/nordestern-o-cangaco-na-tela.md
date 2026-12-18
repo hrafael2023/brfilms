@@ -1,5 +1,5 @@
 ---
-titulo: Nordestern: o cangaço na tela
+titulo: Nordestern
 data: 2026-12-18
 criada: 2026-12-18T19:15:37Z
 descricao: Do clássico de Lima Barreto aos documentários recentes, o cangaço visto pelo cinema brasileiro em várias formas.
