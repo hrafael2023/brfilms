@@ -1,0 +1,99 @@
+/* brfilms — /admin/ (criar coleções com IA). Adaptado do admin do brstamps. */
+:root { --ink:#16201e; --ink-2:#3a4542; --muted:#6d7673; --line:#e2e5e1; --paper:#fff; --tile:#f3f4f1; --ok:#0e6b4f; --ok-soft:#e3f1ec; --no:#b3261e; --font:"DM Sans","Helvetica Neue",Arial,sans-serif; --mono:ui-monospace,"SF Mono",Menlo,monospace; }
+* { box-sizing: border-box; }
+body { margin:0; font:400 14px/1.45 var(--font); color:var(--ink); background:var(--paper); }
+button, input, select, textarea { font:inherit; color:inherit; }
+[hidden] { display:none !important; }
+
+/* configuração do token */
+.config { max-width:560px; margin:10vh auto; padding:0 20px; }
+.config h1 { font-size:40px; letter-spacing:-.04em; margin:0 0 8px; }
+.config p, .config li { color:var(--ink-2); }
+.config ol { padding-left:1.2em; }
+.config code { font-family:var(--mono); font-size:.9em; background:var(--tile); padding:1px 4px; }
+
+.app { display:grid; grid-template-columns: 380px 1fr; min-height:100vh; }
+.painel { border-right:1px solid var(--line); height:100vh; position:sticky; top:0; overflow-y:auto; }
+.painel header { padding:18px 22px; border-bottom:1px solid var(--line); display:flex; align-items:center; gap:10px; }
+.painel header b { font-size:17px; letter-spacing:-.02em; }
+.painel header a, .painel header button { margin-left:auto; font-size:12px; color:var(--muted); background:none; border:0; cursor:pointer; text-decoration:underline; }
+.bloco { padding:18px 22px; border-bottom:1px solid var(--line); display:grid; gap:10px; }
+.bloco h2 { margin:0; font-size:11px; font-weight:600; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); }
+label { display:grid; gap:4px; font-size:12px; color:var(--muted); }
+input, select, textarea { width:100%; border:1px solid var(--line); background:var(--paper); padding:8px 10px; border-radius:0; font-size:14px; color:var(--ink); }
+input:focus, select:focus, textarea:focus { outline:none; border-color:var(--ink); }
+textarea { resize:vertical; min-height:70px; }
+.linha { display:grid; grid-template-columns: 1fr 1fr; gap:8px; }
+.btn { height:40px; padding:0 16px; border:1px solid var(--ink); background:var(--ink); color:#fff; font-weight:600; cursor:pointer; display:inline-flex; align-items:center; gap:8px; }
+.btn.claro { background:var(--paper); color:var(--ink); border-color:var(--line); }
+.btn.claro:hover { border-color:var(--ink); }
+.btn:disabled { opacity:.45; cursor:default; }
+.btn.perigo { background:var(--paper); color:#b0302a; border-color:#d9a7a3; }
+.btn.perigo:hover:not(:disabled) { background:#b0302a; color:#fff; border-color:#b0302a; }
+.btns { display:flex; gap:8px; flex-wrap:wrap; }
+.status { font-size:13px; color:var(--ink-2); white-space:pre-wrap; }
+.status.erro { color:var(--no); }
+.status.ok { color:var(--ok); }
+.status a { color:inherit; }
+.chips { display:flex; flex-wrap:wrap; gap:6px; }
+.chip { font-size:12px; padding:3px 8px; background:var(--tile); border:1px solid var(--line); }
+/* indicador de carregamento no botão */
+.girando::before { content:""; width:14px; height:14px; border:2px solid rgba(255,255,255,.35); border-top-color:#fff; border-radius:50%; animation:gira .8s linear infinite; }
+@keyframes gira { to { transform:rotate(360deg); } }
+
+main { min-width:0; }
+.abas { position:sticky; top:0; z-index:2; background:rgba(255,255,255,.95); backdrop-filter:blur(8px); border-bottom:1px solid var(--line); display:flex; align-items:center; gap:4px; padding:0 22px; height:58px; }
+.aba { border:0; background:none; height:58px; padding:0 14px; font-weight:600; color:var(--muted); cursor:pointer; border-bottom:2px solid transparent; }
+.aba[aria-selected="true"] { color:var(--ink); border-bottom-color:var(--ink); }
+.abas .acoes { margin-left:16px; display:flex; gap:8px; }
+.abas .acoes.filtros-cores { margin-left:auto; }
+.abas .conta { margin-left:auto; display:flex; align-items:center; gap:14px; padding-left:16px; }
+.conta button { background:none; border:0; padding:0; font-size:12px; color:var(--muted); text-decoration:underline; cursor:pointer; white-space:nowrap; }
+.conta button:hover { color:var(--ink); }
+.abas .acoes button { height:32px; padding:0 12px; font-size:13px; }
+.vazio { padding:60px 22px; color:var(--muted); max-width:540px; }
+.grade { display:grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); list-style:none; margin:0; padding:0; }
+.grade li { border-right:1px solid var(--line); border-bottom:1px solid var(--line); position:relative; }
+.cartao { display:block; width:100%; text-align:left; border:0; background:none; padding:0; cursor:pointer; }
+.cartao .img { display:block; aspect-ratio:1/1; position:relative; background:var(--paper); }
+.cartao .img img { position:absolute; inset:14%; width:72%; height:72%; object-fit:contain; }
+.cartao.falta .img img { opacity:.45; mix-blend-mode:multiply; }
+.cartao .info { padding:10px 12px 12px; border-top:1px solid var(--line); display:grid; gap:3px; }
+.cartao .meta { display:flex; justify-content:space-between; font-family:var(--mono); font-size:11px; color:var(--muted); }
+.cartao .tit { font-weight:600; font-size:13px; line-height:1.3; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+li.sel, li.sel .cartao .img { background:var(--ok-soft); }
+.marca { position:absolute; top:10px; left:10px; width:22px; height:22px; border:1.5px solid var(--line); background:var(--paper); display:grid; place-items:center; font-size:14px; pointer-events:none; }
+li.sel .marca { background:var(--ok); border-color:var(--ok); color:#fff; }
+.estrela { position:absolute; top:8px; right:8px; width:30px; height:30px; border:0; background:none; font-size:18px; color:var(--line); cursor:pointer; }
+.estrela.ativa, .estrela:hover { color:#d9a400; }
+@media (max-width: 900px) { .app { grid-template-columns: 1fr; } .painel { position:static; height:auto; } }
+.btn.claro.girando::before { border-color:rgba(0,0,0,.15); border-top-color:var(--ink); }
+
+/* versão publicada (rodapé) */
+.versao-admin { margin: 0; font-family: var(--mono); font-size: 11px; color: var(--muted); }
+.config .versao-admin { margin-top: 40px; }
+.rodape-admin { padding: 18px 22px 24px; }
+
+/* menu do admin (Coleções · Cores) */
+.menu-admin { display:flex; gap:18px; align-items:center; }
+.menu-admin a { font-size:17px; letter-spacing:-.02em; font-weight:500; color:var(--muted); text-decoration:none; }
+.config h2 { font-size:18px; margin:0 0 12px; }
+.config .cfg-esqueci { font-size:13px; }
+.config .cfg-esqueci a { color:var(--muted); }
+a.cartao { color:inherit; text-decoration:none; }
+.painel header button { white-space:nowrap; }
+.aba, .abas .acoes button { white-space:nowrap; }
+.abas { flex-wrap:wrap; height:auto; min-height:58px; row-gap:0; }
+.app-cores .abas { padding-top:10px; padding-bottom:10px; row-gap:8px; }
+.abas .conta { min-height:58px; }
+.app-cores .abas .conta { min-height:0; }
+/* brfilms: pôsteres 2:3 em vez de selos */
+.grade { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); }
+.cartao .img { aspect-ratio:2/3; background:var(--tile); }
+.cartao .img img { inset:0; width:100%; height:100%; object-fit:cover; }
+.cartao .img .sem { position:absolute; inset:0; display:flex; flex-direction:column; justify-content:space-between; padding:12px; font-size:13px; font-weight:600; color:var(--ink-2); border:1px dashed #cfd4cf; }
+.marca { box-shadow:0 1px 3px rgba(0,0,0,.25); }
+.estrela { color:rgba(255,255,255,.85); text-shadow:0 1px 3px rgba(0,0,0,.6); }
+.dica a { color:inherit; }
+.cartao .meta { gap:8px; }
+.cartao .meta span:last-child { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }

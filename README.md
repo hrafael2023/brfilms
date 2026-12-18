@@ -48,3 +48,35 @@ planilha, procura pôsteres novos e faz commit). Localmente:
 python3 scripts/atualizar.py          # planilha + pôsteres novos
 python3 -m http.server 8000           # abre http://localhost:8000
 ```
+
+## Coleções
+
+Recortes do acervo em `colecoes/` (como as Coleções do brstamps). Cada coleção é um
+arquivo `conteudo/colecoes/<nome>.md` com título, data, descrição, capa (id do filme),
+o pedido feito à IA, a lista de filmes (ids) e um texto de abertura em Markdown.
+O `scripts/paginas.py` gera as páginas; a Action **Páginas das coleções** roda sozinha
+quando um desses arquivos muda.
+
+### /admin/ — criar coleções com IA
+
+A página `/admin/` monta coleções a partir de um pedido em português ("filmes que o
+Thomaz Farkas produziu ou dirigiu", "Cinema Novo nos anos 60"…). A IA roda na Action
+**Coleção com IA** (`scripts/gerar_colecao.py`): o Claude devolve só filtros (anos,
+metragem, diretores, pessoas da equipe ou do elenco, gêneros, palavras do título ou da
+sinopse) e o script escolhe os filmes, sempre do mesmo jeito. Os resultados ficam no
+branch `admin-resultados`, fora da main.
+
+Configuração (uma vez):
+
+1. **Chave da Anthropic** como secret do repositório: GitHub → `brfilms` → **Settings →
+   Secrets and variables → Actions → New repository secret** → Name `ANTHROPIC_API_KEY`.
+   Pode ser a mesma chave do brstamps (os secrets são por repositório, então é preciso
+   cadastrar de novo aqui).
+2. **Token do GitHub** com acesso ao `brfilms` e as permissões **Actions** e **Contents**
+   em **Read and write** (o mesmo que o site já usa para trocar pôsteres serve). No /admin/,
+   cole o token e crie uma senha: ele fica guardado criptografado no navegador
+   (`assets/admin-cofre.js`). Se o navegador já tem o token do site, o /admin/ só pede a senha.
+
+Uso: **Gerar com IA** (~30–60 s), marque e desmarque filmes, ★ escolhe a capa, **Sugerir
+textos com IA** escreve título, descrição e texto a partir dos filmes marcados, e **Publicar
+coleção** grava o `.md` na main. Em cerca de 2 minutos a coleção está no site.

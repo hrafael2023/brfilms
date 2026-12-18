@@ -1,0 +1,83 @@
+# Gera uma coleção a partir de um pedido em linguagem natural.
+# Disparado pelo /admin do site (workflow_dispatch com "pedido" e "ref").
+# O resultado vai para resultados/<ref>.json no branch admin-resultados
+# (fora da main, para não republicar o site a cada busca).
+name: Coleção com IA
+run-name: "Coleção (${{ inputs.modo || 'filtros' }}): ${{ inputs.pedido }} (${{ inputs.ref }})"
+
+on:
+  workflow_dispatch:
+    inputs:
+      pedido:
+        description: Pedido em linguagem natural
+        required: false
+        default: ""
+        type: string
+      ref:
+        description: Código para achar o resultado
+        required: true
+        type: string
+      modo:
+        description: "filtros (montar a coleção) ou textos (sugerir título, descrição e texto)"
+        required: false
+        default: filtros
+        type: string
+      filmes:
+        description: Ids dos filmes escolhidos, separados por vírgula (modo textos)
+        required: false
+        default: ""
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: colecao-ia-${{ inputs.ref }}
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet anthropic
+
+      - name: Preparar o branch de resultados
+        run: |
+          git config user.name "brfilms-bot"
+          git config user.email "brfilms-bot@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin admin-resultados >/dev/null; then
+            git fetch --depth 1 origin admin-resultados
+            git worktree add /tmp/res origin/admin-resultados
+            git -C /tmp/res checkout -B admin-resultados
+          else
+            git worktree add --detach /tmp/res
+            git -C /tmp/res checkout --orphan admin-resultados
+            git -C /tmp/res rm -rf --quiet .
+          fi
+
+      - name: Gerar a coleção
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          PEDIDO: ${{ inputs.pedido }}
+          REF: ${{ inputs.ref }}
+          MODO: ${{ inputs.modo }}
+          FILMES: ${{ inputs.filmes }}
+        run: python3 scripts/gerar_colecao.py --pedido "$PEDIDO" --ref "$REF" --modo "$MODO" --filmes "$FILMES" --saida /tmp/res
+
+      - name: Gravar o resultado
+        env:
+          REF: ${{ inputs.ref }}
+        working-directory: /tmp/res
+        run: |
+          git add resultados
+          git commit --quiet -m "Resultado $REF"
+          for i in 1 2 3 4 5; do
+            git push origin admin-resultados && exit 0
+            sleep $((i * 3))
+            git pull --rebase --quiet origin admin-resultados || true
+          done
+          exit 1
