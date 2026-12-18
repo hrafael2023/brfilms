@@ -209,6 +209,26 @@ def gerar(base_html, poster_de, filmes):
     gravar(RAIZ / "colecoes" / "index.html",
            pagina("../", "Coleções · brfilms", "Recortes do acervo do brfilms por realizador, tema ou época.", f"{SITE}colecoes/", None, corpo))
 
+    # ---------- home: as 3 coleções mais recentes, como no brstamps
+    home = RAIZ / "index.html"
+    h = home.read_text()
+    ini, fim = "<!-- coleções:início (gerado por scripts/colecoes.py) -->", "<!-- coleções:fim -->"
+    if ini in h and fim in h:
+        bloco = (f"""
+  <section class="so-home bloco-colecoes">
+    <div class="secao-topo">
+      <h2 class="secao-titulo">Coleções</h2>
+      <a class="secao-link" href="colecoes/">Ver todas →</a>
+    </div>
+    <ul class="colecoes">{"".join(cards[:3])}</ul>
+  </section>
+  """ if cards else "\n  ")
+        a, resto = h.split(ini, 1)
+        novo = a + ini + bloco + fim + resto.split(fim, 1)[1]
+        if novo != h:
+            home.write_text(novo)
+            mudou += 1
+
     # coleções apagadas: a página sai junto
     pasta = RAIZ / "colecoes"
     for d in pasta.iterdir():

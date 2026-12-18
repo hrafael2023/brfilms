@@ -34,8 +34,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898333+github-actions[bot]@users.noreply.github.com"
           for tentativa in 1 2 3; do
-            if git diff --quiet -- data && [ -z "$(git status --porcelain -- filme colecoes)" ]; then echo "Nada novo na planilha."; exit 0; fi
-            git add data filme colecoes
+            if git diff --quiet -- data && [ -z "$(git status --porcelain -- filme colecoes index.html catalogo numeros)" ]; then echo "Nada novo na planilha."; exit 0; fi
+            git add data filme colecoes index.html catalogo numeros
             git commit -q -m "Atualiza catálogo a partir da planilha ($(date -u +'%Y-%m-%d %H:%M') UTC)"
             if git pull --rebase -q origin main && git push; then exit 0; fi
             echo "main mudou durante a atualização; refazendo ($tentativa)"

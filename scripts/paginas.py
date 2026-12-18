@@ -222,6 +222,6 @@ def gerar_colecoes():
 
 
 if __name__ == "__main__":
+    print(f"páginas de coleções: {gerar_colecoes()} gravadas/removidas")   # antes: mexe na home (index.html)
     print("páginas atualizadas" if gerar() else "páginas já estavam em dia")
     print(f"páginas de filme: {gerar_filmes()} gravadas/removidas")
-    print(f"páginas de coleções: {gerar_colecoes()} gravadas/removidas")
