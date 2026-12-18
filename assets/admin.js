@@ -282,7 +282,7 @@
     if (!ids.length) return status($("st-salvar"), "Selecione pelo menos um filme.", "erro");
     const limpa = (t) => String(t || "").replace(/\s+/g, " ").trim();
     const linhas = ["---", `titulo: ${limpa(titulo)}`, `data: ${$("c-data").value || hoje()}`,
-      `criada: ${($("escolha").value === nome && criada) || new Date().toISOString().slice(0, 19) + "Z"}`];
+      `criada: ${($("escolha").value && criada) || new Date().toISOString().slice(0, 19) + "Z"}`];
     if (limpa($("c-descricao").value)) linhas.push(`descricao: ${limpa($("c-descricao").value)}`);
     if (capa && FILMES.has(capa)) linhas.push(`capa: ${capa}`);
     if (limpa($("pedido").value)) linhas.push(`pedido: ${limpa($("pedido").value)}`);
@@ -290,6 +290,9 @@
     const texto = $("c-texto").value.trim();
     const conteudo = linhas.join("\n") + "\n" + (texto ? texto + "\n" : "");
     const caminho = `/repos/${REPO}/contents/${PASTA}/${nome}.md`;
+    // endereço trocado numa coleção que já existe: renomeia (grava a nova e apaga a antiga), em vez de criar uma cópia
+    const antigo = $("escolha").value, renomeia = !!antigo && antigo !== nome;
+    if (renomeia && !confirm(`O endereço muda de "${antigo}" para "${nome}". A coleção é renomeada (o endereço antigo deixa de existir). Continuar?`)) return;
     const botao = $("b-publicar");
     botao.disabled = true; botao.classList.add("girando");
     try {
@@ -299,6 +302,11 @@
       await gh(caminho, { metodo: "PUT", corpo: {
         message: `Coleção: ${nome}`, content: b64(conteudo), branch: "main", ...(atual.sha ? { sha: atual.sha } : {}),
       } });
+      if (renomeia) {
+        const velho = await gh(`/repos/${REPO}/contents/${PASTA}/${antigo}.md?ref=main`);
+        if (!velho.naoExiste) await gh(`/repos/${REPO}/contents/${PASTA}/${antigo}.md`, { metodo: "DELETE", corpo: { message: `Coleção renomeada: ${antigo} → ${nome}`, sha: velho.sha, branch: "main" } });
+        [...$("escolha").options].find((o) => o.value === antigo)?.remove();
+      }
       if (![...$("escolha").options].some((o) => o.value === nome)) $("escolha").insertAdjacentHTML("beforeend", `<option value="${esc(nome)}">${esc(nome)}</option>`);
       $("escolha").value = nome; $("c-slug").value = nome; slugManual = true;
       $("b-deletar").hidden = false; $("b-refazer").hidden = false;

@@ -1,7 +1,7 @@
 ---
 titulo: Nordestern
 data: 2026-12-18
-criada: 2026-12-18T19:42:11Z
+criada: 2026-12-18T19:15:37Z
 descricao: Do clássico de Lima Barreto aos documentários recentes, o cangaço visto pelo cinema brasileiro em várias formas.
 pedido: filmes sobre cangaço, no que os gringos chamam de Nordestern, uma brincadeira com o western estadunidense
 filmes:
