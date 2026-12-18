@@ -2,7 +2,8 @@
 (() => {
   "use strict";
   window.brfilmsApp = true;   // comum.js: aqui há o Atualizar e o filtro Sem pôster
-  const $ = (s) => document.querySelector(s);
+  // elemento que a página não tem (ex.: filtros, na página de uma coleção) vira um <div> solto: o código segue sem erro
+  const $ = (s) => document.querySelector(s) || document.createElement("div");
   const REPO = "hrafael2023/brfilms";
   const ARQ_MANUAIS = "data/posteres-manuais.json";
   const CHAVE_TOKEN = "brfilms-gh-token";
@@ -10,6 +11,7 @@
   const POR_PAGINA = 150;
   const CATALOGO = document.documentElement.classList.contains("pg-catalogo");
   const NUMEROS = document.documentElement.classList.contains("pg-numeros");
+  const COLECAO = document.documentElement.classList.contains("pg-colecoes");   // página de uma coleção: só a ficha
 
   const norm = (s) => (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -81,6 +83,7 @@
       }
       if (CATALOGO && estado.q) aplicar(true);
     });
+    if (COLECAO) return abrirDoHash();   // a página já vem pronta (scripts/colecoes.py)
     { const pg = CATALOGO ? "catalogo" : NUMEROS ? "numeros" : "home";
       document.querySelectorAll(`.menu [data-pg="${pg}"], .menu-movel [data-pg="${pg}"]`).forEach((a) => a.setAttribute("aria-current", "page")); }
     document.title = CATALOGO ? "Catálogo · brfilms" : NUMEROS ? "Números · brfilms" : "brfilms · Filmografia Brasileira";
@@ -608,7 +611,11 @@
   }
   document.addEventListener("click", (e) => {
     const b = e.target.closest(".grade .filme");
-    if (!b) return;
+    if (!b || !porId.has(b.dataset.id)) return;
+    if (b.tagName === "A") {   // coleção: o cartão é link para a página do filme; o clique simples abre a ficha
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button) return;
+      e.preventDefault();
+    }
     const grade = b.closest(".grade");
     contexto = grade.id === "grade" && CATALOGO ? null : [...grade.querySelectorAll(".filme")].map((x) => x.dataset.id);
     abrirFicha(porId.get(b.dataset.id));

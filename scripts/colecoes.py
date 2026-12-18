@@ -82,9 +82,13 @@ def gerar(base_html, poster_de, filmes):
     css = re.search(r'assets/estilo\.css\?v=\d+', base_html).group(0)
     comum = re.search(r'assets/comum\.js\?v=\d+', base_html).group(0)
     gaveta = re.search(r'<dialog class="gaveta" id="ajustes".*?</dialog>', base_html, re.S).group(0)
+    # página de uma coleção: as mesmas janelas da home (ficha, editor de pôster, Plex) e o app.js,
+    # para o clique num filme abrir a ficha com Anterior/Próximo entre os filmes da coleção
+    dialogos = re.search(r'<dialog class="gaveta" id="ajustes".*</dialog>', base_html, re.S).group(0)
+    app = re.search(r'assets/app\.js\?v=\d+', base_html).group(0)
     tema = re.search(r'<script>\(function\(\)\{try\{if\(localStorage\.getItem\("brfilms-tema"\).*?</script>', base_html).group(0)
 
-    def pagina(base, titulo, desc, url, og, corpo):
+    def pagina(base, titulo, desc, url, og, corpo, ficha=False):
         return f"""<!doctype html>
 <!-- gerado por scripts/colecoes.py (paginas.py): não edite aqui -->
 <html lang="pt-BR" class="pg-colecoes">
@@ -119,8 +123,8 @@ def gerar(base_html, poster_de, filmes):
 <main class="wrap">
 {corpo}
 </main>
-{gaveta}
-<script src="{comum}"></script>
+{dialogos if ficha else gaveta}
+<script src="{comum}"></script>{f'{chr(10)}<script src="{app}"></script>' if ficha else ''}
 </body>
 </html>
 """
@@ -165,7 +169,7 @@ def gerar(base_html, poster_de, filmes):
                 (f"{minutos / 60:.0f}".replace(".", ",") if minutos >= 60 else f"{minutos:.0f} min", "Horas" if minutos >= 60 else "Duração", "de cinema, somando todos")]
         numeros = "".join(f'<div class="num"><b>{e(a)}</b><span>{e(b)}</span><small>{e(c)}</small></div>' for a, b, c in nums)
         cartoes = "".join(f"""
-    <a class="filme" href="filme/{e(f['id'])}/">
+    <a class="filme" href="filme/{e(f['id'])}/" data-id="{e(f['id'])}">
       {img(f['id'])}
       <span class="filme-t">{e(f['t'])}</span>
       <span class="filme-m">{e(' · '.join(str(x) for x in [f.get('a'), ', '.join((f.get('d') or [])[:2])] if x))}</span>
@@ -185,7 +189,7 @@ def gerar(base_html, poster_de, filmes):
   </section>"""
         _, og = poster_de(capa)
         gravar(RAIZ / "colecoes" / meta["slug"] / "index.html",
-               pagina("../../", f"{titulo} · Coleções · brfilms", desc, f"{SITE}colecoes/{meta['slug']}/", og, corpo))
+               pagina("../../", f"{titulo} · Coleções · brfilms", desc, f"{SITE}colecoes/{meta['slug']}/", og, corpo, ficha=True))
 
     # ---------- lista de coleções
     cards = []
