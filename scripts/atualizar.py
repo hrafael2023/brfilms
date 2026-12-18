@@ -647,4 +647,5 @@ if __name__ == "__main__":
     paginas.gerar()
     r = main()
     paginas.gerar_filmes()   # página de cada filme (filme/<id>/), com os dados novos
+    paginas.gerar_colecoes()   # coleções (colecoes/): pôsteres e números atualizados
     sys.exit(r)

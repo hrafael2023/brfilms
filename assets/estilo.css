@@ -647,3 +647,29 @@ main.wrap { padding-bottom: calc(clamp(48px, 6vw, 80px) + env(safe-area-inset-bo
 @media (max-width: 640px) {
   .busca-grande input::placeholder { color: transparent; opacity: 0; }
 }
+
+/* ---------- coleções (colecoes/) ---------- */
+a.filme { color: inherit; text-decoration: none; }
+.colecoes { list-style: none; margin: 0 0 48px; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--line); border-left: 1px solid var(--line); }
+.colecao { display: flex; flex-direction: column; height: 100%; color: inherit; text-decoration: none; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--paper); }
+.colecao-capa { position: relative; display: block; padding: 28px 28px 24px; background: var(--tile); overflow: hidden; }
+.colecao-capa > .poster { width: 46%; position: relative; z-index: 3; }
+.colecao-pilha { position: absolute; top: 28px; bottom: 24px; right: 28px; width: 47%; display: block; }
+.colecao-pilha .poster { position: absolute; width: 78%; box-shadow: 0 4px 12px rgba(20,30,25,.18); }
+.colecao-pilha .poster:nth-child(1) { left: -2%; top: 4%; z-index: 2; }
+.colecao-pilha .poster:nth-child(2) { left: 11%; top: 8%; z-index: 1; filter: brightness(.96); }
+.colecao-pilha .poster:nth-child(3) { left: 24%; top: 12%; z-index: 0; filter: brightness(.92); }
+.colecao:hover .colecao-capa > .poster { transform: translateY(-2px); box-shadow: 0 10px 24px var(--sombra); }
+.colecao-info { display: grid; gap: 4px; padding: 18px 22px 22px; }
+.colecao-titulo { font-size: 22px; font-weight: 700; letter-spacing: -.02em; line-height: 1.15; }
+.colecao-n { font-size: 12px; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.colecao-desc { margin-top: 6px; font-size: 15px; color: var(--ink-2); line-height: 1.45; }
+.colecao:hover .colecao-titulo { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+@media (max-width: 900px) { .colecoes { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .colecoes { grid-template-columns: 1fr; } }
+.pg-colecoes .capa:has(+ .numeros) { margin-bottom: 0; }
+.pg-colecoes .capa + .numeros { border-top: 0; }
+.texto-colecao { max-width: 68ch; margin: 0 0 36px; font-size: 17px; line-height: 1.6; color: var(--ink-2); }
+.texto-colecao p { margin: 0 0 14px; }
+.texto-colecao a { color: inherit; text-underline-offset: 3px; }
+.grade-colecao { margin-bottom: 48px; }

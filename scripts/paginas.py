@@ -215,6 +215,13 @@ def gerar_filmes():
     return mudou
 
 
+def gerar_colecoes():
+    import colecoes
+    auto, manuais = _ler("posteres.json", {}), _ler("posteres-manuais.json", {})
+    return colecoes.gerar((RAIZ / "index.html").read_text(), lambda fid: _poster(fid, auto, manuais), _ler("filmes.json", []))
+
+
 if __name__ == "__main__":
     print("páginas atualizadas" if gerar() else "páginas já estavam em dia")
     print(f"páginas de filme: {gerar_filmes()} gravadas/removidas")
+    print(f"páginas de coleções: {gerar_colecoes()} gravadas/removidas")
