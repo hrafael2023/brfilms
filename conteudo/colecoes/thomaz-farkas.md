@@ -1,6 +1,7 @@
 ---
 titulo: Caravana Farkas
 data: 2026-12-18
+criada: 2026-12-18T17:28:21Z
 descricao: Os documentários que o fotógrafo Thomaz Farkas produziu ou dirigiu, da Caravana Farkas aos filmes sobre música.
 capa: feira-da-banana-1973
 pedido: filmes que Thomaz Farkas produziu ou dirigiu

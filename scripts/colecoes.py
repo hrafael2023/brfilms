@@ -65,7 +65,8 @@ def carregar():
     if not PASTA_MD.exists():
         return []
     cols = [ler_md(a) for a in sorted(PASTA_MD.glob("*.md"))]
-    cols.sort(key=lambda c: (c[0].get("data", ""), c[0]["slug"]), reverse=True)
+    # mais recente primeiro: pela data e, no mesmo dia, pela hora em que foi criada (criada:, gravada pelo /admin/)
+    cols.sort(key=lambda c: (c[0].get("data", ""), c[0].get("criada", ""), c[0]["slug"]), reverse=True)
     return cols
 
 

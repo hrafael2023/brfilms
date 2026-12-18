@@ -1,6 +1,7 @@
 ---
 titulo: Bossa Nova na tela
 data: 2026-12-18
+criada: 2026-12-18T19:07:55Z
 descricao: Ficções e documentários sobre a bossa nova e seus artistas, de Tom Jobim e Vinicius a João Gilberto.
 capa: vinicius-2005
 pedido: filmes sobre bossa nova e seus artistas (Tom Jobim, Vinicius, Baden Powell, etc)

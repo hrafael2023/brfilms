@@ -43,6 +43,7 @@
   // ---------- catálogo (os mesmos arquivos do site)
   const FILMES = new Map();   // id -> filme
   let resultados = [], selecionados = new Set(), capa = null, aba = "res", slugManual = false;
+  let criada = null;   // hora em que a coleção foi publicada pela primeira vez: desempata a ordem das do mesmo dia
 
   function poster(f, auto, manuais) {   // mesma regra do poster() do app.js
     const m = manuais[f.id];
@@ -251,7 +252,7 @@
   }
   $("escolha").onchange = async () => {
     const nome = $("escolha").value;
-    selecionados = new Set(); resultados = []; capa = null; slugManual = false;
+    selecionados = new Set(); resultados = []; capa = null; slugManual = false; criada = null;
     ["c-titulo", "c-slug", "c-descricao", "c-texto", "c-capa", "pedido"].forEach((i) => ($(i).value = ""));
     $("c-data").value = hoje(); $("criterios").innerHTML = ""; status($("st-ia"), ""); status($("st-textos"), "");
     if (nome) {
@@ -262,7 +263,7 @@
         selecionados = new Set(ids.filter((i) => FILMES.has(i))); resultados = ordenar(selecionados);
         $("c-titulo").value = meta.titulo || ""; $("c-slug").value = nome; slugManual = true;
         $("c-descricao").value = meta.descricao || ""; $("c-texto").value = corpo; $("c-data").value = meta.data || hoje();
-        $("pedido").value = meta.pedido || "";
+        $("pedido").value = meta.pedido || ""; criada = meta.criada || null;
         capa = meta.capa && FILMES.has(meta.capa) ? meta.capa : null; mostraCapa();
         if (fora.length) status($("st-ia"), `${fora.length} filme(s) desta coleção não estão mais no catálogo e vão sair ao publicar: ${esc(fora.join(", "))}.`, "erro");
       } catch (e) { status($("st-ia"), e.message, "erro"); }
@@ -280,7 +281,8 @@
     if (!titulo) return status($("st-salvar"), "Dê um título à coleção.", "erro");
     if (!ids.length) return status($("st-salvar"), "Selecione pelo menos um filme.", "erro");
     const limpa = (t) => String(t || "").replace(/\s+/g, " ").trim();
-    const linhas = ["---", `titulo: ${limpa(titulo)}`, `data: ${$("c-data").value || hoje()}`];
+    const linhas = ["---", `titulo: ${limpa(titulo)}`, `data: ${$("c-data").value || hoje()}`,
+      `criada: ${($("escolha").value === nome && criada) || new Date().toISOString().slice(0, 19) + "Z"}`];
     if (limpa($("c-descricao").value)) linhas.push(`descricao: ${limpa($("c-descricao").value)}`);
     if (capa && FILMES.has(capa)) linhas.push(`capa: ${capa}`);
     if (limpa($("pedido").value)) linhas.push(`pedido: ${limpa($("pedido").value)}`);
