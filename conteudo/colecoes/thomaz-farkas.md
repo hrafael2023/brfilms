@@ -11,7 +11,7 @@ filmes:
   - viramundo-1965
   - a-mao-do-homem-1969
   - beste-1969
-  - rastejador-s-m-1969
+  - rastejador-substantivo-masculino-1969
   - vitalino-lampiao-1969
   - a-cantoria-1970
   - a-morte-do-boi-1970
