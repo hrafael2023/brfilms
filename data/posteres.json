@@ -2935,11 +2935,11 @@
  "a-princesa-xuxa-e-os-trapalhoes-1989": {
   "cartaz": 1,
   "conf": 1.0,
-  "fonte": "tmdb",
+  "fonte": "imdb",
   "imdb": "tt0121654",
   "tit": "A Princesa Xuxa e os Trapalhões",
   "tmdb": 123571,
-  "u": "https://image.tmdb.org/t/p/w342/bvW79AumK2Y8Kom68pDp9yrzGgj.jpg",
+  "u": "https://m.media-amazon.com/images/M/MV5BMWI4ZTcxY2ItZjQ1ZC00YTJiLWJkODYtMzNjMzAwYjZlZjBhXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 1989
  },
  "a-procura-de-martina-2024": {
@@ -4267,12 +4267,13 @@
  },
  "ali-baba-e-os-40-ladroes-1972": {
   "conf": 0.91,
-  "fonte": "tmdb",
+  "fonte": "imdb",
   "imdb": "tt0139008",
   "tit": "Ali Babá e os Quarenta Ladrões",
   "tmdb": 143558,
-  "u": "https://image.tmdb.org/t/p/w342/eBXjgfiIcj3kf1dPrJQKVqezgA9.jpg",
-  "y": 1972
+  "u": "https://m.media-amazon.com/images/M/MV5BNDUzMDc2YTktMjA4OS00OTA1LWExZjEtMjZmMmJiMTg5OWU2XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "y": 1972,
+  "cartaz": 1
  },
  "alice-1984": {
   "fonte": "makingoff",
@@ -10357,12 +10358,13 @@
  },
  "cinderelo-trapalhao-1979": {
   "conf": 0.99,
-  "fonte": "tmdb",
+  "fonte": "imdb",
   "imdb": "tt0139119",
   "tit": "O Cinderelo Trapalhão",
   "tmdb": 172497,
-  "u": "https://image.tmdb.org/t/p/w342/esBjbc3jupr8XAOsoNajuduXsZH.jpg",
-  "y": 1979
+  "u": "https://m.media-amazon.com/images/M/MV5BYTM5ZDczMTItOThiOC00ZTZlLWE0ZGMtYTg3N2JiMzc2ZDYxXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "y": 1979,
+  "cartaz": 1
  },
  "cine-holliudy-2-a-chibata-sideral-2019": {
   "conf": 1.0,
@@ -13194,8 +13196,9 @@
   "imdb": "tt0256728",
   "tit": "Dois na Lona",
   "tmdb": 190204,
-  "u": "https://image.tmdb.org/t/p/w342/ToDWfXuMGItU0axR4HsmSUhxFW.jpg",
-  "y": 1968
+  "u": "https://image.tmdb.org/t/p/w342/ghUvFCnbGmFdBz2antoB4eg2jTj.jpg",
+  "y": 1968,
+  "cartaz": 1
  },
  "dois-nove-cinco-ponto-cinco-1981": {
   "fonte": "makingoff",
@@ -25266,12 +25269,13 @@
  },
  "o-casamento-dos-trapalhoes-1988": {
   "conf": 1.0,
-  "fonte": "tmdb",
+  "fonte": "imdb",
   "imdb": "tt0139102",
   "tit": "O Casamento dos Trapalhões",
   "tmdb": 88697,
-  "u": "https://image.tmdb.org/t/p/w342/5X0ew3mj4u7Tg5raMVdKRPCY26f.jpg",
-  "y": 1988
+  "u": "https://m.media-amazon.com/images/M/MV5BMjQ3ODMzZWMtMWUxNC00NDNkLTg0NGEtYjI5NGU2Y2VkY2QzXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "y": 1988,
+  "cartaz": 1
  },
  "o-caso-do-homem-errado-2017": {
   "conf": 1.0,
@@ -26819,12 +26823,13 @@
  },
  "o-incrivel-monstro-trapalhao-1981": {
   "conf": 0.85,
-  "fonte": "tmdb",
+  "fonte": "imdb",
   "imdb": "tt0241567",
   "tit": "O Incrível Monstro Trapalhão",
   "tmdb": 143535,
-  "u": "https://image.tmdb.org/t/p/w342/27uW1TAjsVYwqA4BQxXal4LRY31.jpg",
-  "y": 1980
+  "u": "https://m.media-amazon.com/images/M/MV5BODZiZGExZTUtNTk0NS00ZDBjLThhY2YtNWU2Yzk4NmY0NTFlXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "y": 1980,
+  "cartaz": 1
  },
  "o-indio-cor-de-rosa-contra-a-fera-invisivel-a-peleja-de-noel-nutels-20": {
   "conf": 0.89,
@@ -27318,8 +27323,9 @@
   "imdb": "tt0139467",
   "tit": "O Mistério de Robin Hood",
   "tmdb": 146541,
-  "u": "https://image.tmdb.org/t/p/w342/ogKzFQbPGYeqJsOTprJN5BjE410.jpg",
-  "y": 1990
+  "u": "https://image.tmdb.org/t/p/w342/uc4pjBZk3IUuVZwCjQH7gwPyfoA.jpg",
+  "y": 1990,
+  "cartaz": 1
  },
  "o-misterio-do-samba-2008": {
   "conf": 1.0,
@@ -28700,8 +28706,9 @@
   "imdb": "tt0086469",
   "tit": "O Trapalhão na Arca de Noé",
   "tmdb": 274847,
-  "u": "https://image.tmdb.org/t/p/w342/q7moGRvzo2TIHPVpSTvPYtIDpBE.jpg",
-  "y": 1983
+  "u": "https://image.tmdb.org/t/p/w342/2iTCBIpdgAlLxVycmyZ5ZTafxeT.jpg",
+  "y": 1983,
+  "cartaz": 1
  },
  "o-trapalhao-na-ilha-do-tesouro-1974": {
   "conf": 0.85,
@@ -29989,12 +29996,13 @@
  },
  "os-saltimbancos-trapalhoes-1981": {
   "conf": 1.0,
-  "fonte": "tmdb",
+  "fonte": "imdb",
   "imdb": "tt0138073",
   "tit": "Os Saltimbancos Trapalhões",
   "tmdb": 88730,
-  "u": "https://image.tmdb.org/t/p/w342/bJdSknYRayF1YMHJM0sSwyR828e.jpg",
-  "y": 1981
+  "u": "https://m.media-amazon.com/images/M/MV5BY2JjOGQzOTAtNjMxMC00ZjBhLWExYjAtYjUwZGMxODA5YzVlXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "y": 1981,
+  "cartaz": 1
  },
  "os-senhores-da-terra-1970": {
   "cartaz": 1,
@@ -30036,12 +30044,13 @@
  },
  "os-trapalhoes-e-a-arvore-da-juventude-1991": {
   "conf": 1.0,
-  "fonte": "tmdb",
+  "fonte": "imdb",
   "imdb": "tt0207166",
   "tit": "Os Trapalhões e a Árvore da Juventude",
   "tmdb": 133012,
-  "u": "https://image.tmdb.org/t/p/w342/sMiVQDo5yHQI2zFro7I8tjOsUib.jpg",
-  "y": 1991
+  "u": "https://m.media-amazon.com/images/M/MV5BOTlkOGNjZDEtMDZlZC00ZWNjLWJjODUtMWMzZDAyYTI0NjRhXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "y": 1991,
+  "cartaz": 1
  },
  "os-trapalhoes-e-o-rei-do-futebol-1986": {
   "conf": 1.0,
@@ -30049,8 +30058,9 @@
   "imdb": "tt0139658",
   "tit": "Os Trapalhões e o Rei do Futebol",
   "tmdb": 181191,
-  "u": "https://image.tmdb.org/t/p/w342/8y9RIjN8a9UGnvzBUVGD3QGTDp9.jpg",
-  "y": 1986
+  "u": "https://image.tmdb.org/t/p/w342/sNL74z8rB0ckOkIxZ1pDVNlwZsF.jpg",
+  "y": 1986,
+  "cartaz": 1
  },
  "os-trapalhoes-na-guerra-dos-planetas-1978": {
   "cartaz": 1,
@@ -30078,8 +30088,9 @@
   "imdb": "tt0139661",
   "tit": "Os Trapalhões no Rabo do Cometa",
   "tmdb": 146536,
-  "u": "https://image.tmdb.org/t/p/w342/A46S9MkkalPQkcHecb6rhp0eQ8k.jpg",
-  "y": 1986
+  "u": "https://image.tmdb.org/t/p/w342/2DGNbWQKpTwbugIOIRuMiMG1Gmv.jpg",
+  "y": 1986,
+  "cartaz": 1
  },
  "os-trapalhoes-no-reino-da-fantasia-1985": {
   "conf": 1.0,
@@ -30100,12 +30111,13 @@
  },
  "os-tres-mosqueteiros-trapalhoes-1980": {
   "conf": 1.0,
-  "fonte": "tmdb",
+  "fonte": "imdb",
   "imdb": "tt0081653",
   "tit": "Os Três Mosqueteiros Trapalhões",
   "tmdb": 172501,
-  "u": "https://image.tmdb.org/t/p/w342/qQ6Im3UXGRgqPDJzQ8Lfu6Sw2T6.jpg",
-  "y": 1980
+  "u": "https://m.media-amazon.com/images/M/MV5BMzgwMjAxNGUtNmRjMC00MTdjLWI1OGYtMzJiMmQ0YzVkZGYzXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "y": 1980,
+  "cartaz": 1
  },
  "os-trombadinhas-1979": {
   "cartaz": 1,
@@ -33859,12 +33871,13 @@
  },
  "robin-hood-o-trapalhao-da-floresta-1973": {
   "conf": 0.85,
-  "fonte": "tmdb",
+  "fonte": "imdb",
   "imdb": "tt0236689",
   "tit": "Robin Hood, O Trapalhão da Floresta",
   "tmdb": 407528,
-  "u": "https://image.tmdb.org/t/p/w342/vEBAsVSEsD8TOU14woZyqe4rtKU.jpg",
-  "y": 1974
+  "u": "https://m.media-amazon.com/images/M/MV5BN2ViZTcxZjQtMDFiMS00NWY3LThkZjktOTA1ZTFmMmRiNDlkXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "y": 1974,
+  "cartaz": 1
  },
  "rocha-que-voa-2002": {
   "conf": 1.0,
@@ -35537,12 +35550,13 @@
  },
  "simbad-o-marujo-trapalhao-1975": {
   "conf": 0.85,
-  "fonte": "tmdb",
+  "fonte": "imdb",
   "imdb": "tt0139614",
   "tit": "Simbad, O Marujo Trapalhão",
   "tmdb": 409232,
-  "u": "https://image.tmdb.org/t/p/w342/mTr4mRV7eNVtMjWC0FMs1NEY6cK.jpg",
-  "y": 1976
+  "u": "https://m.media-amazon.com/images/M/MV5BYjA5NjhiZDgtY2YxMi00OTk5LTkwZDAtYmMwODZmNDI1NjY4XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "y": 1976,
+  "cartaz": 1
  },
  "simonal-ninguem-sabe-o-duro-que-dei-2009": {
   "conf": 1.0,
