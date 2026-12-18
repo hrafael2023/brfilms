@@ -1,8 +1,8 @@
 ---
-titulo: Thomaz Farkas
+titulo: Caravana Farkas
 data: 2026-12-18
 descricao: Os documentários que o fotógrafo Thomaz Farkas produziu ou dirigiu, da Caravana Farkas aos filmes sobre música.
-capa: memoria-do-cangaco-1964
+capa: feira-da-banana-1973
 pedido: filmes que Thomaz Farkas produziu ou dirigiu
 filmes:
   - memoria-do-cangaco-1964
@@ -26,7 +26,6 @@ filmes:
   - vaquejada-1970
   - visao-de-juazeiro-1970
   - viva-cariri-1970
-  - na-boca-da-noite-1971
   - paraiso-juarez-1971
   - de-raizes-e-rezas-entre-outros-1972
   - padre-cicero-o-patriarca-de-juazeiro-1972
@@ -38,7 +37,6 @@ filmes:
   - um-a-um-1976
   - a-cuica-1978
   - o-berimbau-1978
-  - coronel-delmiro-gouveia-1979
   - andiamo-inmerica-1980
   - todomundo-1980
   - hermeto-campeao-1981
