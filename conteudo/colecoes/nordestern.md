@@ -36,6 +36,6 @@ filmes:
   - a-luneta-do-tempo-2014
   - feminino-cangaco-2016
 ---
-Os críticos apelidaram de *Nordestern* o filme de cangaço, numa brincadeira com o western estadunidense. Esta coleção reúne 31 títulos que vão de **O Cangaceiro** (1953), de Lima Barreto, produzido pela Vera Cruz, aos ciclos de aventura e vingança dirigidos por Carlos Coimbra, como **Lampião, O Rei do Cangaço** e **Corisco, O Diabo Loiro**, passando pelas comédias de Mazzaropi e dos Trapalhões e por apropriações mais livres, como **Orgia ou o Homem que Deu Cria** e **A Luneta do Tempo**, de Alceu Valença.
+Os críticos apelidaram de *Nordestern* o filme de cangaço, numa brincadeira com o western estadunidense. Esta coleção reúne 30 títulos que vão de **O Cangaceiro** (1953), de Lima Barreto, produzido pela Vera Cruz, aos ciclos de aventura e vingança dirigidos por Carlos Coimbra, como **Lampião, O Rei do Cangaço** e **Corisco, O Diabo Loiro**, passando pelas comédias de Mazzaropi e dos Trapalhões e por apropriações mais livres, como **Orgia ou o Homem que Deu Cria** e **A Luneta do Tempo**, de Alceu Valença.
 
 Ao lado da ficção, o acervo traz documentários que revisitam a memória do cangaço: **Memória do Cangaço**, com as imagens filmadas por Benjamin Abrahão, história recriada depois em **Baile Perfumado**; os retratos das mulheres do bando em **A Mulher no Cangaço**, **A Musa do Cangaço** e **Feminino Cangaço**; e **Os Últimos Cangaceiros**, sobre Moreno e Durvinha, que esconderam sua identidade por mais de 50 anos.
