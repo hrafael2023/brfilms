@@ -2685,6 +2685,26 @@
   "v": 2,
   "y": 2006
  },
+ "a-cidade-de-salvador-1981": {
+  "gen": [
+   "Documentário"
+  ],
+  "imdb": "tt13462312",
+  "mon": [
+   "Rogério Sganzerla"
+  ],
+  "prod": [
+   "Fundação Cultural do Estado da Bahia"
+  ],
+  "rot": [
+   "Rogério Sganzerla"
+  ],
+  "tit": "A Cidade do Salvador (Petróleo Jorrou na Bahia)",
+  "tmdb": 327943,
+  "to": "A Cidade do Salvador (Petróleo Jorrou na Bahia)",
+  "v": 2,
+  "y": 1981
+ },
  "a-cidade-do-futuro-2016": {
   "elenco": [
    [
@@ -3875,6 +3895,13 @@
   "v": 2,
   "wd": "Q9557019",
   "y": 2009
+ },
+ "a-escola-nova-1975": {
+  "tit": "A escola nova",
+  "tmdb": 897875,
+  "to": "A escola nova",
+  "v": 2,
+  "y": 1975
  },
  "a-espera-de-liz-2022": {
   "elenco": [
@@ -11524,6 +11551,9 @@
   "wd": "Q48877040",
   "y": 2024
  },
+ "a-palavra-arete-1982": {
+  "v": 2
+ },
  "a-pantera-nua-1979": {
   "elenco": [
    [
@@ -13155,6 +13185,56 @@
   "v": 2,
   "y": 1978
  },
+ "a-sede-do-peixe-milton-nascimento-1997": {
+  "elenco": [
+   [
+    "Milton Nascimento",
+    "Self"
+   ],
+   [
+    "Lô Borges",
+    "Self"
+   ],
+   [
+    "Beto Guedes",
+    "Self"
+   ],
+   [
+    "Fernando Brant",
+    "Self"
+   ],
+   [
+    "Samuel Rosa",
+    "Self"
+   ],
+   [
+    "Henrique Portugal",
+    "Self"
+   ]
+  ],
+  "gen": [
+   "Documentário",
+   "Música"
+  ],
+  "imdb": "tt0420780",
+  "mon": [
+   "Sérgio Mekler",
+   "Quito Ribeiro"
+  ],
+  "prod": [
+   "Conspiração Filmes"
+  ],
+  "rot": [
+   "Ana Luiza Martins Costa",
+   "Pedro Só"
+  ],
+  "sin": "Em 1997, o compositor mineiro Milton Nascimento juntou amigos e parceiros de carreira em uma relíquia cultural, retratando momentos inesquecíveis, muitas vezes descontraídos, na carreira de um dos maiores ícones da Música Popular Brasileira.",
+  "tit": "Milton Nascimento - A Sede do Peixe",
+  "tmdb": 147085,
+  "to": "Milton Nascimento - A Sede do Peixe",
+  "v": 2,
+  "y": 1997
+ },
  "a-segunda-besta-1977": {
   "imdb": "tt14051724",
   "tit": "A Segunda Besta",
@@ -13212,6 +13292,49 @@
   "to": "A Seita",
   "v": 2,
   "y": 2015
+ },
+ "a-semana-de-arte-moderna-1972": {
+  "elenco": [
+   [
+    "Caetano Veloso",
+    "himself"
+   ],
+   [
+    "Gilberto Gil",
+    "himself"
+   ],
+   [
+    "José Celso Martinez Corrêa",
+    "himself"
+   ],
+   [
+    "Joaquim Pedro de Andrade",
+    "himself"
+   ],
+   [
+    "Cid Moreira",
+    "narrador"
+   ],
+   [
+    "Antonio Candido",
+    "himself"
+   ]
+  ],
+  "fot": [
+   "João Carlos Horta"
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "rot": [
+   "Zuenir Ventura"
+  ],
+  "sin": "O filme reflete sobre as obras de Mário de Andrade e de Oswald de Andrade, bem como o impacto do Modernismo na cultura brasileira 50 anos depois da histórica semana ocorrida em São Paulo em fevereiro de 1922. É o Modernismo através de depoimentos de Antonio Candido, José Celso Martinez Corrêa, Joaquim Pedro de Andrade, Gilberto Gil, Caetano Veloso, Grande Otelo e Waly Salomão. Eles atualizam o impacto simbólico da Semana de 1922, cuja proposta cultural de ruptura com os padrões dominantes na cultura brasileira inspirou movimentos como o Tropicalismo, em 1967. Com uma cena de Auto de Vitória (1966, segundo filme dirigido por Geraldo Sarno), do demônio a espreitar a paisagem paulistana, Semana de Arte Moderna utiliza imagens de São Paulo em diferentes épocas, compondo um mosaico audiovisual da Pauliceia Desvairada de Mário de Andrade.",
+  "tit": "Semana de Arte Moderna",
+  "tmdb": 1139498,
+  "to": "Semana de Arte Moderna",
+  "v": 2,
+  "y": 1972
  },
  "a-senhora-que-morreu-no-trailer-2020": {
   "elenco": [
@@ -13486,6 +13609,55 @@
   "v": 2,
   "wd": "Q96099759",
   "y": 2018
+ },
+ "a-sombra-dos-abutres-1998": {
+  "elenco": [
+   [
+    "Vítor Norte",
+    "Daniel"
+   ],
+   [
+    "Diogo Infante",
+    "Zé"
+   ],
+   [
+    "José Eduardo",
+    "António"
+   ],
+   [
+    "José Wallenstein",
+    "political policeman"
+   ],
+   [
+    "Fátima Belo",
+    "Helena"
+   ],
+   [
+    "Raquel Maria",
+    "Maria"
+   ]
+  ],
+  "fot": [
+   "Acácio de Almeida"
+  ],
+  "gen": [
+   "Drama"
+  ],
+  "imdb": "tt0120159",
+  "prod": [
+   "Inforfilmes",
+   "Instituto Português da Arte Cinematográfica e Audiovisual",
+   "RTP"
+  ],
+  "rot": [
+   "Leonel Vieira"
+  ],
+  "tit": "A Sombra dos Abutres",
+  "tmdb": 216422,
+  "to": "A Sombra dos Abutres",
+  "v": 2,
+  "wd": "Q17168998",
+  "y": 1998
  },
  "a-sua-imagem-na-minha-caixa-de-correio-2024": {
   "elenco": [
@@ -16738,6 +16910,49 @@
   "v": 2,
   "y": 2024
  },
+ "aguas-da-cidade-2017": {
+  "elenco": [
+   [
+    "Dira Paes",
+    "Self"
+   ],
+   [
+    "Gaby Amarantos",
+    "Self"
+   ],
+   [
+    "Jorge Bodanzky",
+    "Self"
+   ],
+   [
+    "Edna de Cássia",
+    "Self"
+   ]
+  ],
+  "fot": [
+   "Jorge Maia",
+   "Fabio Bardella"
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "imdb": "tt13415520",
+  "mon": [
+   "Luiz Guimarães de Castro"
+  ],
+  "prod": [
+   "HL Filmes"
+  ],
+  "rot": [
+   "Orlando Senna"
+  ],
+  "sin": "Um alerta sobre a questão da falta de água no planeta e sobre a cobiça internacional pela Amazônia, o maior reservatório de água doce do planeta. Além de concentrar 20% da água potável do mundo, a Amazônia é a região com maior possibilidade de manter seus mananciais nas próximas décadas, graças à umidade de sua floresta.",
+  "tit": "Idade da Água",
+  "tmdb": 728000,
+  "to": "Idade da Água",
+  "v": 2,
+  "y": 2018
+ },
  "aguas-que-me-tocam-2022": {
   "fot": [
    "Leandro Marques"
@@ -17276,6 +17491,54 @@
   "to": "Ajude Os Menor",
   "v": 2,
   "y": 2025
+ },
+ "ajuricaba-1977": {
+  "elenco": [
+   [
+    "Rinaldo Gines",
+    ""
+   ],
+   [
+    "Paulo Villaça",
+    ""
+   ],
+   [
+    "Nildo Parente",
+    ""
+   ],
+   [
+    "Emmanuel Cavalcanti",
+    ""
+   ],
+   [
+    "Sura Berditchevsky",
+    ""
+   ],
+   [
+    "Fregolente",
+    ""
+   ]
+  ],
+  "fot": [
+   "Edson Santos"
+  ],
+  "imdb": "tt0296495",
+  "mon": [
+   "Carlos Brajsblat"
+  ],
+  "mus": [
+   "Airton Barbosa"
+  ],
+  "rot": [
+   "Oswaldo Caldeira",
+   "Almir Muniz"
+  ],
+  "tit": "Ajuricaba, o Rebelde da Amazônia",
+  "tmdb": 243475,
+  "to": "Ajuricaba, o Rebelde da Amazônia",
+  "v": 2,
+  "wd": "Q2605250",
+  "y": 1977
  },
  "albatroz-2019": {
   "elenco": [
@@ -18838,6 +19101,23 @@
   "wd": "Q9609708",
   "y": 1973
  },
+ "amapo-2008": {
+  "fot": [
+   "Pedro Marques"
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "rot": [
+   "Claudia Priscilla",
+   "Kiko Goifman"
+  ],
+  "tit": "Amapô",
+  "tmdb": 543327,
+  "to": "Amapô",
+  "v": 2,
+  "y": 2008
+ },
  "amarela-2024": {
   "elenco": [
    [
@@ -19287,6 +19567,15 @@
   "to": "Amizade",
   "v": 2,
   "y": 2023
+ },
+ "amolador-2008": {
+  "imdb": "tt2243100",
+  "sin": "O que aconteceu nos dez minutos que antecederam ao registro da celebre fotografia feita por Marc Ferrez nas ruas do Rio de Janeiro em 1895.",
+  "tit": "Amolador",
+  "tmdb": 688556,
+  "to": "Amolador",
+  "v": 2,
+  "y": 2008
  },
  "amor-1994": {
   "elenco": [
@@ -20680,6 +20969,13 @@
   "v": 2,
   "y": 1973
  },
+ "anciao-versus-sociedade-1983": {
+  "tit": "Ancião versus Sociedade",
+  "tmdb": 901458,
+  "to": "Ancião versus Sociedade",
+  "v": 2,
+  "y": 2022
+ },
  "andanca-os-encontros-e-as-memorias-de-beth-2022": {
   "elenco": [
    [
@@ -21074,6 +21370,20 @@
  },
  "animal-indireto-2019": {
   "v": 2
+ },
+ "animando-1983": {
+  "gen": [
+   "Animação"
+  ],
+  "imdb": "tt0298735",
+  "prod": [
+   "ONF | NFB"
+  ],
+  "tit": "Animando",
+  "tmdb": 232228,
+  "to": "Animando",
+  "v": 2,
+  "y": 1987
  },
  "anistia-1981": {
   "elenco": [
@@ -21507,8 +21817,47 @@
   "v": 2,
   "y": 2019
  },
+ "anna-letycia-1979": {
+  "elenco": [
+   [
+    "Anna Letycia",
+    ""
+   ]
+  ],
+  "tit": "Anna Letycia",
+  "tmdb": 985467,
+  "to": "Anna Letycia",
+  "v": 2,
+  "y": 1979
+ },
  "anonimo-2000": {
   "v": 2
+ },
+ "anonimo-e-incomum-com-antonio-manuel-1990": {
+  "elenco": [
+   [
+    "Helena Ignez",
+    ""
+   ],
+   [
+    "Nonato Freire",
+    ""
+   ],
+   [
+    "Antonio Manuel",
+    ""
+   ]
+  ],
+  "gen": [
+   "Drama",
+   "Documentário"
+  ],
+  "sin": "O artista plástico Antonio Manuel apresenta seu trabalho em cenários como seu ateliê na Rua Alice e a Praia Vermelha, no Rio de Janeiro. As obras do artista se alternam com tomadas de telas coloridas, pintadas à época da filmagem, e com cenas dramáticas estreladas por Helena Ignez e Nonatho Freire.",
+  "tit": "Anônimo e incomum",
+  "tmdb": 447261,
+  "to": "Anônimo e incomum",
+  "v": 2,
+  "y": 1990
  },
  "anonimo-i-teresa-1998": {
   "v": 2
@@ -22529,6 +22878,39 @@
   "to": "Apneia",
   "v": 2,
   "y": 2014
+ },
+ "apocalipopotese-guerra-paz-1968": {
+  "elenco": [
+   [
+    "Antonio Manuel",
+    ""
+   ],
+   [
+    "Hélio Oiticica",
+    ""
+   ],
+   [
+    "Lygia Pape",
+    ""
+   ],
+   [
+    "Rogério Duarte",
+    ""
+   ],
+   [
+    "Torquato Neto",
+    ""
+   ]
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "sin": "A experimentação artística no Rio durante a década de 1960 culminou na exposição coletiva Apocalipopótese, no parque Aterro do Flamengo do Rio. Documentado num lindo 16mm pelo poeta marginal Raymundo Amado, a exposição incluiu o Ovos de Lygia Pape (Eggs), caixas de pano a partir das quais uma pessoa fechada surgiu; Urnas quentes de Antonio Manuel, caixas de madeira que os participantes abriram para revelar slogans como \"Down with the Dictatorship\" e \"Power to the People\"; e o poeta Torquato Neto e o crítico Frederico Morais vestiram as capas de Parangolé de Oiticica. A exposição marcou a passagem da década de 1960 para a década de 1970 no trabalho do grupo de artistas em torno de Clark e Oiticica.",
+  "tit": "Apocalipopótese",
+  "tmdb": 473035,
+  "to": "Apocalipopótese",
+  "v": 2,
+  "y": 1969
  },
  "apocalipse-nos-tropicos-2025": {
   "elenco": [
@@ -24213,6 +24595,54 @@
   "wd": "Q7713611",
   "y": 1968
  },
+ "as-armas-e-o-povo-1975": {
+  "elenco": [
+   [
+    "Glauber Rocha",
+    "Himself"
+   ],
+   [
+    "Adelino Gomes",
+    "Narrator"
+   ],
+   [
+    "Fernando Balsinha",
+    "Narrator"
+   ],
+   [
+    "Júlio Isidro",
+    "Narrator"
+   ],
+   [
+    "Mário Soares",
+    "Himself"
+   ],
+   [
+    "Álvaro Cunhal",
+    "Himself"
+   ]
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "imdb": "tt0072657",
+  "mon": [
+   "Monique Rutler"
+  ],
+  "mus": [
+   "José Afonso",
+   "José Mário Branco"
+  ],
+  "prod": [
+   "Sindicato dos Trabalhadores da Produção de Cinema e Televisão"
+  ],
+  "tit": "As Armas e o Povo",
+  "tmdb": 327210,
+  "to": "As Armas e o Povo",
+  "v": 2,
+  "wd": "Q16493818",
+  "y": 1977
+ },
  "as-audaciosas-1975": {
   "v": 2
  },
@@ -24706,6 +25136,15 @@
   "v": 2,
   "wd": "Q9632244",
   "y": 1966
+ },
+ "as-carrancas-do-sao-francisco-1974": {
+  "imdb": "tt14329096",
+  "sin": "O filme é um retrato da vida do homem do médio São Francisco. As carrancas, estranhas figuras mitológicas colocadas na proa dos barcos, têm por função mágica espantar os bichos das águas. Francisco Biquiba Dy Lafuente Guarany, o mais célebre e antigo escultor de carrancas, narra a lenda sobre a origem da arte inspirada nas criações fenícias.",
+  "tit": "As Carrancas do Rio São Francisco",
+  "tmdb": 685610,
+  "to": "As Carrancas do Rio São Francisco",
+  "v": 2,
+  "y": 1981
  },
  "as-cegas-1982": {
   "tit": "As Cegas",
@@ -29108,6 +29547,85 @@
   "v": 2,
   "y": 1982
  },
+ "bar-esperanca-o-ultimo-que-fecha-1983": {
+  "elenco": [
+   [
+    "Marília Pêra",
+    "Anna Moreno"
+   ],
+   [
+    "Hugo Carvana",
+    "Zeca"
+   ],
+   [
+    "Anselmo Vasconcelos",
+    "Walfrido Salvador"
+   ],
+   [
+    "Nelson Dantas",
+    "Ivan Guerra"
+   ],
+   [
+    "Louise Cardoso",
+    "Nina Saraiva"
+   ],
+   [
+    "Luiz Fernando Guimarães",
+    "Tuca Martins"
+   ]
+  ],
+  "fot": [
+   "Edgar Moura"
+  ],
+  "gen": [
+   "Romance",
+   "Comédia"
+  ],
+  "imdb": "tt0085216",
+  "mon": [
+   "Lael Rodrigues"
+  ],
+  "mus": [
+   "Tomas Improta"
+  ],
+  "prod": [
+   "Embrafilme",
+   "Centro de Produção e Comunicação",
+   "Marca Cinematográfica",
+   "Ponto Filmes"
+  ],
+  "rot": [
+   "Hugo Carvana",
+   "Euclydes Marinho",
+   "Martha Alencar",
+   "Denise Bandeira",
+   "Armando Costa"
+  ],
+  "sin": "Os frequentadores de um bar no bairro de Ipanema, RJ, vivem de nostalgia. Dentre eles, estão um jornalista insatisfeito, uma atriz à espera de um papel, um escritor e um artista plástico querendo vender seus quadros.",
+  "tit": "Bar Esperança",
+  "tmdb": 329610,
+  "to": "Bar Esperança",
+  "v": 2,
+  "wd": "Q9648136",
+  "y": 1983
+ },
+ "barao-do-rio-branco-1845-1912-1944": {
+  "fot": [
+   "Manoel P. Ribeiro"
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "prod": [
+   "INCE - Instituto Nacional de Cinema Educativo"
+  ],
+  "sin": "Evocação da figura e da obra do ilustre diplomata, focalizando os locais de suas atividades e os seus grandes feitos diplomáticos, especialmente as questões de limites.",
+  "tit": "Barão do Rio Branco",
+  "tmdb": 1160952,
+  "to": "Barão do Rio Branco",
+  "v": 2,
+  "y": 1945
+ },
  "barao-olavo-o-horrivel-1970": {
   "elenco": [
    [
@@ -29372,6 +29890,14 @@
   "v": 2,
   "wd": "Q16496798",
   "y": 1988
+ },
+ "bardo-do-sonho-2018": {
+  "sin": "Marulhos internos\r De ferro e sal\r Queimam a pele.",
+  "tit": "Bardo do sonho",
+  "tmdb": 811219,
+  "to": "Bardo do sonho",
+  "v": 2,
+  "y": 2018
  },
  "baronesa-2017": {
   "elenco": [
@@ -29693,6 +30219,23 @@
   "to": "Barretão",
   "v": 2,
   "y": 2019
+ },
+ "barulho-feio-2016": {
+  "elenco": [
+   [
+    "Romulo Fróes",
+    ""
+   ]
+  ],
+  "gen": [
+   "Documentário",
+   "Música"
+  ],
+  "tit": "Barulho Feio",
+  "tmdb": 1699947,
+  "to": "Barulho Feio",
+  "v": 2,
+  "y": 2016
  },
  "barulho-na-universidade-1943": {
   "elenco": [
@@ -33883,6 +34426,81 @@
   "v": 2,
   "y": 1968
  },
+ "brasilia-um-roteiro-1982": {
+  "elenco": [
+   [
+    "Hileana Menezes",
+    "Narradora"
+   ],
+   [
+    "Lúcio Costa",
+    ""
+   ],
+   [
+    "Oscar Niemeyer",
+    ""
+   ]
+  ],
+  "fot": [
+   "Mário Carneiro"
+  ],
+  "mon": [
+   "Denise Fontoura"
+  ],
+  "rot": [
+   "Alberto Cavalcanti",
+   "Pedro Jorge de Castro"
+  ],
+  "tit": "Brasília, segundo roteiro de Alberto Cavalcanti",
+  "tmdb": 562164,
+  "to": "Brasília, segundo roteiro de Alberto Cavalcanti",
+  "v": 2,
+  "y": 1982
+ },
+ "brasilia-uma-sinfonia-1986": {
+  "elenco": [
+   [
+    "Antônio Carlos Jobim",
+    "Self"
+   ],
+   [
+    "Vinicius de Moraes",
+    "Self (archive footage)"
+   ],
+   [
+    "Oscar Niemeyer",
+    "Self"
+   ],
+   [
+    "Lúcio Costa",
+    "Self"
+   ],
+   [
+    "Suzana de Moraes",
+    "Self"
+   ],
+   [
+    "Radamés Gnattali",
+    "Self"
+   ]
+  ],
+  "fot": [
+   "Walter Carvalho"
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "imdb": "tt14356154",
+  "rot": [
+   "Aluísio Didier"
+  ],
+  "sin": "Em 1985, no aniversário de 25 anos de Brasília, a Sinfonia da Alvorada foi apresentada, pela primeira vez, conforme a intenção original, ao ar livre, na Praça dos Três Poderes, pela Orquestra Sinfônica de Brasília, com Tom Jobim recitando ao lado de Suzana de Moraes, filha de Vinicius de Moraes, Radamés Gnattali ao piano, sob a regênia de Alceo Bocchino.",
+  "tit": "Brasília, Uma Sinfonia",
+  "tmdb": 405826,
+  "to": "Brasília, Uma Sinfonia",
+  "v": 2,
+  "y": 1986
+ },
  "brasilianas-cancoes-populares-azulao-e-o-pinhal-1948": {
   "gen": [
    "Música",
@@ -37410,6 +38028,22 @@
   "v": 2,
   "y": 2023
  },
+ "captacao-de-agua-1954": {
+  "fot": [
+   "Luiz Mauro"
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "prod": [
+   "INCE - Instituto Nacional de Cinema Educativo"
+  ],
+  "tit": "Captação da Água",
+  "tmdb": 621520,
+  "to": "Captação da Água",
+  "v": 2,
+  "y": 1954
+ },
  "cara-a-cara-1967": {
   "elenco": [
    [
@@ -40227,6 +40861,46 @@
   "v": 2,
   "y": 2020
  },
+ "cemiterios-gerais-2021": {
+  "elenco": [
+   [
+    "Aline Deluna",
+    "Self"
+   ],
+   [
+    "Marina Salomão",
+    "Self"
+   ],
+   [
+    "Patrícia Niedermeier",
+    "Self"
+   ],
+   [
+    "Leila Maria Bueno",
+    "Self"
+   ],
+   [
+    "Regina Miranda",
+    "Self"
+   ]
+  ],
+  "fot": [
+   "Fabrício Mota"
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "imdb": "tt31260944",
+  "prod": [
+   "Cavídeo Produções"
+  ],
+  "sin": "Em protesto pelas 500 mil mortes por COVID-19, 5 atrizes recitam poemas de João Cabral de Melo Neto.",
+  "tit": "Cemitérios Gerais: Sobre Poemas de João Cabral de Melo Neto",
+  "tmdb": 1766484,
+  "to": "Cemitérios Gerais: Sobre Poemas de João Cabral de Melo Neto",
+  "v": 2,
+  "y": 2021
+ },
  "cena-do-crime-2021": {
   "elenco": [
    [
@@ -40499,6 +41173,48 @@
   "to": "Cerrar a Porta",
   "v": 2,
   "y": 2000
+ },
+ "certas-palavras-com-chico-buarque-1980": {
+  "elenco": [
+   [
+    "Chico Buarque",
+    "Self"
+   ],
+   [
+    "Caetano Veloso",
+    "Self"
+   ],
+   [
+    "Maria Bethânia",
+    "Self"
+   ],
+   [
+    "Francis Hime",
+    "Self"
+   ],
+   [
+    "Cida Moreira",
+    "Self"
+   ],
+   [
+    "Marieta Severo",
+    "Self"
+   ]
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "imdb": "tt0080535",
+  "rot": [
+   "Chico Buarque",
+   "Mauricio Berú"
+  ],
+  "sin": "Entrevista com o cantor e compositor Chico Buarque em formato de documentário recheado com vinte músicas de Chico, acompanhado de convidados especiais.",
+  "tit": "Certas Palavras com Chico Buarque",
+  "tmdb": 603001,
+  "to": "Certas Palavras com Chico Buarque",
+  "v": 2,
+  "y": 1980
  },
  "cesio-137-o-pesadelo-de-goiania-1990": {
   "elenco": [
@@ -41502,6 +42218,24 @@
   "v": 2,
   "y": 2005
  },
+ "chico-buarque-cinema-2005": {
+  "elenco": [
+   [
+    "Chico Buarque",
+    "Self"
+   ]
+  ],
+  "gen": [
+   "Documentário",
+   "Música"
+  ],
+  "sin": "A magia inesquecível das canções de cinema, gravadas para sempre na memória junto com os filmes, é o tema deste décimo DVD da série dedicada à obra do compositor Chico Buarque.  Gravado na cenográfica cidade de Paraty, o DVD revela o fascínio do compositor pelo cinema e pela arte de compor para a tela.  Chico fala de suas participações em vários filmes e de ídolos da adolescência, como Marlon Brando e Jeanne Moreau.  E canta Ela Faz Cinema, composta especialmente para a série.",
+  "tit": "Chico Buarque - Cinema",
+  "tmdb": 432771,
+  "to": "Chico Buarque - Cinema",
+  "v": 2,
+  "y": 2005
+ },
  "chico-buarque-estacao-derradeira-2005": {
   "elenco": [
    [
@@ -41517,6 +42251,24 @@
   "tit": "Chico Buarque - Estação Derradeira",
   "tmdb": 432754,
   "to": "Chico Buarque - Estação Derradeira",
+  "v": 2,
+  "y": 2005
+ },
+ "chico-buarque-futebol-2005": {
+  "elenco": [
+   [
+    "Chico Buarque",
+    "Self"
+   ]
+  ],
+  "gen": [
+   "Documentário",
+   "Música"
+  ],
+  "sin": "A paixão de Chico Buarque pelo futebol só tem como rival sua ligação com a música, e às vezes leva vantagem. Neste oitavo DVD da série retrospectiva de sua obra, Chico rememora, no estádio do Maracanã, os grandes craques e momentos comoventes do futebol brasileiro, como a derrota para o Uruguai na final da Copa do Mundo de 1950.  Na Confeitaria Colombo, no Rio, interpreta sambas que falam de futebol e no campo de peladas, que tem na Barra da Tijuca, recebe a visita dos ídolos Pagão e Pelé. O DVD mostra o artista jogando futebol nas cidades de Santos, Rio, Lisboa, Barcelona, Paris e Budapeste e exibe ainda uma seleção de jogadas e gols memoráveis de craques como Pelé, Garrincha, Ronaldo e Ronaldinho. Apresenta também um encontro com Ronaldinho em Barcelona, no qual o assunto, como não poderia deixar de ser, foi música e futebol.",
+  "tit": "Chico Buarque - O Futebol",
+  "tmdb": 432770,
+  "to": "Chico Buarque - O Futebol",
   "v": 2,
   "y": 2005
  },
@@ -41538,8 +42290,61 @@
   "v": 2,
   "y": 2005
  },
+ "chico-buarque-roda-viva-2005": {
+  "elenco": [
+   [
+    "Chico Buarque",
+    "Self"
+   ]
+  ],
+  "gen": [
+   "Documentário",
+   "Música"
+  ],
+  "sin": "Eram muito agitados os anos 60. As mudanças culturais, como a revolução comportamental, a inquietação política e as engrenagens da indústria do entretenimento são pano de fundo deste décimo-segundo DVD da série retrospectiva da obra de Chico Buarque, que tem como tema o início da carreira do compositor. As imagens mostram as consagrações ao vivo de A Banda (1966), Disparada (1966), Roda Viva (1967), Alegria, Alegria (1967) e Sabiá (1968). Tudo isso comentado pelo próprio Chico.",
+  "tit": "Chico Buarque - Roda Viva",
+  "tmdb": 432774,
+  "to": "Chico Buarque - Roda Viva",
+  "v": 2,
+  "y": 2005
+ },
  "chico-buarque-romance-2005": {
   "v": 2
+ },
+ "chico-buarque-saltimbancos-2005": {
+  "elenco": [
+   [
+    "Chico Buarque",
+    "Self"
+   ]
+  ],
+  "gen": [
+   "Documentário",
+   "Música"
+  ],
+  "sin": "\"Saltimbancos\", box da série retrospectiva da obra de Chico Buarque, aborda a relação desse compositor com o universo infantil. O DVD apresenta a trilha sonora adaptada por Chico do musical Os Saltimbancos, que é indispensável em qualquer lar com crianças. Conheça o processo de criação de um dos mais importantes artistas brasileiros!",
+  "tit": "Chico Buarque - Saltimbancos",
+  "tmdb": 432772,
+  "to": "Chico Buarque - Saltimbancos",
+  "v": 2,
+  "y": 2005
+ },
+ "chico-buarque-uma-palavra-2005": {
+  "elenco": [
+   [
+    "Chico Buarque",
+    "Self"
+   ]
+  ],
+  "gen": [
+   "Música",
+   "Documentário"
+  ],
+  "tit": "Chico Buarque - Uma Palavra",
+  "tmdb": 66992,
+  "to": "Chico Buarque - Uma Palavra",
+  "v": 2,
+  "y": 2005
  },
  "chico-buarque-vai-passar-2005": {
   "elenco": [
@@ -42368,6 +43173,36 @@
   "to": "Cidadão Jatobá",
   "v": 2,
   "y": 1987
+ },
+ "cidadao-sa-2015": {
+  "elenco": [
+   [
+    "Marcelo Argenta",
+    "Cidadão"
+   ]
+  ],
+  "fot": [
+   "Guilherme Rodrigues"
+  ],
+  "gen": [
+   "Drama"
+  ],
+  "mon": [
+   "Adriano Lírio",
+   "Paulo Henrique Torres"
+  ],
+  "prod": [
+   "Apoio da Condado Filmes"
+  ],
+  "rot": [
+   "Adriano Lírio"
+  ],
+  "sin": "Um jovem sem nome, identidade, rumo ou escolhas, dotado de um hábito que foge aos padrões da sociedade, inicia um processo de autoafirmação, questionando seu papel no mundo e o de todos ao seu redor, a partir de sua aparência rústica e grotesca.",
+  "tit": "Cidadão S/A",
+  "tmdb": 1706639,
+  "to": "Cidadão S/A",
+  "v": 2,
+  "y": 2015
  },
  "cidade-ameacada-1960": {
   "elenco": [
@@ -43526,6 +44361,53 @@
   "wd": "Q3284549",
   "y": 2005
  },
+ "cinema-como-e-e-como-se-faz-1974": {
+  "elenco": [
+   [
+    "Joel Barcellos",
+    ""
+   ],
+   [
+    "Maria Fernanda",
+    ""
+   ],
+   [
+    "Ana Maria Miranda",
+    ""
+   ],
+   [
+    "Nelson Xavier",
+    ""
+   ],
+   [
+    "Wilson Grey",
+    ""
+   ],
+   [
+    "Tite de Lemos",
+    ""
+   ]
+  ],
+  "fot": [
+   "Marco Bottino"
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "imdb": "tt14064400",
+  "mon": [
+   "Ricardo Miranda"
+  ],
+  "rot": [
+   "Paulo César Saraceni"
+  ],
+  "sin": "\"Uma aula de concisão, expressividade e humor sobre o inesgotável tema do sonho de fazer cinema. Uma aula paródica, uma versão brasileira de cenas históricas filmadas pelos irmãos Lumiére, em 1895 - o bebê, o banho no jardim, a saída de operários e a chegada do trem. O melodrama de um casal de amantes através do tempo e da História do Cinema. Muitos planos-sequencia, conforme prefere e ensina o Cinema Novo. Tudo sobre um filme feito e sendo visto. A linguagem de cinema (plano, contraplano, travelling, montagem, mixagem, dublagem, etc), entremeada por frases de Humberto Mauro, Godard, Glauber Rocha e Rosselini\". (ALSN/DFB-CMM)",
+  "tit": "Cinema",
+  "tmdb": 586879,
+  "to": "Cinema",
+  "v": 2,
+  "y": 1974
+ },
  "cinema-contemporaneo-2019": {
   "elenco": [
    [
@@ -44671,6 +45553,53 @@
   "v": 2,
   "y": 2013
  },
+ "coisas-nossas-produccao-brasileira-1931": {
+  "elenco": [
+   [
+    "Procópio Ferreira",
+    ""
+   ],
+   [
+    "Jaime Redondo",
+    ""
+   ],
+   [
+    "Paraguassu",
+    ""
+   ],
+   [
+    "Gaó",
+    ""
+   ],
+   [
+    "Corita Cunha",
+    ""
+   ],
+   [
+    "Francisco Alves",
+    ""
+   ]
+  ],
+  "fot": [
+   "Adalberto Kemeny",
+   "Rudolf Rex Lustig"
+  ],
+  "gen": [
+   "Comédia",
+   "Música"
+  ],
+  "imdb": "tt0123019",
+  "rot": [
+   "Wallace Downey"
+  ],
+  "sin": "O primeiro longa brasileiro realizado através do \"único sistema verdadeiro\" de filme sonorizado. Musical inspirado nas produções de Hollywood, apresentando aspectos de um Brasil dos anos 20 e início dos 30. Satiriza alguns conflitos urbanos: dois amigos, após uma discussão, decidem fazer juntos uma serenata para uma namorada em comum, mas acabam trocando tapas durante os preparativos, depois de um trapacear o outro. Um bêbado é encarregado de cortar o cabelo do filho de um cliente em uma barbearia, enquanto o cliente e o dono do estabelecimento conversam sobre a vida: a situação termina em grande confusão pelo péssimo serviço feito na cabeça do menino. Dois compadres se encontram para conversar e contar uns \"causos\" depois de um deles ter sido impedido de tocar suas músicas no hotel onde se hospedava, na cidade. Também é tratada a condição do negro escravo. (Resumo a partir de descrição da trilha sonora original, in: AJP/CN-VPMB)",
+  "tit": "Coisas Nossas",
+  "tmdb": 995503,
+  "to": "Coisas Nossas",
+  "v": 2,
+  "wd": "Q25445217",
+  "y": 1931
+ },
  "coisas-uteis-e-agradaveis-2020": {
   "v": 2
  },
@@ -45053,6 +45982,56 @@
   "v": 2,
   "y": 1997
  },
+ "com-o-sexo-na-cabeca-com-a-minha-viuva-nao-1981": {
+  "elenco": [
+   [
+    "Flávio Migliaccio",
+    "Beto"
+   ],
+   [
+    "Rossana Ghessa",
+    "Ela própria"
+   ],
+   [
+    "Ana Paula",
+    ""
+   ],
+   [
+    "Paulo Fortes",
+    "Mordomo"
+   ],
+   [
+    "Fábio Sabag",
+    "Frescolino Pitanga"
+   ],
+   [
+    "Vinícius Salvatori",
+    "Cornélio"
+   ]
+  ],
+  "fot": [
+   "Luis Beja"
+  ],
+  "gen": [
+   "Comédia"
+  ],
+  "imdb": "tt32280421",
+  "mon": [
+   "Saul Lachtermacher"
+  ],
+  "prod": [
+   "Belfilmes"
+  ],
+  "rot": [
+   "Saul Lachtermacher"
+  ],
+  "sin": "Beto é um rapaz sonhador que vive perturbado por fantasias e pensamentos eróticos. Em um momento de descanso na praça, o jovem cheio de ideias acaba envolvido na realização de uma pornochanchada.",
+  "tit": "Com Minha Viúva, Não!",
+  "tmdb": 1281693,
+  "to": "Com Minha Viúva, Não!",
+  "v": 2,
+  "y": 1981
+ },
  "com-os-punhos-cerrados-2014": {
   "elenco": [
    [
@@ -45105,6 +46084,38 @@
   "v": 2,
   "y": 2014
  },
+ "com-vista-para-o-ceu-2011": {
+  "elenco": [
+   [
+    "Marcelo Dias",
+    "Homem"
+   ],
+   [
+    "Adriana Calcanhotto",
+    "Mulher"
+   ]
+  ],
+  "fot": [
+   "Daniel Bustamante"
+  ],
+  "gen": [
+   "Drama",
+   "Música",
+   "Romance"
+  ],
+  "mon": [
+   "Allan Ribeiro"
+  ],
+  "rot": [
+   "Douglas Soares",
+   "Allan Ribeiro"
+  ],
+  "tit": "Com Vista Para o Céu",
+  "tmdb": 470497,
+  "to": "Com Vista Para o Céu",
+  "v": 2,
+  "y": 2011
+ },
  "comboio-pra-lua-2020": {
   "elenco": [
    [
@@ -45155,6 +46166,16 @@
  },
  "comeback-um-matador-nunca-se-aposenta-2016": {
   "v": 2
+ },
+ "comissao-de-vendas-2016": {
+  "gen": [
+   "Documentário"
+  ],
+  "tit": "Comissão de Venda",
+  "tmdb": 613659,
+  "to": "Comissão de Venda",
+  "v": 2,
+  "y": 2016
  },
  "command-action-2015": {
   "elenco": [
@@ -46343,6 +47364,23 @@
   "v": 2,
   "y": 2020
  },
+ "construcoes-rurais-fabricacao-de-tijolos-e-telhas-1956": {
+  "fot": [
+   "José A. Mauro"
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "prod": [
+   "INCE - Instituto Nacional de Cinema Educativo"
+  ],
+  "sin": "A precariedade das casas de pau a pique. A construção de habitações modernas, desde a extração da madeira à fabricação de tijolos de argila e tijolos furados, assim como das telhas portuguesas e francesas. Por fim, a realização da casa rural.",
+  "tit": "Construções Rurais",
+  "tmdb": 586905,
+  "to": "Construções Rurais",
+  "v": 2,
+  "y": 1956
+ },
  "construindo-pontes-2017": {
   "gen": [
    "Documentário"
@@ -46750,6 +47788,39 @@
   "to": "Conversa com Cascudo",
   "v": 2,
   "y": 1977
+ },
+ "conversa-de-botequim-com-joao-da-baiana-1972": {
+  "elenco": [
+   [
+    "João da Baiana",
+    ""
+   ],
+   [
+    "Pixinguinha",
+    ""
+   ],
+   [
+    "Donga",
+    ""
+   ]
+  ],
+  "fot": [
+   "André Palluch"
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "imdb": "tt4887778",
+  "rot": [
+   "Celso Mendes",
+   "Luiz Carlos Lacerda"
+  ],
+  "sin": "João da Baiana, o pioneiro sambista brasileiro, que numa conversa informal nos conta a história do samba desde o começo. Ao lado de Donga e Pixinguinha, ele vai descrevendo trechos pitorescos de sua vida.",
+  "tit": "Conversa de Botequim",
+  "tmdb": 283160,
+  "to": "Conversa de Botequim",
+  "v": 2,
+  "y": 1972
  },
  "conversas-no-maranhao-1983": {
   "fot": [
@@ -47263,6 +48334,45 @@
  },
  "coracao-pela-boca-2015": {
   "v": 2
+ },
+ "coracao-vagabundo-uma-viagem-com-caetano-veloso-2008": {
+  "elenco": [
+   [
+    "Caetano Veloso",
+    "Self"
+   ],
+   [
+    "Pedro Almodóvar",
+    "Self"
+   ],
+   [
+    "David Byrne",
+    "Self"
+   ],
+   [
+    "Michelangelo Antonioni",
+    "Self"
+   ],
+   [
+    "Regina Casé",
+    "Self"
+   ],
+   [
+    "Gisele Bündchen",
+    "Self"
+   ]
+  ],
+  "gen": [
+   "Documentário",
+   "Música"
+  ],
+  "imdb": "tt1191112",
+  "tit": "Coração Vagabundo",
+  "tmdb": 243460,
+  "to": "Coração Vagabundo",
+  "v": 2,
+  "wd": "Q8350925",
+  "y": 2009
  },
  "coracoes-a-mil-1983": {
   "elenco": [
@@ -49817,6 +50927,28 @@
   "v": 2,
   "y": 2022
  },
+ "curumim-o-homem-que-queria-voar-2016": {
+  "gen": [
+   "Documentário"
+  ],
+  "imdb": "tt5359662",
+  "mon": [
+   "Alexandre Lima"
+  ],
+  "prod": [
+   "Zazen Produções"
+  ],
+  "rot": [
+   "Marcos Prado"
+  ],
+  "sin": "Os últimos dias e as últimas horas de Marco Archer, mais conhecido nas comunidades do surfe e da asa-delta pela alcunha de \"Curumim\", o primeiro brasileiro a ser condenado à pena de morte por tráfico de drogas, após ser capturado pela polícia tailandesa em uma ilha nos arredores de Bali, um território indonésio localizado no Oceano Índico.",
+  "tit": "Curumim",
+  "tmdb": 383146,
+  "to": "Curumim",
+  "v": 2,
+  "wd": "Q24662701",
+  "y": 2016
+ },
  "curupira-o-demonio-da-floresta-2021": {
   "elenco": [
    [
@@ -50987,6 +52119,14 @@
  "debret-uma-aquarela-do-brasil-2000": {
   "v": 2
  },
+ "decantando-as-aguas-1985": {
+  "imdb": "tt12919554",
+  "tit": "Decantando as Águas - O Turista Aprendiz Revisitado",
+  "tmdb": 736512,
+  "to": "Decantando as Águas - O Turista Aprendiz Revisitado",
+  "v": 2,
+  "y": 1985
+ },
  "dede-mamata-1988": {
   "elenco": [
    [
@@ -51875,6 +53015,56 @@
   "v": 2,
   "y": 2020
  },
+ "desagradavel-gangrena-gasosa-2013": {
+  "elenco": [
+   [
+    "Angelo Arede",
+    ""
+   ],
+   [
+    "Marcelo D2",
+    ""
+   ],
+   [
+    "BNegão",
+    ""
+   ],
+   [
+    "Dado Villa-Lobos",
+    ""
+   ],
+   [
+    "João Gordo",
+    ""
+   ],
+   [
+    "Jão",
+    ""
+   ]
+  ],
+  "gen": [
+   "Música",
+   "Documentário"
+  ],
+  "imdb": "tt2920704",
+  "mon": [
+   "Fernando Rick",
+   "Marcelo Appezzato"
+  ],
+  "prod": [
+   "Locomotiva Filmes",
+   "Black Vomit Filmes"
+  ],
+  "rot": [
+   "Marcelo Appezzato"
+  ],
+  "sin": "A Gangrena Gasosa, a primeira e única banda de Saravá Metal do universo se reúne com ex-integrantes para contar sua história. Dirigido por Fernando Rick, o documentário narra a trajetória de uma das bandas mais engraçadas e criativas do panorama brasileiro.",
+  "tit": "Desagradável",
+  "tmdb": 446225,
+  "to": "Desagradável",
+  "v": 2,
+  "y": 2013
+ },
  "desaparecidos-2011": {
   "elenco": [
    [
@@ -51998,6 +53188,46 @@
   "to": "Desarquivando Alice Gonzaga",
   "v": 2,
   "y": 2016
+ },
+ "desassossego-2011": {
+  "elenco": [
+   [
+    "Rômulo Braga",
+    ""
+   ],
+   [
+    "João Pedro Zappa",
+    ""
+   ],
+   [
+    "Marina D'Elia",
+    ""
+   ],
+   [
+    "Clarisse Zarvos",
+    ""
+   ]
+  ],
+  "gen": [
+   "Aventura",
+   "Drama"
+  ],
+  "imdb": "tt1855173",
+  "mon": [
+   "Marina Meliande"
+  ],
+  "prod": [
+   "Arissas Multimedia",
+   "Duas Mariola Filmes",
+   "Alumbramento",
+   "Movies Bin Karim Aïnouz"
+  ],
+  "sin": "A partir de uma carta escrita inspirada em um bilhete encontrado em um armário abandonado por uma menina de 16 anos, 14 cineastas do Rio de Janeiro, São Paulo, Minas Gerais e Ceará dirigiram 10 fragmentos de filmes, que foram costurados como uma carta-filme de 63 minutos, falando de amor, utopia, explosões e apocalipse.",
+  "tit": "Desassossego (Filme das Maravilhas)",
+  "tmdb": 314418,
+  "to": "Desassossego (Filme das Maravilhas)",
+  "v": 2,
+  "y": 2011
  },
  "descascado-2021": {
   "elenco": [
@@ -53957,6 +55187,14 @@
   "v": 2,
   "y": 2012
  },
+ "djalioh-2011": {
+  "imdb": "tt11754036",
+  "tit": "Djalioh",
+  "tmdb": 263208,
+  "to": "Djalioh",
+  "v": 2,
+  "y": 2011
+ },
  "do-caldeirao-da-santa-cruz-do-deserto-2025": {
   "sin": "Liderado pelo Beato José Lourenço, o Caldeirão da Santa Cruz do Deserto foi um movimento de comunitarismo religioso que durou de 1926 a 1937, ano em que foi invadido pela polícia e bombardeado pela Força Aérea Brasileira.",
   "tit": "Do Caldeirão da Santa Cruz do Deserto",
@@ -54019,6 +55257,23 @@
   "v": 2,
   "wd": "Q302842",
   "y": 2009
+ },
+ "do-corpo-da-terra-2016": {
+  "fot": [
+   "Leo Nabuco"
+  ],
+  "mon": [
+   "Julia Bernstein"
+  ],
+  "rot": [
+   "Julia Mariano"
+  ],
+  "sin": "“Do corpo da terra”, dirigido pela cineasta Julia Mariano, retrata como quatro mulheres do Setor de Saúde do MST mudaram suas vidas na relação com a terra e com seus corpos.",
+  "tit": "Do Corpo da Terra",
+  "tmdb": 720896,
+  "to": "Do Corpo da Terra",
+  "v": 2,
+  "y": 2017
  },
  "do-dia-em-que-macunaima-e-gilberto-freyre-visitaram-o-terreiro-da-tia": {
   "imdb": "tt14625568",
@@ -58826,6 +60081,17 @@
   "wd": "Q104626509",
   "y": 2020
  },
+ "encantada-do-brega-2014": {
+  "gen": [
+   "Comédia"
+  ],
+  "sin": "Conheça a a historia de Stephanny, uma batedora de açaí que sonha em conhecer uma festa de aparelhagem, porém é sempre impedida por sua madrasta e duas meia irmãs, que a obrigam a adulterar açaí e enganar a vizinhança, até que acontecimentos mágicos mudam o rumo da sua historia, enchendo a sua vida de muito brilho música e magia.  Encantada do Brega te leva para uma imersão nas cores e sons da periferia de Belém. Esse curta metragem é tão ritmado quanto as batidas das aparelhagem de som. Sendo um recorte da cena cultural paraense atual, é o primeiro musical de tecnomelody da história!",
+  "tit": "Encantada do Brega",
+  "tmdb": 774281,
+  "to": "Encantada do Brega",
+  "v": 2,
+  "y": 2014
+ },
  "encantado-o-brasil-em-desencanto-2018": {
   "v": 2
  },
@@ -58997,6 +60263,23 @@
   "to": "Encontro com Milton Santos ou O Mundo Global Visto do Lado de Cá",
   "v": 2,
   "y": 2006
+ },
+ "endemias-rurais-seus-produtos-profilaticos-e-terapeuticos-1960": {
+  "fot": [
+   "José A. Mauro"
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "prod": [
+   "INCE - Instituto Nacional de Cinema Educativo"
+  ],
+  "sin": "A ação do Ministério da Saúde contra as endemias rurais.",
+  "tit": "Endemias Rurais",
+  "tmdb": 586907,
+  "to": "Endemias Rurais",
+  "v": 2,
+  "y": 1960
  },
  "energia-1969": {
   "fot": [
@@ -59409,6 +60692,26 @@
   "to": "Ensaio",
   "v": 2,
   "y": 1975
+ },
+ "ensaio-de-cinema-2009": {
+  "fot": [
+   "Pedro Urano"
+  ],
+  "mon": [
+   "Douglas Soares",
+   "Allan Ribeiro"
+  ],
+  "mus": [
+   "Décio Rocha"
+  ],
+  "rot": [
+   "Allan Ribeiro"
+  ],
+  "tit": "Ensaio de Cinema",
+  "tmdb": 470496,
+  "to": "Ensaio de Cinema",
+  "v": 2,
+  "y": 2009
  },
  "ensaio-sobre-o-fracasso-2019": {
   "elenco": [
@@ -61749,6 +63052,14 @@
  "estela-2017": {
   "v": 2
  },
+ "estilhacos-entre-o-marginal-e-o-experimental-2014": {
+  "sin": "\"O vídeo-documentário \"Estilhaços:entre o Marginal e o Experimantal\" tem como objetivo geral relatar a produção do Cinema Experimental, posteriormente chamado de Cinema Marginal, feito por Super 8 em Teresina, no início dos anos 1970 . A ideia era de fazer um cinema superoitista surgiu de um grupo formado por oito jovens que eram adeptos à cultura marginal\" .",
+  "tit": "Estilhaços: Entre o Marginal e o Experimental",
+  "tmdb": 847389,
+  "to": "Estilhaços: Entre o Marginal e o Experimental",
+  "v": 2,
+  "y": 2014
+ },
  "estomago-2-o-poderoso-chef-2024": {
   "elenco": [
    [
@@ -62368,6 +63679,20 @@
  },
  "estudantes-condicionamento-e-revolta-1968": {
   "v": 2
+ },
+ "estudo-das-grandes-endemias-1939": {
+  "fot": [
+   "Evandro Chagas",
+   "Humberto Mauro"
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "tit": "Estudo das grandes endemias – aspectos regionais brasileiros",
+  "tmdb": 1474402,
+  "to": "Estudo das grandes endemias – aspectos regionais brasileiros",
+  "v": 2,
+  "y": 1939
  },
  "estudo-em-vermelho-2013": {
   "elenco": [
@@ -63311,6 +64636,15 @@
   "to": "Eu, Turista",
   "v": 2,
   "y": 2010
+ },
+ "eu-vou-de-volta-2007": {
+  "imdb": "tt14369290",
+  "sin": "Duas viagens são realizadas simultaneamente em ônibus clandestino: a ida de Caruaru (a maior cidade do agreste pernambucano) até São Paulo e a volta de São Paulo a Caruaru. Os fluxos e refluxos desses passageiros migrantes refletem, em suma, as movimentações da vida, as pequenas vitórias e derrotas de cada um, além da vontade de que algo aconteça e mude o que está estagnado.",
+  "tit": "Eu vou de volta",
+  "tmdb": 687397,
+  "to": "Eu vou de volta",
+  "v": 2,
+  "y": 2007
  },
  "euclides-da-cunha-1944": {
   "v": 2
@@ -65567,6 +66901,50 @@
   "v": 2,
   "y": 1977
  },
+ "festa-do-divino-espirito-santo-paraty-1975": {
+  "fot": [
+   "José A. Mauro",
+   "Paulo Jorge de Souza"
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "mon": [
+   "Januário Garcia"
+  ],
+  "prod": [
+   "Ministério da Cultura/Governo Federal",
+   "Instituto Nacional de Cinema (INC)"
+  ],
+  "sin": "Filme educacional realizado para o INC em convênio com o DFE para a Campanha de Defesa do Folclore Brasileiro.",
+  "tit": "Festa do Divino Espírito Santo",
+  "tmdb": 818118,
+  "to": "Festa do Divino Espírito Santo",
+  "v": 2,
+  "y": 1975
+ },
+ "festa-do-divino-espirito-santo-paraty-rj-1975": {
+  "fot": [
+   "José A. Mauro",
+   "Paulo Jorge de Souza"
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "mon": [
+   "Januário Garcia"
+  ],
+  "prod": [
+   "Ministério da Cultura/Governo Federal",
+   "Instituto Nacional de Cinema (INC)"
+  ],
+  "sin": "Filme educacional realizado para o INC em convênio com o DFE para a Campanha de Defesa do Folclore Brasileiro.",
+  "tit": "Festa do Divino Espírito Santo",
+  "tmdb": 818118,
+  "to": "Festa do Divino Espírito Santo",
+  "v": 2,
+  "y": 1975
+ },
  "festa-do-serro-1975": {
   "elenco": [
    [
@@ -67332,6 +68710,111 @@
   "v": 2,
   "y": 1969
  },
+ "forca-estranha-estranhos-prazeres-de-uma-mulher-casada-1983": {
+  "elenco": [
+   [
+    "Selma Egrei",
+    ""
+   ],
+   [
+    "Ênio Gonçalves",
+    ""
+   ],
+   [
+    "Genésio de Carvalho",
+    ""
+   ],
+   [
+    "Chica Lopes",
+    ""
+   ],
+   [
+    "Aldine Müller",
+    ""
+   ],
+   [
+    "Paulo Biagiolli",
+    ""
+   ]
+  ],
+  "gen": [
+   "Mistério",
+   "Thriller",
+   "Terror",
+   "Crime"
+  ],
+  "imdb": "tt0275357",
+  "rot": [
+   "Luigi Giunchetti"
+  ],
+  "tit": "Força Estranha",
+  "tmdb": 359312,
+  "to": "Força Estranha",
+  "v": 2,
+  "y": 1980
+ },
+ "forever-juntos-para-sempre-1993": {
+  "elenco": [
+   [
+    "Ben Gazzara",
+    "Marcelo"
+   ],
+   [
+    "Eva Grimaldi",
+    "Berenice Rondi"
+   ],
+   [
+    "Gioia Scola",
+    "Ana"
+   ],
+   [
+    "Janet Agren",
+    "Eleonora Rondi"
+   ],
+   [
+    "Corinne Cléry",
+    "Julia"
+   ],
+   [
+    "Cecil Thiré",
+    "Alberti"
+   ]
+  ],
+  "fot": [
+   "Antonio Meliande",
+   "Tonino Nardi"
+  ],
+  "gen": [
+   "Drama"
+  ],
+  "imdb": "tt0104289",
+  "mon": [
+   "Eder Mazzini",
+   "Gino Bartolini"
+  ],
+  "mus": [
+   "Carlo Rustichelli",
+   "Paolo Rustichelli"
+  ],
+  "prod": [
+   "Scena Film",
+   "Reteitalia",
+   "Cinearte Produções Cinematográficas",
+   "Cinedistri"
+  ],
+  "rot": [
+   "Lauro César Muniz",
+   "Walter Hugo Khouri",
+   "Anthony Foutz",
+   "Augusto Caminito"
+  ],
+  "tit": "Forever",
+  "tmdb": 195509,
+  "to": "Per Sempre",
+  "v": 2,
+  "wd": "Q3430172",
+  "y": 1991
+ },
  "foro-intimo-2017": {
   "elenco": [
    [
@@ -67709,6 +69192,44 @@
   "v": 2,
   "y": 1987
  },
+ "francisca-carla-2012": {
+  "elenco": [
+   [
+    "Marta Aurélia",
+    "Francisca Carla"
+   ],
+   [
+    "Ney Matogrosso",
+    "Doutor Virgílio"
+   ],
+   [
+    "Elke Maravilha",
+    "Lúcia"
+   ],
+   [
+    "Vinícius de Oliveira",
+    "Doutor Hugo"
+   ],
+   [
+    "Ana Maria da Conceição",
+    "Joana"
+   ],
+   [
+    "Tereza Dávila Silva Souza",
+    "Cleidiane"
+   ]
+  ],
+  "gen": [
+   "Drama"
+  ],
+  "imdb": "tt13544224",
+  "tit": "Fca Carla",
+  "tmdb": 436771,
+  "to": "Fca Carla",
+  "v": 2,
+  "wd": "Q10280484",
+  "y": 2011
+ },
  "francisco-brennand-2012": {
   "elenco": [
    [
@@ -67831,6 +69352,14 @@
   "to": "Frascos de perfume",
   "v": 2,
   "y": 2011
+ },
+ "fratura-exposta-parte-i-a-sonambula-2020": {
+  "sin": "Primeira parte de uma série de colagens/exposed de um delírio febril.",
+  "tit": "Fratura Exposta, Pt. I \"A Sonâmbula\"",
+  "tmdb": 723628,
+  "to": "Fratura Exposta, Pt. I \"A Sonâmbula\"",
+  "v": 2,
+  "y": 2020
  },
  "frei-damiao-trombeta-dos-aflitos-martelo-dos-herejes-1970": {
   "fot": [
@@ -69952,6 +71481,23 @@
   "v": 2,
   "y": 1996
  },
+ "ginasio-nova-friburgo-da-fundacao-getulio-vargas-1950": {
+  "fot": [
+   "Oscar Motta Vianna da Silva"
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "prod": [
+   "INCE - Instituto Nacional de Cinema Educativo"
+  ],
+  "sin": "As instalações do Ginásio Nova Friburgo, da Fundação Getúlio Vargas, localizado na cidade homônima no interior do Rio de Janeiro.",
+  "tit": "Ginásio Nova Friburgo da Fundação Getúlio Vargas",
+  "tmdb": 1628908,
+  "to": "Ginásio Nova Friburgo da Fundação Getúlio Vargas",
+  "v": 2,
+  "y": 1950
+ },
  "girimunho-2011": {
   "elenco": [
    [
@@ -70253,6 +71799,53 @@
  },
  "glauco-do-brasil-2015": {
   "v": 2
+ },
+ "glaura-1995": {
+  "elenco": [
+   [
+    "Júlia Lemmertz",
+    "Glaura"
+   ],
+   [
+    "José Lewgoy",
+    "Seu Orestes"
+   ],
+   [
+    "Alexandre Borges",
+    "Pedro"
+   ],
+   [
+    "Matilde Mastrangi",
+    "Vizinha"
+   ],
+   [
+    "Oscar Magrini",
+    "Marido da Vizinha"
+   ],
+   [
+    "Luiza Lemmertz",
+    "Safira"
+   ]
+  ],
+  "fot": [
+   "Carlos Reichenbach"
+  ],
+  "gen": [
+   "Comédia"
+  ],
+  "imdb": "tt0286652",
+  "mon": [
+   "Cristina Amaral"
+  ],
+  "rot": [
+   "Guilherme de Almeida Prado"
+  ],
+  "sin": "Glaura vive com o marido e com a filha de favor na casa de Seu Orestes, seu sogro. Ele, que vive em uma cadeira de rodas, se gaba de ser um sonhador, escritor e amante da música. Ela, que fica sobrecarregada com todos os cuidados com as pessoas e com a casa, não vê sentido em cantar.",
+  "tit": "Glaura",
+  "tmdb": 480963,
+  "to": "Glaura",
+  "v": 2,
+  "y": 1995
  },
  "golpe-de-vista-2021": {
   "v": 2
@@ -71337,6 +72930,44 @@
  "guitar-days-an-unlikely-story-of-brazilian-music-2019": {
   "v": 2
  },
+ "guru-das-sete-cidades-1972": {
+  "elenco": [
+   [
+    "Rosângela Alves",
+    ""
+   ],
+   [
+    "Roberto Bustamante",
+    ""
+   ],
+   [
+    "Jose Pinheiro De Carvalho",
+    ""
+   ],
+   [
+    "Wilson Grey",
+    ""
+   ],
+   [
+    "Sidney Loureiro",
+    ""
+   ],
+   [
+    "Gilberto Marques",
+    ""
+   ]
+  ],
+  "gen": [
+   "Crime",
+   "Terror"
+  ],
+  "imdb": "tt0185348",
+  "tit": "Guru das Sete Cidades",
+  "tmdb": 358610,
+  "to": "Guru das Sete Cidades",
+  "v": 2,
+  "y": 1972
+ },
  "gurufim-na-mangueira-2000": {
   "elenco": [
    [
@@ -71386,6 +73017,20 @@
  },
  "habanera-2014": {
   "v": 2
+ },
+ "hablar-de-suenos-falar-de-sonhos-2003": {
+  "fot": [
+   "César Aliosha Islas"
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "sin": "Sonhos e pesadelos se misturam com a realidade.",
+  "tit": "Hablar de Sueños",
+  "tmdb": 1428463,
+  "to": "Hablar de Sueños",
+  "v": 2,
+  "y": 2004
  },
  "hamlet-2022": {
   "elenco": [
@@ -72541,6 +74186,62 @@
   "wd": "Q5474270",
   "y": 2012
  },
+ "hitler-ill-mundo-1968": {
+  "elenco": [
+   [
+    "Jô Soares",
+    "Samurai"
+   ],
+   [
+    "Carlos Silveira",
+    ""
+   ],
+   [
+    "Eugenio Kusnet",
+    ""
+   ],
+   [
+    "Fernando Benini",
+    ""
+   ],
+   [
+    "Jonas Mello",
+    ""
+   ],
+   [
+    "Maria Esther Stockler",
+    ""
+   ]
+  ],
+  "fot": [
+   "Jorge Bodanzky"
+  ],
+  "gen": [
+   "Comédia"
+  ],
+  "imdb": "tt0312768",
+  "mon": [
+   "Rudá Andrade",
+   "Walter Rogério"
+  ],
+  "mus": [
+   "Ivan Mariotti",
+   "Judimar Ribeiro"
+  ],
+  "prod": [
+   "José Agripino de Paula Produções Cinematográficas"
+  ],
+  "rot": [
+   "José Agripino de Paula"
+  ],
+  "sin": "Paranoia, culpa, desejo frustrado, miséria e tecnologia no país subdesenvolvido. Narrativa fragmentária, enquadramentos distorcidos, gritos e ruídos. O nazismo toma conta da cidade de São Paulo: prisão e tortura de revolucionários, um samurai perdido no caos, amantes trancafiados, o ditador e sua corja de bárbaros conservadores.",
+  "tit": "Hitler 3º Mundo",
+  "tmdb": 311072,
+  "to": "Hitler 3º Mundo",
+  "v": 2,
+  "wd": "Q132643318",
+  "y": 1968
+ },
  "ho-1979": {
   "elenco": [
    [
@@ -73280,6 +74981,32 @@
   "v": 2,
   "y": 2018
  },
+ "humberto-mauro-entrevistado-1977": {
+  "elenco": [
+   [
+    "Humberto Mauro",
+    "Ele mesmo"
+   ],
+   [
+    "Alex Viany",
+    "Ele mesmo"
+   ],
+   [
+    "David Neves",
+    "Ele mesmo"
+   ]
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "imdb": "tt13547756",
+  "sin": "Entrevista realizada por Alex Viany e David Neves com Humberto Mauro durante as comemorações de seus 80 anos.",
+  "tit": "Entrevista de Humberto Mauro a David Neves e Alex Viany",
+  "tmdb": 448895,
+  "to": "Entrevista de Humberto Mauro a David Neves e Alex Viany",
+  "v": 2,
+  "y": 1977
+ },
  "humberto-mauro-eu-coracao-dou-bom-1979": {
   "elenco": [
    [
@@ -73381,6 +75108,13 @@
   "to": "Ideia para um filme",
   "v": 2,
   "y": 2022
+ },
+ "ideograma-2023": {
+  "tit": "Ideograma",
+  "tmdb": 1201926,
+  "to": "Ideograma",
+  "v": 2,
+  "y": 2023
  },
  "idolatrada-1983": {
   "elenco": [
@@ -73501,6 +75235,46 @@
   "to": "Igreja da Libertação",
   "v": 2,
   "y": 1985
+ },
+ "igreja-de-pretos-e-pardos-1976": {
+  "elenco": [
+   [
+    "Alberto Shatovsky",
+    "Narrator"
+   ]
+  ],
+  "fot": [
+   "João Carlos Horta"
+  ],
+  "gen": [
+   "Documentário",
+   "História"
+  ],
+  "imdb": "tt0210743",
+  "mon": [
+   "Moisés Kendler"
+  ],
+  "rot": [
+   "Moisés Kendler",
+   "Maria de Lourdes Barreto"
+  ],
+  "sin": "No Brasil Colônia, os negros escravos das minerações foram conduzidos pelo branco a um processo de aculturação, em que abandonam seus ritos e cultos pelo catolicismo. Dedicam-se, como única liberdade, à nova religião e constróem igrejas, algumas suntuosas, outras pobres, mas sempre deixando vestígios de sua cultura africana",
+  "tit": "Igrejas de Pretos e Pardos",
+  "tmdb": 685459,
+  "to": "Igrejas de Pretos e Pardos",
+  "v": 2,
+  "y": 1976
+ },
+ "igrrev-igreja-revolucionaria-dos-coracoes-amargurados-2007": {
+  "gen": [
+   "Documentário"
+  ],
+  "sin": "Surge mais um templo: a Igreja Revolucionária dos Corações Amargurados. Estandartes, bandeiras, um hino de louvor, um ideal de fé para a liberdade. Nesta igreja, os contemplados são os adoradores. O sangue do cordeiro jorra na nossa pele avisando-nos que a carne terá um fim e por esta razão é necessário o sacrifício e a expurgo dos pensamentos impuros. Uma mulher despe-se, um indigente realiza-se como humano, os corações procuram a luz e o espírito, não mais a solidão. Enfrentar o horror, a dor e a necessidade de prosperar com o dinheiro e a saúde, palavras estritas de pessoas uniformizadas podem levar à salvação.",
+  "tit": "IGRREV – Igreja Revolucionária dos Corações Amargurados",
+  "tmdb": 1259074,
+  "to": "IGRREV – Igreja Revolucionária dos Corações Amargurados",
+  "v": 2,
+  "y": 2007
  },
  "ilha-das-flores-1989": {
   "elenco": [
@@ -73781,6 +75555,14 @@
  },
  "impermeavel-pavio-curto-2018": {
   "v": 2
+ },
+ "in-consciencia-2018": {
+  "sin": "Curta-metragem",
+  "tit": "(in)consciência",
+  "tmdb": 565774,
+  "to": "(in)consciência",
+  "v": 2,
+  "y": 2018
  },
  "in-memoriam-o-roteiro-do-gravador-2019": {
   "elenco": [
@@ -77699,6 +79481,14 @@
   "v": 2,
   "y": 2017
  },
+ "jornal-carioca-1930-1935-1935": {
+  "sin": "Coletânea de reportagens referentes ao Rio de Janeiro",
+  "tit": "Jornal Carioca",
+  "tmdb": 803559,
+  "to": "Jornal Carioca",
+  "v": 2,
+  "y": 1935
+ },
  "jornal-do-sertao-1970": {
   "elenco": [
    [
@@ -79709,6 +81499,45 @@
   "v": 2,
   "y": 2007
  },
+ "ladrao-de-bagda-o-magnifico-1975": {
+  "elenco": [
+   [
+    "Ankito",
+    ""
+   ],
+   [
+    "Grande Otelo",
+    ""
+   ],
+   [
+    "Milton Vilar",
+    ""
+   ],
+   [
+    "Monique Lafond",
+    ""
+   ],
+   [
+    "Fernando José",
+    ""
+   ],
+   [
+    "Manfredo Colassanti",
+    ""
+   ]
+  ],
+  "gen": [
+   "Comédia"
+  ],
+  "imdb": "tt0189647",
+  "sin": "Shanazar, xeque rico e poderoso do Oriente Médio, tem a revelação, num sonho de como encontrar a garrafa do Gênio dos Sete Ventos: ele terá de se casar com Jasmim, filha de Abdul, que possui o anel mágico. Com esse objetivo, viaja para o Rio de Janeiro, em seu tapete mágico, seguido de uma comitiva, e nesta cidade encontra Omar, o bom ladrão, Zaman, pai de Gilmar, fabricante de brinquedos não violentos e Abdul e Jasmim, que vivem isolados num palácio. Jasmim ama Gilmar e recusa-se a casar com Shanazar, que decide raptá-la. Enquanto isso, Omar penetra inadvertidamente na floresta encantada e descobre a garrafa com o Gênio. Mas Shanazar rouba-lhe o frasco e foge com Jasmim e o anel para o mundo dos sonhos. Omar, auxiliado pelo cavalo voador do velho Zaman, consegue trazê-los de volta à realidade, e a aventura termina com um final feliz para os que têm coração puro. (Cinemateca Brasileira)",
+  "tit": "Ladrão de Bagdá",
+  "tmdb": 372903,
+  "to": "Ladrão de Bagdá",
+  "v": 2,
+  "wd": "Q113556816",
+  "y": 1976
+ },
  "ladroes-de-cinema-1977": {
   "elenco": [
    [
@@ -80908,6 +82737,36 @@
  "lente-filmes-apresenta-2019": {
   "v": 2
  },
+ "leonel-mattos-vonte-e-quatro-quadros-por-segundo-2009": {
+  "elenco": [
+   [
+    "Maria Rosa Espinheira",
+    "Narração"
+   ]
+  ],
+  "fot": [
+   "Claude Santos"
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "mon": [
+   "Tuna Espinheira",
+   "Claude Santos"
+  ],
+  "mus": [
+   "Aderbal Duarte"
+  ],
+  "rot": [
+   "Tuna Espinheira"
+  ],
+  "sin": "O artista Leonel Mattos relembra seus trabalhos em Salvador: interações em áreas\r públicas, murais e exposições, sempre em regiões marginalizadas – e à margem do\r espaço onde a arte é consumida. Leonel Mattos passou quatro anos na prisão e, nessa\r ocasião, foi responsável por criar a instalação Caixa Preta, com 650 obras, entre\r desenhos e fotografias, feitas por prisioneiros.",
+  "tit": "Leonel Mattos a 24 Quadros por Segundo",
+  "tmdb": 970300,
+  "to": "Leonel Mattos a 24 Quadros por Segundo",
+  "v": 2,
+  "y": 2009
+ },
  "leopoldo-miguez-1946": {
   "fot": [
    "Manoel P. Ribeiro"
@@ -80973,6 +82832,17 @@
   "to": "Lerfá Mú",
   "v": 2,
   "y": 1979
+ },
+ "lesbianismo-feminismo-1974": {
+  "gen": [
+   "Documentário"
+  ],
+  "sin": "Entrevistas questionando a presença do lesbianismo no feminismo e vice-versa.",
+  "tit": "Lesbianism Feminism",
+  "tmdb": 752333,
+  "to": "Lesbianism Feminism",
+  "v": 2,
+  "y": 1974
  },
  "leste-oeste-2016": {
   "elenco": [
@@ -81290,6 +83160,15 @@
   "to": "Lição de Esqui",
   "v": 2,
   "y": 2013
+ },
+ "licao-de-piano-1978": {
+  "imdb": "tt0210813",
+  "sin": "Documentário sobre Francisco Mignone.",
+  "tit": "Lição De Piano",
+  "tmdb": 685590,
+  "to": "Lição De Piano",
+  "v": 2,
+  "y": 1979
  },
  "lili-a-estrela-do-crime-1989": {
   "elenco": [
@@ -84418,6 +86297,30 @@
   "wd": "Q112080140",
   "y": 2020
  },
+ "maes-lesbicas-1972": {
+  "fot": [
+   "Norma Bahia Pontes"
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "imdb": "tt34257048",
+  "mon": [
+   "David Sasser",
+   "Norma Bahia Pontes",
+   "Rita Moreira"
+  ],
+  "prod": [
+   "Gay Revolution Video Project",
+   "Global Village"
+  ],
+  "sin": "Com entrevistas justapostas ao povo fala, as videastas investigam experiências de mulheres lésbicas com a maternidade, em confronto com opiniões do senso comum e de psicólogos, reveladoras da homofobia da sociedade.",
+  "tit": "Mães Lésbicas",
+  "tmdb": 593987,
+  "to": "Lesbian Mothers",
+  "v": 2,
+  "y": 1972
+ },
  "magnetica-2020": {
   "elenco": [
    [
@@ -85911,6 +87814,48 @@
  "maquina-de-sonhos-2019": {
   "v": 2
  },
+ "maquina-do-desejo-60-anos-do-teatro-oficina-2012": {
+  "elenco": [
+   [
+    "José Celso Martinez Corrêa",
+    "Self"
+   ],
+   [
+    "Renato Borghi",
+    "Self"
+   ],
+   [
+    "Ítala Nandi",
+    "Self"
+   ],
+   [
+    "Etty Fraser",
+    "Self"
+   ],
+   [
+    "Célia Helena",
+    "Self"
+   ],
+   [
+    "Carlos Queiroz Telles",
+    "Self"
+   ]
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "imdb": "tt14432716",
+  "mon": [
+   "Lucas Weglinski",
+   "Joaquim Castro"
+  ],
+  "sin": "Em seis décadas, o Teatro Oficina fez mais que revolucionar a linguagem teatral no país: a influência estética da companhia de José Celso Martinez Corrêa estende-se do Tropicalismo à renovação das linguagens audiovisuais brasileiras a partir dos anos 1960. O filme revisita uma história que envolve personalidades como Caetano Veloso, Glauber Rocha, Lina Bo Bardi, Chico Buarque e Zé do Caixão, aproxima arte cênica, ecologia, arquitetura e sexualidade, e mistura arte e vida na busca de uma linguagem verdadeiramente brasileira.",
+  "tit": "Máquina do Desejo",
+  "tmdb": 810212,
+  "to": "Máquina do Desejo",
+  "v": 2,
+  "y": 2021
+ },
  "mar-de-fogo-2014": {
   "elenco": [
    [
@@ -86380,6 +88325,15 @@
   "to": "Marcos Medeiros - Codinome Vampiro",
   "v": 2,
   "y": 2018
+ },
+ "mare-capoeira-2006": {
+  "imdb": "tt1039976",
+  "sin": "Os encantos da capoeira vistos pelos olhos de uma criança, em uma história de amor e de guerra.",
+  "tit": "Maré Capoeira",
+  "tmdb": 688338,
+  "to": "Maré Capoeira",
+  "v": 2,
+  "y": 2006
  },
  "mare-nossa-historia-de-amor-2007": {
   "elenco": [
@@ -87816,6 +89770,57 @@
   "wd": "Q10327273",
   "y": 1954
  },
+ "matar-ou-morrer-1997": {
+  "elenco": [
+   [
+    "Conte Lopes",
+    "Capitão"
+   ],
+   [
+    "Silvio Nakazone",
+    ""
+   ],
+   [
+    "Marcelo Mizusaki",
+    ""
+   ],
+   [
+    "Dayane Martins Palacio",
+    "Thabata"
+   ],
+   [
+    "Luciana Bacheschi",
+    ""
+   ],
+   [
+    "Angela Blonski",
+    ""
+   ]
+  ],
+  "fot": [
+   "Jesse James Costa"
+  ],
+  "gen": [
+   "Crime"
+  ],
+  "imdb": "tt13003918",
+  "mon": [
+   "Antonio I. Mendes",
+   "Genival Santana"
+  ],
+  "mus": [
+   "Luiz Bonam"
+  ],
+  "rot": [
+   "Dirceu Oliveira"
+  ],
+  "sin": "Eiji e Pascoal, dois sequestradores que provocaram 9 horas de tensão e angústia para família Eroles, no fato mais brutal e desumano que abalou o Brasil e o Mundo. Retratado neste filme com 120 minutos de pura verdade, onde a ação do capitão Conte salvou a pequena Thabata e dividiu opiniões.",
+  "tit": "Matar ou Morrer - O Caso Thabata, o Bebê Refém",
+  "tmdb": 714457,
+  "to": "Matar ou Morrer - O Caso Thabata, o Bebê Refém",
+  "v": 2,
+  "y": 1997
+ },
  "mataram-meu-irmao-2013": {
   "fot": [
    "Rafael Nobre"
@@ -88622,6 +90627,29 @@
   "to": "Meditação de Carnaval",
   "v": 2,
   "y": 2008
+ },
+ "medo-da-chuva-em-noite-de-frio-2020": {
+  "elenco": [
+   [
+    "Soraia Arnoni",
+    "Soraia"
+   ]
+  ],
+  "fot": [
+   "João Carlos Rocha"
+  ],
+  "imdb": "tt13520764",
+  "mon": [
+   "Rodrigo Ferdinad"
+  ],
+  "rot": [
+   "Victor Hugo Fiuza"
+  ],
+  "tit": "Medo da Chuva em Noite de Frio",
+  "tmdb": 767229,
+  "to": "Medo da Chuva em Noite de Frio",
+  "v": 2,
+  "y": 2020
  },
  "medo-do-escuro-2015": {
   "elenco": [
@@ -91679,6 +93707,56 @@
   "v": 2,
   "y": 2019
  },
+ "meu-tempo-e-hoje-2003": {
+  "elenco": [
+   [
+    "Paulinho da Viola",
+    "Self"
+   ],
+   [
+    "Zuenir Ventura",
+    "Self"
+   ],
+   [
+    "Pixinguinha",
+    "Self (archive footage)"
+   ],
+   [
+    "César Faria",
+    "Ele mesmo"
+   ],
+   [
+    "Jair do Cavaquinho",
+    "Self"
+   ],
+   [
+    "Monarco",
+    "Self"
+   ]
+  ],
+  "fot": [
+   "Flávio Zangrandi"
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "imdb": "tt0360793",
+  "mon": [
+   "Joana Ventura",
+   "Izabel Jaguaribe"
+  ],
+  "rot": [
+   "Izabel Jaguaribe",
+   "Zuenir Ventura",
+   "Joana Ventura"
+  ],
+  "sin": "Saiba mais sobre Paulinho da Viola e conheça sua rotina discreta e peculiar. Amigos e parceiros de trabalho mostram curiosidades sobre o sambista, além de se apresentarem ao lado do músico.",
+  "tit": "Paulinho da Viola: Meu Tempo É Hoje",
+  "tmdb": 256032,
+  "to": "Paulinho da Viola: Meu Tempo É Hoje",
+  "v": 2,
+  "y": 2004
+ },
  "meu-tio-jose-2021": {
   "elenco": [
    [
@@ -91914,6 +93992,22 @@
   "v": 2,
   "wd": "Q10329369",
   "y": 1978
+ },
+ "meus-oito-anos-1956": {
+  "gen": [
+   "Documentário",
+   "Música"
+  ],
+  "imdb": "tt10109620",
+  "prod": [
+   "INCE - Instituto Nacional de Cinema Educativo"
+  ],
+  "sin": "Ao som do poema musicado de Casimiro de Abreu, homem rememora com nostalgia os tempos de criança: a vida no campo, a captura de passarinhos, o jogo de bolas de gude com os colegas, as brincadeiras com arco e perna de pau. Recorda-se também dos banhos de cachoeira, da pescaria, da companhia de uma menina, da ida à missa, da colheita de frutas (jabuticabas e pitangas) e do balanço na rede ao luar. E lembra-se da praia, das ondas do mar e do céu nublado de sua infância. (Cinemateca Brasileira)",
+  "tit": "Brasilianas 7 Meus Oito Anos (Canto Escolar)",
+  "tmdb": 329386,
+  "to": "Brasilianas 7 Meus Oito Anos (Canto Escolar)",
+  "v": 2,
+  "y": 1956
  },
  "mexeu-com-uma-mexeu-com-todas-2017": {
   "elenco": [
@@ -92446,6 +94540,16 @@
   "v": 2,
   "y": 2019
  },
+ "miragens-cronicas-de-um-muro-2009": {
+  "gen": [
+   "Animação"
+  ],
+  "tit": "Muragens - Crônicas de um Muro",
+  "tmdb": 515744,
+  "to": "Muragens - Crônicas de um Muro",
+  "v": 2,
+  "y": 2008
+ },
  "miramar-1997": {
   "elenco": [
    [
@@ -92888,6 +94992,13 @@
   "to": "Mona",
   "v": 2,
   "y": 2019
+ },
+ "monica-passos-1981": {
+  "tit": "Mônica Passos",
+  "tmdb": 920660,
+  "to": "Mônica Passos",
+  "v": 2,
+  "y": 1981
  },
  "monitor-parnaiba-construcao-naval-brasileira-1938": {
   "fot": [
@@ -93655,6 +95766,48 @@
   "v": 2,
   "wd": "Q10332998",
   "y": 1985
+ },
+ "mueda-memoria-e-massacre-1981": {
+  "elenco": [
+   [
+    "Romao Canapoquele",
+    ""
+   ],
+   [
+    "Filipe Gunoguacala",
+    ""
+   ],
+   [
+    "Mauricio Machimbuco",
+    ""
+   ],
+   [
+    "Baltazar Nchilema",
+    ""
+   ]
+  ],
+  "fot": [
+   "Ruy Guerra"
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "imdb": "tt0081194",
+  "mon": [
+   "Ruy Guerra"
+  ],
+  "prod": [
+   "Instituto Nacional de Cinema de Moçambique"
+  ],
+  "rot": [
+   "Calisto Dos Lagos"
+  ],
+  "tit": "Mueda: Memória e Massacre",
+  "tmdb": 337279,
+  "to": "Mueda, Memória e Massacre",
+  "v": 2,
+  "wd": "Q16665483",
+  "y": 1980
  },
  "muito-prazer-1979": {
   "elenco": [
@@ -95897,6 +98050,46 @@
   "wd": "Q10335244",
   "y": 1954
  },
+ "na-sua-companhia-2012": {
+  "elenco": [
+   [
+    "Lukas Peralta Filho",
+    ""
+   ],
+   [
+    "Ronaldo Serruya",
+    ""
+   ],
+   [
+    "Marco Aurélio Amaral",
+    ""
+   ],
+   [
+    "Marcela Do Nascimento",
+    ""
+   ],
+   [
+    "Tommy Germain",
+    ""
+   ]
+  ],
+  "gen": [
+   "Drama"
+  ],
+  "imdb": "tt2815564",
+  "prod": [
+   "Plateau Produções",
+   "Desbun Filmes"
+  ],
+  "rot": [
+   "Marcelo Caetano"
+  ],
+  "tit": "Na Sua Companhia",
+  "tmdb": 213573,
+  "to": "Na Sua Companhia",
+  "v": 2,
+  "y": 2011
+ },
  "na-trilha-do-boi-falo-2019": {
   "gen": [
    "Documentário"
@@ -96353,6 +98546,18 @@
   "to": "Não Falo com Estranhos",
   "v": 2,
   "y": 2018
+ },
+ "nao-houve-tempo-para-lagrimas-1985": {
+  "gen": [
+   "Documentário"
+  ],
+  "imdb": "tt12920302",
+  "sin": "O filme trata dos problemas da cidade e da reação das pessoas, provocados pela mudança da sede do município de Remanso, em função da construção da Barragem de Sobradinho.",
+  "tit": "Não Houve Tempo Sequer Para as Lágrimas",
+  "tmdb": 737565,
+  "to": "Não Houve Tempo Sequer Para as Lágrimas",
+  "v": 2,
+  "y": 1985
  },
  "nao-moro-mais-aqui-2019": {
   "gen": [
@@ -96822,6 +99027,22 @@
   "to": "Natal",
   "v": 2
  },
+ "natal-com-minha-mae-2021": {
+  "elenco": [
+   [
+    "Márcia Polese",
+    "Herself - The mother"
+   ]
+  ],
+  "fot": [
+   "Pablo Polese"
+  ],
+  "tit": "Natal Com a Minha Mãe",
+  "tmdb": 899537,
+  "to": "Natal Com a Minha Mãe",
+  "v": 2,
+  "y": 2021
+ },
  "natal-da-portela-1988": {
   "elenco": [
    [
@@ -97217,6 +99438,32 @@
   "v": 2,
   "y": 1985
  },
+ "nelson-filma-o-trajeto-do-cinema-independente-no-brasil-1971": {
+  "elenco": [
+   [
+    "Alex Viany",
+    ""
+   ],
+   [
+    "Nelson Pereira dos Santos",
+    ""
+   ],
+   [
+    "Nildo Parente",
+    "Narrador"
+   ]
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "imdb": "tt4872780",
+  "sin": "Documentário sobre o cineasta Nelson Pereira dos Santos em meio às realizações de alguns de seus filmes.",
+  "tit": "Nelson Filma",
+  "tmdb": 426425,
+  "to": "Nelson Filma",
+  "v": 2,
+  "y": 1971
+ },
  "nelson-freire-2003": {
   "elenco": [
    [
@@ -97299,6 +99546,23 @@
   "to": "Nelson Pereira dos Santos – Vida de Cinema",
   "v": 2,
   "y": 2023
+ },
+ "nem-marcha-nem-chouta-2009": {
+  "fot": [
+   "Helvécio Marins Jr."
+  ],
+  "mon": [
+   "Clarissa Campolina"
+  ],
+  "prod": [
+   "Teia Films"
+  ],
+  "sin": "Nem lá nem cá...",
+  "tit": "Nem Marcha Nem Chouta",
+  "tmdb": 745926,
+  "to": "Nem Marcha Nem Chouta",
+  "v": 2,
+  "y": 2009
  },
  "nem-sansao-nem-dalila-1959": {
   "v": 2
@@ -97405,6 +99669,36 @@
  },
  "nenhum-genocida-de-pe-2022": {
   "v": 2
+ },
+ "nenhuma-carta-para-o-sr-fernando-2005": {
+  "elenco": [
+   [
+    "Otávio Martins",
+    ""
+   ],
+   [
+    "Hugo Coelho",
+    ""
+   ],
+   [
+    "Vânia Debs",
+    ""
+   ],
+   [
+    "Pedro Granato",
+    ""
+   ]
+  ],
+  "imdb": "tt5369242",
+  "rot": [
+   "Juliana Rojas"
+  ],
+  "sin": "Senhor Fernando chega em seu prédio e não encontra o sétimo andar, onde ele mora há mais de vinte anos.",
+  "tit": "Nenhuma Carta Para o Senhor Fernando",
+  "tmdb": 858326,
+  "to": "Nenhuma Carta Para o Senhor Fernando",
+  "v": 2,
+  "y": 2005
  },
  "nervos-de-aco-2016": {
   "v": 2
@@ -98390,6 +100684,63 @@
   "to": "No Rio das Amazonas",
   "v": 2,
   "y": 1995
+ },
+ "no-rio-vale-tudo-1987": {
+  "elenco": [
+   [
+    "Aldo Maccione",
+    "Aldo / Marco"
+   ],
+   [
+    "Roberta Close",
+    "Julia"
+   ],
+   [
+    "זאב רווח",
+    "Bishop"
+   ],
+   [
+    "Carolin Ohrner",
+    "Sister Céleste"
+   ],
+   [
+    "Philippe Clair",
+    "Shipowner"
+   ],
+   [
+    "Wilson Grey",
+    "Vinicius"
+   ]
+  ],
+  "fot": [
+   "Walter Carvalho"
+  ],
+  "gen": [
+   "Comédia"
+  ],
+  "imdb": "tt0211623",
+  "mon": [
+   "Jacqueline Thiédot"
+  ],
+  "mus": [
+   "David Tygel"
+  ],
+  "prod": [
+   "French Productions",
+   "Babel Productions",
+   "Gaumont Production",
+   "Belas Artès Cinématografica"
+  ],
+  "rot": [
+   "Philippe Clair",
+   "זאב רווח"
+  ],
+  "tit": "Si tu vas à Rio... tu meurs",
+  "tmdb": 114658,
+  "to": "Si tu vas à Rio... tu meurs",
+  "v": 2,
+  "wd": "Q3482875",
+  "y": 1987
  },
  "no-verso-tem-um-ceu-2020": {
   "v": 2
@@ -101539,6 +103890,14 @@
  "o-anunciador-1970": {
   "v": 2
  },
+ "o-arquivo-de-ivan-2008": {
+  "sin": "Ivan é um senhor que coleciona tudo que tiver sobre cinema, catalogando em um imenso arquivo.",
+  "tit": "O Arquivo de Ivan",
+  "tmdb": 762628,
+  "to": "O Arquivo de Ivan",
+  "v": 2,
+  "y": 2008
+ },
  "o-artesao-de-mulheres-1978": {
   "elenco": [
    [
@@ -103446,6 +105805,29 @@
  "o-cantor-das-multidoes-1969": {
   "v": 2
  },
+ "o-cantor-e-a-bailarina-1960": {
+  "elenco": [
+   [
+    "Otelo Zeloni",
+    ""
+   ],
+   [
+    "Nancy Rinaldi",
+    ""
+   ],
+   [
+    "Domingos Marques",
+    ""
+   ]
+  ],
+  "imdb": "tt0053691",
+  "sin": "O cantor português Luís Vidal desembarca no Rio de Janeiro, interessando-se por uma linda rapariga. Fotografa-a, mas apenas se distinguem as pernas da jovem, que Luís incumbe seu secretário, Camilo Pampanini, de 'identificar' na cidade... Trata-se da bailarina Natália Derval, com quem Luís vive um idílio, ameaçado por próxima digressão da jovem. Luís convençe-a a ilustrar com bailados as suas canções, o que não agrada a Camilo, congeminando por isso um plano de agitadas conseqüências.",
+  "tit": "O Cantor e a Bailarina",
+  "tmdb": 668087,
+  "to": "O Cantor e a Bailarina",
+  "v": 2,
+  "y": 1960
+ },
  "o-cantor-e-o-milionario-1958": {
   "elenco": [
    [
@@ -104518,6 +106900,17 @@
   "v": 2,
   "y": 1970
  },
+ "o-clovis-no-carnaval-da-zona-oeste-1978": {
+  "gen": [
+   "Documentário"
+  ],
+  "sin": "Registro histórico do fabuloso Carnaval Suburbano Carioca.",
+  "tit": "O Clóvis na Zona Oeste",
+  "tmdb": 953911,
+  "to": "O Clóvis na Zona Oeste",
+  "v": 2,
+  "y": 1978
+ },
  "o-clube-2014": {
   "fot": [
    "Lucas Barbi"
@@ -105486,6 +107879,16 @@
   "v": 2,
   "y": 1972
  },
+ "o-demonio-quando-quer-fica-bonito-2022": {
+  "mus": [
+   "Guilherme Sai"
+  ],
+  "tit": "O Demônio Quando Quer Fica Bonito",
+  "tmdb": 1034628,
+  "to": "O Demônio Quando Quer Fica Bonito",
+  "v": 2,
+  "y": 2022
+ },
  "o-desafio-1966": {
   "elenco": [
    [
@@ -105741,6 +108144,17 @@
   "v": 2,
   "wd": "Q10338999",
   "y": 1978
+ },
+ "o-desconhecido-homem-de-preto-1989": {
+  "gen": [
+   "Aventura"
+  ],
+  "sin": "Com o surgimento de um psicopata que assassina motoristas de táxi, um cidadão comum da cidade de João Pessoa, na Paraíba, começa a andar pela cidade fantasiado como um super heroi e monitarando a segurança.",
+  "tit": "Desconhecido Homem de preto",
+  "tmdb": 1145523,
+  "to": "Desconhecido Homem de preto",
+  "v": 2,
+  "y": 1989
  },
  "o-desejo-1975": {
   "elenco": [
@@ -109072,6 +111486,42 @@
   "wd": "Q10339193",
   "y": 2018
  },
+ "o-grande-desbum-1978": {
+  "elenco": [
+   [
+    "Antonio Pedro",
+    ""
+   ],
+   [
+    "Mário Petráglia",
+    ""
+   ],
+   [
+    "Ney Latorraca",
+    ""
+   ],
+   [
+    "Marília Pêra",
+    ""
+   ],
+   [
+    "Jotta Barroso",
+    ""
+   ],
+   [
+    "Lafayette Galvão",
+    ""
+   ]
+  ],
+  "imdb": "tt0256786",
+  "sin": "Rio de Janeiro, fins do século XIX. A jovem senhora Rita vai à missa do galo com seu pai Abel, deixando seu bebê aos cuidados da ama Madalena. Chega Pacífico, amante de Madalena, e esta deixa-o tomando conta da criança enquanto vai dar uma espiada na festa. A criança chora e Pacífico veste-se de mulher para que ela o tome pela babá. Nesse momento, chega Manoel Igreja e, confundindo-o com Madalena, tenta seduzi-lo. Abel e Rita retornam e a confusão aumenta. Manoel esconde-se e Pacífico, ainda vestido de mulher, recolhe-se à cama de Madalena...",
+  "tit": "O Grande Desbum",
+  "tmdb": 669937,
+  "to": "O Grande Desbum",
+  "v": 2,
+  "wd": "Q126918445",
+  "y": 1978
+ },
  "o-grande-momento-1958": {
   "elenco": [
    [
@@ -112010,6 +114460,16 @@
   "wd": "Q10339354",
   "y": 1995
  },
+ "o-mar-tambem-e-seu-2022": {
+  "fot": [
+   "Luiza Calagian"
+  ],
+  "tit": "O mar também é seu",
+  "tmdb": 1065124,
+  "to": "O mar também é seu",
+  "v": 2,
+  "y": 2023
+ },
  "o-marginal-1974": {
   "elenco": [
    [
@@ -113101,6 +115561,15 @@
   "to": "O Mundo dos Mortos",
   "v": 2,
   "y": 2025
+ },
+ "o-mundo-e-belo-2010": {
+  "imdb": "tt2185732",
+  "sin": "Você sentia isso quando era jovem? Essa ternura por todas as coisas? Um desejo vago? Começa aqui, vai subindo. Até dar vontade de chorar.",
+  "tit": "O Mundo é Belo",
+  "tmdb": 687178,
+  "to": "O Mundo é Belo",
+  "v": 2,
+  "y": 2010
  },
  "o-mundo-e-uma-cabeca-2004": {
   "fot": [
@@ -117480,6 +119949,14 @@
   "wd": "Q7073326",
   "y": 1924
  },
+ "o-segundo-encontro-2019": {
+  "imdb": "tt13236420",
+  "tit": "O Segundo Encontro",
+  "tmdb": 745913,
+  "to": "O Segundo Encontro",
+  "v": 2,
+  "y": 2019
+ },
  "o-segundo-homem-2022": {
   "elenco": [
    [
@@ -118528,6 +121005,60 @@
   "v": 2,
   "wd": "Q111170092",
   "y": 2022
+ },
+ "o-testamento-do-sr-napumoceno-1997": {
+  "elenco": [
+   [
+    "Nelson Xavier",
+    "Napumoceno"
+   ],
+   [
+    "Maria Ceiça",
+    "Graça"
+   ],
+   [
+    "Chico Díaz",
+    "Carlos"
+   ],
+   [
+    "Zezé Motta",
+    "Eduarda"
+   ],
+   [
+    "Via Negromonte",
+    "Mari Chica"
+   ],
+   [
+    "Milton Gonçalves",
+    "The Mayor"
+   ]
+  ],
+  "fot": [
+   "Edgar Moura"
+  ],
+  "gen": [
+   "Drama"
+  ],
+  "imdb": "tt0120313",
+  "mon": [
+   "Luís Sobral"
+  ],
+  "prod": [
+   "RTP",
+   "ADR Productions",
+   "Cineluz",
+   "Cobra Films"
+  ],
+  "rot": [
+   "Germano de Almeida",
+   "Mário Prata"
+  ],
+  "tit": "O Testamento do Senhor Napumoceno",
+  "tmdb": 345756,
+  "to": "O Testamento do Senhor Napumoceno",
+  "v": 2,
+  "wd": "Q109743403",
+  "y": 1997
  },
  "o-tigre-e-a-gazela-1977": {
   "elenco": [
@@ -120572,6 +123103,15 @@
   "v": 2,
   "y": 2011
  },
+ "olho-neles-1982": {
+  "imdb": "tt14408090",
+  "sin": "Uma metáfora sobre abrir os olhos.",
+  "tit": "Olho neles",
+  "tmdb": 685651,
+  "to": "Olho neles",
+  "v": 2,
+  "y": 1982
+ },
  "olho-por-olho-1966": {
   "elenco": [
    [
@@ -121827,6 +124367,18 @@
   "v": 2,
   "y": 1989
  },
+ "orixa-ninu-ile-arte-sacra-negra-1-1978": {
+  "gen": [
+   "Documentário"
+  ],
+  "imdb": "tt14328830",
+  "sin": "Um estudo etnológico sobre a organização hierárquica e os conteúdos de um terreiro nagô. A concepção do ciclo vital expressa na simbologia dos orixás do Panteão da terra, Nanã e seus filhos Obaluaiê e Oxumaré, com os ensinamentos, vestimentas, utensílios, danças, músicas e cores expressos no Panteão.",
+  "tit": "Orixá Ninú Ilê",
+  "tmdb": 512176,
+  "to": "Orixá Ninú Ilê",
+  "v": 2,
+  "y": 1978
+ },
  "orquestra-invisivel-lets-dance-2017": {
   "gen": [
    "Documentário"
@@ -122455,6 +125007,9 @@
   "v": 2,
   "wd": "Q10341915",
   "y": 1974
+ },
+ "os-corruptores-da-fronteira-1987": {
+  "v": 2
  },
  "os-cosmonautas-1962": {
   "elenco": [
@@ -123932,6 +126487,45 @@
   "v": 2,
   "wd": "Q10342053",
   "y": 1969
+ },
+ "os-paspalhoes-e-pinoquio-2000-2000": {
+  "elenco": [
+   [
+    "Rony Cócegas",
+    "Kiko"
+   ],
+   [
+    "Olney Cazarré",
+    "Bira"
+   ],
+   [
+    "Alba Valeria",
+    "Gracinha"
+   ],
+   [
+    "Sidney Marques",
+    "Curió"
+   ],
+   [
+    "Dary Reis",
+    "Barão von Karko"
+   ],
+   [
+    "Quinzinho",
+    "Robô"
+   ]
+  ],
+  "gen": [
+   "Família",
+   "Comédia"
+  ],
+  "imdb": "tt0274707",
+  "tit": "Os Paspalhões em Pinóquio 2000",
+  "tmdb": 263605,
+  "to": "Os Paspalhões em Pinóquio 2000",
+  "v": 2,
+  "wd": "Q10342056",
+  "y": 1980
  },
  "os-passaros-estao-distraidos-2016": {
   "fot": [
@@ -125988,6 +128582,34 @@
   "wd": "Q69559290",
   "y": 2022
  },
+ "padre-cicero-o-patriarca-de-juazeiro-1972": {
+  "elenco": [
+   [
+    "Antero de Oliveira",
+    "Narrator"
+   ]
+  ],
+  "fot": [
+   "Lauro Escorel",
+   "Affonso Beato"
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "imdb": "tt14328282",
+  "mon": [
+   "Pery Silva",
+   "Geraldo Sarno"
+  ],
+  "prod": [
+   "Thomaz Farkas"
+  ],
+  "tit": "Padre Cícero",
+  "tmdb": 529428,
+  "to": "Padre Cícero",
+  "v": 2,
+  "y": 1971
+ },
  "padre-pedro-e-a-revolta-das-criancas-1984": {
   "elenco": [
    [
@@ -126693,6 +129315,24 @@
   "to": "Palasito",
   "v": 2,
   "y": 2021
+ },
+ "palavra-de-mulher-1999": {
+  "elenco": [
+   [
+    "Marta Suplicy",
+    ""
+   ]
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "imdb": "tt15673252",
+  "sin": "Documentário que registra a participação das mulheres brasileiras na preparação da IV Conferência Mundial da Mulher, realizada em Beijing – China em 1995. O registro começa no Rio de Janeiro e acompanha as atividades das Conferências nas cidades de Hoairou e Beijing.",
+  "tit": "Palavra de Mulher",
+  "tmdb": 884132,
+  "to": "Palavra de Mulher",
+  "v": 2,
+  "y": 1999
  },
  "palavra-en-cantada-2008": {
   "elenco": [
@@ -128014,6 +130654,27 @@
   "v": 2,
   "y": 2013
  },
+ "parques-infantis-de-sao-paulo-1936": {
+  "elenco": [
+   [
+    "Luiz Lopes Corrêa",
+    ""
+   ]
+  ],
+  "fot": [
+   "Benedito Junqueira Duarte",
+   "Osvaldo Cruz Kemeny"
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "sin": "Imagens do Serviço de Parques Infantis, da Prefeitura de São Paulo, durante a gestão de Fábio Prado, em 1935, em bairros operários (Pedro II, Ipiranga e Lapa). Entre as atrações, as atividades cotidianas com as crianças (assistência médica, alimentação, as aulas de educação física, brincadeiras, banho de piscina, desenho e costura). Registro do bailado popular \"Nau Catarineta\", das excursões em fábricas e no Museu do Ipiranga e de competições esportivas com crianças dos diferentes bairros.",
+  "tit": "Parques Infantis em São Paulo",
+  "tmdb": 1705351,
+  "to": "Parques Infantis em São Paulo",
+  "v": 2,
+  "y": 1936
+ },
  "partideiros-1978": {
   "elenco": [
    [
@@ -128686,6 +131347,88 @@
   "to": "Paulo Freire Contemporâneo",
   "v": 2,
   "y": 2007
+ },
+ "paulo-moura-musica-infinita-1987": {
+  "elenco": [
+   [
+    "Paulo Moura",
+    ""
+   ],
+   [
+    "Grande Otelo",
+    ""
+   ],
+   [
+    "Joel Rufino dos Santos",
+    ""
+   ]
+  ],
+  "gen": [
+   "Documentário",
+   "Música"
+  ],
+  "mon": [
+   "Alberto Yaccelini"
+  ],
+  "tit": "Éclats Noirs du Samba - Paulo Moura, Une Infinie Musique",
+  "tmdb": 731018,
+  "to": "Éclats Noirs du Samba - Paulo Moura, Une Infinie Musique",
+  "v": 2,
+  "y": 1987
+ },
+ "paulo-vanzolini-um-homem-de-moral-2009": {
+  "elenco": [
+   [
+    "Paulo Vanzolini",
+    "Self"
+   ],
+   [
+    "Chico Buarque",
+    "Self"
+   ],
+   [
+    "Martinho da Vila",
+    "Self"
+   ],
+   [
+    "Inezita Barroso",
+    "Self"
+   ],
+   [
+    "Paulinho da Viola",
+    "Self"
+   ],
+   [
+    "Miúcha",
+    "Self"
+   ]
+  ],
+  "fot": [
+   "Carlos Ebert"
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "imdb": "tt1866285",
+  "mon": [
+   "Marcello Bloisi"
+  ],
+  "mus": [
+   "Alexandre Guerra"
+  ],
+  "prod": [
+   "24 VPS Filmes"
+  ],
+  "rot": [
+   "Ricardo Dias"
+  ],
+  "sin": "A vida e a obra musical do zoólogo e compositor brasileiro Paulo Vanzolini, autor de canções muito populares como \"Ronda\", \"Volta por Cima\" e \"Na Boca da Noite\", registrando as gravações de uma homenagem ao compositor, que reuniu grandes nomes da música brasileira como Inezita Barroso, Chico Buarque, Paulinho da Viola e Martinho da Vila.",
+  "tit": "Um Homem de Moral",
+  "tmdb": 283648,
+  "to": "Um Homem de Moral",
+  "v": 2,
+  "wd": "Q10387331",
+  "y": 2009
  },
  "pausa-para-o-cafe-2020": {
   "elenco": [
@@ -130470,6 +133213,39 @@
   "v": 2,
   "y": 2012
  },
+ "pirenepolis-o-divino-e-as-mascaras-1969": {
+  "elenco": [
+   [
+    "Paulo Gil Soares",
+    "Narrator"
+   ]
+  ],
+  "fot": [
+   "Leonardo Bartucci"
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "mon": [
+   "Alberto Graça"
+  ],
+  "prod": [
+   "Universidade de Brasília",
+   "Instituto Nacional de Cinema (INC)"
+  ],
+  "rot": [
+   "Lionel Lucini",
+   "Olimpio Trindade Serra",
+   "Afonso Henriques Guimarães",
+   "Hermano Penna"
+  ],
+  "sin": "É o primeiro filme produzido no extinto ICA (Instituto Central de Artes), numa co-produção da UnB (Universidade de Brasília) e do também extinto INC (Instituto Nacional de Cinema). Realizado na Festa do Culto ao Mito do Divino Espírito Santo em Pirenópolis, estado de Goiás, no ano de 1968 foi concluído em 1969, no Rio de Janeiro. O filme é de extrema importância para a memória da cultura popular brasileira e do estado do Goiás, pois é uma obra de arte sobre esta festa popular, e não apenas um registro documental, pois reflete seu caráter cultural. Hoje a festa é considerada Patrimônio Cultural do Brasil pelo IPHAN.",
+  "tit": "Pirenópolis – O Divino e as Máscaras",
+  "tmdb": 1303286,
+  "to": "Pirenópolis – O Divino e as Máscaras",
+  "v": 2,
+  "y": 1969
+ },
  "pirinop-meu-primeiro-contato-2007": {
   "elenco": [
    [
@@ -131643,6 +134419,14 @@
   "v": 2,
   "wd": "Q30935465",
   "y": 2016
+ },
+ "porenquanto-1973": {
+  "sin": "Um dos 6 curtas/médias mudos do Ciclo Marginal Piauiense feitos durante o período de 1972-1974 na Ditadura Militar Brasileira .  Sendo todos eles feitos por uma câmera Super-8 na mão e uma ideia de driblar a Ditadura e fazer Arte .",
+  "tit": "Porenquanto",
+  "tmdb": 847383,
+  "to": "Porenquanto",
+  "v": 2,
+  "y": 1974
  },
  "porno-1981": {
   "elenco": [
@@ -133241,6 +136025,17 @@
   "wd": "Q10354268",
   "y": 1983
  },
+ "programa-de-acao-cultural-1973": {
+  "gen": [
+   "Documentário"
+  ],
+  "sin": "Detalhes de uma câmera cinematográfica adaptada a um tubo com lente para filmar o experimento científico. As células miocárdicas são colocadas num microscópio pelo dr. Carlos Chagas Filho e imagens microscópicas captam os estímulos externos provocados na cultura de células. Um esquema gráfico explica o experimento (bateria com fios ao lado do projetor e da lente). Os impulsos elétricos das células miocárdicas mostrados na exibição de um ponto branco que se desloca sobre um fundo negro.",
+  "tit": "Miocárdio em Cultura: Potenciais de Ação",
+  "tmdb": 1212021,
+  "to": "Miocárdio em Cultura: Potenciais de Ação",
+  "v": 2,
+  "y": 1942
+ },
  "proibido-nascer-no-paraiso-2021": {
   "fot": [
    "Elisandro Dalcin",
@@ -133291,6 +136086,57 @@
   "to": "Projeto Beirute",
   "v": 2,
   "y": 2015
+ },
+ "projeto-pixinguinha-2006": {
+  "elenco": [
+   [
+    "José Sarney",
+    ""
+   ],
+   [
+    "Fernando Collor de Mello",
+    ""
+   ],
+   [
+    "Itamar Franco",
+    ""
+   ],
+   [
+    "Fernando Henrique Cardoso",
+    ""
+   ],
+   [
+    "Luiz Inácio Lula da Silva",
+    ""
+   ],
+   [
+    "Dilma Rousseff",
+    ""
+   ]
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "imdb": "tt16226330",
+  "mon": [
+   "Joana Ventura"
+  ],
+  "prod": [
+   "Copacabana Filmes",
+   "Globo Filmes",
+   "GloboNews",
+   "Luz Mágica Produções"
+  ],
+  "rot": [
+   "Carla Camurati"
+  ],
+  "sin": "Através de materiais de arquivo de diferentes mídias, nacionais e internacionais, o filme reconta a história do processo da redemocratização brasileira, do movimento das Diretas Já à posse de Jair Bolsonaro.",
+  "tit": "8 Presidentes 1 Juramento: A História de um Tempo Presente",
+  "tmdb": 896559,
+  "to": "8 Presidentes 1 Juramento: A História de um Tempo Presente",
+  "v": 2,
+  "wd": "Q116051282",
+  "y": 2021
  },
  "prometo-um-dia-deixar-essa-cidade-2014": {
   "elenco": [
@@ -133983,6 +136829,56 @@
   "to": "Qual Queijo Você Quer?",
   "v": 2,
   "y": 2011
+ },
+ "quand-le-soleil-dort-1954": {
+  "elenco": [
+   [
+    "Guy Bedos",
+    ""
+   ],
+   [
+    "Eugène Berthier",
+    ""
+   ],
+   [
+    "Jean-Pierre Francis",
+    ""
+   ],
+   [
+    "Christian Hagues",
+    ""
+   ],
+   [
+    "Daniel Miguel",
+    ""
+   ],
+   [
+    "Claude Morant",
+    ""
+   ]
+  ],
+  "fot": [
+   "M. Mundiviller"
+  ],
+  "gen": [
+   "Drama"
+  ],
+  "imdb": "tt0331326",
+  "mon": [
+   "M. Duchesne"
+  ],
+  "prod": [
+   "La Fémis"
+  ],
+  "rot": [
+   "J. Duval"
+  ],
+  "sin": "Prova final de Ruy Guerra no curso de cinema do IDHEC (França). Durante a II Guerra Mundial, um grupo de soldados alemães vigia prisioneiros da resistência italiana. Baseado no romance Le Hommes et Les Autres de Elio Vitorini.",
+  "tit": "Quand Le Soleil Dort",
+  "tmdb": 810928,
+  "to": "Quand Le Soleil Dort",
+  "v": 2,
+  "y": 1954
  },
  "quando-a-rua-vira-casa-1981": {
   "gen": [
@@ -134697,6 +137593,40 @@
   "v": 2,
   "wd": "Q10355906",
   "y": 2005
+ },
+ "quarentena-no-imperio-isolamento-das-famosas-2020": {
+  "elenco": [
+   [
+    "Geni G.",
+    "Cleopatra"
+   ],
+   [
+    "Hector B.",
+    "Marco Antonio"
+   ]
+  ],
+  "fot": [
+   "Marcel Mars"
+  ],
+  "gen": [
+   "Fantasia"
+  ],
+  "imdb": "tt12746176",
+  "mon": [
+   "Gurcius Gewdner"
+  ],
+  "mus": [
+   "Petter Baiestorf"
+  ],
+  "rot": [
+   "Gurcius Gewdner",
+   "Marcel Mars"
+  ],
+  "tit": "Quarentena no Império - Isolamento das Famosas",
+  "tmdb": 1490808,
+  "to": "Quarentena no Império - Isolamento das Famosas",
+  "v": 2,
+  "y": 2021
  },
  "quarentena-pra-quem-2020": {
   "v": 2
@@ -135701,6 +138631,17 @@
  },
  "quem-voce-mais-deseja-2005": {
   "v": 2
+ },
+ "queremo-roque-a-historia-da-banda-repolho-2022": {
+  "gen": [
+   "Documentário"
+  ],
+  "sin": "Através do recorte de mais de 70 horas de material inédito de shows, ensaios, gravações de discos, entrevistas e videoclipes, \"Queremo Róque!\" narra a trajetória de 30 anos de história de uma banda do interior do Brasil, a Banda Repolho.",
+  "tit": "Queremo Róque!",
+  "tmdb": 888423,
+  "to": "Queremo Róque!",
+  "v": 2,
+  "y": 2021
  },
  "querencia-2019": {
   "v": 2
@@ -136814,6 +139755,27 @@
   "v": 2,
   "y": 2018
  },
+ "rastejador-substantivo-masculino-1969": {
+  "elenco": [
+   [
+    "Othon Bastos",
+    "Narrador"
+   ]
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "imdb": "tt14328402",
+  "prod": [
+   "Thomaz Farkas"
+  ],
+  "sin": "Batista e Joaquim Correia Lima são profissionais que trabalharam como rastejadores, pessoas dedicadas a caçar animais e que posteriormente foram usadas para rastrear pessoas, servindo como fiel e eficiente auxiliar nas volantes, durante o movimento do cangaço no nordeste brasileiro.",
+  "tit": "Rastejador, Substantivo Masculino",
+  "tmdb": 362957,
+  "to": "Rastejador, Substantivo Masculino",
+  "v": 2,
+  "y": 1970
+ },
  "ratoeira-2020": {
   "elenco": [
    [
@@ -137893,6 +140855,16 @@
  "remanescente-2019": {
   "v": 2
  },
+ "remixcracho-2016": {
+  "mon": [
+   "Leo Pyrata"
+  ],
+  "tit": "Remixcracho",
+  "tmdb": 830406,
+  "to": "Remixcracho",
+  "v": 2,
+  "y": 2016
+ },
  "renascente-2023": {
   "rot": [
    "Gustavo Wanderley"
@@ -138577,6 +141549,16 @@
   "v": 2,
   "wd": "Q10359988",
   "y": 1982
+ },
+ "retrato-n-1-povo-acordado-e-suas-mil-bandeiras-2013": {
+  "gen": [
+   "Documentário"
+  ],
+  "tit": "Retrato n.1 Povo acordado e suas 1000 Bandeiras",
+  "tmdb": 544368,
+  "to": "Retrato n.1 Povo acordado e suas 1000 Bandeiras",
+  "v": 2,
+  "y": 2013
  },
  "retratos-de-hideko-1981": {
   "fot": [
@@ -141480,6 +144462,23 @@
   "v": 2,
   "y": 2018
  },
+ "ruy-barbosa-1849-1923-1949": {
+  "fot": [
+   "Manoel P. Ribeiro"
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "prod": [
+   "INCE - Instituto Nacional de Cinema Educativo"
+  ],
+  "sin": "Dados da trajetória de Ruy Barbosa. Os diversos monumentos ao jurista. A Casa de Ruy Barbosa no Rio de Janeiro. Dados biográficos são ilustrados por retratos familiares.",
+  "tit": "Ruy Barbosa",
+  "tmdb": 413186,
+  "to": "Ruy Barbosa",
+  "v": 2,
+  "y": 1949
+ },
  "sabado-1994": {
   "elenco": [
    [
@@ -141613,6 +144612,23 @@
   "v": 2,
   "wd": "Q10375526",
   "y": 1979
+ },
+ "sabara-1956": {
+  "fot": [
+   "José A. Mauro"
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "prod": [
+   "INCE - Instituto Nacional de Cinema Educativo"
+  ],
+  "sin": "Aspectos da cidade, sua história ligada ao ciclo do ouro e o famoso Museu do Ouro, com suas relíquias.",
+  "tit": "Sabará: Museu do Ouro",
+  "tmdb": 1628773,
+  "to": "Sabará: Museu do Ouro",
+  "v": 2,
+  "y": 1956
  },
  "saberes-quilombolas-2022": {
   "fot": [
@@ -142819,6 +145835,54 @@
   "wd": "Q17510481",
   "y": 1929
  },
+ "sangue-mineiro-com-trilha-1930": {
+  "elenco": [
+   [
+    "Carmen Santos",
+    "Carmen"
+   ],
+   [
+    "Maury Bueno",
+    "Cristóvão"
+   ],
+   [
+    "Luis Soroa",
+    "Roberto"
+   ],
+   [
+    "Nita Ney",
+    "Neuza"
+   ],
+   [
+    "Pedro Fantol",
+    "Juliano Sampaio"
+   ],
+   [
+    "Maximo Serrano",
+    "Máximo"
+   ]
+  ],
+  "fot": [
+   "Edgar Brasil"
+  ],
+  "gen": [
+   "Drama"
+  ],
+  "imdb": "tt0122236",
+  "prod": [
+   "Phebo Sul América Film"
+  ],
+  "rot": [
+   "Humberto Mauro"
+  ],
+  "sin": "Filme mudo. No início do século XX, em Belo Horizonte, o industrial Sampaio vive em uma casa senhorial com sua enteada Carmen, que tem uma espécie de engajamento com Roberto.\r Depois que perdeu seu pai, a jovem Carmem vivia sob a proteção de seu tutor, o capitalista Juliano Sampaio. Ambos viviam felizes no solar da província. Juliano tinha uma filha, Neuza, que estudava num colégio da capital. Numa noite de São João, Carmem, apaixonada por Roberto, amigo da família, vê seu amado dispensar os mesmos afagos que lhe dava à Neuza. Em pânico e desesperada, Carmem corre pelos campos, com a única vontade de se matar. Dois primos amigos, Christovão e Max, salvam-na de se afogar e Carmem fica sob os cuidados de Tia Martha, na fazenda do Acaba-Mundo.",
+  "tit": "Sangue Mineiro",
+  "tmdb": 165982,
+  "to": "Sangue Mineiro",
+  "v": 2,
+  "wd": "Q17510481",
+  "y": 1929
+ },
  "sant-anna-dos-pescadores-1993": {
   "elenco": [
    [
@@ -143299,6 +146363,20 @@
   "wd": "Q16621958",
   "y": 1999
  },
+ "sao-joao-del-rei-minas-gerais-1958": {
+  "gen": [
+   "Documentário"
+  ],
+  "prod": [
+   "INCE - Instituto Nacional de Cinema Educativo"
+  ],
+  "sin": "Aspectos históricos da arquitetura de São João del Rei. A ponte do Rosário sobre o ribeirão Lenheiro, construída nos princípios do século XIX, com seus três arcos. A ponte da Cadeia, ainda mais antiga do que a do Rosário. A casa mais antiga da cidade, o solar do Padre José Pedro e o Pelourinho. A casa onde nasceu Barbara Heliodora. A Praça Pedro II, onde está situada a antiga residência do Barão de Itambé. O Museu Histórico da cidade. A Prefeitura, situada na Rua São Bernardo, onde também se encontra a Biblioteca Municipal Batista de Almeida. A Igreja de Nossa Senhora do Carmo, a fachada e seus detalhes. Em seu interior tem-se a escultura de um Cristo inacabado, o mobiliário, as pinturas e esculturas, tudo no estilo do barroco mineiro. A Igreja de São Francisco de Assis, sua fachada com detalhes em pedra sabão e o interior ricamente decorado.",
+  "tit": "São João Del Rei",
+  "tmdb": 329388,
+  "to": "São João Del Rei",
+  "v": 2,
+  "y": 1958
+ },
  "sao-joao-em-santa-cruz-1987": {
   "gen": [
    "Documentário"
@@ -143318,6 +146396,31 @@
   "to": "São João em Santa Cruz",
   "v": 2,
   "y": 1987
+ },
+ "sao-luis-1974": {
+  "elenco": [
+   [
+    "Sérgio Chapelin",
+    "Narrador"
+   ]
+  ],
+  "fot": [
+   "Rodolfo F. Neder"
+  ],
+  "mon": [
+   "Jayme Justo"
+  ],
+  "prod": [
+   "Cinédia S.A."
+  ],
+  "rot": [
+   "Odylo Costa Filho"
+  ],
+  "tit": "São Luís",
+  "tmdb": 557313,
+  "to": "São Luís",
+  "v": 2,
+  "y": 1974
  },
  "sao-paulo-cinemacidade-1994": {
   "gen": [
@@ -144662,6 +147765,13 @@
   "wd": "Q120862357",
   "y": 2022
  },
+ "seguir-as-plantas-2016": {
+  "tit": "Seguir as Plantas",
+  "tmdb": 446346,
+  "to": "Seguir as Plantas",
+  "v": 2,
+  "y": 2016
+ },
  "segunda-feira-1975": {
   "elenco": [
    [
@@ -145270,6 +148380,43 @@
   "v": 2,
   "y": 2021
  },
+ "semana-santa-2013": {
+  "elenco": [
+   [
+    "Higor Moreira",
+    ""
+   ],
+   [
+    "Leandro Marotta",
+    ""
+   ],
+   [
+    "Leonardo Amaral",
+    ""
+   ],
+   [
+    "Samuel Marotta",
+    ""
+   ],
+   [
+    "Pedro Leal",
+    ""
+   ],
+   [
+    "Geraldo Veloso",
+    ""
+   ]
+  ],
+  "fot": [
+   "Gabriel Martins"
+  ],
+  "imdb": "tt14706210",
+  "tit": "Semana Santa",
+  "tmdb": 269582,
+  "to": "Semana Santa",
+  "v": 2,
+  "y": 2013
+ },
  "semana-santa-em-ouro-preto-1970": {
   "fot": [
    "Mário Carneiro"
@@ -145442,6 +148589,40 @@
   "to": "Sentença de Deus",
   "v": 2,
   "y": 1972
+ },
+ "sentinela-2007": {
+  "elenco": [
+   [
+    "Sue Firmino",
+    ""
+   ],
+   [
+    "Dona Miúda",
+    ""
+   ],
+   [
+    "Dona Geraldina",
+    ""
+   ],
+   [
+    "Seu Jerônimo",
+    ""
+   ]
+  ],
+  "fot": [
+   "Roberto Saúde"
+  ],
+  "mon": [
+   "Silvia Pinheiro"
+  ],
+  "rot": [
+   "Afonso Nunes"
+  ],
+  "tit": "Sentinela",
+  "tmdb": 731113,
+  "to": "Sentinela",
+  "v": 2,
+  "y": 2007
  },
  "separacoes-2002": {
   "elenco": [
@@ -145726,6 +148907,23 @@
   "to": "Serial Kelly",
   "v": 2,
   "y": 2022
+ },
+ "serie-educacao-rural-higiene-rural-fossa-seca-1954": {
+  "fot": [
+   "José A. Mauro"
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "prod": [
+   "INCE - Instituto Nacional de Cinema Educativo"
+  ],
+  "sin": "Os aspectos de uma saudável vida rural e as atividades cotidianas como a lavoura, a condução da boiada, a criação de aves e a horticultura. A ameaça constante à saúde pela fácil contaminação do solo, riachos e córregos. Andar descalço, construir privadas em cima dos cursos d'água e lavar roupas em água corrente são as formas mais freqüentes de contaminação. Os cuidados na prevenção de doenças, como ferver a água antes de sua ingestão e evitar a sua poluição com o uso de privadas higiênicas, também conhecidas como fossa seca. Dispositivo de fácil construção e de baixo custo, o filme ensina como construir uma fossa seca: a localização e profundidade recomendadas, os materiais e ferramentas necessários, e o acabamento de sua instalação. Medidas simples como a construção de fossas secas, água fervida ou captada de fontes protegidas e o uso de calçados evitam uma série de doenças e possibilitam ao homem do campo desfrutar de uma vida saudável.",
+  "tit": "Higiene Rural",
+  "tmdb": 586922,
+  "to": "Higiene Rural",
+  "v": 2,
+  "y": 1954
  },
  "sermoes-a-historia-de-antonio-vieira-1989": {
   "elenco": [
@@ -146714,6 +149912,23 @@
  },
  "silencio-das-inocentes-2010": {
   "v": 2
+ },
+ "silo-trincheira-construcao-e-ensilagem-1955": {
+  "fot": [
+   "José A. Mauro"
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "prod": [
+   "INCE - Instituto Nacional de Cinema Educativo"
+  ],
+  "sin": "A importância do silo tipo trincheira para a alimentação dos rebanhos. A construção do silo trincheira por trabalhadores munidos de enxadas. O trator aprofunda o silo. As folhagens utilizadas na silagem: o milho, a cana-de-açucar e o capim guatemala. Maquete ilustra a funcionalidade do silo.",
+  "tit": "Silo Trincheira",
+  "tmdb": 1629137,
+  "to": "Silo Trincheira",
+  "v": 2,
+  "y": 1955
  },
  "simao-o-caolho-1952": {
   "elenco": [
@@ -151296,6 +154511,13 @@
   "v": 2,
   "y": 2015
  },
+ "tele-visoes-1986": {
+  "tit": "Tele-visões",
+  "tmdb": 903029,
+  "to": "Tele-visões",
+  "v": 2,
+  "y": 1986
+ },
  "telegrapho-no-brasil-1936": {
   "fot": [
    "Humberto Mauro"
@@ -153101,6 +156323,15 @@
   "v": 2,
   "wd": "Q17169009",
   "y": 2014
+ },
+ "timor-lorosae-o-massacre-que-o-mundo-nao-viu-2001": {
+  "imdb": "tt0298183",
+  "tit": "Timor Lorosae",
+  "tmdb": 523978,
+  "to": "Timor Lorosae",
+  "v": 2,
+  "wd": "Q7806959",
+  "y": 2001
  },
  "tinnitus-2022": {
   "elenco": [
@@ -156084,6 +159315,14 @@
   "wd": "Q97276979",
   "y": 2018
  },
+ "tupi-niquim-1974": {
+  "sin": "Um dos 6 curtas/médias mudos do Ciclo Marginal Piauiense feitos durante o período de 1972-1974 na Ditadura Militar Brasileira .  Sendo todos eles feitos por uma câmera Super-8 na mão e uma ideia de driblar a Ditadura e fazer Arte .",
+  "tit": "Tupi niquim",
+  "tmdb": 847387,
+  "to": "Tupi niquim",
+  "v": 2,
+  "y": 1974
+ },
  "tupinambas-vozes-da-caminhada-2018": {
   "gen": [
    "Documentário"
@@ -156521,6 +159760,15 @@
   "v": 2,
   "y": 2022
  },
+ "ultimo-retrato-2009": {
+  "imdb": "tt3792216",
+  "sin": "Um fotográfo, doze criancinhas e um único tema.",
+  "tit": "Último Retrato",
+  "tmdb": 676507,
+  "to": "Último Retrato",
+  "v": 2,
+  "y": 2009
+ },
  "um-2008": {
   "elenco": [
    [
@@ -156547,6 +159795,15 @@
   "to": "Um",
   "v": 2,
   "y": 2008
+ },
+ "um-a-um-1976": {
+  "imdb": "tt14064532",
+  "sin": "Curta de Sergio Muniz.",
+  "tit": "Um a um",
+  "tmdb": 685506,
+  "to": "Um a um",
+  "v": 2,
+  "y": 1976
  },
  "um-animal-amarelo-2020": {
   "elenco": [
@@ -158236,6 +161493,17 @@
   "v": 2,
   "y": 2001
  },
+ "um-passeio-a-cidade-de-teofilo-ottoni-1930": {
+  "prod": [
+   "Nelli Films"
+  ],
+  "sin": "O filme busca apresentar os avanços e o cotidiano da cidade de Theophilo Otonni, em Minas Gerais.",
+  "tit": "Um Passeio À Cidade De Theophilo Ottoni",
+  "tmdb": 808815,
+  "to": "Um Passeio À Cidade De Theophilo Ottoni",
+  "v": 2,
+  "y": 1930
+ },
  "um-pistoleiro-chamado-papaco-1986": {
   "elenco": [
    [
@@ -158651,6 +161919,23 @@
   "v": 2,
   "wd": "Q10387399",
   "y": 1947
+ },
+ "uma-cruz-na-estrada-1970": {
+  "fot": [
+   "Hans Bantel"
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "mon": [
+   "Maria Guadalupe"
+  ],
+  "sin": "A vida artística e a morte do famoso cantor Francisco Alves.",
+  "tit": "Uma Cruz na Estrada",
+  "tmdb": 733034,
+  "to": "Uma Cruz na Estrada",
+  "v": 2,
+  "y": 1970
  },
  "uma-dose-violenta-de-qualquer-coisa-2013": {
   "elenco": [
@@ -160490,6 +163775,31 @@
   "v": 2,
   "y": 1970
  },
+ "vaquejada-1982": {
+  "elenco": [
+   [
+    "Ariano Suassuna",
+    "Ele mesmo"
+   ],
+   [
+    "Lenio Braga",
+    "Narrador"
+   ]
+  ],
+  "gen": [
+   "Documentário"
+  ],
+  "imdb": "tt13510762",
+  "prod": [
+   "Thomaz Farkas"
+  ],
+  "sin": "Vaquejada: festa do ciclo do gado. Os mitos do homem nordestino neste documento sobre uma vaquejada realizada nos sertões agrestes da Paraíba.",
+  "tit": "A Vaquejada",
+  "tmdb": 329057,
+  "to": "A Vaquejada",
+  "v": 2,
+  "y": 1970
+ },
  "varias-vidas-de-joana-2009": {
   "v": 2
  },
@@ -160558,6 +163868,50 @@
   "to": "Veias de Fogo",
   "v": 2,
   "y": 2019
+ },
+ "veias-e-vinhos-2006": {
+  "elenco": [
+   [
+    "José Dumont",
+    ""
+   ],
+   [
+    "Aílton Graça",
+    ""
+   ],
+   [
+    "Simone Spoladore",
+    ""
+   ],
+   [
+    "Eva Wilma",
+    ""
+   ],
+   [
+    "Marcos Cesana",
+    ""
+   ],
+   [
+    "Zé Carlos Machado",
+    ""
+   ]
+  ],
+  "fot": [
+   "Hugo Kovensky"
+  ],
+  "gen": [
+   "Drama"
+  ],
+  "imdb": "tt0859643",
+  "rot": [
+   "João Batista de Andrade",
+   "Miguel Jorge"
+  ],
+  "tit": "Veias e Vinhos - Uma História Brasileira",
+  "tmdb": 274437,
+  "to": "Veias e Vinhos - Uma História Brasileira",
+  "v": 2,
+  "y": 2006
  },
  "veja-esta-cancao-1994": {
   "elenco": [
@@ -161311,6 +164665,31 @@
   "wd": "Q7920735",
   "y": 1986
  },
+ "vera-ontem-e-hoje-2021": {
+  "elenco": [
+   [
+    "Julia Katharine",
+    ""
+   ],
+   [
+    "Claudia Campolina",
+    ""
+   ],
+   [
+    "Daniel Veiga",
+    ""
+   ]
+  ],
+  "mon": [
+   "João Marcos de Almeida"
+  ],
+  "sin": "Uma discussão sobre o filme \"Vera\" (1984) nos dias de hoje.",
+  "tit": "Vera: Ontem e Hoje",
+  "tmdb": 885397,
+  "to": "Vera: Ontem e Hoje",
+  "v": 2,
+  "y": 2021
+ },
  "verao-fantasma-2022": {
   "elenco": [
    [
@@ -162058,6 +165437,27 @@
   "wd": "Q10390078",
   "y": 1965
  },
+ "viagem-e-descricao-do-rio-guanabara-1976": {
+  "elenco": [
+   [
+    "Paulo Villaça",
+    "Villegagnon"
+   ]
+  ],
+  "gen": [
+   "História"
+  ],
+  "imdb": "tt12724334",
+  "mon": [
+   "Ramon Alvarado"
+  ],
+  "sin": "\"A presença do elemento conquistador, na ânsia de implantar uma colônia francesa em terras do Rio de Janeiro. Há toda uma reconstrução histórica do Forte Coligny e dos fatos da época, evidenciando a impregnação da cultura européia na modificação do elemento autóctone.\" (ALSN/DFB-CMM)",
+  "tit": "Viagem e Descrição do Rio Guanabara Por Ocasião da França Antártica",
+  "tmdb": 410550,
+  "to": "Viagem e Descrição do Rio Guanabara Por Ocasião da França Antártica",
+  "v": 2,
+  "y": 1977
+ },
  "viagem-para-salvador-2024": {
   "elenco": [
    [
@@ -162169,6 +165569,19 @@
  },
  "vianinha-1978": {
   "v": 2
+ },
+ "vicente-de-carvalho-palavras-ao-mar-fragmentos-1945": {
+  "gen": [
+   "Documentário"
+  ],
+  "prod": [
+   "INCE - Instituto Nacional de Cinema Educativo"
+  ],
+  "tit": "Vicente de Carvalho - Palavras ao Mar",
+  "tmdb": 568421,
+  "to": "Vicente de Carvalho - Palavras ao Mar",
+  "v": 2,
+  "y": 1945
  },
  "vicentina-pede-desculpas-2026": {
   "elenco": [
@@ -163397,6 +166810,38 @@
   "to": "Visão de Juazeiro",
   "v": 2,
   "y": 1970
+ },
+ "visita-ao-lloyd-hotel-pelo-google-earth-2016": {
+  "elenco": [
+   [
+    "Antonio Urban",
+    "Self"
+   ]
+  ],
+  "imdb": "tt13127236",
+  "mon": [
+   "Larissa Figueiredo"
+  ],
+  "tit": "Visita ao Lloyd Hotel pelo Google Earth",
+  "tmdb": 745034,
+  "to": "Visita ao Lloyd Hotel pelo Google Earth",
+  "v": 2,
+  "y": 2016
+ },
+ "visita-intima-2005": {
+  "fot": [
+   "Luciano Coelho"
+  ],
+  "imdb": "tt2088972",
+  "mon": [
+   "Jordana Berg"
+  ],
+  "sin": "O que faz uma mulher livre escolher um presidiário para desenvolver um relacionamento amoroso? Visita Íntima é um filme sobre amor nesta condição especial. Entre as personagens, algumas conheceram o companheiro na penitenciária, outras visitam o marido há décadas. Elas sentem-se valorizadas por eles e dizem-se bem amadas. São mulheres que insistem num relacionamento cheio de constrangimentos e privações, mesmo sofrendo no dia a dia várias conseqüências desta opção. Neste filme o universo carcerário está presente quase que exclusivamente no relato das mulheres, e nunca sob o ponto de vista dos maridos.",
+  "tit": "Visita Íntima",
+  "tmdb": 688200,
+  "to": "Visita Íntima",
+  "v": 2,
+  "y": 2005
  },
  "visoes-do-mangue-1982": {
   "v": 2
@@ -165042,6 +168487,24 @@
  },
  "zanine-ser-do-arquitetar-2016": {
   "v": 2
+ },
+ "zawxiperkwer-kaa-guardioes-da-floresta-2019": {
+  "fot": [
+   "Jocy Guajajara",
+   "Milson Guajajara"
+  ],
+  "mon": [
+   "Jocy Guajajara",
+   "Milson Guajajara",
+   "Luísa Lanna",
+   "Joelton Ivson"
+  ],
+  "sin": "Nos limites do \"complexo verde\" formado pelas terras indígenas Caru, Awá, Alto Rio Guamá e Alto Turiaçu dos índios Guajajara e Awá-Guajá, que em um ano tiveram seis lideranças assassinadas, os Guardiões da Floresta lutam para proteger seu território, a última área de floresta contínua no estado do Maranhão. Em \"Guardiões da Floresta\" mergulhamos na tensão destes enfrentamentos na reserva do Caru.",
+  "tit": "Guardiões da Floresta",
+  "tmdb": 720128,
+  "to": "Zawxiperkwe Ka’a: Guardiões da Floresta",
+  "v": 2,
+  "y": 2019
  },
  "ze-ramalho-o-herdeiro-do-avohai-2009": {
   "elenco": [

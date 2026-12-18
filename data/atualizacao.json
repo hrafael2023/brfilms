@@ -1,18 +1,20 @@
 {
- "com_poster": 4598,
- "em": "2026-12-18T02:32:17+00:00",
+ "com_poster": 4599,
+ "em": "2026-12-18T15:45:21+00:00",
  "fontes": {
   "embauba": 38,
-  "imdb": 594,
-  "ingresso": 786,
+  "imdb": 593,
+  "ingresso": 787,
   "letterboxd": 193,
   "makingoff": 139,
   "plex": 59,
-  "tmdb": 2782,
+  "tmdb": 2783,
   "vertentes": 7
  },
- "novos": [],
- "posteres_achados": 0,
- "removidos": 0,
+ "novos": [
+  "rastejador-substantivo-masculino-1969"
+ ],
+ "posteres_achados": 1,
+ "removidos": 1,
  "total": 5192
 }

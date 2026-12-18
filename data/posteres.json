@@ -9,6 +9,16 @@
   "u": "https://image.tmdb.org/t/p/w342/ezdqUVba2QXFR641NMc4kFo0pxy.jpg",
   "y": 1966
  },
+ "1-conclat-conferencia-nacional-da-classe-trabalhadora-1981": {
+  "de": "https://m.media-amazon.com/images/M/MV5BZTE2ZjBlYWItYTYyZC00ZjIxLTgyZTctNTVjOTU1NjA4ZmFiXkEyXkFqcGc@._V1_.jpg",
+  "fonte": "plex",
+  "imdb": "tt12227972",
+  "plex": 1,
+  "tit": "1ª Conclat",
+  "tmdb": 694180,
+  "u": "posteres/plex/1-conclat-conferencia-nacional-da-classe-trabalhadora-1981.webp",
+  "y": 1981
+ },
  "101-cancoes-que-tocaram-o-brasil-2019": {
   "fonte": "makingoff",
   "imdb": "tt13527888",
@@ -670,6 +680,16 @@
   "u": "https://image.tmdb.org/t/p/w342/eRameEor5hoXeDKU5j3F2sqkS1V.jpg",
   "y": 2006
  },
+ "a-cidade-de-salvador-1981": {
+  "de": "https://m.media-amazon.com/images/M/MV5BMjMwNTJhZmQtNDE1YS00YjVjLWJhYWUtMWE4NjdmMWE4ZTEyXkEyXkFqcGc@._V1_.jpg",
+  "fonte": "plex",
+  "imdb": "tt13462312",
+  "plex": 1,
+  "tit": "A Cidade do Salvador (Petróleo Jorrou na Bahia)",
+  "tmdb": 327943,
+  "u": "posteres/plex/a-cidade-de-salvador-1981.webp",
+  "y": 1981
+ },
  "a-cidade-do-futuro-2016": {
   "conf": 0.9,
   "fonte": "ingresso",
@@ -997,6 +1017,14 @@
   "tmdb": 52247,
   "u": "https://image.tmdb.org/t/p/w342/AbjKvHqr9hSZE1X7xY8Qdb35PZ.jpg",
   "y": 2009
+ },
+ "a-escola-nova-1975": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "A escola nova",
+  "tmdb": 897875,
+  "u": "https://image.tmdb.org/t/p/w342/vrS5VWBStTkF1YCVl0p7aG0QP5d.jpg",
+  "y": 1975
  },
  "a-espera-de-liz-2022": {
   "conf": 1.0,
@@ -1792,13 +1820,13 @@
   "y": 1966
  },
  "a-lira-do-delirio-1978": {
-  "cartaz": 1,
   "conf": 1.0,
-  "fonte": "imdb",
+  "fonte": "ingresso",
   "imdb": "tt0074804",
+  "ingresso": "a-lira-do-delirio",
   "tit": "A Lira Do Delírio",
   "tmdb": 194849,
-  "u": "https://m.media-amazon.com/images/M/MV5BNDFlYzNjODQtZjQ1NS00N2JlLWJkNjQtOGRkMGZjNTNkMWE2XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "u": "https://ingresso-a.akamaihd.net/prd/img/movie/a-lira-do-delirio/231ec7ba-d5a2-4ae5-930a-54c46c855fb6.webp",
   "y": 978
  },
  "a-longa-viagem-1984": {
@@ -2721,6 +2749,13 @@
   "u": "https://ingresso-a.akamaihd.net/prd/img/movie/a-paixao-segundo-g-h/79887c3a-d7ec-4e1e-837e-feb8e8b99ec2.webp",
   "y": 2023
  },
+ "a-palavra-arete-1982": {
+  "fonte": "imdb",
+  "imdb": "tt50873230",
+  "plex": 1,
+  "tit": "A Palavra Aretê - Narrativas Sobre o Escritor João Ubaldo Ribeiro",
+  "u": "https://m.media-amazon.com/images/M/MV5BOTgyNGVhMGMtNmQ2MS00MTJjLTg3YTItYjk0MjA0N2Y4YmE4XkEyXkFqcGc@._V1_QL75_UX380_.jpg"
+ },
  "a-pantera-nua-1979": {
   "cartaz": 1,
   "conf": 1.0,
@@ -3098,6 +3133,16 @@
   "u": "https://image.tmdb.org/t/p/w342/jRQlM0Krg7zPXN2InCDlzK6Y6Tx.jpg",
   "y": 1978
  },
+ "a-sede-do-peixe-milton-nascimento-1997": {
+  "de": "https://m.media-amazon.com/images/M/MV5BMDZiZjk1MmUtYjFmNy00ODM4LTliN2YtZWJmOWNlYzZkZGI2XkEyXkFqcGc@._V1_.jpg",
+  "fonte": "plex",
+  "imdb": "tt0420780",
+  "plex": 1,
+  "tit": "Milton Nascimento - A Sede do Peixe",
+  "tmdb": 147085,
+  "u": "posteres/plex/a-sede-do-peixe-milton-nascimento-1997.webp",
+  "y": 1997
+ },
  "a-segunda-besta-1977": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -3115,6 +3160,15 @@
   "tmdb": 367549,
   "u": "https://image.tmdb.org/t/p/w342/Qhadv77lcXs6WpfkgtAegQXEap.jpg",
   "y": 2015
+ },
+ "a-semana-de-arte-moderna-1972": {
+  "de": "https://image.tmdb.org/t/p/original/4uLp73lqk5LPFM7YeAkcTjeWQDg.jpg",
+  "fonte": "plex",
+  "plex": 1,
+  "tit": "Semana de Arte Moderna",
+  "tmdb": 1139498,
+  "u": "posteres/plex/a-semana-de-arte-moderna-1972.webp",
+  "y": 1972
  },
  "a-senhora-que-morreu-no-trailer-2020": {
   "conf": 1.0,
@@ -3172,6 +3226,16 @@
   "tmdb": 540020,
   "u": "https://ingresso-a.akamaihd.net/img/cinema/cartaz/22087-cartaz.jpg",
   "y": 2018
+ },
+ "a-sombra-dos-abutres-1998": {
+  "de": "https://m.media-amazon.com/images/M/MV5BZDUxY2VmMzUtMGVlOC00MTA0LWIxMzEtZDdjNGNiMDkyZDMwXkEyXkFqcGc@._V1_.jpg",
+  "fonte": "plex",
+  "imdb": "tt0120159",
+  "plex": 1,
+  "tit": "A Sombra dos Abutres",
+  "tmdb": 216422,
+  "u": "posteres/plex/a-sombra-dos-abutres-1998.webp",
+  "y": 1998
  },
  "a-sua-imagem-na-minha-caixa-de-correio-2024": {
   "conf": 1.0,
@@ -3968,6 +4032,15 @@
   "u": "https://image.tmdb.org/t/p/w342/xKIHWRiTvSjb33ONqFO0t0VMa25.jpg",
   "y": 2024
  },
+ "aguas-da-cidade-2017": {
+  "fonte": "tmdb",
+  "imdb": "tt13415520",
+  "plex": 1,
+  "tit": "Idade da Água",
+  "tmdb": 728000,
+  "u": "https://image.tmdb.org/t/p/w342/p0iJ4QQ6zKqzgeP9cZtcr7HE1du.jpg",
+  "y": 2018
+ },
  "aguas-que-me-tocam-2022": {
   "conf": 0.5,
   "fonte": "tmdb",
@@ -4094,6 +4167,16 @@
   "tmdb": 1534495,
   "u": "https://image.tmdb.org/t/p/w342/rHwgwkaPhnYfGJiTf4Y32P3RXCy.jpg",
   "y": 2025
+ },
+ "ajuricaba-1977": {
+  "de": "https://m.media-amazon.com/images/M/MV5BNTYwZTU1YmItOTU2YS00YTVkLWFkNWEtNTI3YmJmNWM2NWZmXkEyXkFqcGc@._V1_.jpg",
+  "fonte": "plex",
+  "imdb": "tt0296495",
+  "plex": 1,
+  "tit": "Ajuricaba, o Rebelde da Amazônia",
+  "tmdb": 243475,
+  "u": "posteres/plex/ajuricaba-1977.webp",
+  "y": 1977
  },
  "albatroz-2019": {
   "conf": 1.0,
@@ -4266,14 +4349,14 @@
   "y": 2012
  },
  "ali-baba-e-os-40-ladroes-1972": {
+  "cartaz": 1,
   "conf": 0.91,
   "fonte": "imdb",
   "imdb": "tt0139008",
   "tit": "Ali Babá e os Quarenta Ladrões",
   "tmdb": 143558,
   "u": "https://m.media-amazon.com/images/M/MV5BNDUzMDc2YTktMjA4OS00OTA1LWExZjEtMjZmMmJiMTg5OWU2XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
-  "y": 1972,
-  "cartaz": 1
+  "y": 1972
  },
  "alice-1984": {
   "fonte": "makingoff",
@@ -4483,6 +4566,14 @@
   "u": "https://image.tmdb.org/t/p/w342/1xI1AT3rrY15Pt6EEeV74GtuODU.jpg",
   "y": 1973
  },
+ "amapo-2008": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Amapô",
+  "tmdb": 543327,
+  "u": "https://image.tmdb.org/t/p/w342/n8jw2xD6dqPBwou9TOQnwKnwV8n.jpg",
+  "y": 2008
+ },
  "amarela-2024": {
   "conf": 1.0,
   "fonte": "ingresso",
@@ -4610,6 +4701,15 @@
   "tmdb": 1207337,
   "u": "https://ingresso-a.akamaihd.net/prd/img/movie/amizade/79038c01-e49e-4ad0-83f2-4c84621db82c.webp",
   "y": 2023
+ },
+ "amolador-2008": {
+  "fonte": "tmdb",
+  "imdb": "tt2243100",
+  "plex": 1,
+  "tit": "Amolador",
+  "tmdb": 688556,
+  "u": "https://image.tmdb.org/t/p/w342/apeuhMqNL1wvwL8fBQw1vDrYWD1.jpg",
+  "y": 2008
  },
  "amor-1994": {
   "conf": 1.0,
@@ -4913,6 +5013,14 @@
   "u": "https://image.tmdb.org/t/p/w342/wB2fIFCuSFbKPlOhgyzM7gjYWJD.jpg",
   "y": 1973
  },
+ "anciao-versus-sociedade-1983": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Ancião versus Sociedade",
+  "tmdb": 901458,
+  "u": "https://image.tmdb.org/t/p/w342/cGRmlhAE8WPHKrAEdPrgL8XTysI.jpg",
+  "y": 2022
+ },
  "andanca-os-encontros-e-as-memorias-de-beth-2022": {
   "conf": 1.0,
   "fonte": "ingresso",
@@ -5019,6 +5127,16 @@
   "u": "posteres/makingoff/animal-indireto-2019.webp",
   "y": 2019
  },
+ "animando-1983": {
+  "de": "https://m.media-amazon.com/images/M/MV5BM2JlYzMzMTYtZDhiMy00MjYwLTg5NDctZGZlNjVlNzc2NjZiXkEyXkFqcGc@._V1_.jpg",
+  "fonte": "plex",
+  "imdb": "tt0298735",
+  "plex": 1,
+  "tit": "Animando",
+  "tmdb": 232228,
+  "u": "posteres/plex/animando-1983.webp",
+  "y": 1987
+ },
  "anjo-loiro-1973": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -5084,6 +5202,14 @@
   "u": "https://image.tmdb.org/t/p/w342/fRtc0lOjmi8qGopOW2oLhECgMHl.jpg",
   "y": 2019
  },
+ "anna-letycia-1979": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Anna Letycia",
+  "tmdb": 985467,
+  "u": "https://image.tmdb.org/t/p/w342/xJlHfFqn9hCfnCvpnacKXJVt9Si.jpg",
+  "y": 1979
+ },
  "anonimo-2000": {
   "conf": 0.8,
   "fonte": "imdb",
@@ -5091,6 +5217,14 @@
   "tit": "Anônimo",
   "u": "https://m.media-amazon.com/images/M/MV5BMWVkYjc5ZjMtZjYzNS00NTU0LWE0N2QtYzk0NTI4MjlkZjc3XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 2000
+ },
+ "anonimo-e-incomum-com-antonio-manuel-1990": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Anônimo e incomum",
+  "tmdb": 447261,
+  "u": "https://image.tmdb.org/t/p/w342/y5b8jSOG2WNxa2lGMSF8JwuRXB5.jpg",
+  "y": 1990
  },
  "anonimo-i-teresa-1998": {
   "conf": 0.9,
@@ -5367,6 +5501,14 @@
   "tmdb": 298383,
   "u": "https://image.tmdb.org/t/p/w342/wm7Bvn992DlcZE4wWfvUpfXDZPI.jpg",
   "y": 2014
+ },
+ "apocalipopotese-guerra-paz-1968": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Apocalipopótese",
+  "tmdb": 473035,
+  "u": "https://image.tmdb.org/t/p/w342/tdcg7OE4yKydGuUj1dDQKPCCwdG.jpg",
+  "y": 1969
  },
  "apocalipse-nos-tropicos-2025": {
   "conf": 1.0,
@@ -5810,6 +5952,15 @@
   "u": "https://image.tmdb.org/t/p/w342/nF43SXzEU2Ki5aIE2BBKCSTN5zH.jpg",
   "y": 1968
  },
+ "as-armas-e-o-povo-1975": {
+  "fonte": "imdb",
+  "imdb": "tt0072657",
+  "plex": 1,
+  "tit": "As Armas e o Povo",
+  "tmdb": 327210,
+  "u": "https://m.media-amazon.com/images/M/MV5BNTk5MzdlZjYtZjNlYS00YzdlLTgwZTUtNzBhODk3ZWYwMWFiXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "y": 1977
+ },
  "as-audaciosas-1975": {
   "fonte": "makingoff",
   "imdb": "tt0328859",
@@ -5919,6 +6070,16 @@
   "tmdb": 279609,
   "u": "https://image.tmdb.org/t/p/w342/pkalD8V2wPdAJjjw045sfWInh9T.jpg",
   "y": 1966
+ },
+ "as-carrancas-do-sao-francisco-1974": {
+  "de": "https://m.media-amazon.com/images/M/MV5BMDIzOTUyY2YtNDkyNy00NWRlLWIzNWItZWMwYjMxMGY5NTY2XkEyXkFqcGc@._V1_.jpg",
+  "fonte": "plex",
+  "imdb": "tt14329096",
+  "plex": 1,
+  "tit": "As Carrancas do Rio São Francisco",
+  "tmdb": 685610,
+  "u": "posteres/plex/as-carrancas-do-sao-francisco-1974.webp",
+  "y": 1981
  },
  "as-cegas-1982": {
   "conf": 1.0,
@@ -7054,6 +7215,24 @@
   "u": "https://m.media-amazon.com/images/M/MV5BMjZjMTcxMmItODU3MS00M2JhLThhODQtNWUxZDRiNDMyNzI1XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 1982
  },
+ "bar-esperanca-o-ultimo-que-fecha-1983": {
+  "de": "https://image.tmdb.org/t/p/original/5y8COf7gf0fk46XyXVA8w2vxD2J.jpg",
+  "fonte": "plex",
+  "imdb": "tt0085216",
+  "plex": 1,
+  "tit": "Bar Esperança",
+  "tmdb": 329610,
+  "u": "posteres/plex/bar-esperanca-o-ultimo-que-fecha-1983.webp",
+  "y": 1983
+ },
+ "barao-do-rio-branco-1845-1912-1944": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Barão do Rio Branco",
+  "tmdb": 1160952,
+  "u": "https://image.tmdb.org/t/p/w342/hBkviUx2sAo3HP2AYyY3N6NOFAc.jpg",
+  "y": 1945
+ },
  "barao-olavo-o-horrivel-1970": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -7108,6 +7287,14 @@
   "tmdb": 191376,
   "u": "https://image.tmdb.org/t/p/w342/84K54K5sj1xGF6mfweYCvB0kRrW.jpg",
   "y": 1988
+ },
+ "bardo-do-sonho-2018": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Bardo do sonho",
+  "tmdb": 811219,
+  "u": "https://image.tmdb.org/t/p/w342/6xDzlHosWs9JOZ4g7eVvzZVeexc.jpg",
+  "y": 2018
  },
  "baronesa-2017": {
   "conf": 1.0,
@@ -7174,6 +7361,14 @@
   "tmdb": 638234,
   "u": "https://ingresso-a.akamaihd.net/img/cinema/cartaz/23399-cartaz.jpg",
   "y": 2019
+ },
+ "barulho-feio-2016": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Barulho Feio",
+  "tmdb": 1699947,
+  "u": "https://image.tmdb.org/t/p/w342/c0MPrU7JE7SHWzbXSApF142kSUs.jpg",
+  "y": 2016
  },
  "barulho-na-universidade-1943": {
   "conf": 1.0,
@@ -8140,6 +8335,25 @@
   "u": "https://image.tmdb.org/t/p/w342/j8Zynm9ZTr3SonYRJStGOLyq1rn.jpg",
   "y": 1968
  },
+ "brasilia-um-roteiro-1982": {
+  "de": "https://image.tmdb.org/t/p/original/ouBPGelGK1z9lvGJ6mLQXhjMSRV.jpg",
+  "fonte": "plex",
+  "plex": 1,
+  "tit": "Brasília, segundo roteiro de Alberto Cavalcanti",
+  "tmdb": 562164,
+  "u": "posteres/plex/brasilia-um-roteiro-1982.webp",
+  "y": 1982
+ },
+ "brasilia-uma-sinfonia-1986": {
+  "de": "https://m.media-amazon.com/images/M/MV5BMDEyNDg3MTItMDUyYi00OWM2LTkwZDItOTZhZjdhNTE4ZWUzXkEyXkFqcGc@._V1_.jpg",
+  "fonte": "plex",
+  "imdb": "tt14356154",
+  "plex": 1,
+  "tit": "Brasília, Uma Sinfonia",
+  "tmdb": 405826,
+  "u": "posteres/plex/brasilia-uma-sinfonia-1986.webp",
+  "y": 1986
+ },
  "brasilianas-cancoes-populares-azulao-e-o-pinhal-1948": {
   "conf": 0.87,
   "fonte": "tmdb",
@@ -8951,6 +9165,14 @@
   "u": "https://ingresso-a.akamaihd.net/prd/img/movie/capitu-e-o-capitulo/2d1ea734-059e-4f87-9cf3-b99858d046e4.webp",
   "y": 2021
  },
+ "captacao-de-agua-1954": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Captação da Água",
+  "tmdb": 621520,
+  "u": "https://image.tmdb.org/t/p/w342/xiRTniaIM8YjVSLdACC5EevX4SZ.jpg",
+  "y": 1954
+ },
  "cara-a-cara-1967": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -9619,6 +9841,16 @@
   "u": "https://image.tmdb.org/t/p/w342/z1kBZGxQr4TYwzfTjE04h48fCeX.jpg",
   "y": 2020
  },
+ "cemiterios-gerais-2021": {
+  "de": "https://image.tmdb.org/t/p/original/gZIxf0LPQ3YMxUeiIEYRzsERCJD.jpg",
+  "fonte": "plex",
+  "imdb": "tt31260944",
+  "plex": 1,
+  "tit": "Cemitérios Gerais: Sobre Poemas de João Cabral de Melo Neto",
+  "tmdb": 1766484,
+  "u": "posteres/plex/cemiterios-gerais-2021.webp",
+  "y": 2021
+ },
  "cena-do-crime-2021": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -9691,6 +9923,16 @@
   "tmdb": 1393416,
   "u": "https://image.tmdb.org/t/p/w342/112UcNZ8jAKV4y61G8YOxbKLBrk.jpg",
   "y": 2000
+ },
+ "certas-palavras-com-chico-buarque-1980": {
+  "de": "https://image.tmdb.org/t/p/original/4ahxQB3Bx4zqDbzbbS95I9gDPqf.jpg",
+  "fonte": "plex",
+  "imdb": "tt0080535",
+  "plex": 1,
+  "tit": "Certas Palavras com Chico Buarque",
+  "tmdb": 603001,
+  "u": "posteres/plex/certas-palavras-com-chico-buarque-1980.webp",
+  "y": 1980
  },
  "cesio-137-o-pesadelo-de-goiania-1990": {
   "conf": 1.0,
@@ -9931,6 +10173,14 @@
   "u": "https://image.tmdb.org/t/p/w342/zN7QqE2mJCnQZXrMSxEyUtb9Q51.jpg",
   "y": 2005
  },
+ "chico-buarque-cinema-2005": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Chico Buarque - Cinema",
+  "tmdb": 432771,
+  "u": "https://image.tmdb.org/t/p/w342/tk5I9MbvwiBG3KwfSROPm6le6rH.jpg",
+  "y": 2005
+ },
  "chico-buarque-estacao-derradeira-2005": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -9938,6 +10188,14 @@
   "tit": "Chico Buarque - Estação Derradeira",
   "tmdb": 432754,
   "u": "https://image.tmdb.org/t/p/w342/kn26pFmloskalXKnSIAsEOPj2cX.jpg",
+  "y": 2005
+ },
+ "chico-buarque-futebol-2005": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Chico Buarque - O Futebol",
+  "tmdb": 432770,
+  "u": "https://image.tmdb.org/t/p/w342/sjaFOFqbnJVSx7dsMhWNLzavOnk.jpg",
   "y": 2005
  },
  "chico-buarque-meu-caro-amigo-2005": {
@@ -9949,6 +10207,14 @@
   "u": "https://image.tmdb.org/t/p/w342/upiQxjOdXPZCgPIGgBJwpzzK6oA.jpg",
   "y": 2005
  },
+ "chico-buarque-roda-viva-2005": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Chico Buarque - Roda Viva",
+  "tmdb": 432774,
+  "u": "https://image.tmdb.org/t/p/w342/ph8j8g37ZugwuuZnLeHCWLrFmKv.jpg",
+  "y": 2005
+ },
  "chico-buarque-romance-2005": {
   "conf": 0.9,
   "fonte": "letterboxd",
@@ -9956,6 +10222,22 @@
   "tit": "Chico Buarque - Romance",
   "u": "https://a.ltrbxd.com/resized/film-poster/3/6/5/8/7/6/365876-chico-buarque-romance-0-2000-0-3000-crop.jpg?v=9c2ea0c54c",
   "y": 2015
+ },
+ "chico-buarque-saltimbancos-2005": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Chico Buarque - Saltimbancos",
+  "tmdb": 432772,
+  "u": "https://image.tmdb.org/t/p/w342/1Lcogu898joD5T90gpIewtgwhcT.jpg",
+  "y": 2005
+ },
+ "chico-buarque-uma-palavra-2005": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Chico Buarque - Uma Palavra",
+  "tmdb": 66992,
+  "u": "https://image.tmdb.org/t/p/w342/bYm0nBkcmOgrSINw17kPDKLxaCr.jpg",
+  "y": 2005
  },
  "chico-buarque-vai-passar-2005": {
   "conf": 1.0,
@@ -10163,6 +10445,14 @@
   "u": "https://m.media-amazon.com/images/M/MV5BYjhjZjcyMGUtYmFjMS00NjI5LTljMjAtMTc2Y2RhYzM4YmMwXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 1987
  },
+ "cidadao-sa-2015": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Cidadão S/A",
+  "tmdb": 1706639,
+  "u": "https://image.tmdb.org/t/p/w342/8rGSK3qpCCUHxzuebLcmoH5cIg2.jpg",
+  "y": 2015
+ },
  "cidade-ameacada-1960": {
   "cartaz": 1,
   "conf": 1.0,
@@ -10357,14 +10647,14 @@
   "y": 1962
  },
  "cinderelo-trapalhao-1979": {
+  "cartaz": 1,
   "conf": 0.99,
   "fonte": "imdb",
   "imdb": "tt0139119",
   "tit": "O Cinderelo Trapalhão",
   "tmdb": 172497,
   "u": "https://m.media-amazon.com/images/M/MV5BYTM5ZDczMTItOThiOC00ZTZlLWE0ZGMtYTg3N2JiMzc2ZDYxXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
-  "y": 1979,
-  "cartaz": 1
+  "y": 1979
  },
  "cine-holliudy-2-a-chibata-sideral-2019": {
   "conf": 1.0,
@@ -10433,11 +10723,21 @@
   "conf": 1.0,
   "fonte": "ingresso",
   "imdb": "tt0373760",
-  "ingresso": "cinema-aspirinas-e-urubus",
-  "tit": "Cinema, Aspirinas E Urubus",
+  "ingresso": "cinema-aspirinas-e-urubus-mostra-pernambucana",
+  "tit": "Cinema, Aspirinas E Urubus + Mostra Pernambucana",
   "tmdb": 43420,
-  "u": "https://ingresso-a.akamaihd.net/img/cinema/cartaz/6249-cartaz.jpg",
+  "u": "https://ingresso-a.akamaihd.net/prd/img/movie/cinema-aspirinas-e-urubus-mostra-pernambucana/97b43be2-84b1-4bb1-bb25-4d95890346c4.webp",
   "y": 2005
+ },
+ "cinema-como-e-e-como-se-faz-1974": {
+  "de": "https://m.media-amazon.com/images/M/MV5BNjM3NzgyNzktYjA0MS00OTdjLWE3ZGItYzI4MGQ2NWUxMGE1XkEyXkFqcGc@._V1_.jpg",
+  "fonte": "plex",
+  "imdb": "tt14064400",
+  "plex": 1,
+  "tit": "Cinema",
+  "tmdb": 586879,
+  "u": "posteres/plex/cinema-como-e-e-como-se-faz-1974.webp",
+  "y": 1974
  },
  "cinema-contemporaneo-2019": {
   "conf": 1.0,
@@ -10717,6 +11017,16 @@
   "u": "https://image.tmdb.org/t/p/w342/95ss0NWEbCCGvmvQw4AtfmCJktS.jpg",
   "y": 2013
  },
+ "coisas-nossas-produccao-brasileira-1931": {
+  "de": "https://m.media-amazon.com/images/M/MV5BZDg0NDg4MjMtYzAyNy00Y2IxLWIzZGMtZGQwMTQxYzJkMjRkXkEyXkFqcGc@._V1_.jpg",
+  "fonte": "plex",
+  "imdb": "tt0123019",
+  "plex": 1,
+  "tit": "Coisas Nossas",
+  "tmdb": 995503,
+  "u": "posteres/plex/coisas-nossas-produccao-brasileira-1931.webp",
+  "y": 1931
+ },
  "coisas-uteis-e-agradaveis-2020": {
   "conf": 0.8,
   "fonte": "imdb",
@@ -10821,6 +11131,16 @@
   "u": "https://a.ltrbxd.com/resized/film-poster/2/1/6/9/4/0/216940-with-the-whole-ocean-to-swim-0-2000-0-3000-crop.jpg?v=5b93a813dd",
   "y": 1997
  },
+ "com-o-sexo-na-cabeca-com-a-minha-viuva-nao-1981": {
+  "de": "https://image.tmdb.org/t/p/original/5NSREyOtnmq0FEws03RD34cN9AN.jpg",
+  "fonte": "plex",
+  "imdb": "tt32280421",
+  "plex": 1,
+  "tit": "Com Minha Viúva, Não!",
+  "tmdb": 1281693,
+  "u": "posteres/plex/com-o-sexo-na-cabeca-com-a-minha-viuva-nao-1981.webp",
+  "y": 1981
+ },
  "com-os-punhos-cerrados-2014": {
   "conf": 0.9,
   "fonte": "ingresso",
@@ -10828,6 +11148,14 @@
   "tit": "Com Os Punhos Cerrados",
   "u": "https://ingresso-a.akamaihd.net/img/cinema/cartaz/7698-cartaz.jpg",
   "y": 0
+ },
+ "com-vista-para-o-ceu-2011": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Com Vista Para o Céu",
+  "tmdb": 470497,
+  "u": "https://image.tmdb.org/t/p/w342/jRtQtPLybfzZYblPdiavL3Guseo.jpg",
+  "y": 2011
  },
  "comboio-pra-lua-2020": {
   "conf": 0.85,
@@ -10844,6 +11172,14 @@
   "ingresso": "comeback-um-matador-nunca-se-aposenta",
   "tit": "Comeback: um matador nunca se aposenta",
   "u": "https://ingresso-a.akamaihd.net/img/cinema/cartaz/17520-cartaz.jpg",
+  "y": 2016
+ },
+ "comissao-de-vendas-2016": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Comissão de Venda",
+  "tmdb": 613659,
+  "u": "https://image.tmdb.org/t/p/w342/vQXemo0r6S5hKyZKhzvKIdoB5zY.jpg",
   "y": 2016
  },
  "command-action-2015": {
@@ -11187,6 +11523,14 @@
   "u": "https://m.media-amazon.com/images/M/MV5BZGRjNWI0NDAtODNmOS00MDQyLTg4MGYtYmI0N2I5N2FmZjZjXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 2020
  },
+ "construcoes-rurais-fabricacao-de-tijolos-e-telhas-1956": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Construções Rurais",
+  "tmdb": 586905,
+  "u": "https://image.tmdb.org/t/p/w342/vluwBODx7fBD8AsbhVwIWDkpCBp.jpg",
+  "y": 1956
+ },
  "construindo-pontes-2017": {
   "conf": 1.0,
   "fonte": "ingresso",
@@ -11303,6 +11647,15 @@
   "tmdb": 474947,
   "u": "https://image.tmdb.org/t/p/w342/SMksP5rw2JAjD66ZabKuFQKd7k.jpg",
   "y": 1977
+ },
+ "conversa-de-botequim-com-joao-da-baiana-1972": {
+  "fonte": "tmdb",
+  "imdb": "tt4887778",
+  "plex": 1,
+  "tit": "Conversa de Botequim",
+  "tmdb": 283160,
+  "u": "https://image.tmdb.org/t/p/w342/9lh5VMrEXzMsrcAQJ1kHTqDJF1f.jpg",
+  "y": 1972
  },
  "conversas-no-maranhao-1983": {
   "conf": 0.9,
@@ -11453,6 +11806,16 @@
   "tit": "Coração pela Boca",
   "u": "posteres/makingoff/coracao-pela-boca-2015.webp",
   "y": 2015
+ },
+ "coracao-vagabundo-uma-viagem-com-caetano-veloso-2008": {
+  "de": "https://image.tmdb.org/t/p/original/tzlc00SNwsnBCylRhcosU4khrja.jpg",
+  "fonte": "plex",
+  "imdb": "tt1191112",
+  "plex": 1,
+  "tit": "Coração Vagabundo",
+  "tmdb": 243460,
+  "u": "posteres/plex/coracao-vagabundo-uma-viagem-com-caetano-veloso-2008.webp",
+  "y": 2009
  },
  "coracoes-a-mil-1983": {
   "cartaz": 1,
@@ -12043,6 +12406,16 @@
   "u": "https://ingresso-a.akamaihd.net/prd/img/movie/curtas-jornadas-noite-adentro/6c513dcb-daa4-4fdb-b5ef-db55273493fa.jpg",
   "y": 2020
  },
+ "curumim-o-homem-que-queria-voar-2016": {
+  "de": "https://m.media-amazon.com/images/M/MV5BNmUxMmJlMWYtMDYzYi00YjlmLThkMjktYjUyNmYzYThmYjBiXkEyXkFqcGc@._V1_.jpg",
+  "fonte": "plex",
+  "imdb": "tt5359662",
+  "plex": 1,
+  "tit": "Curumim",
+  "tmdb": 383146,
+  "u": "posteres/plex/curumim-o-homem-que-queria-voar-2016.webp",
+  "y": 2016
+ },
  "curupira-o-demonio-da-floresta-2021": {
   "conf": 1.0,
   "fonte": "ingresso",
@@ -12328,6 +12701,16 @@
   "u": "posteres/makingoff/debret-uma-aquarela-do-brasil-2000.webp",
   "y": 2001
  },
+ "decantando-as-aguas-1985": {
+  "de": "https://m.media-amazon.com/images/M/MV5BYTc1NmMwNDgtMjZmNy00ZWUzLThhOGEtYmIxZjdjM2ZhMmI4XkEyXkFqcGc@._V1_.jpg",
+  "fonte": "plex",
+  "imdb": "tt12919554",
+  "plex": 1,
+  "tit": "Decantando as Águas - O Turista Aprendiz Revisitado",
+  "tmdb": 736512,
+  "u": "posteres/plex/decantando-as-aguas-1985.webp",
+  "y": 1985
+ },
  "dede-mamata-1988": {
   "conf": 1.0,
   "fonte": "imdb",
@@ -12536,6 +12919,16 @@
   "u": "https://image.tmdb.org/t/p/w342/3Nfe9IbTdHNTnf0x2h9adhMkV7K.jpg",
   "y": 2020
  },
+ "desagradavel-gangrena-gasosa-2013": {
+  "de": "https://m.media-amazon.com/images/M/MV5BYmM3ZGU0NjktMTY0NS00ODc0LWE0YWQtZjU4ODZiZWNjYzk2XkEyXkFqcGc@._V1_.jpg",
+  "fonte": "plex",
+  "imdb": "tt2920704",
+  "plex": 1,
+  "tit": "Desagradável",
+  "tmdb": 446225,
+  "u": "posteres/plex/desagradavel-gangrena-gasosa-2013.webp",
+  "y": 2013
+ },
  "desaparecidos-2011": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -12563,6 +12956,15 @@
   "tmdb": 463128,
   "u": "https://ingresso-a.akamaihd.net/img/cinema/cartaz/20148-cartaz.jpg",
   "y": null
+ },
+ "desassossego-2011": {
+  "fonte": "imdb",
+  "imdb": "tt1855173",
+  "plex": 1,
+  "tit": "Desassossego (Filme das Maravilhas)",
+  "tmdb": 314418,
+  "u": "https://m.media-amazon.com/images/M/MV5BMGQ0OWE5YzAtYjI1My00YTgzLTgyZDEtNTBhNjc0Mzk0MzQyXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "y": 2011
  },
  "descascado-2021": {
   "conf": 1.0,
@@ -13012,6 +13414,15 @@
   "u": "https://image.tmdb.org/t/p/w342/fTAbBR8I9NszcZHuT0CbpiNMKvX.jpg",
   "y": 2012
  },
+ "djalioh-2011": {
+  "fonte": "imdb",
+  "imdb": "tt11754036",
+  "plex": 1,
+  "tit": "Djalioh",
+  "tmdb": 263208,
+  "u": "https://m.media-amazon.com/images/M/MV5BYTY4N2M0NzktMzBjNi00ZDE1LThmODAtYzAyZjg4NmY4ZmI4XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "y": 2011
+ },
  "do-caldeirao-da-santa-cruz-do-deserto-2025": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -13030,6 +13441,14 @@
   "tmdb": 44125,
   "u": "https://image.tmdb.org/t/p/w342/cSEh2OLYPftCKOUUnXx6vMWma2.jpg",
   "y": 2009
+ },
+ "do-corpo-da-terra-2016": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Do Corpo da Terra",
+  "tmdb": 720896,
+  "u": "https://image.tmdb.org/t/p/w342/l9Nlu3CR19q1geRh6iAFznYT8G6.jpg",
+  "y": 2017
  },
  "do-dia-em-que-macunaima-e-gilberto-freyre-visitaram-o-terreiro-da-tia": {
   "conf": 1.0,
@@ -13191,14 +13610,14 @@
   "y": 1969
  },
  "dois-na-lona-1968": {
+  "cartaz": 1,
   "conf": 1.0,
   "fonte": "tmdb",
   "imdb": "tt0256728",
   "tit": "Dois na Lona",
   "tmdb": 190204,
   "u": "https://image.tmdb.org/t/p/w342/ghUvFCnbGmFdBz2antoB4eg2jTj.jpg",
-  "y": 1968,
-  "cartaz": 1
+  "y": 1968
  },
  "dois-nove-cinco-ponto-cinco-1981": {
   "fonte": "makingoff",
@@ -14228,6 +14647,14 @@
   "u": "https://image.tmdb.org/t/p/w342/Ac23UNPF7aNpxCRGdx9Aqfg4jsU.jpg",
   "y": 2020
  },
+ "encantada-do-brega-2014": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Encantada do Brega",
+  "tmdb": 774281,
+  "u": "https://image.tmdb.org/t/p/w342/psVmfaQSgY9qChZrBqQSoZlgiY6.jpg",
+  "y": 2014
+ },
  "encantado-o-brasil-em-desencanto-2018": {
   "conf": 1.0,
   "fonte": "ingresso",
@@ -14278,6 +14705,14 @@
   "tmdb": 254627,
   "u": "https://image.tmdb.org/t/p/w342/zYOO9PaztAlUY8zDrG8Bxwi0Ugj.jpg",
   "y": 2006
+ },
+ "endemias-rurais-seus-produtos-profilaticos-e-terapeuticos-1960": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Endemias Rurais",
+  "tmdb": 586907,
+  "u": "https://image.tmdb.org/t/p/w342/9SuBkPovRMHRUkcMnjkqT2axHwY.jpg",
+  "y": 1960
  },
  "energia-1969": {
   "conf": 1.0,
@@ -14392,6 +14827,14 @@
   "tmdb": 760227,
   "u": "https://image.tmdb.org/t/p/w342/zqPmvAipWixVJtoOgrOGRoZTfjM.jpg",
   "y": 1975
+ },
+ "ensaio-de-cinema-2009": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Ensaio de Cinema",
+  "tmdb": 470496,
+  "u": "https://image.tmdb.org/t/p/w342/6AiaVpbMV0ZOZjpCd2B3oawKl3E.jpg",
+  "y": 2009
  },
  "ensaio-sobre-o-fracasso-2019": {
   "conf": 0.85,
@@ -15026,6 +15469,14 @@
   "u": "https://m.media-amazon.com/images/M/MV5BZTNmYTJlZWMtN2UwNS00NjlhLWIwYzYtZDY2NTk4M2ViOWUyXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 2017
  },
+ "estilhacos-entre-o-marginal-e-o-experimental-2014": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Estilhaços: Entre o Marginal e o Experimental",
+  "tmdb": 847389,
+  "u": "https://image.tmdb.org/t/p/w342/cIKO5T8xZBmxInJ7Qd1bHV2Tl.jpg",
+  "y": 2014
+ },
  "estomago-2-o-poderoso-chef-2024": {
   "conf": 1.0,
   "fonte": "ingresso",
@@ -15168,6 +15619,14 @@
   "tit": "Estudantes, Condicionamento e Revolta",
   "u": "posteres/makingoff/estudantes-condicionamento-e-revolta-1968.webp",
   "y": 1968
+ },
+ "estudo-das-grandes-endemias-1939": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Estudo das grandes endemias – aspectos regionais brasileiros",
+  "tmdb": 1474402,
+  "u": "https://image.tmdb.org/t/p/w342/42dsh8cRT9G19qvNetOIHqBCnny.jpg",
+  "y": 1939
  },
  "estudo-em-vermelho-2013": {
   "conf": 1.0,
@@ -15421,6 +15880,16 @@
   "tmdb": 498468,
   "u": "https://image.tmdb.org/t/p/w342/bPuSzSQbntAx9Duz80EALUmhoGN.jpg",
   "y": 2010
+ },
+ "eu-vou-de-volta-2007": {
+  "de": "https://image.tmdb.org/t/p/original/7I9GG5PQCyMCBxKlsaW4IEaVOR6.jpg",
+  "fonte": "plex",
+  "imdb": "tt14369290",
+  "plex": 1,
+  "tit": "Eu vou de volta",
+  "tmdb": 687397,
+  "u": "posteres/plex/eu-vou-de-volta-2007.webp",
+  "y": 2007
  },
  "euclides-da-cunha-1944": {
   "conf": 0.78,
@@ -16081,6 +16550,22 @@
   "u": "https://image.tmdb.org/t/p/w342/lpPcbE2fhBljYH4LBPJIEpVSjnw.jpg",
   "y": 1977
  },
+ "festa-do-divino-espirito-santo-paraty-1975": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Festa do Divino Espírito Santo",
+  "tmdb": 818118,
+  "u": "https://image.tmdb.org/t/p/w342/pylgiYxL95CrRQBS1Yh4iJ6V4Wu.jpg",
+  "y": 1975
+ },
+ "festa-do-divino-espirito-santo-paraty-rj-1975": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Festa do Divino Espírito Santo",
+  "tmdb": 818118,
+  "u": "https://image.tmdb.org/t/p/w342/pylgiYxL95CrRQBS1Yh4iJ6V4Wu.jpg",
+  "y": 1975
+ },
  "festa-do-serro-1975": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -16524,6 +17009,25 @@
   "u": "https://image.tmdb.org/t/p/w342/xrBJC7mCvBoxwJM5f07cmiMjSHi.jpg",
   "y": 1969
  },
+ "forca-estranha-estranhos-prazeres-de-uma-mulher-casada-1983": {
+  "de": "https://metadata-static.plex.tv/f/cb525b2a0e/fbb9bcfbd3c774f41dd02b854efaa0d9.jpg",
+  "fonte": "plex",
+  "imdb": "tt0275357",
+  "plex": 1,
+  "tit": "Força Estranha",
+  "tmdb": 359312,
+  "u": "posteres/plex/forca-estranha-estranhos-prazeres-de-uma-mulher-casada-1983.webp",
+  "y": 1980
+ },
+ "forever-juntos-para-sempre-1993": {
+  "fonte": "tmdb",
+  "imdb": "tt0104289",
+  "plex": 1,
+  "tit": "Forever",
+  "tmdb": 195509,
+  "u": "https://image.tmdb.org/t/p/w342/qH8Fz7zi0LFrog7JiFmqA1rwuai.jpg",
+  "y": 1991
+ },
  "foro-intimo-2017": {
   "conf": 1.0,
   "fonte": "ingresso",
@@ -16616,6 +17120,15 @@
   "u": "https://image.tmdb.org/t/p/w342/aaAhwGMhPkOR50aUX3L2Z7RJRCi.jpg",
   "y": 1987
  },
+ "francisca-carla-2012": {
+  "fonte": "imdb",
+  "imdb": "tt13544224",
+  "plex": 1,
+  "tit": "Fca Carla",
+  "tmdb": 436771,
+  "u": "https://m.media-amazon.com/images/M/MV5BM2MyZTcwN2MtYzIwYi00ODU1LWFiMjMtYzFlMmRlN2NjOWVlXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "y": 2011
+ },
  "francisco-brennand-2012": {
   "conf": 1.0,
   "fonte": "letterboxd",
@@ -16649,6 +17162,15 @@
   "tmdb": 1481408,
   "u": "https://image.tmdb.org/t/p/w342/ecqRRADRzVlOgzh3VkuLRtudfX7.jpg",
   "y": 2011
+ },
+ "fratura-exposta-parte-i-a-sonambula-2020": {
+  "de": "https://image.tmdb.org/t/p/original/8YhGyDxkfqHrPwxi2wPpQwrmOSW.jpg",
+  "fonte": "plex",
+  "plex": 1,
+  "tit": "Fratura Exposta, Pt. I \"A Sonâmbula\"",
+  "tmdb": 723628,
+  "u": "posteres/plex/fratura-exposta-parte-i-a-sonambula-2020.webp",
+  "y": 2020
  },
  "frei-damiao-trombeta-dos-aflitos-martelo-dos-herejes-1970": {
   "cartaz": 1,
@@ -17097,6 +17619,14 @@
   "u": "https://image.tmdb.org/t/p/w342/zcI54dGgLNtUEHjrjXEb2jCatqp.jpg",
   "y": 1996
  },
+ "ginasio-nova-friburgo-da-fundacao-getulio-vargas-1950": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Ginásio Nova Friburgo da Fundação Getúlio Vargas",
+  "tmdb": 1628908,
+  "u": "https://image.tmdb.org/t/p/w342/2t9XfonNoMhbcHdGcD162i4c8f5.jpg",
+  "y": 1950
+ },
  "girimunho-2011": {
   "cartaz": 1,
   "conf": 0.85,
@@ -17142,6 +17672,16 @@
   "tit": "Retrato da Terra",
   "u": "https://m.media-amazon.com/images/M/MV5BNDYwYmYzZjktY2I1Yi00ZmE4LWI2YjQtOWZiOWQ3Y2Y0Y2ZkXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 2004
+ },
+ "glaura-1995": {
+  "de": "https://m.media-amazon.com/images/M/MV5BZTNjZjg4OTYtOTY3Ni00NGExLTk3ZTktZjE3MjczNDhiZWEzXkEyXkFqcGc@._V1_.jpg",
+  "fonte": "plex",
+  "imdb": "tt0286652",
+  "plex": 1,
+  "tit": "Glaura",
+  "tmdb": 480963,
+  "u": "posteres/plex/glaura-1995.webp",
+  "y": 1995
  },
  "golpe-de-vista-2021": {
   "conf": 0.9,
@@ -17423,6 +17963,15 @@
   "u": "https://m.media-amazon.com/images/M/MV5BOGQ1NDlhMjYtMWZjMy00NGQzLTllYjctN2FiMmM2NDZhM2Q1XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 2019
  },
+ "guru-das-sete-cidades-1972": {
+  "fonte": "imdb",
+  "imdb": "tt0185348",
+  "plex": 1,
+  "tit": "Guru das Sete Cidades",
+  "tmdb": 358610,
+  "u": "https://m.media-amazon.com/images/M/MV5BOWU5MGUzMmQtYWNmNy00ZjdlLTkyNGYtYWEzMTliM2JjOTlkXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "y": 1972
+ },
  "gurufim-na-mangueira-2000": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -17439,6 +17988,14 @@
   "tit": "Habanera",
   "u": "https://m.media-amazon.com/images/M/MV5BZWRmODY4MjItNGNlOS00NGY1LTk5ZDYtMzU5MDk4N2Q3MTZlXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 2014
+ },
+ "hablar-de-suenos-falar-de-sonhos-2003": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Hablar de Sueños",
+  "tmdb": 1428463,
+  "u": "https://image.tmdb.org/t/p/w342/q0AKd9WPRZepa8OTTgIu8QWBD48.jpg",
+  "y": 2004
  },
  "hamlet-2022": {
   "conf": 1.0,
@@ -17715,6 +18272,15 @@
   "u": "https://ingresso-a.akamaihd.net/img/cinema/cartaz/19935-cartaz.jpg",
   "y": null
  },
+ "hitler-ill-mundo-1968": {
+  "fonte": "tmdb",
+  "imdb": "tt0312768",
+  "plex": 1,
+  "tit": "Hitler 3º Mundo",
+  "tmdb": 311072,
+  "u": "https://image.tmdb.org/t/p/w342/cP2asNYPHe9OZtDLXWYibtppbTm.jpg",
+  "y": 1968
+ },
  "ho-1979": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -17928,6 +18494,16 @@
   "u": "https://image.tmdb.org/t/p/w342/veRV6PSXMdzwUuLmmHJ5yppeRFQ.jpg",
   "y": 2018
  },
+ "humberto-mauro-entrevistado-1977": {
+  "de": "https://m.media-amazon.com/images/M/MV5BZDE2ODMzMDQtMTIxMy00YWFiLTgzYjEtMmUyNzRmZmUwNTU4XkEyXkFqcGc@._V1_.jpg",
+  "fonte": "plex",
+  "imdb": "tt13547756",
+  "plex": 1,
+  "tit": "Entrevista de Humberto Mauro a David Neves e Alex Viany",
+  "tmdb": 448895,
+  "u": "posteres/plex/humberto-mauro-entrevistado-1977.webp",
+  "y": 1977
+ },
  "humberto-mauro-eu-coracao-dou-bom-1979": {
   "conf": 0.97,
   "fonte": "imdb",
@@ -17967,6 +18543,14 @@
   "u": "https://image.tmdb.org/t/p/w342/uBNx3Ie8W6ioI41ZjHV3OyEyYed.jpg",
   "y": 2022
  },
+ "ideograma-2023": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Ideograma",
+  "tmdb": 1201926,
+  "u": "https://image.tmdb.org/t/p/w342/hbZl3vTaF7XZrXNDSO5mBoN3XnW.jpg",
+  "y": 2023
+ },
  "idolatrada-1983": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -18001,6 +18585,24 @@
   "tit": "A Igreja da Libertação",
   "u": "https://m.media-amazon.com/images/M/MV5BZjUyNjlmMzItM2M5NS00MGI1LTgzNjUtNTViOTYwNDMyMjIyXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 1985
+ },
+ "igreja-de-pretos-e-pardos-1976": {
+  "de": "https://m.media-amazon.com/images/M/MV5BNzA1ZGEwNjYtNmQyMi00MDI1LThiZGQtMjYwMDA1OWY3NWQ1XkEyXkFqcGc@._V1_.jpg",
+  "fonte": "plex",
+  "imdb": "tt0210743",
+  "plex": 1,
+  "tit": "Igrejas de Pretos e Pardos",
+  "tmdb": 685459,
+  "u": "posteres/plex/igreja-de-pretos-e-pardos-1976.webp",
+  "y": 1976
+ },
+ "igrrev-igreja-revolucionaria-dos-coracoes-amargurados-2007": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "IGRREV – Igreja Revolucionária dos Corações Amargurados",
+  "tmdb": 1259074,
+  "u": "https://image.tmdb.org/t/p/w342/e0qPh6i5oSGtnIs0XiKrXHc1knY.jpg",
+  "y": 2007
  },
  "ilha-das-flores-1989": {
   "cartaz": 1,
@@ -18082,6 +18684,14 @@
   "imdb": "tt37968662",
   "tit": "Impermeável Pavio Curto",
   "u": "https://m.media-amazon.com/images/M/MV5BYTI2YmM4NjAtNTkxZi00N2FmLTgwY2ItOGU5ZGRiNWQ5Yjk4XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "y": 2018
+ },
+ "in-consciencia-2018": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "(in)consciência",
+  "tmdb": 565774,
+  "u": "https://image.tmdb.org/t/p/w342/5s2EBTBKvxkKsoJCtXyVMlRjAhZ.jpg",
   "y": 2018
  },
  "in-memoriam-o-roteiro-do-gravador-2019": {
@@ -19045,6 +19655,14 @@
   "u": "https://image.tmdb.org/t/p/w342/zLk1MfE3wPwaJBUzimZgEQRU3nU.jpg",
   "y": 2017
  },
+ "jornal-carioca-1930-1935-1935": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Jornal Carioca",
+  "tmdb": 803559,
+  "u": "https://image.tmdb.org/t/p/w342/lOBTILay0HX9MQIz2IgvqZDoXrq.jpg",
+  "y": 1935
+ },
  "jornal-do-sertao-1970": {
   "cartaz": 1,
   "conf": 1.0,
@@ -19540,6 +20158,16 @@
   "u": "https://m.media-amazon.com/images/M/MV5BMTQzMTU5MjI3OV5BMl5BanBnXkFtZTcwOTQyNTY3Nw@@._V1_QL75_UX380_.jpg",
   "y": 2007
  },
+ "ladrao-de-bagda-o-magnifico-1975": {
+  "de": "https://m.media-amazon.com/images/M/MV5BOWQxYjc0M2UtNDA5Zi00YmVhLThjOGUtNTBiYTE5MzhmMDUwXkEyXkFqcGc@._V1_.jpg",
+  "fonte": "plex",
+  "imdb": "tt0189647",
+  "plex": 1,
+  "tit": "Ladrão de Bagdá",
+  "tmdb": 372903,
+  "u": "posteres/plex/ladrao-de-bagda-o-magnifico-1975.webp",
+  "y": 1976
+ },
  "ladroes-de-cinema-1977": {
   "conf": 1.0,
   "fonte": "ingresso",
@@ -19857,6 +20485,14 @@
   "u": "https://m.media-amazon.com/images/M/MV5BOGE2ZmU2Y2UtYjU0NS00NzJjLWFmMTQtMmI3YTI5NDgyZDA3XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 2018
  },
+ "leonel-mattos-vonte-e-quatro-quadros-por-segundo-2009": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Leonel Mattos a 24 Quadros por Segundo",
+  "tmdb": 970300,
+  "u": "https://image.tmdb.org/t/p/w342/odNTfDAJgPNhqpPjWHgLofA1QDI.jpg",
+  "y": 2009
+ },
  "leopoldo-miguez-1946": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -19873,6 +20509,15 @@
   "tit": "Lerfá Mú",
   "u": "https://m.media-amazon.com/images/M/MV5BNmVlOGRkNjctMTE2Mi00ZWI2LTgxMTUtOTc3NDViMzRhMGM1XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 1979
+ },
+ "lesbianismo-feminismo-1974": {
+  "de": "https://image.tmdb.org/t/p/original/goV0WRHVN8Q5pvmqXZyrbRXqodW.jpg",
+  "fonte": "plex",
+  "plex": 1,
+  "tit": "Lesbianism Feminism",
+  "tmdb": 752333,
+  "u": "posteres/plex/lesbianismo-feminismo-1974.webp",
+  "y": 1974
  },
  "leste-oeste-2016": {
   "conf": 1.0,
@@ -19954,6 +20599,16 @@
   "tmdb": 276832,
   "u": "https://image.tmdb.org/t/p/w342/dDPL4S5LfZ7D8apnEjAHDr8vGdm.jpg",
   "y": 2013
+ },
+ "licao-de-piano-1978": {
+  "de": "https://metadata-static.plex.tv/8/cb525b2a0e/8bbec7541e78cfd4f4f66ca3f8d9ed83.jpg",
+  "fonte": "plex",
+  "imdb": "tt0210813",
+  "plex": 1,
+  "tit": "Lição De Piano",
+  "tmdb": 685590,
+  "u": "posteres/plex/licao-de-piano-1978.webp",
+  "y": 1979
  },
  "lili-a-estrela-do-crime-1989": {
   "conf": 0.85,
@@ -20667,6 +21322,15 @@
   "u": "https://m.media-amazon.com/images/M/MV5BOWE3ZWRlYzAtNTQyZC00YTNjLTllYjItZDVmNjVmNmY3N2Q5XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 2020
  },
+ "maes-lesbicas-1972": {
+  "fonte": "tmdb",
+  "imdb": "tt34257048",
+  "plex": 1,
+  "tit": "Mães Lésbicas",
+  "tmdb": 593987,
+  "u": "https://image.tmdb.org/t/p/w342/y8xfGXdJWKpID5Acl7kM2lorkcf.jpg",
+  "y": 1972
+ },
  "magnetica-2020": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -21017,6 +21681,15 @@
   "u": "https://m.media-amazon.com/images/M/MV5BMzQ1Zjg5YjUtMzdmYy00NTE2LTlkZjUtMDcwMTVlMTI1NTA4XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 2019
  },
+ "maquina-do-desejo-60-anos-do-teatro-oficina-2012": {
+  "fonte": "tmdb",
+  "imdb": "tt14432716",
+  "plex": 1,
+  "tit": "Máquina do Desejo",
+  "tmdb": 810212,
+  "u": "https://image.tmdb.org/t/p/w342/5ULM0iHxL2oLTKidcgFfELrOKhl.jpg",
+  "y": 2021
+ },
  "mar-de-fogo-2014": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -21123,6 +21796,16 @@
   "tmdb": 700059,
   "u": "https://ingresso-a.akamaihd.net/img/cinema/cartaz/21255-cartaz.jpg",
   "y": 2018
+ },
+ "mare-capoeira-2006": {
+  "de": "https://image.tmdb.org/t/p/original/wPWG1zaPccLTCUZqOG0grRQn5YK.jpg",
+  "fonte": "plex",
+  "imdb": "tt1039976",
+  "plex": 1,
+  "tit": "Maré Capoeira",
+  "tmdb": 688338,
+  "u": "posteres/plex/mare-capoeira-2006.webp",
+  "y": 2006
  },
  "mare-nossa-historia-de-amor-2007": {
   "cartaz": 1,
@@ -21451,6 +22134,16 @@
   "u": "https://image.tmdb.org/t/p/w342/wIxHuwEUDNjPnPQxf4bqNZB19Bj.jpg",
   "y": 1954
  },
+ "matar-ou-morrer-1997": {
+  "de": "https://m.media-amazon.com/images/M/MV5BOWUwYTU3ZTUtOTJkMi00YThkLTg2YTQtZDY5OGYxZmY3N2NjXkEyXkFqcGc@._V1_.jpg",
+  "fonte": "plex",
+  "imdb": "tt13003918",
+  "plex": 1,
+  "tit": "Matar ou Morrer - O Caso Thabata, o Bebê Refém",
+  "tmdb": 714457,
+  "u": "posteres/plex/matar-ou-morrer-1997.webp",
+  "y": 1997
+ },
  "mataram-meu-irmao-2013": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -21648,6 +22341,15 @@
   "tmdb": 1612935,
   "u": "https://image.tmdb.org/t/p/w342/Ie2y5J1SpW5kNIVmLUenTzUShm.jpg",
   "y": 1971
+ },
+ "medo-da-chuva-em-noite-de-frio-2020": {
+  "fonte": "imdb",
+  "imdb": "tt13520764",
+  "plex": 1,
+  "tit": "Medo da Chuva em Noite de Frio",
+  "tmdb": 767229,
+  "u": "https://m.media-amazon.com/images/M/MV5BMDVjNThmMmYtZWE1Mi00NThhLWE1MGQtZDJmZTliOWRjNDkwXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "y": 2020
  },
  "medo-do-escuro-2015": {
   "conf": 0.9,
@@ -22329,6 +23031,16 @@
   "u": "https://ingresso-a.akamaihd.net/prd/img/movie/meu-sangue-e-vermelho/d8458e4d-8ffc-4cf8-b1ac-47b16219e843.jpg",
   "y": 2021
  },
+ "meu-tempo-e-hoje-2003": {
+  "de": "https://image.tmdb.org/t/p/original/mHnT8wQhXcj0k0GroYRZvS6A6Ns.jpg",
+  "fonte": "plex",
+  "imdb": "tt0360793",
+  "plex": 1,
+  "tit": "Paulinho da Viola: Meu Tempo É Hoje",
+  "tmdb": 256032,
+  "u": "posteres/plex/meu-tempo-e-hoje-2003.webp",
+  "y": 2004
+ },
  "meu-tio-jose-2021": {
   "conf": 1.0,
   "fonte": "ingresso",
@@ -22374,6 +23086,15 @@
   "tmdb": 372306,
   "u": "https://image.tmdb.org/t/p/w342/rUkE7YCmKwFW5bRUcFYOho62gBV.jpg",
   "y": 1978
+ },
+ "meus-oito-anos-1956": {
+  "fonte": "tmdb",
+  "imdb": "tt10109620",
+  "plex": 1,
+  "tit": "Brasilianas 7 Meus Oito Anos (Canto Escolar)",
+  "tmdb": 329386,
+  "u": "https://image.tmdb.org/t/p/w342/m0cI1OprrsZsyG4uIWC5fVDLsLU.jpg",
+  "y": 1956
  },
  "mexeu-com-uma-mexeu-com-todas-2017": {
   "conf": 1.0,
@@ -22525,6 +23246,14 @@
   "u": "https://image.tmdb.org/t/p/w342/27GxbF019bhyecHywd3GGG3Kp0c.jpg",
   "y": 2019
  },
+ "miragens-cronicas-de-um-muro-2009": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Muragens - Crônicas de um Muro",
+  "tmdb": 515744,
+  "u": "https://image.tmdb.org/t/p/w342/ukYI6NwWao2yLAgmUIc9AdDHMsA.jpg",
+  "y": 2008
+ },
  "miramar-1997": {
   "cartaz": 1,
   "conf": 1.0,
@@ -22657,6 +23386,14 @@
   "tmdb": 627054,
   "u": "https://image.tmdb.org/t/p/w342/xQuQPJMArRH5LbBQA2l6BZmnTKh.jpg",
   "y": 2019
+ },
+ "monica-passos-1981": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Mônica Passos",
+  "tmdb": 920660,
+  "u": "https://image.tmdb.org/t/p/w342/ulz55ldSGOElhMMVzy0iV8WI7hF.jpg",
+  "y": 1981
  },
  "monitor-parnaiba-construcao-naval-brasileira-1938": {
   "conf": 1.0,
@@ -22831,6 +23568,16 @@
   "tmdb": 233133,
   "u": "https://image.tmdb.org/t/p/w342/k0FQu3VfmTp7y8PgTbTy5mxie7B.jpg",
   "y": 1985
+ },
+ "mueda-memoria-e-massacre-1981": {
+  "de": "https://image.tmdb.org/t/p/original/eSe1Jh5K7Z7TV9FMfuOoUAS5Zi8.jpg",
+  "fonte": "plex",
+  "imdb": "tt0081194",
+  "plex": 1,
+  "tit": "Mueda: Memória e Massacre",
+  "tmdb": 337279,
+  "u": "posteres/plex/mueda-memoria-e-massacre-1981.webp",
+  "y": 1980
  },
  "muito-prazer-1979": {
   "conf": 1.0,
@@ -23334,6 +24081,16 @@
   "u": "https://image.tmdb.org/t/p/w342/6VyIWJJfCKLIj2kDRpq3RSCzMlK.jpg",
   "y": 1954
  },
+ "na-sua-companhia-2012": {
+  "de": "https://m.media-amazon.com/images/M/MV5BY2VkNDk0YTMtNzk5NS00MWUxLWFmYjEtYmY4N2RlYzQyY2Q1XkEyXkFqcGc@._V1_.jpg",
+  "fonte": "plex",
+  "imdb": "tt2815564",
+  "plex": 1,
+  "tit": "Na Sua Companhia",
+  "tmdb": 213573,
+  "u": "posteres/plex/na-sua-companhia-2012.webp",
+  "y": 2011
+ },
  "na-trilha-do-boi-falo-2019": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -23466,6 +24223,16 @@
   "u": "https://image.tmdb.org/t/p/w342/s1Vi7jUuSlT4rjmWNjTlb00PXR7.jpg",
   "y": 2018
  },
+ "nao-houve-tempo-para-lagrimas-1985": {
+  "de": "https://m.media-amazon.com/images/M/MV5BN2JmYjk4ZGItNDBhMi00NTIxLWE0N2QtODcyMDBhMThmZTQxXkEyXkFqcGc@._V1_.jpg",
+  "fonte": "plex",
+  "imdb": "tt12920302",
+  "plex": 1,
+  "tit": "Não Houve Tempo Sequer Para as Lágrimas",
+  "tmdb": 737565,
+  "u": "posteres/plex/nao-houve-tempo-para-lagrimas-1985.webp",
+  "y": 1985
+ },
  "nao-moro-mais-aqui-2019": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -23576,6 +24343,14 @@
   "tmdb": 1314801,
   "u": "https://image.tmdb.org/t/p/w342/l3qOzxHyLoP8iI4kOIaXbG7cmlW.jpg",
   "y": null
+ },
+ "natal-com-minha-mae-2021": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Natal Com a Minha Mãe",
+  "tmdb": 899537,
+  "u": "https://image.tmdb.org/t/p/w342/5NhenSTL7jA8t0aozNBwZKhrnFs.jpg",
+  "y": 2021
  },
  "natal-da-portela-1988": {
   "cartaz": 1,
@@ -23693,6 +24468,16 @@
   "u": "https://image.tmdb.org/t/p/w342/h9KIXmcS6pkqCLEZlflaFPzxMRW.jpg",
   "y": 1985
  },
+ "nelson-filma-o-trajeto-do-cinema-independente-no-brasil-1971": {
+  "de": "https://m.media-amazon.com/images/M/MV5BYzQ5NTU5YTUtOTNhZC00ODU0LWE1YzAtNDRiZWU4MTRhNjcxXkEyXkFqcGc@._V1_.jpg",
+  "fonte": "plex",
+  "imdb": "tt4872780",
+  "plex": 1,
+  "tit": "Nelson Filma",
+  "tmdb": 426425,
+  "u": "posteres/plex/nelson-filma-o-trajeto-do-cinema-independente-no-brasil-1971.webp",
+  "y": 1971
+ },
  "nelson-freire-2003": {
   "conf": 1.0,
   "fonte": "ingresso",
@@ -23712,6 +24497,14 @@
   "tmdb": 1122956,
   "u": "https://ingresso-a.akamaihd.net/prd/img/movie/nelson-pereira-dos-santos-vida-de-cinema/b7ccee3b-de7f-4852-863a-e83fbe7d1e1d.webp",
   "y": 2023
+ },
+ "nem-marcha-nem-chouta-2009": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Nem Marcha Nem Chouta",
+  "tmdb": 745926,
+  "u": "https://image.tmdb.org/t/p/w342/hwUxvjpNVIH2S8bBZ5ck21he0oD.jpg",
+  "y": 2009
  },
  "nem-sansao-nem-dalila-1959": {
   "conf": 0.9,
@@ -23746,6 +24539,15 @@
   "tit": "Nenhum Genocida de Pé",
   "u": "posteres/makingoff/nenhum-genocida-de-pe-2022.webp",
   "y": 2022
+ },
+ "nenhuma-carta-para-o-sr-fernando-2005": {
+  "fonte": "tmdb",
+  "imdb": "tt5369242",
+  "plex": 1,
+  "tit": "Nenhuma Carta Para o Senhor Fernando",
+  "tmdb": 858326,
+  "u": "https://image.tmdb.org/t/p/w342/lW4IF0j4mukEIYt80z5lbfaGQXK.jpg",
+  "y": 2005
  },
  "nervos-de-aco-2016": {
   "fonte": "vertentes",
@@ -24012,6 +24814,16 @@
   "tmdb": 240858,
   "u": "https://image.tmdb.org/t/p/w342/lI80QUNuJ9n09AVVfBNLru0Rop3.jpg",
   "y": 1995
+ },
+ "no-rio-vale-tudo-1987": {
+  "de": "https://image.tmdb.org/t/p/original/4FtaSDVdkNJFUQy8fVeovSlL4Z2.jpg",
+  "fonte": "plex",
+  "imdb": "tt0211623",
+  "plex": 1,
+  "tit": "Si tu vas à Rio... tu meurs",
+  "tmdb": 114658,
+  "u": "posteres/plex/no-rio-vale-tudo-1987.webp",
+  "y": 1987
  },
  "no-verso-tem-um-ceu-2020": {
   "fonte": "makingoff",
@@ -24781,6 +25593,14 @@
   "u": "https://a.ltrbxd.com/resized/film-poster/2/8/4/9/2/6/284926-o-anunciador-0-2000-0-3000-crop.jpg?v=e8d8e48249",
   "y": 1967
  },
+ "o-arquivo-de-ivan-2008": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "O Arquivo de Ivan",
+  "tmdb": 762628,
+  "u": "https://image.tmdb.org/t/p/w342/9mmJ9Erd8bFY86E66kiAPmkYO0q.jpg",
+  "y": 2008
+ },
  "o-artesao-de-mulheres-1978": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -25222,6 +26042,16 @@
   "u": "posteres/makingoff/o-cantor-das-multidoes-1969.webp",
   "y": 1969
  },
+ "o-cantor-e-a-bailarina-1960": {
+  "de": "https://image.tmdb.org/t/p/original/9nZRUjBVSJ1wyVTL6zeIV2HQGJl.jpg",
+  "fonte": "plex",
+  "imdb": "tt0053691",
+  "plex": 1,
+  "tit": "O Cantor e a Bailarina",
+  "tmdb": 668087,
+  "u": "posteres/plex/o-cantor-e-a-bailarina-1960.webp",
+  "y": 1960
+ },
  "o-cantor-e-o-milionario-1958": {
   "conf": 1.0,
   "fonte": "imdb",
@@ -25268,14 +26098,14 @@
   "y": 2001
  },
  "o-casamento-dos-trapalhoes-1988": {
+  "cartaz": 1,
   "conf": 1.0,
   "fonte": "imdb",
   "imdb": "tt0139102",
   "tit": "O Casamento dos Trapalhões",
   "tmdb": 88697,
   "u": "https://m.media-amazon.com/images/M/MV5BMjQ3ODMzZWMtMWUxNC00NDNkLTg0NGEtYjI5NGU2Y2VkY2QzXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
-  "y": 1988,
-  "cartaz": 1
+  "y": 1988
  },
  "o-caso-do-homem-errado-2017": {
   "conf": 1.0,
@@ -25477,6 +26307,14 @@
   "tmdb": 1637674,
   "u": "https://image.tmdb.org/t/p/w342/hGMeoRffhFhfRaVIwTLxS1bMibk.jpg",
   "y": 1970
+ },
+ "o-clovis-no-carnaval-da-zona-oeste-1978": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "O Clóvis na Zona Oeste",
+  "tmdb": 953911,
+  "u": "https://image.tmdb.org/t/p/w342/lFXXbywH56xqH3DLnDlu6JEhFOd.jpg",
+  "y": 1978
  },
  "o-clube-2014": {
   "conf": 1.0,
@@ -25688,6 +26526,14 @@
   "u": "https://image.tmdb.org/t/p/w342/z60C9E3WV5QFO7XQJSyJsW04PXU.jpg",
   "y": 1972
  },
+ "o-demonio-quando-quer-fica-bonito-2022": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "O Demônio Quando Quer Fica Bonito",
+  "tmdb": 1034628,
+  "u": "https://image.tmdb.org/t/p/w342/plKz3bihlFB2F4VP5kJ0iu4QMPj.jpg",
+  "y": 2022
+ },
  "o-desafio-1966": {
   "conf": 0.85,
   "fonte": "tmdb",
@@ -25732,6 +26578,14 @@
   "tmdb": 606969,
   "u": "https://image.tmdb.org/t/p/w342/bv2lplcrXBDacToZ93gitpiPw9j.jpg",
   "y": 1978
+ },
+ "o-desconhecido-homem-de-preto-1989": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Desconhecido Homem de preto",
+  "tmdb": 1145523,
+  "u": "https://image.tmdb.org/t/p/w342/mg0hJcyWApp5Pho4KL42U4UURZt.jpg",
+  "y": 1989
  },
  "o-desejo-1975": {
   "conf": 1.0,
@@ -26501,6 +27355,16 @@
   "u": "https://ingresso-a.akamaihd.net/img/cinema/cartaz/21277-cartaz.jpg",
   "y": 2018
  },
+ "o-grande-desbum-1978": {
+  "de": "https://m.media-amazon.com/images/M/MV5BNDdlODJhZWQtN2VkYi00ZDAxLTlhMDctNGU5MjhhNjA4MzkyXkEyXkFqcGc@._V1_.jpg",
+  "fonte": "plex",
+  "imdb": "tt0256786",
+  "plex": 1,
+  "tit": "O Grande Desbum",
+  "tmdb": 669937,
+  "u": "posteres/plex/o-grande-desbum-1978.webp",
+  "y": 1978
+ },
  "o-grande-momento-1958": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -26822,14 +27686,14 @@
   "y": 1980
  },
  "o-incrivel-monstro-trapalhao-1981": {
+  "cartaz": 1,
   "conf": 0.85,
   "fonte": "imdb",
   "imdb": "tt0241567",
   "tit": "O Incrível Monstro Trapalhão",
   "tmdb": 143535,
   "u": "https://m.media-amazon.com/images/M/MV5BODZiZGExZTUtNTk0NS00ZDBjLThhY2YtNWU2Yzk4NmY0NTFlXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
-  "y": 1980,
-  "cartaz": 1
+  "y": 1980
  },
  "o-indio-cor-de-rosa-contra-a-fera-invisivel-a-peleja-de-noel-nutels-20": {
   "conf": 0.89,
@@ -26912,6 +27776,14 @@
   "tit": "The Rufous Hornero",
   "u": "https://a.ltrbxd.com/resized/film-poster/2/5/6/7/4/9/256749-o-joao-de-barro-0-2000-0-3000-crop.jpg?v=86423ca568",
   "y": 1956
+ },
+ "o-jogo-2023": {
+  "fonte": "imdb",
+  "imdb": "tt3101760",
+  "plex": 1,
+  "tit": "O Jogo",
+  "u": "https://m.media-amazon.com/images/M/MV5BMTE0MDhmYzEtMmU0Yi00N2EzLWE4ZWYtYzgzMjk1YTQ2NzJjXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "y": 2013
  },
  "o-jogo-da-divida-1989": {
   "fonte": "makingoff",
@@ -27120,6 +27992,15 @@
   "u": "https://image.tmdb.org/t/p/w342/bEgJjoOe17alJGAPFhSCRc4XQse.jpg",
   "y": 1995
  },
+ "o-mar-tambem-e-seu-2022": {
+  "de": "https://image.tmdb.org/t/p/original/eKOGhR1So21C4Lq8spb7q1W8L0l.jpg",
+  "fonte": "plex",
+  "plex": 1,
+  "tit": "O mar também é seu",
+  "tmdb": 1065124,
+  "u": "posteres/plex/o-mar-tambem-e-seu-2022.webp",
+  "y": 2023
+ },
  "o-marginal-1974": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -27318,14 +28199,14 @@
   "y": 1936
  },
  "o-misterio-de-robin-hood-1990": {
+  "cartaz": 1,
   "conf": 1.0,
   "fonte": "tmdb",
   "imdb": "tt0139467",
   "tit": "O Mistério de Robin Hood",
   "tmdb": 146541,
   "u": "https://image.tmdb.org/t/p/w342/uc4pjBZk3IUuVZwCjQH7gwPyfoA.jpg",
-  "y": 1990,
-  "cartaz": 1
+  "y": 1990
  },
  "o-misterio-do-samba-2008": {
   "conf": 1.0,
@@ -27398,6 +28279,16 @@
   "tmdb": 1380292,
   "u": "https://ingresso-a.akamaihd.net/prd/img/movie/o-mundo-dos-mortos/bd73658c-cc2d-4e9c-a4fd-931ebe64b459.webp",
   "y": 2024
+ },
+ "o-mundo-e-belo-2010": {
+  "de": "https://m.media-amazon.com/images/M/MV5BNmQwNWM3ZGItNTQ3ZC00MDc3LWFlZDItNWNhODliMDgzMzgxXkEyXkFqcGc@._V1_.jpg",
+  "fonte": "plex",
+  "imdb": "tt2185732",
+  "plex": 1,
+  "tit": "O Mundo é Belo",
+  "tmdb": 687178,
+  "u": "posteres/plex/o-mundo-e-belo-2010.webp",
+  "y": 2010
  },
  "o-muro-2010": {
   "conf": 0.85,
@@ -28410,6 +29301,16 @@
   "u": "https://image.tmdb.org/t/p/w342/uTDTtxViXmvv8SXDLg7wREPnPjU.jpg",
   "y": 1924
  },
+ "o-segundo-encontro-2019": {
+  "de": "https://m.media-amazon.com/images/M/MV5BMTcyNDNjMzEtOWJkNS00MGNkLTlkMGUtODFiMmY2YjkzMTdjXkEyXkFqcGc@._V1_.jpg",
+  "fonte": "plex",
+  "imdb": "tt13236420",
+  "plex": 1,
+  "tit": "O Segundo Encontro",
+  "tmdb": 745913,
+  "u": "posteres/plex/o-segundo-encontro-2019.webp",
+  "y": 2019
+ },
  "o-segundo-homem-2022": {
   "conf": 1.0,
   "fonte": "ingresso",
@@ -28665,6 +29566,16 @@
   "u": "https://ingresso-a.akamaihd.net/prd/img/movie/o-territorio/ffb7d667-2603-4ec7-9f82-40c935a218c6.jpg",
   "y": 2022
  },
+ "o-testamento-do-sr-napumoceno-1997": {
+  "de": "https://image.tmdb.org/t/p/original/Aon9TVYr0ODu6FryydvVUH3ygfK.jpg",
+  "fonte": "plex",
+  "imdb": "tt0120313",
+  "plex": 1,
+  "tit": "O Testamento do Senhor Napumoceno",
+  "tmdb": 345756,
+  "u": "posteres/plex/o-testamento-do-sr-napumoceno-1997.webp",
+  "y": 1997
+ },
  "o-tigre-e-a-gazela-1977": {
   "conf": 0.85,
   "fonte": "tmdb",
@@ -28701,14 +29612,14 @@
   "y": 1980
  },
  "o-trapalhao-na-arca-de-noe-1983": {
+  "cartaz": 1,
   "conf": 1.0,
   "fonte": "tmdb",
   "imdb": "tt0086469",
   "tit": "O Trapalhão na Arca de Noé",
   "tmdb": 274847,
   "u": "https://image.tmdb.org/t/p/w342/2iTCBIpdgAlLxVycmyZ5ZTafxeT.jpg",
-  "y": 1983,
-  "cartaz": 1
+  "y": 1983
  },
  "o-trapalhao-na-ilha-do-tesouro-1974": {
   "conf": 0.85,
@@ -29155,6 +30066,16 @@
   "u": "https://image.tmdb.org/t/p/w342/ezpgQwwifNnAZHlk7WZbaXWZ0KS.jpg",
   "y": 2011
  },
+ "olho-neles-1982": {
+  "de": "https://m.media-amazon.com/images/M/MV5BMTU2YmMxYmUtMTBlOS00ZWIzLWIxZDYtMWI3MzE2YjMzMjY1XkEyXkFqcGc@._V1_.jpg",
+  "fonte": "plex",
+  "imdb": "tt14408090",
+  "plex": 1,
+  "tit": "Olho neles",
+  "tmdb": 685651,
+  "u": "posteres/plex/olho-neles-1982.webp",
+  "y": 1982
+ },
  "olho-por-olho-1966": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -29440,6 +30361,16 @@
   "u": "https://image.tmdb.org/t/p/w342/qavhdOojtIrISDJPPZOrvMMx0Le.jpg",
   "y": 1989
  },
+ "orixa-ninu-ile-arte-sacra-negra-1-1978": {
+  "de": "https://image.tmdb.org/t/p/original/oubpCgzXsH7sqMEvCIdWJ8sXC1z.jpg",
+  "fonte": "plex",
+  "imdb": "tt14328830",
+  "plex": 1,
+  "tit": "Orixá Ninú Ilê",
+  "tmdb": 512176,
+  "u": "posteres/plex/orixa-ninu-ile-arte-sacra-negra-1-1978.webp",
+  "y": 1978
+ },
  "orquestra-invisivel-lets-dance-2017": {
   "conf": 0.85,
   "fonte": "tmdb",
@@ -29574,6 +30505,14 @@
   "u": "https://image.tmdb.org/t/p/w342/nqN4GM5nfKkpHQBdZdGUd7pJ9c.jpg",
   "y": 1974
  },
+ "os-corruptores-da-fronteira-1987": {
+  "fonte": "imdb",
+  "imdb": "tt0330176",
+  "plex": 1,
+  "tit": "Los corruptores",
+  "u": "https://m.media-amazon.com/images/M/MV5BYWU3NzVmN2MtMGNmMC00MThjLWE0NWItZTg5NGQ2ODExNjU0XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "y": 1987
+ },
  "os-cosmonautas-1962": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -29582,6 +30521,15 @@
   "tmdb": 253371,
   "u": "https://image.tmdb.org/t/p/w342/j0z5IKMx5WVEfgjNZQ9aBa1v1Ze.jpg",
   "y": 1962
+ },
+ "os-cravos-e-a-rocha-2014": {
+  "fonte": "imdb",
+  "imdb": "tt5753252",
+  "plex": 1,
+  "tit": "Os Cravos e a Rocha",
+  "tmdb": 417570,
+  "u": "https://m.media-amazon.com/images/M/MV5BMmQ4ODRhZGItN2I5My00M2U3LWEyY2UtZjI0Njk3NzAyNzAxXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "y": 2015
  },
  "os-cuidados-que-se-tem-com-o-cuidado-que-os-outros-devem-ter-consigo-m": {
   "conf": 1.0,
@@ -29896,6 +30844,15 @@
   "u": "https://image.tmdb.org/t/p/w342/8huDkXAamso5ea36w8JqcA7qNIt.jpg",
   "y": 1969
  },
+ "os-paspalhoes-e-pinoquio-2000-2000": {
+  "fonte": "imdb",
+  "imdb": "tt0274707",
+  "plex": 1,
+  "tit": "Os Paspalhões em Pinóquio 2000",
+  "tmdb": 263605,
+  "u": "https://m.media-amazon.com/images/M/MV5BN2I1Y2EyYWItYWM4Zi00ZTBlLTk3NjktNzE1NGVkOTU3ZDdiXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "y": 1980
+ },
  "os-passaros-estao-distraidos-2016": {
   "conf": 1.0,
   "fonte": "imdb",
@@ -29975,6 +30932,16 @@
   "u": "https://image.tmdb.org/t/p/w342/2xSLbogfxOQZvhyXYbCjebIeLfS.jpg",
   "y": 2010
  },
+ "os-romeiros-da-guia-1962": {
+  "de": "https://m.media-amazon.com/images/M/MV5BMjc5MjQwNzUtZDE1Yi00YzE1LTg5MzYtYjZlMTdlNGVkZjhjXkEyXkFqcGc@._V1_.jpg",
+  "fonte": "plex",
+  "imdb": "tt13482352",
+  "plex": 1,
+  "tit": "Os Romeiros da Guia",
+  "tmdb": 404384,
+  "u": "posteres/plex/os-romeiros-da-guia-1962.webp",
+  "y": 1962
+ },
  "os-romeiros-do-padre-cicero-1994": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -29995,14 +30962,14 @@
   "y": 2025
  },
  "os-saltimbancos-trapalhoes-1981": {
+  "cartaz": 1,
   "conf": 1.0,
   "fonte": "imdb",
   "imdb": "tt0138073",
   "tit": "Os Saltimbancos Trapalhões",
   "tmdb": 88730,
   "u": "https://m.media-amazon.com/images/M/MV5BY2JjOGQzOTAtNjMxMC00ZjBhLWExYjAtYjUwZGMxODA5YzVlXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
-  "y": 1981,
-  "cartaz": 1
+  "y": 1981
  },
  "os-senhores-da-terra-1970": {
   "cartaz": 1,
@@ -30043,24 +31010,24 @@
   "y": 1951
  },
  "os-trapalhoes-e-a-arvore-da-juventude-1991": {
+  "cartaz": 1,
   "conf": 1.0,
   "fonte": "imdb",
   "imdb": "tt0207166",
   "tit": "Os Trapalhões e a Árvore da Juventude",
   "tmdb": 133012,
   "u": "https://m.media-amazon.com/images/M/MV5BOTlkOGNjZDEtMDZlZC00ZWNjLWJjODUtMWMzZDAyYTI0NjRhXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
-  "y": 1991,
-  "cartaz": 1
+  "y": 1991
  },
  "os-trapalhoes-e-o-rei-do-futebol-1986": {
+  "cartaz": 1,
   "conf": 1.0,
   "fonte": "tmdb",
   "imdb": "tt0139658",
   "tit": "Os Trapalhões e o Rei do Futebol",
   "tmdb": 181191,
   "u": "https://image.tmdb.org/t/p/w342/sNL74z8rB0ckOkIxZ1pDVNlwZsF.jpg",
-  "y": 1986,
-  "cartaz": 1
+  "y": 1986
  },
  "os-trapalhoes-na-guerra-dos-planetas-1978": {
   "cartaz": 1,
@@ -30083,14 +31050,14 @@
   "y": 1987
  },
  "os-trapalhoes-no-rabo-do-cometa-1986": {
+  "cartaz": 1,
   "conf": 1.0,
   "fonte": "tmdb",
   "imdb": "tt0139661",
   "tit": "Os Trapalhões no Rabo do Cometa",
   "tmdb": 146536,
   "u": "https://image.tmdb.org/t/p/w342/2DGNbWQKpTwbugIOIRuMiMG1Gmv.jpg",
-  "y": 1986,
-  "cartaz": 1
+  "y": 1986
  },
  "os-trapalhoes-no-reino-da-fantasia-1985": {
   "conf": 1.0,
@@ -30110,14 +31077,14 @@
   "y": 1959
  },
  "os-tres-mosqueteiros-trapalhoes-1980": {
+  "cartaz": 1,
   "conf": 1.0,
   "fonte": "imdb",
   "imdb": "tt0081653",
   "tit": "Os Três Mosqueteiros Trapalhões",
   "tmdb": 172501,
   "u": "https://m.media-amazon.com/images/M/MV5BMzgwMjAxNGUtNmRjMC00MTdjLWI1OGYtMzJiMmQ0YzVkZGYzXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
-  "y": 1980,
-  "cartaz": 1
+  "y": 1980
  },
  "os-trombadinhas-1979": {
   "cartaz": 1,
@@ -30365,6 +31332,16 @@
   "u": "https://ingresso-a.akamaihd.net/prd/img/movie/pacificado/9c783ea2-8784-441b-be70-d45754526b8f.jpg",
   "y": 2019
  },
+ "padre-cicero-o-patriarca-de-juazeiro-1972": {
+  "de": "https://image.tmdb.org/t/p/original/3K45l5oBpJqAbLrehdNVXNi6gP8.jpg",
+  "fonte": "plex",
+  "imdb": "tt14328282",
+  "plex": 1,
+  "tit": "Padre Cícero",
+  "tmdb": 529428,
+  "u": "posteres/plex/padre-cicero-o-patriarca-de-juazeiro-1972.webp",
+  "y": 1971
+ },
  "padre-pedro-e-a-revolta-das-criancas-1984": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -30508,6 +31485,16 @@
   "tmdb": 1210552,
   "u": "https://image.tmdb.org/t/p/w342/zoerRG4P1vfDIpHqoqUM6jDC8b4.jpg",
   "y": 2021
+ },
+ "palavra-de-mulher-1999": {
+  "de": "https://m.media-amazon.com/images/M/MV5BMzRjOTA3MjMtYmQwZi00MzU2LWIxYzItMjBhMTYwYjg1NWU1XkEyXkFqcGc@._V1_.jpg",
+  "fonte": "plex",
+  "imdb": "tt15673252",
+  "plex": 1,
+  "tit": "Palavra de Mulher",
+  "tmdb": 884132,
+  "u": "posteres/plex/palavra-de-mulher-1999.webp",
+  "y": 1999
  },
  "palavra-en-cantada-2008": {
   "conf": 0.85,
@@ -30829,6 +31816,14 @@
   "u": "https://image.tmdb.org/t/p/w342/BrFiqw2v0sNu2PA3tlRIXdoT0V.jpg",
   "y": 2013
  },
+ "parques-infantis-de-sao-paulo-1936": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Parques Infantis em São Paulo",
+  "tmdb": 1705351,
+  "u": "https://image.tmdb.org/t/p/w342/rxfvQX3STFUFXUyyV3hks11i5UY.jpg",
+  "y": 1936
+ },
  "partideiros-1978": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -31039,6 +32034,24 @@
   "tit": "Paulo Freire Contemporâneo",
   "u": "https://m.media-amazon.com/images/M/MV5BZjE4MzgyZTQtYzFiMS00NDY1LTkyZGItNjM2ZTFkNDg3MmEyXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 2006
+ },
+ "paulo-moura-musica-infinita-1987": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Éclats Noirs du Samba - Paulo Moura, Une Infinie Musique",
+  "tmdb": 731018,
+  "u": "https://image.tmdb.org/t/p/w342/3mNc3M1hSdPuNh9iPJBCzPNY05s.jpg",
+  "y": 1987
+ },
+ "paulo-vanzolini-um-homem-de-moral-2009": {
+  "de": "https://m.media-amazon.com/images/M/MV5BZDhjZWNhNzUtYWI1Ni00YWRkLTlhYmMtYzYxMTk4YjgxNjU5XkEyXkFqcGc@._V1_.jpg",
+  "fonte": "plex",
+  "imdb": "tt1866285",
+  "plex": 1,
+  "tit": "Um Homem de Moral",
+  "tmdb": 283648,
+  "u": "posteres/plex/paulo-vanzolini-um-homem-de-moral-2009.webp",
+  "y": 2009
  },
  "pausa-para-o-cafe-2020": {
   "conf": 1.0,
@@ -31533,6 +32546,14 @@
   "u": "https://image.tmdb.org/t/p/w342/tAWQfFvK3DwNraxRdMCQrxFQVJ7.jpg",
   "y": 2012
  },
+ "pirenepolis-o-divino-e-as-mascaras-1969": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Pirenópolis – O Divino e as Máscaras",
+  "tmdb": 1303286,
+  "u": "https://image.tmdb.org/t/p/w342/7bCEzNKxaB58N2f6KeBcznE17Bd.jpg",
+  "y": 1969
+ },
  "pirinop-meu-primeiro-contato-2007": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -31855,6 +32876,14 @@
   "tmdb": 422117,
   "u": "https://ingresso-a.akamaihd.net/img/cinema/cartaz/14708-cartaz.jpg",
   "y": null
+ },
+ "porenquanto-1973": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Porenquanto",
+  "tmdb": 847383,
+  "u": "https://image.tmdb.org/t/p/w342/3MUsvzPaxpbxw9wubKRo3Dv7JZk.jpg",
+  "y": 1974
  },
  "porno-1981": {
   "conf": 1.0,
@@ -32230,6 +33259,14 @@
   "u": "https://image.tmdb.org/t/p/w342/dwtPxLlJX0gyfOAOc78TvUuvCeA.jpg",
   "y": 1983
  },
+ "programa-de-acao-cultural-1973": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Miocárdio em Cultura: Potenciais de Ação",
+  "tmdb": 1212021,
+  "u": "https://image.tmdb.org/t/p/w342/9DaYk62MoXjvwZ07EHk6BdTgdTA.jpg",
+  "y": 1942
+ },
  "proibido-nascer-no-paraiso-2021": {
   "conf": 1.0,
   "fonte": "ingresso",
@@ -32248,6 +33285,16 @@
   "tmdb": 715920,
   "u": "https://image.tmdb.org/t/p/w342/zIGcedNXCh7wc95SCt4c3vZBAd.jpg",
   "y": 2015
+ },
+ "projeto-pixinguinha-2006": {
+  "de": "https://metadata-static.plex.tv/e/gracenote/edcde0e176951d8b30541e59d4850e26.jpg",
+  "fonte": "plex",
+  "imdb": "tt16226330",
+  "plex": 1,
+  "tit": "8 Presidentes 1 Juramento: A História de um Tempo Presente",
+  "tmdb": 896559,
+  "u": "posteres/plex/projeto-pixinguinha-2006.webp",
+  "y": 2021
  },
  "prometo-um-dia-deixar-essa-cidade-2014": {
   "conf": 1.0,
@@ -32453,6 +33500,15 @@
   "u": "https://image.tmdb.org/t/p/w342/eIwHExdz3NmJr3NB5cFHEXOzb4X.jpg",
   "y": 2011
  },
+ "quand-le-soleil-dort-1954": {
+  "fonte": "imdb",
+  "imdb": "tt0331326",
+  "plex": 1,
+  "tit": "Quand Le Soleil Dort",
+  "tmdb": 810928,
+  "u": "https://m.media-amazon.com/images/M/MV5BZWRhNDNmY2QtOGQ5Ny00NDg4LWJlNjItNTA5Y2ZjYjI5YTJkXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "y": 1954
+ },
  "quando-a-rua-vira-casa-1981": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -32622,6 +33678,15 @@
   "tmdb": 163959,
   "u": "https://image.tmdb.org/t/p/w342/kBDlpHsNqDJ8tpMn8wO3i4LjS0c.jpg",
   "y": 2005
+ },
+ "quarentena-no-imperio-isolamento-das-famosas-2020": {
+  "fonte": "tmdb",
+  "imdb": "tt12746176",
+  "plex": 1,
+  "tit": "Quarentena no Império - Isolamento das Famosas",
+  "tmdb": 1490808,
+  "u": "https://image.tmdb.org/t/p/w342/xYiPHbmh8FyBIy7SGtIHITKpSfq.jpg",
+  "y": 2021
  },
  "quarentena-pra-quem-2020": {
   "fonte": "makingoff",
@@ -32873,6 +33938,15 @@
   "u": "posteres/makingoff/quem-voce-mais-deseja-2005.webp",
   "y": 2005
  },
+ "queremo-roque-a-historia-da-banda-repolho-2022": {
+  "de": "https://image.tmdb.org/t/p/original/7wCHqySgwKue5AFPqxXOlLF8trp.jpg",
+  "fonte": "plex",
+  "plex": 1,
+  "tit": "Queremo Róque!",
+  "tmdb": 888423,
+  "u": "posteres/plex/queremo-roque-a-historia-da-banda-repolho-2022.webp",
+  "y": 2021
+ },
  "querencia-2019": {
   "conf": 1.0,
   "fonte": "ingresso",
@@ -33097,6 +34171,15 @@
   "tmdb": 555590,
   "u": "https://ingresso-a.akamaihd.net/img/cinema/cartaz/22202-cartaz.jpg",
   "y": 2018
+ },
+ "rastejador-substantivo-masculino-1969": {
+  "conf": 0.85,
+  "fonte": "tmdb",
+  "imdb": "tt14328402",
+  "tit": "Rastejador, Substantivo Masculino",
+  "tmdb": 362957,
+  "u": "https://image.tmdb.org/t/p/w342/nexNn0F44Ny2nGRh36NpQB9zfT3.jpg",
+  "y": 1970
  },
  "ratoeira-2020": {
   "conf": 1.0,
@@ -33360,6 +34443,14 @@
   "u": "posteres/makingoff/remanescente-2019.webp",
   "y": 2019
  },
+ "remixcracho-2016": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Remixcracho",
+  "tmdb": 830406,
+  "u": "https://image.tmdb.org/t/p/w342/lYH10YKldXp7UlbHXGDxo0Kc5O6.jpg",
+  "y": 2016
+ },
  "renascente-2023": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -33571,6 +34662,14 @@
   "tmdb": 228415,
   "u": "https://image.tmdb.org/t/p/w342/g0yjVfMn7aCVPWW5VcEZg74X5lG.jpg",
   "y": 1982
+ },
+ "retrato-n-1-povo-acordado-e-suas-mil-bandeiras-2013": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Retrato n.1 Povo acordado e suas 1000 Bandeiras",
+  "tmdb": 544368,
+  "u": "https://image.tmdb.org/t/p/w342/pCrbYtAUptJE2QkVJfRtHA7zBO0.jpg",
+  "y": 2013
  },
  "retratos-de-hideko-1981": {
   "conf": 1.0,
@@ -33870,14 +34969,14 @@
   "y": 2023
  },
  "robin-hood-o-trapalhao-da-floresta-1973": {
+  "cartaz": 1,
   "conf": 0.85,
   "fonte": "imdb",
   "imdb": "tt0236689",
   "tit": "Robin Hood, O Trapalhão da Floresta",
   "tmdb": 407528,
   "u": "https://m.media-amazon.com/images/M/MV5BN2ViZTcxZjQtMDFiMS00NWY3LThkZjktOTA1ZTFmMmRiNDlkXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
-  "y": 1974,
-  "cartaz": 1
+  "y": 1974
  },
  "rocha-que-voa-2002": {
   "conf": 1.0,
@@ -34266,6 +35365,15 @@
   "u": "https://image.tmdb.org/t/p/w342/hColmxbudIllZfdpSeTP7HeWnKV.jpg",
   "y": 2018
  },
+ "ruy-barbosa-1849-1923-1949": {
+  "de": "https://image.tmdb.org/t/p/original/267lRXLub7Sr3Q6bMirLrvqzTfK.jpg",
+  "fonte": "plex",
+  "plex": 1,
+  "tit": "Ruy Barbosa",
+  "tmdb": 413186,
+  "u": "posteres/plex/ruy-barbosa-1849-1923-1949.webp",
+  "y": 1949
+ },
  "sabado-1994": {
   "conf": 1.0,
   "fonte": "ingresso",
@@ -34291,6 +35399,14 @@
   "tit": "Delirious Saturdays",
   "u": "https://a.ltrbxd.com/resized/film-poster/1/7/4/5/3/0/174530-delirious-saturdays-0-2000-0-3000-crop.jpg?v=e9187d5b24",
   "y": 1979
+ },
+ "sabara-1956": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Sabará: Museu do Ouro",
+  "tmdb": 1628773,
+  "u": "https://image.tmdb.org/t/p/w342/osJzmg6zyuNjluZlhBsEYHey74H.jpg",
+  "y": 1956
  },
  "saberes-quilombolas-2022": {
   "conf": 0.85,
@@ -34572,6 +35688,16 @@
   "u": "https://image.tmdb.org/t/p/w342/dpBmjblGZPeasNtTLwe0IkYw1vZ.jpg",
   "y": 1929
  },
+ "sangue-mineiro-com-trilha-1930": {
+  "de": "https://image.tmdb.org/t/p/original/lTnBZaM97GWBC0LQethFNedjyG7.jpg",
+  "fonte": "plex",
+  "imdb": "tt0122236",
+  "plex": 1,
+  "tit": "Sangue Mineiro",
+  "tmdb": 165982,
+  "u": "posteres/plex/sangue-mineiro-com-trilha-1930.webp",
+  "y": 1929
+ },
  "sant-anna-dos-pescadores-1993": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -34680,6 +35806,15 @@
   "u": "https://image.tmdb.org/t/p/w342/6Y68SLoSuWhycsBQ2UeyjDkKuAJ.jpg",
   "y": 1999
  },
+ "sao-joao-del-rei-minas-gerais-1958": {
+  "fonte": "imdb",
+  "imdb": "tt12352842",
+  "plex": 1,
+  "tit": "São João Del Rei",
+  "tmdb": 329388,
+  "u": "https://m.media-amazon.com/images/M/MV5BMzMxYmE3YjEtMzM4OC00MTdiLThmZGYtMDU5NzNhZTg5OWZkXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "y": 1958
+ },
  "sao-joao-em-santa-cruz-1987": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -34688,6 +35823,14 @@
   "tmdb": 1044762,
   "u": "https://image.tmdb.org/t/p/w342/6JGZ7gyUMFdP7xjmmt8RCHvBmWR.jpg",
   "y": 1987
+ },
+ "sao-luis-1974": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "São Luís",
+  "tmdb": 557313,
+  "u": "https://image.tmdb.org/t/p/w342/ogkVj8sBDqdQVlWaJqAE5IpV4Ss.jpg",
+  "y": 1974
  },
  "sao-paulo-cinemacidade-1994": {
   "conf": 1.0,
@@ -35021,6 +36164,14 @@
   "u": "https://ingresso-a.akamaihd.net/prd/img/movie/seguindo-todos-os-protocolos/982690c8-62b0-4c0b-b34b-0830c3b04578.jpg",
   "y": 2022
  },
+ "seguir-as-plantas-2016": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Seguir as Plantas",
+  "tmdb": 446346,
+  "u": "https://image.tmdb.org/t/p/w342/gF1iIjFIhHrOm1W5QBwPr00Lwud.jpg",
+  "y": 2016
+ },
  "segunda-feira-1975": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -35169,6 +36320,15 @@
   "u": "https://m.media-amazon.com/images/M/MV5BM2QyNTU4YzktYjQ0OS00YTQ2LTkyN2UtOTdjMzAyOWY2MDI5XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 2021
  },
+ "semana-santa-2013": {
+  "fonte": "imdb",
+  "imdb": "tt14706210",
+  "plex": 1,
+  "tit": "Semana Santa",
+  "tmdb": 269582,
+  "u": "https://m.media-amazon.com/images/M/MV5BOThmOGE1MTMtNzVjMC00Yjg4LTk3NzctYjQ1ODE0MzA2NGZmXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
+  "y": 2013
+ },
  "semana-santa-em-ouro-preto-1970": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -35211,6 +36371,14 @@
   "tit": "God's Sentence",
   "u": "https://a.ltrbxd.com/resized/film-poster/4/4/7/5/8/7/447587-god-s-sentence-0-2000-0-3000-crop.jpg?v=50cb9992bb",
   "y": 1972
+ },
+ "sentinela-2007": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Sentinela",
+  "tmdb": 731113,
+  "u": "https://image.tmdb.org/t/p/w342/A9PJXPEBkukpVLzNwue81xcl8BA.jpg",
+  "y": 2007
  },
  "separacoes-2002": {
   "conf": 1.0,
@@ -35280,6 +36448,14 @@
   "tmdb": 526486,
   "u": "https://ingresso-a.akamaihd.net/prd/img/movie/serial-kelly/e8605a47-810d-4237-9a1a-b8f8771b3eb3.jpg",
   "y": 2020
+ },
+ "serie-educacao-rural-higiene-rural-fossa-seca-1954": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Higiene Rural",
+  "tmdb": 586922,
+  "u": "https://image.tmdb.org/t/p/w342/fmAZ2kegUk8ltfN1DLAb9yxdC8E.jpg",
+  "y": 1954
  },
  "sermoes-a-historia-de-antonio-vieira-1989": {
   "conf": 1.0,
@@ -35538,6 +36714,14 @@
   "u": "https://m.media-amazon.com/images/M/MV5BZWQyMDY0MGUtZjdjNS00MDBkLTkxNjQtNmVhYTE0OGZjY2EzXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
   "y": 2010
  },
+ "silo-trincheira-construcao-e-ensilagem-1955": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Silo Trincheira",
+  "tmdb": 1629137,
+  "u": "https://image.tmdb.org/t/p/w342/k0vC4sFMlNA414Hd9UoIKjDJ3PX.jpg",
+  "y": 1955
+ },
  "simao-o-caolho-1952": {
   "cartaz": 1,
   "conf": 1.0,
@@ -35549,14 +36733,14 @@
   "y": 1952
  },
  "simbad-o-marujo-trapalhao-1975": {
+  "cartaz": 1,
   "conf": 0.85,
   "fonte": "imdb",
   "imdb": "tt0139614",
   "tit": "Simbad, O Marujo Trapalhão",
   "tmdb": 409232,
   "u": "https://m.media-amazon.com/images/M/MV5BYjA5NjhiZDgtY2YxMi00OTk5LTkwZDAtYmMwODZmNDI1NjY4XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
-  "y": 1976,
-  "cartaz": 1
+  "y": 1976
  },
  "simonal-ninguem-sabe-o-duro-que-dei-2009": {
   "conf": 1.0,
@@ -36654,6 +37838,14 @@
   "u": "https://image.tmdb.org/t/p/w342/z8FuAjWbIMXQ12HDUQS6KOjQqu4.jpg",
   "y": 2018
  },
+ "tele-visoes-1986": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Tele-visões",
+  "tmdb": 903029,
+  "u": "https://image.tmdb.org/t/p/w342/v3eocwmHudhYIfZz5x9UUZovk8z.jpg",
+  "y": 1986
+ },
  "telegrapho-no-brasil-1936": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -37100,6 +38292,16 @@
   "tmdb": 286256,
   "u": "https://image.tmdb.org/t/p/w342/eZOOkfjr8YVhRsQvZxPUeqw49cx.jpg",
   "y": 2014
+ },
+ "timor-lorosae-o-massacre-que-o-mundo-nao-viu-2001": {
+  "de": "https://m.media-amazon.com/images/M/MV5BOTE5MDRiMjItMmQ2My00MmE5LWJiMTItNjFhNDY2ZTcwN2NkXkEyXkFqcGc@._V1_.jpg",
+  "fonte": "plex",
+  "imdb": "tt0298183",
+  "plex": 1,
+  "tit": "Timor Lorosae",
+  "tmdb": 523978,
+  "u": "posteres/plex/timor-lorosae-o-massacre-que-o-mundo-nao-viu-2001.webp",
+  "y": 2001
  },
  "tinnitus-2022": {
   "conf": 1.0,
@@ -37845,6 +39047,14 @@
   "u": "https://ingresso-a.akamaihd.net/img/cinema/cartaz/21175-cartaz.jpg",
   "y": 2018
  },
+ "tupi-niquim-1974": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Tupi niquim",
+  "tmdb": 847387,
+  "u": "https://image.tmdb.org/t/p/w342/73b7tzh25EZcqC3auGTuM2kFnaJ.jpg",
+  "y": 1974
+ },
  "tupinambas-vozes-da-caminhada-2018": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -37946,6 +39156,16 @@
   "u": "https://ingresso-a.akamaihd.net/prd/img/movie/u-ltimo-domingo/14622621-a3c1-4291-a33b-882d034d3f6f.jpg",
   "y": 2022
  },
+ "ultimo-retrato-2009": {
+  "de": "https://m.media-amazon.com/images/M/MV5BYTA1OWJhMTMtY2NkNy00MWIzLWEwZmEtNjUwODU5ZDEyZDEyXkEyXkFqcGc@._V1_.jpg",
+  "fonte": "plex",
+  "imdb": "tt3792216",
+  "plex": 1,
+  "tit": "Último Retrato",
+  "tmdb": 676507,
+  "u": "posteres/plex/ultimo-retrato-2009.webp",
+  "y": 2009
+ },
  "um-2008": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -37954,6 +39174,16 @@
   "tmdb": 1134987,
   "u": "https://image.tmdb.org/t/p/w342/gYNsMDdJ99yv5V2Uti4lEuSwZGm.jpg",
   "y": 2008
+ },
+ "um-a-um-1976": {
+  "de": "https://image.tmdb.org/t/p/original/ghcHh34jF2wuhQsAFGjvN7OeYJg.jpg",
+  "fonte": "plex",
+  "imdb": "tt14064532",
+  "plex": 1,
+  "tit": "Um a um",
+  "tmdb": 685506,
+  "u": "posteres/plex/um-a-um-1976.webp",
+  "y": 1976
  },
  "um-animal-amarelo-2020": {
   "conf": 1.0,
@@ -38374,6 +39604,14 @@
   "u": "https://image.tmdb.org/t/p/w342/q2RVTgAA3ian8rMWOqhBFXIMsvH.jpg",
   "y": 2001
  },
+ "um-passeio-a-cidade-de-teofilo-ottoni-1930": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Um Passeio À Cidade De Theophilo Ottoni",
+  "tmdb": 808815,
+  "u": "https://image.tmdb.org/t/p/w342/hKxLc72uaWiwH60y2ybQ8NJohu0.jpg",
+  "y": 1930
+ },
  "um-pistoleiro-chamado-papaco-1986": {
   "cartaz": 1,
   "conf": 0.85,
@@ -38475,6 +39713,14 @@
   "tit": "Uma Aventura aos 40",
   "u": "https://a.ltrbxd.com/resized/film-poster/2/9/2/3/7/1/292371-uma-aventura-aos-40-0-2000-0-3000-crop.jpg?v=d037b54f96",
   "y": 1947
+ },
+ "uma-cruz-na-estrada-1970": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Uma Cruz na Estrada",
+  "tmdb": 733034,
+  "u": "https://image.tmdb.org/t/p/w342/yt3CmckPUihhDw3uIsE7BLViqMi.jpg",
+  "y": 1970
  },
  "uma-dose-violenta-de-qualquer-coisa-2013": {
   "conf": 1.0,
@@ -38912,6 +40158,15 @@
   "u": "https://image.tmdb.org/t/p/w342/ao7Y06CiCWrNmiwylEHzby2TxPh.jpg",
   "y": 1970
  },
+ "vaquejada-1982": {
+  "fonte": "tmdb",
+  "imdb": "tt13510762",
+  "plex": 1,
+  "tit": "A Vaquejada",
+  "tmdb": 329057,
+  "u": "https://image.tmdb.org/t/p/w342/ao7Y06CiCWrNmiwylEHzby2TxPh.jpg",
+  "y": 1970
+ },
  "varias-vidas-de-joana-2009": {
   "conf": 0.8,
   "fonte": "imdb",
@@ -38938,6 +40193,16 @@
   "tmdb": 626281,
   "u": "https://image.tmdb.org/t/p/w342/d9MooYlzBrXSvEfeqmpjVrWZtt0.jpg",
   "y": 2019
+ },
+ "veias-e-vinhos-2006": {
+  "de": "https://metadata-static.plex.tv/1/gracenote/18d69bd6f3d892de4fb6b522afd73f8c.jpg",
+  "fonte": "plex",
+  "imdb": "tt0859643",
+  "plex": 1,
+  "tit": "Veias e Vinhos - Uma História Brasileira",
+  "tmdb": 274437,
+  "u": "posteres/plex/veias-e-vinhos-2006.webp",
+  "y": 2006
  },
  "veja-esta-cancao-1994": {
   "cartaz": 1,
@@ -39140,6 +40405,14 @@
   "u": "https://image.tmdb.org/t/p/w342/1FSfXL5Bv3cFdR5vcpZY85VRIPe.jpg",
   "y": 1986
  },
+ "vera-ontem-e-hoje-2021": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Vera: Ontem e Hoje",
+  "tmdb": 885397,
+  "u": "https://image.tmdb.org/t/p/w342/mPFasac3Qo77RZlG3BD2Jo1S8S6.jpg",
+  "y": 2021
+ },
  "verao-fantasma-2022": {
   "conf": 1.0,
   "fonte": "ingresso",
@@ -39283,6 +40556,16 @@
   "u": "https://image.tmdb.org/t/p/w342/dBppvtP0VFS6ZAhsIKRDyUIE1Sj.jpg",
   "y": 1965
  },
+ "viagem-e-descricao-do-rio-guanabara-1976": {
+  "de": "https://m.media-amazon.com/images/M/MV5BOTZhNzQ3NjItOGMzNy00NzUxLWI2NzItYmQ2NjE4MGVkNDJjXkEyXkFqcGc@._V1_.jpg",
+  "fonte": "plex",
+  "imdb": "tt12724334",
+  "plex": 1,
+  "tit": "Viagem e Descrição do Rio Guanabara Por Ocasião da França Antártica",
+  "tmdb": 410550,
+  "u": "posteres/plex/viagem-e-descricao-do-rio-guanabara-1976.webp",
+  "y": 1977
+ },
  "viagem-para-salvador-2024": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -39327,6 +40610,14 @@
   "tit": "Vianinha",
   "u": "https://a.ltrbxd.com/resized/film-poster/6/1/8/0/0/4/618004-vianinha-0-2000-0-3000-crop.jpg?v=699166d123",
   "y": 1987
+ },
+ "vicente-de-carvalho-palavras-ao-mar-fragmentos-1945": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Vicente de Carvalho - Palavras ao Mar",
+  "tmdb": 568421,
+  "u": "https://image.tmdb.org/t/p/w342/eggLrIubhEDjr1AHxX5OMoUJscW.jpg",
+  "y": 1945
  },
  "vicentina-pede-desculpas-2026": {
   "conf": 1.0,
@@ -39631,6 +40922,25 @@
   "tmdb": 349172,
   "u": "https://image.tmdb.org/t/p/w342/hJ07Wxfea1bsGvXfiDljzl5lkd8.jpg",
   "y": 1970
+ },
+ "visita-ao-lloyd-hotel-pelo-google-earth-2016": {
+  "fonte": "tmdb",
+  "imdb": "tt13127236",
+  "plex": 1,
+  "tit": "Visita ao Lloyd Hotel pelo Google Earth",
+  "tmdb": 745034,
+  "u": "https://image.tmdb.org/t/p/w342/2hqneV1mOMtTdWlN4raBaoWWag7.jpg",
+  "y": 2016
+ },
+ "visita-intima-2005": {
+  "de": "https://image.tmdb.org/t/p/original/laARKUyjqffFwzEAZywfv0QQQ0k.jpg",
+  "fonte": "plex",
+  "imdb": "tt2088972",
+  "plex": 1,
+  "tit": "Visita Íntima",
+  "tmdb": 688200,
+  "u": "posteres/plex/visita-intima-2005.webp",
+  "y": 2005
  },
  "visoes-do-mangue-1982": {
   "conf": 0.9,
@@ -40083,6 +41393,14 @@
   "u": "posteres/makingoff/zanine-ser-do-arquitetar-2016.webp",
   "y": 2016
  },
+ "zawxiperkwer-kaa-guardioes-da-floresta-2019": {
+  "fonte": "tmdb",
+  "plex": 1,
+  "tit": "Guardiões da Floresta",
+  "tmdb": 720128,
+  "u": "https://image.tmdb.org/t/p/w342/c1Q2tui4J551icsw1uJ3EuP0Agb.jpg",
+  "y": 2019
+ },
  "ze-ramalho-o-herdeiro-do-avohai-2009": {
   "conf": 0.98,
   "fonte": "imdb",
@@ -40200,1314 +41518,5 @@
   "tmdb": 73169,
   "u": "https://image.tmdb.org/t/p/w342/pC7EFJP7AT4w2RJ1bSLx0gGtPMW.jpg",
   "y": 2006
- },
- "1-conclat-conferencia-nacional-da-classe-trabalhadora-1981": {
-  "u": "posteres/plex/1-conclat-conferencia-nacional-da-classe-trabalhadora-1981.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 694180,
-  "imdb": "tt12227972",
-  "tit": "1ª Conclat",
-  "y": 1981,
-  "de": "https://m.media-amazon.com/images/M/MV5BZTE2ZjBlYWItYTYyZC00ZjIxLTgyZTctNTVjOTU1NjA4ZmFiXkEyXkFqcGc@._V1_.jpg"
- },
- "a-cidade-de-salvador-1981": {
-  "u": "posteres/plex/a-cidade-de-salvador-1981.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 327943,
-  "imdb": "tt13462312",
-  "tit": "A Cidade do Salvador (Petróleo Jorrou na Bahia)",
-  "y": 1981,
-  "de": "https://m.media-amazon.com/images/M/MV5BMjMwNTJhZmQtNDE1YS00YjVjLWJhYWUtMWE4NjdmMWE4ZTEyXkEyXkFqcGc@._V1_.jpg"
- },
- "a-escola-nova-1975": {
-  "u": "https://image.tmdb.org/t/p/w342/vrS5VWBStTkF1YCVl0p7aG0QP5d.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 897875,
-  "tit": "A escola nova",
-  "y": 1975
- },
- "a-sede-do-peixe-milton-nascimento-1997": {
-  "u": "posteres/plex/a-sede-do-peixe-milton-nascimento-1997.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 147085,
-  "imdb": "tt0420780",
-  "tit": "Milton Nascimento - A Sede do Peixe",
-  "y": 1997,
-  "de": "https://m.media-amazon.com/images/M/MV5BMDZiZjk1MmUtYjFmNy00ODM4LTliN2YtZWJmOWNlYzZkZGI2XkEyXkFqcGc@._V1_.jpg"
- },
- "a-semana-de-arte-moderna-1972": {
-  "u": "posteres/plex/a-semana-de-arte-moderna-1972.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 1139498,
-  "tit": "Semana de Arte Moderna",
-  "y": 1972,
-  "de": "https://image.tmdb.org/t/p/original/4uLp73lqk5LPFM7YeAkcTjeWQDg.jpg"
- },
- "aguas-da-cidade-2017": {
-  "u": "https://image.tmdb.org/t/p/w342/p0iJ4QQ6zKqzgeP9cZtcr7HE1du.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 728000,
-  "imdb": "tt13415520",
-  "tit": "Idade da Água",
-  "y": 2018
- },
- "ajuricaba-1977": {
-  "u": "posteres/plex/ajuricaba-1977.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 243475,
-  "imdb": "tt0296495",
-  "tit": "Ajuricaba, o Rebelde da Amazônia",
-  "y": 1977,
-  "de": "https://m.media-amazon.com/images/M/MV5BNTYwZTU1YmItOTU2YS00YTVkLWFkNWEtNTI3YmJmNWM2NWZmXkEyXkFqcGc@._V1_.jpg"
- },
- "amapo-2008": {
-  "u": "https://image.tmdb.org/t/p/w342/n8jw2xD6dqPBwou9TOQnwKnwV8n.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 543327,
-  "tit": "Amapô",
-  "y": 2008
- },
- "amolador-2008": {
-  "u": "https://image.tmdb.org/t/p/w342/apeuhMqNL1wvwL8fBQw1vDrYWD1.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 688556,
-  "imdb": "tt2243100",
-  "tit": "Amolador",
-  "y": 2008
- },
- "anna-letycia-1979": {
-  "u": "https://image.tmdb.org/t/p/w342/xJlHfFqn9hCfnCvpnacKXJVt9Si.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 985467,
-  "tit": "Anna Letycia",
-  "y": 1979
- },
- "anonimo-e-incomum-com-antonio-manuel-1990": {
-  "u": "https://image.tmdb.org/t/p/w342/y5b8jSOG2WNxa2lGMSF8JwuRXB5.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 447261,
-  "tit": "Anônimo e incomum",
-  "y": 1990
- },
- "apocalipopotese-guerra-paz-1968": {
-  "u": "https://image.tmdb.org/t/p/w342/tdcg7OE4yKydGuUj1dDQKPCCwdG.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 473035,
-  "tit": "Apocalipopótese",
-  "y": 1969
- },
- "bar-esperanca-o-ultimo-que-fecha-1983": {
-  "u": "posteres/plex/bar-esperanca-o-ultimo-que-fecha-1983.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 329610,
-  "imdb": "tt0085216",
-  "tit": "Bar Esperança",
-  "y": 1983,
-  "de": "https://image.tmdb.org/t/p/original/5y8COf7gf0fk46XyXVA8w2vxD2J.jpg"
- },
- "barao-do-rio-branco-1845-1912-1944": {
-  "u": "https://image.tmdb.org/t/p/w342/hBkviUx2sAo3HP2AYyY3N6NOFAc.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 1160952,
-  "tit": "Barão do Rio Branco",
-  "y": 1945
- },
- "bardo-do-sonho-2018": {
-  "u": "https://image.tmdb.org/t/p/w342/6xDzlHosWs9JOZ4g7eVvzZVeexc.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 811219,
-  "tit": "Bardo do sonho",
-  "y": 2018
- },
- "barulho-feio-2016": {
-  "u": "https://image.tmdb.org/t/p/w342/c0MPrU7JE7SHWzbXSApF142kSUs.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 1699947,
-  "tit": "Barulho Feio",
-  "y": 2016
- },
- "brasilia-um-roteiro-1982": {
-  "u": "posteres/plex/brasilia-um-roteiro-1982.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 562164,
-  "tit": "Brasília, segundo roteiro de Alberto Cavalcanti",
-  "y": 1982,
-  "de": "https://image.tmdb.org/t/p/original/ouBPGelGK1z9lvGJ6mLQXhjMSRV.jpg"
- },
- "brasilia-uma-sinfonia-1986": {
-  "u": "posteres/plex/brasilia-uma-sinfonia-1986.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 405826,
-  "imdb": "tt14356154",
-  "tit": "Brasília, Uma Sinfonia",
-  "y": 1986,
-  "de": "https://m.media-amazon.com/images/M/MV5BMDEyNDg3MTItMDUyYi00OWM2LTkwZDItOTZhZjdhNTE4ZWUzXkEyXkFqcGc@._V1_.jpg"
- },
- "captacao-de-agua-1954": {
-  "u": "https://image.tmdb.org/t/p/w342/xiRTniaIM8YjVSLdACC5EevX4SZ.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 621520,
-  "tit": "Captação da Água",
-  "y": 1954
- },
- "cemiterios-gerais-2021": {
-  "u": "posteres/plex/cemiterios-gerais-2021.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 1766484,
-  "imdb": "tt31260944",
-  "tit": "Cemitérios Gerais: Sobre Poemas de João Cabral de Melo Neto",
-  "y": 2021,
-  "de": "https://image.tmdb.org/t/p/original/gZIxf0LPQ3YMxUeiIEYRzsERCJD.jpg"
- },
- "certas-palavras-com-chico-buarque-1980": {
-  "u": "posteres/plex/certas-palavras-com-chico-buarque-1980.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 603001,
-  "imdb": "tt0080535",
-  "tit": "Certas Palavras com Chico Buarque",
-  "y": 1980,
-  "de": "https://image.tmdb.org/t/p/original/4ahxQB3Bx4zqDbzbbS95I9gDPqf.jpg"
- },
- "chico-buarque-cinema-2005": {
-  "u": "https://image.tmdb.org/t/p/w342/tk5I9MbvwiBG3KwfSROPm6le6rH.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 432771,
-  "tit": "Chico Buarque - Cinema",
-  "y": 2005
- },
- "chico-buarque-futebol-2005": {
-  "u": "https://image.tmdb.org/t/p/w342/sjaFOFqbnJVSx7dsMhWNLzavOnk.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 432770,
-  "tit": "Chico Buarque - O Futebol",
-  "y": 2005
- },
- "chico-buarque-roda-viva-2005": {
-  "u": "https://image.tmdb.org/t/p/w342/ph8j8g37ZugwuuZnLeHCWLrFmKv.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 432774,
-  "tit": "Chico Buarque - Roda Viva",
-  "y": 2005
- },
- "chico-buarque-saltimbancos-2005": {
-  "u": "https://image.tmdb.org/t/p/w342/1Lcogu898joD5T90gpIewtgwhcT.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 432772,
-  "tit": "Chico Buarque - Saltimbancos",
-  "y": 2005
- },
- "chico-buarque-uma-palavra-2005": {
-  "u": "https://image.tmdb.org/t/p/w342/bYm0nBkcmOgrSINw17kPDKLxaCr.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 66992,
-  "tit": "Chico Buarque - Uma Palavra",
-  "y": 2005
- },
- "cidadao-sa-2015": {
-  "u": "https://image.tmdb.org/t/p/w342/8rGSK3qpCCUHxzuebLcmoH5cIg2.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 1706639,
-  "tit": "Cidadão S/A",
-  "y": 2015
- },
- "cinema-como-e-e-como-se-faz-1974": {
-  "u": "posteres/plex/cinema-como-e-e-como-se-faz-1974.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 586879,
-  "imdb": "tt14064400",
-  "tit": "Cinema",
-  "y": 1974,
-  "de": "https://m.media-amazon.com/images/M/MV5BNjM3NzgyNzktYjA0MS00OTdjLWE3ZGItYzI4MGQ2NWUxMGE1XkEyXkFqcGc@._V1_.jpg"
- },
- "coisas-nossas-produccao-brasileira-1931": {
-  "u": "posteres/plex/coisas-nossas-produccao-brasileira-1931.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 995503,
-  "imdb": "tt0123019",
-  "tit": "Coisas Nossas",
-  "y": 1931,
-  "de": "https://m.media-amazon.com/images/M/MV5BZDg0NDg4MjMtYzAyNy00Y2IxLWIzZGMtZGQwMTQxYzJkMjRkXkEyXkFqcGc@._V1_.jpg"
- },
- "com-o-sexo-na-cabeca-com-a-minha-viuva-nao-1981": {
-  "u": "posteres/plex/com-o-sexo-na-cabeca-com-a-minha-viuva-nao-1981.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 1281693,
-  "imdb": "tt32280421",
-  "tit": "Com Minha Viúva, Não!",
-  "y": 1981,
-  "de": "https://image.tmdb.org/t/p/original/5NSREyOtnmq0FEws03RD34cN9AN.jpg"
- },
- "com-vista-para-o-ceu-2011": {
-  "u": "https://image.tmdb.org/t/p/w342/jRtQtPLybfzZYblPdiavL3Guseo.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 470497,
-  "tit": "Com Vista Para o Céu",
-  "y": 2011
- },
- "comissao-de-vendas-2016": {
-  "u": "https://image.tmdb.org/t/p/w342/vQXemo0r6S5hKyZKhzvKIdoB5zY.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 613659,
-  "tit": "Comissão de Venda",
-  "y": 2016
- },
- "construcoes-rurais-fabricacao-de-tijolos-e-telhas-1956": {
-  "u": "https://image.tmdb.org/t/p/w342/vluwBODx7fBD8AsbhVwIWDkpCBp.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 586905,
-  "tit": "Construções Rurais",
-  "y": 1956
- },
- "conversa-de-botequim-com-joao-da-baiana-1972": {
-  "u": "https://image.tmdb.org/t/p/w342/9lh5VMrEXzMsrcAQJ1kHTqDJF1f.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 283160,
-  "imdb": "tt4887778",
-  "tit": "Conversa de Botequim",
-  "y": 1972
- },
- "coracao-vagabundo-uma-viagem-com-caetano-veloso-2008": {
-  "u": "posteres/plex/coracao-vagabundo-uma-viagem-com-caetano-veloso-2008.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 243460,
-  "imdb": "tt1191112",
-  "tit": "Coração Vagabundo",
-  "y": 2009,
-  "de": "https://image.tmdb.org/t/p/original/tzlc00SNwsnBCylRhcosU4khrja.jpg"
- },
- "curumim-o-homem-que-queria-voar-2016": {
-  "u": "posteres/plex/curumim-o-homem-que-queria-voar-2016.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 383146,
-  "imdb": "tt5359662",
-  "tit": "Curumim",
-  "y": 2016,
-  "de": "https://m.media-amazon.com/images/M/MV5BNmUxMmJlMWYtMDYzYi00YjlmLThkMjktYjUyNmYzYThmYjBiXkEyXkFqcGc@._V1_.jpg"
- },
- "decantando-as-aguas-1985": {
-  "u": "posteres/plex/decantando-as-aguas-1985.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 736512,
-  "imdb": "tt12919554",
-  "tit": "Decantando as Águas - O Turista Aprendiz Revisitado",
-  "y": 1985,
-  "de": "https://m.media-amazon.com/images/M/MV5BYTc1NmMwNDgtMjZmNy00ZWUzLThhOGEtYmIxZjdjM2ZhMmI4XkEyXkFqcGc@._V1_.jpg"
- },
- "desagradavel-gangrena-gasosa-2013": {
-  "u": "posteres/plex/desagradavel-gangrena-gasosa-2013.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 446225,
-  "imdb": "tt2920704",
-  "tit": "Desagradável",
-  "y": 2013,
-  "de": "https://m.media-amazon.com/images/M/MV5BYmM3ZGU0NjktMTY0NS00ODc0LWE0YWQtZjU4ODZiZWNjYzk2XkEyXkFqcGc@._V1_.jpg"
- },
- "desassossego-2011": {
-  "u": "https://m.media-amazon.com/images/M/MV5BMGQ0OWE5YzAtYjI1My00YTgzLTgyZDEtNTBhNjc0Mzk0MzQyXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
-  "fonte": "imdb",
-  "plex": 1,
-  "tmdb": 314418,
-  "imdb": "tt1855173",
-  "tit": "Desassossego (Filme das Maravilhas)",
-  "y": 2011
- },
- "djalioh-2011": {
-  "u": "https://m.media-amazon.com/images/M/MV5BYTY4N2M0NzktMzBjNi00ZDE1LThmODAtYzAyZjg4NmY4ZmI4XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
-  "fonte": "imdb",
-  "plex": 1,
-  "tmdb": 263208,
-  "imdb": "tt11754036",
-  "tit": "Djalioh",
-  "y": 2011
- },
- "do-corpo-da-terra-2016": {
-  "u": "https://image.tmdb.org/t/p/w342/l9Nlu3CR19q1geRh6iAFznYT8G6.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 720896,
-  "tit": "Do Corpo da Terra",
-  "y": 2017
- },
- "encantada-do-brega-2014": {
-  "u": "https://image.tmdb.org/t/p/w342/psVmfaQSgY9qChZrBqQSoZlgiY6.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 774281,
-  "tit": "Encantada do Brega",
-  "y": 2014
- },
- "endemias-rurais-seus-produtos-profilaticos-e-terapeuticos-1960": {
-  "u": "https://image.tmdb.org/t/p/w342/9SuBkPovRMHRUkcMnjkqT2axHwY.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 586907,
-  "tit": "Endemias Rurais",
-  "y": 1960
- },
- "ensaio-de-cinema-2009": {
-  "u": "https://image.tmdb.org/t/p/w342/6AiaVpbMV0ZOZjpCd2B3oawKl3E.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 470496,
-  "tit": "Ensaio de Cinema",
-  "y": 2009
- },
- "estilhacos-entre-o-marginal-e-o-experimental-2014": {
-  "u": "https://image.tmdb.org/t/p/w342/cIKO5T8xZBmxInJ7Qd1bHV2Tl.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 847389,
-  "tit": "Estilhaços: Entre o Marginal e o Experimental",
-  "y": 2014
- },
- "estudo-das-grandes-endemias-1939": {
-  "u": "https://image.tmdb.org/t/p/w342/42dsh8cRT9G19qvNetOIHqBCnny.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 1474402,
-  "tit": "Estudo das grandes endemias – aspectos regionais brasileiros",
-  "y": 1939
- },
- "eu-vou-de-volta-2007": {
-  "u": "posteres/plex/eu-vou-de-volta-2007.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 687397,
-  "imdb": "tt14369290",
-  "tit": "Eu vou de volta",
-  "y": 2007,
-  "de": "https://image.tmdb.org/t/p/original/7I9GG5PQCyMCBxKlsaW4IEaVOR6.jpg"
- },
- "festa-do-divino-espirito-santo-paraty-1975": {
-  "u": "https://image.tmdb.org/t/p/w342/pylgiYxL95CrRQBS1Yh4iJ6V4Wu.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 818118,
-  "tit": "Festa do Divino Espírito Santo",
-  "y": 1975
- },
- "festa-do-divino-espirito-santo-paraty-rj-1975": {
-  "u": "https://image.tmdb.org/t/p/w342/pylgiYxL95CrRQBS1Yh4iJ6V4Wu.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 818118,
-  "tit": "Festa do Divino Espírito Santo",
-  "y": 1975
- },
- "francisca-carla-2012": {
-  "u": "https://m.media-amazon.com/images/M/MV5BM2MyZTcwN2MtYzIwYi00ODU1LWFiMjMtYzFlMmRlN2NjOWVlXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
-  "fonte": "imdb",
-  "plex": 1,
-  "tmdb": 436771,
-  "imdb": "tt13544224",
-  "tit": "Fca Carla",
-  "y": 2011
- },
- "fratura-exposta-parte-i-a-sonambula-2020": {
-  "u": "posteres/plex/fratura-exposta-parte-i-a-sonambula-2020.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 723628,
-  "tit": "Fratura Exposta, Pt. I \"A Sonâmbula\"",
-  "y": 2020,
-  "de": "https://image.tmdb.org/t/p/original/8YhGyDxkfqHrPwxi2wPpQwrmOSW.jpg"
- },
- "ginasio-nova-friburgo-da-fundacao-getulio-vargas-1950": {
-  "u": "https://image.tmdb.org/t/p/w342/2t9XfonNoMhbcHdGcD162i4c8f5.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 1628908,
-  "tit": "Ginásio Nova Friburgo da Fundação Getúlio Vargas",
-  "y": 1950
- },
- "glaura-1995": {
-  "u": "posteres/plex/glaura-1995.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 480963,
-  "imdb": "tt0286652",
-  "tit": "Glaura",
-  "y": 1995,
-  "de": "https://m.media-amazon.com/images/M/MV5BZTNjZjg4OTYtOTY3Ni00NGExLTk3ZTktZjE3MjczNDhiZWEzXkEyXkFqcGc@._V1_.jpg"
- },
- "guru-das-sete-cidades-1972": {
-  "u": "https://m.media-amazon.com/images/M/MV5BOWU5MGUzMmQtYWNmNy00ZjdlLTkyNGYtYWEzMTliM2JjOTlkXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
-  "fonte": "imdb",
-  "plex": 1,
-  "tmdb": 358610,
-  "imdb": "tt0185348",
-  "tit": "Guru das Sete Cidades",
-  "y": 1972
- },
- "hablar-de-suenos-falar-de-sonhos-2003": {
-  "u": "https://image.tmdb.org/t/p/w342/q0AKd9WPRZepa8OTTgIu8QWBD48.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 1428463,
-  "tit": "Hablar de Sueños",
-  "y": 2004
- },
- "hitler-ill-mundo-1968": {
-  "u": "https://image.tmdb.org/t/p/w342/cP2asNYPHe9OZtDLXWYibtppbTm.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 311072,
-  "imdb": "tt0312768",
-  "tit": "Hitler 3º Mundo",
-  "y": 1968
- },
- "humberto-mauro-entrevistado-1977": {
-  "u": "posteres/plex/humberto-mauro-entrevistado-1977.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 448895,
-  "imdb": "tt13547756",
-  "tit": "Entrevista de Humberto Mauro a David Neves e Alex Viany",
-  "y": 1977,
-  "de": "https://m.media-amazon.com/images/M/MV5BZDE2ODMzMDQtMTIxMy00YWFiLTgzYjEtMmUyNzRmZmUwNTU4XkEyXkFqcGc@._V1_.jpg"
- },
- "ideograma-2023": {
-  "u": "https://image.tmdb.org/t/p/w342/hbZl3vTaF7XZrXNDSO5mBoN3XnW.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 1201926,
-  "tit": "Ideograma",
-  "y": 2023
- },
- "igreja-de-pretos-e-pardos-1976": {
-  "u": "posteres/plex/igreja-de-pretos-e-pardos-1976.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 685459,
-  "imdb": "tt0210743",
-  "tit": "Igrejas de Pretos e Pardos",
-  "y": 1976,
-  "de": "https://m.media-amazon.com/images/M/MV5BNzA1ZGEwNjYtNmQyMi00MDI1LThiZGQtMjYwMDA1OWY3NWQ1XkEyXkFqcGc@._V1_.jpg"
- },
- "igrrev-igreja-revolucionaria-dos-coracoes-amargurados-2007": {
-  "u": "https://image.tmdb.org/t/p/w342/e0qPh6i5oSGtnIs0XiKrXHc1knY.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 1259074,
-  "tit": "IGRREV – Igreja Revolucionária dos Corações Amargurados",
-  "y": 2007
- },
- "in-consciencia-2018": {
-  "u": "https://image.tmdb.org/t/p/w342/5s2EBTBKvxkKsoJCtXyVMlRjAhZ.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 565774,
-  "tit": "(in)consciência",
-  "y": 2018
- },
- "jornal-carioca-1930-1935-1935": {
-  "u": "https://image.tmdb.org/t/p/w342/lOBTILay0HX9MQIz2IgvqZDoXrq.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 803559,
-  "tit": "Jornal Carioca",
-  "y": 1935
- },
- "ladrao-de-bagda-o-magnifico-1975": {
-  "u": "posteres/plex/ladrao-de-bagda-o-magnifico-1975.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 372903,
-  "imdb": "tt0189647",
-  "tit": "Ladrão de Bagdá",
-  "y": 1976,
-  "de": "https://m.media-amazon.com/images/M/MV5BOWQxYjc0M2UtNDA5Zi00YmVhLThjOGUtNTBiYTE5MzhmMDUwXkEyXkFqcGc@._V1_.jpg"
- },
- "leonel-mattos-vonte-e-quatro-quadros-por-segundo-2009": {
-  "u": "https://image.tmdb.org/t/p/w342/odNTfDAJgPNhqpPjWHgLofA1QDI.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 970300,
-  "tit": "Leonel Mattos a 24 Quadros por Segundo",
-  "y": 2009
- },
- "licao-de-piano-1978": {
-  "u": "posteres/plex/licao-de-piano-1978.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 685590,
-  "imdb": "tt0210813",
-  "tit": "Lição De Piano",
-  "y": 1979,
-  "de": "https://metadata-static.plex.tv/8/cb525b2a0e/8bbec7541e78cfd4f4f66ca3f8d9ed83.jpg"
- },
- "mare-capoeira-2006": {
-  "u": "posteres/plex/mare-capoeira-2006.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 688338,
-  "imdb": "tt1039976",
-  "tit": "Maré Capoeira",
-  "y": 2006,
-  "de": "https://image.tmdb.org/t/p/original/wPWG1zaPccLTCUZqOG0grRQn5YK.jpg"
- },
- "matar-ou-morrer-1997": {
-  "u": "posteres/plex/matar-ou-morrer-1997.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 714457,
-  "imdb": "tt13003918",
-  "tit": "Matar ou Morrer - O Caso Thabata, o Bebê Refém",
-  "y": 1997,
-  "de": "https://m.media-amazon.com/images/M/MV5BOWUwYTU3ZTUtOTJkMi00YThkLTg2YTQtZDY5OGYxZmY3N2NjXkEyXkFqcGc@._V1_.jpg"
- },
- "medo-da-chuva-em-noite-de-frio-2020": {
-  "u": "https://m.media-amazon.com/images/M/MV5BMDVjNThmMmYtZWE1Mi00NThhLWE1MGQtZDJmZTliOWRjNDkwXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
-  "fonte": "imdb",
-  "plex": 1,
-  "tmdb": 767229,
-  "imdb": "tt13520764",
-  "tit": "Medo da Chuva em Noite de Frio",
-  "y": 2020
- },
- "meu-tempo-e-hoje-2003": {
-  "u": "posteres/plex/meu-tempo-e-hoje-2003.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 256032,
-  "imdb": "tt0360793",
-  "tit": "Paulinho da Viola: Meu Tempo É Hoje",
-  "y": 2004,
-  "de": "https://image.tmdb.org/t/p/original/mHnT8wQhXcj0k0GroYRZvS6A6Ns.jpg"
- },
- "meus-oito-anos-1956": {
-  "u": "https://image.tmdb.org/t/p/w342/m0cI1OprrsZsyG4uIWC5fVDLsLU.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 329386,
-  "imdb": "tt10109620",
-  "tit": "Brasilianas 7 Meus Oito Anos (Canto Escolar)",
-  "y": 1956
- },
- "miragens-cronicas-de-um-muro-2009": {
-  "u": "https://image.tmdb.org/t/p/w342/ukYI6NwWao2yLAgmUIc9AdDHMsA.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 515744,
-  "tit": "Muragens - Crônicas de um Muro",
-  "y": 2008
- },
- "nao-houve-tempo-para-lagrimas-1985": {
-  "u": "posteres/plex/nao-houve-tempo-para-lagrimas-1985.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 737565,
-  "imdb": "tt12920302",
-  "tit": "Não Houve Tempo Sequer Para as Lágrimas",
-  "y": 1985,
-  "de": "https://m.media-amazon.com/images/M/MV5BN2JmYjk4ZGItNDBhMi00NTIxLWE0N2QtODcyMDBhMThmZTQxXkEyXkFqcGc@._V1_.jpg"
- },
- "natal-com-minha-mae-2021": {
-  "u": "https://image.tmdb.org/t/p/w342/5NhenSTL7jA8t0aozNBwZKhrnFs.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 899537,
-  "tit": "Natal Com a Minha Mãe",
-  "y": 2021
- },
- "nelson-filma-o-trajeto-do-cinema-independente-no-brasil-1971": {
-  "u": "posteres/plex/nelson-filma-o-trajeto-do-cinema-independente-no-brasil-1971.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 426425,
-  "imdb": "tt4872780",
-  "tit": "Nelson Filma",
-  "y": 1971,
-  "de": "https://m.media-amazon.com/images/M/MV5BYzQ5NTU5YTUtOTNhZC00ODU0LWE1YzAtNDRiZWU4MTRhNjcxXkEyXkFqcGc@._V1_.jpg"
- },
- "nem-marcha-nem-chouta-2009": {
-  "u": "https://image.tmdb.org/t/p/w342/hwUxvjpNVIH2S8bBZ5ck21he0oD.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 745926,
-  "tit": "Nem Marcha Nem Chouta",
-  "y": 2009
- },
- "nenhuma-carta-para-o-sr-fernando-2005": {
-  "u": "https://image.tmdb.org/t/p/w342/lW4IF0j4mukEIYt80z5lbfaGQXK.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 858326,
-  "imdb": "tt5369242",
-  "tit": "Nenhuma Carta Para o Senhor Fernando",
-  "y": 2005
- },
- "no-rio-vale-tudo-1987": {
-  "u": "posteres/plex/no-rio-vale-tudo-1987.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 114658,
-  "imdb": "tt0211623",
-  "tit": "Si tu vas à Rio... tu meurs",
-  "y": 1987,
-  "de": "https://image.tmdb.org/t/p/original/4FtaSDVdkNJFUQy8fVeovSlL4Z2.jpg"
- },
- "o-arquivo-de-ivan-2008": {
-  "u": "https://image.tmdb.org/t/p/w342/9mmJ9Erd8bFY86E66kiAPmkYO0q.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 762628,
-  "tit": "O Arquivo de Ivan",
-  "y": 2008
- },
- "o-cantor-e-a-bailarina-1960": {
-  "u": "posteres/plex/o-cantor-e-a-bailarina-1960.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 668087,
-  "imdb": "tt0053691",
-  "tit": "O Cantor e a Bailarina",
-  "y": 1960,
-  "de": "https://image.tmdb.org/t/p/original/9nZRUjBVSJ1wyVTL6zeIV2HQGJl.jpg"
- },
- "o-clovis-no-carnaval-da-zona-oeste-1978": {
-  "u": "https://image.tmdb.org/t/p/w342/lFXXbywH56xqH3DLnDlu6JEhFOd.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 953911,
-  "tit": "O Clóvis na Zona Oeste",
-  "y": 1978
- },
- "o-demonio-quando-quer-fica-bonito-2022": {
-  "u": "https://image.tmdb.org/t/p/w342/plKz3bihlFB2F4VP5kJ0iu4QMPj.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 1034628,
-  "tit": "O Demônio Quando Quer Fica Bonito",
-  "y": 2022
- },
- "o-desconhecido-homem-de-preto-1989": {
-  "u": "https://image.tmdb.org/t/p/w342/mg0hJcyWApp5Pho4KL42U4UURZt.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 1145523,
-  "tit": "Desconhecido Homem de preto",
-  "y": 1989
- },
- "o-grande-desbum-1978": {
-  "u": "posteres/plex/o-grande-desbum-1978.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 669937,
-  "imdb": "tt0256786",
-  "tit": "O Grande Desbum",
-  "y": 1978,
-  "de": "https://m.media-amazon.com/images/M/MV5BNDdlODJhZWQtN2VkYi00ZDAxLTlhMDctNGU5MjhhNjA4MzkyXkEyXkFqcGc@._V1_.jpg"
- },
- "o-mundo-e-belo-2010": {
-  "u": "posteres/plex/o-mundo-e-belo-2010.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 687178,
-  "imdb": "tt2185732",
-  "tit": "O Mundo é Belo",
-  "y": 2010,
-  "de": "https://m.media-amazon.com/images/M/MV5BNmQwNWM3ZGItNTQ3ZC00MDc3LWFlZDItNWNhODliMDgzMzgxXkEyXkFqcGc@._V1_.jpg"
- },
- "o-segundo-encontro-2019": {
-  "u": "posteres/plex/o-segundo-encontro-2019.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 745913,
-  "imdb": "tt13236420",
-  "tit": "O Segundo Encontro",
-  "y": 2019,
-  "de": "https://m.media-amazon.com/images/M/MV5BMTcyNDNjMzEtOWJkNS00MGNkLTlkMGUtODFiMmY2YjkzMTdjXkEyXkFqcGc@._V1_.jpg"
- },
- "o-testamento-do-sr-napumoceno-1997": {
-  "u": "posteres/plex/o-testamento-do-sr-napumoceno-1997.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 345756,
-  "imdb": "tt0120313",
-  "tit": "O Testamento do Senhor Napumoceno",
-  "y": 1997,
-  "de": "https://image.tmdb.org/t/p/original/Aon9TVYr0ODu6FryydvVUH3ygfK.jpg"
- },
- "olho-neles-1982": {
-  "u": "posteres/plex/olho-neles-1982.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 685651,
-  "imdb": "tt14408090",
-  "tit": "Olho neles",
-  "y": 1982,
-  "de": "https://m.media-amazon.com/images/M/MV5BMTU2YmMxYmUtMTBlOS00ZWIzLWIxZDYtMWI3MzE2YjMzMjY1XkEyXkFqcGc@._V1_.jpg"
- },
- "orixa-ninu-ile-arte-sacra-negra-1-1978": {
-  "u": "posteres/plex/orixa-ninu-ile-arte-sacra-negra-1-1978.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 512176,
-  "imdb": "tt14328830",
-  "tit": "Orixá Ninú Ilê",
-  "y": 1978,
-  "de": "https://image.tmdb.org/t/p/original/oubpCgzXsH7sqMEvCIdWJ8sXC1z.jpg"
- },
- "os-corruptores-da-fronteira-1987": {
-  "u": "https://m.media-amazon.com/images/M/MV5BYWU3NzVmN2MtMGNmMC00MThjLWE0NWItZTg5NGQ2ODExNjU0XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
-  "fonte": "imdb",
-  "plex": 1,
-  "imdb": "tt0330176",
-  "tit": "Los corruptores",
-  "y": 1987
- },
- "os-romeiros-da-guia-1962": {
-  "u": "posteres/plex/os-romeiros-da-guia-1962.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 404384,
-  "imdb": "tt13482352",
-  "tit": "Os Romeiros da Guia",
-  "y": 1962,
-  "de": "https://m.media-amazon.com/images/M/MV5BMjc5MjQwNzUtZDE1Yi00YzE1LTg5MzYtYjZlMTdlNGVkZjhjXkEyXkFqcGc@._V1_.jpg"
- },
- "padre-cicero-o-patriarca-de-juazeiro-1972": {
-  "u": "posteres/plex/padre-cicero-o-patriarca-de-juazeiro-1972.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 529428,
-  "imdb": "tt14328282",
-  "tit": "Padre Cícero",
-  "y": 1971,
-  "de": "https://image.tmdb.org/t/p/original/3K45l5oBpJqAbLrehdNVXNi6gP8.jpg"
- },
- "palavra-de-mulher-1999": {
-  "u": "posteres/plex/palavra-de-mulher-1999.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 884132,
-  "imdb": "tt15673252",
-  "tit": "Palavra de Mulher",
-  "y": 1999,
-  "de": "https://m.media-amazon.com/images/M/MV5BMzRjOTA3MjMtYmQwZi00MzU2LWIxYzItMjBhMTYwYjg1NWU1XkEyXkFqcGc@._V1_.jpg"
- },
- "parques-infantis-de-sao-paulo-1936": {
-  "u": "https://image.tmdb.org/t/p/w342/rxfvQX3STFUFXUyyV3hks11i5UY.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 1705351,
-  "tit": "Parques Infantis em São Paulo",
-  "y": 1936
- },
- "paulo-moura-musica-infinita-1987": {
-  "u": "https://image.tmdb.org/t/p/w342/3mNc3M1hSdPuNh9iPJBCzPNY05s.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 731018,
-  "tit": "Éclats Noirs du Samba - Paulo Moura, Une Infinie Musique",
-  "y": 1987
- },
- "paulo-vanzolini-um-homem-de-moral-2009": {
-  "u": "posteres/plex/paulo-vanzolini-um-homem-de-moral-2009.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 283648,
-  "imdb": "tt1866285",
-  "tit": "Um Homem de Moral",
-  "y": 2009,
-  "de": "https://m.media-amazon.com/images/M/MV5BZDhjZWNhNzUtYWI1Ni00YWRkLTlhYmMtYzYxMTk4YjgxNjU5XkEyXkFqcGc@._V1_.jpg"
- },
- "pirenepolis-o-divino-e-as-mascaras-1969": {
-  "u": "https://image.tmdb.org/t/p/w342/7bCEzNKxaB58N2f6KeBcznE17Bd.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 1303286,
-  "tit": "Pirenópolis – O Divino e as Máscaras",
-  "y": 1969
- },
- "porenquanto-1973": {
-  "u": "https://image.tmdb.org/t/p/w342/3MUsvzPaxpbxw9wubKRo3Dv7JZk.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 847383,
-  "tit": "Porenquanto",
-  "y": 1974
- },
- "quarentena-no-imperio-isolamento-das-famosas-2020": {
-  "u": "https://image.tmdb.org/t/p/w342/xYiPHbmh8FyBIy7SGtIHITKpSfq.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 1490808,
-  "imdb": "tt12746176",
-  "tit": "Quarentena no Império - Isolamento das Famosas",
-  "y": 2021
- },
- "queremo-roque-a-historia-da-banda-repolho-2022": {
-  "u": "posteres/plex/queremo-roque-a-historia-da-banda-repolho-2022.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 888423,
-  "tit": "Queremo Róque!",
-  "y": 2021,
-  "de": "https://image.tmdb.org/t/p/original/7wCHqySgwKue5AFPqxXOlLF8trp.jpg"
- },
- "remixcracho-2016": {
-  "u": "https://image.tmdb.org/t/p/w342/lYH10YKldXp7UlbHXGDxo0Kc5O6.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 830406,
-  "tit": "Remixcracho",
-  "y": 2016
- },
- "retrato-n-1-povo-acordado-e-suas-mil-bandeiras-2013": {
-  "u": "https://image.tmdb.org/t/p/w342/pCrbYtAUptJE2QkVJfRtHA7zBO0.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 544368,
-  "tit": "Retrato n.1 Povo acordado e suas 1000 Bandeiras",
-  "y": 2013
- },
- "ruy-barbosa-1849-1923-1949": {
-  "u": "posteres/plex/ruy-barbosa-1849-1923-1949.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 413186,
-  "tit": "Ruy Barbosa",
-  "y": 1949,
-  "de": "https://image.tmdb.org/t/p/original/267lRXLub7Sr3Q6bMirLrvqzTfK.jpg"
- },
- "sabara-1956": {
-  "u": "https://image.tmdb.org/t/p/w342/osJzmg6zyuNjluZlhBsEYHey74H.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 1628773,
-  "tit": "Sabará: Museu do Ouro",
-  "y": 1956
- },
- "sangue-mineiro-com-trilha-1930": {
-  "u": "posteres/plex/sangue-mineiro-com-trilha-1930.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 165982,
-  "imdb": "tt0122236",
-  "tit": "Sangue Mineiro",
-  "y": 1929,
-  "de": "https://image.tmdb.org/t/p/original/lTnBZaM97GWBC0LQethFNedjyG7.jpg"
- },
- "sao-joao-del-rei-minas-gerais-1958": {
-  "u": "https://m.media-amazon.com/images/M/MV5BMzMxYmE3YjEtMzM4OC00MTdiLThmZGYtMDU5NzNhZTg5OWZkXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
-  "fonte": "imdb",
-  "plex": 1,
-  "tmdb": 329388,
-  "imdb": "tt12352842",
-  "tit": "São João Del Rei",
-  "y": 1958
- },
- "sao-luis-1974": {
-  "u": "https://image.tmdb.org/t/p/w342/ogkVj8sBDqdQVlWaJqAE5IpV4Ss.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 557313,
-  "tit": "São Luís",
-  "y": 1974
- },
- "seguir-as-plantas-2016": {
-  "u": "https://image.tmdb.org/t/p/w342/gF1iIjFIhHrOm1W5QBwPr00Lwud.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 446346,
-  "tit": "Seguir as Plantas",
-  "y": 2016
- },
- "semana-santa-2013": {
-  "u": "https://m.media-amazon.com/images/M/MV5BOThmOGE1MTMtNzVjMC00Yjg4LTk3NzctYjQ1ODE0MzA2NGZmXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
-  "fonte": "imdb",
-  "plex": 1,
-  "tmdb": 269582,
-  "imdb": "tt14706210",
-  "tit": "Semana Santa",
-  "y": 2013
- },
- "sentinela-2007": {
-  "u": "https://image.tmdb.org/t/p/w342/A9PJXPEBkukpVLzNwue81xcl8BA.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 731113,
-  "tit": "Sentinela",
-  "y": 2007
- },
- "serie-educacao-rural-higiene-rural-fossa-seca-1954": {
-  "u": "https://image.tmdb.org/t/p/w342/fmAZ2kegUk8ltfN1DLAb9yxdC8E.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 586922,
-  "tit": "Higiene Rural",
-  "y": 1954
- },
- "silo-trincheira-construcao-e-ensilagem-1955": {
-  "u": "https://image.tmdb.org/t/p/w342/k0vC4sFMlNA414Hd9UoIKjDJ3PX.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 1629137,
-  "tit": "Silo Trincheira",
-  "y": 1955
- },
- "tele-visoes-1986": {
-  "u": "https://image.tmdb.org/t/p/w342/v3eocwmHudhYIfZz5x9UUZovk8z.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 903029,
-  "tit": "Tele-visões",
-  "y": 1986
- },
- "timor-lorosae-o-massacre-que-o-mundo-nao-viu-2001": {
-  "u": "posteres/plex/timor-lorosae-o-massacre-que-o-mundo-nao-viu-2001.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 523978,
-  "imdb": "tt0298183",
-  "tit": "Timor Lorosae",
-  "y": 2001,
-  "de": "https://m.media-amazon.com/images/M/MV5BOTE5MDRiMjItMmQ2My00MmE5LWJiMTItNjFhNDY2ZTcwN2NkXkEyXkFqcGc@._V1_.jpg"
- },
- "tupi-niquim-1974": {
-  "u": "https://image.tmdb.org/t/p/w342/73b7tzh25EZcqC3auGTuM2kFnaJ.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 847387,
-  "tit": "Tupi niquim",
-  "y": 1974
- },
- "ultimo-retrato-2009": {
-  "u": "posteres/plex/ultimo-retrato-2009.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 676507,
-  "imdb": "tt3792216",
-  "tit": "Último Retrato",
-  "y": 2009,
-  "de": "https://m.media-amazon.com/images/M/MV5BYTA1OWJhMTMtY2NkNy00MWIzLWEwZmEtNjUwODU5ZDEyZDEyXkEyXkFqcGc@._V1_.jpg"
- },
- "um-passeio-a-cidade-de-teofilo-ottoni-1930": {
-  "u": "https://image.tmdb.org/t/p/w342/hKxLc72uaWiwH60y2ybQ8NJohu0.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 808815,
-  "tit": "Um Passeio À Cidade De Theophilo Ottoni",
-  "y": 1930
- },
- "uma-cruz-na-estrada-1970": {
-  "u": "https://image.tmdb.org/t/p/w342/yt3CmckPUihhDw3uIsE7BLViqMi.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 733034,
-  "tit": "Uma Cruz na Estrada",
-  "y": 1970
- },
- "veias-e-vinhos-2006": {
-  "u": "posteres/plex/veias-e-vinhos-2006.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 274437,
-  "imdb": "tt0859643",
-  "tit": "Veias e Vinhos - Uma História Brasileira",
-  "y": 2006,
-  "de": "https://metadata-static.plex.tv/1/gracenote/18d69bd6f3d892de4fb6b522afd73f8c.jpg"
- },
- "vera-ontem-e-hoje-2021": {
-  "u": "https://image.tmdb.org/t/p/w342/mPFasac3Qo77RZlG3BD2Jo1S8S6.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 885397,
-  "tit": "Vera: Ontem e Hoje",
-  "y": 2021
- },
- "viagem-e-descricao-do-rio-guanabara-1976": {
-  "u": "posteres/plex/viagem-e-descricao-do-rio-guanabara-1976.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 410550,
-  "imdb": "tt12724334",
-  "tit": "Viagem e Descrição do Rio Guanabara Por Ocasião da França Antártica",
-  "y": 1977,
-  "de": "https://m.media-amazon.com/images/M/MV5BOTZhNzQ3NjItOGMzNy00NzUxLWI2NzItYmQ2NjE4MGVkNDJjXkEyXkFqcGc@._V1_.jpg"
- },
- "vicente-de-carvalho-palavras-ao-mar-fragmentos-1945": {
-  "u": "https://image.tmdb.org/t/p/w342/eggLrIubhEDjr1AHxX5OMoUJscW.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 568421,
-  "tit": "Vicente de Carvalho - Palavras ao Mar",
-  "y": 1945
- },
- "visita-ao-lloyd-hotel-pelo-google-earth-2016": {
-  "u": "https://image.tmdb.org/t/p/w342/2hqneV1mOMtTdWlN4raBaoWWag7.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 745034,
-  "imdb": "tt13127236",
-  "tit": "Visita ao Lloyd Hotel pelo Google Earth",
-  "y": 2016
- },
- "visita-intima-2005": {
-  "u": "posteres/plex/visita-intima-2005.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 688200,
-  "imdb": "tt2088972",
-  "tit": "Visita Íntima",
-  "y": 2005,
-  "de": "https://image.tmdb.org/t/p/original/laARKUyjqffFwzEAZywfv0QQQ0k.jpg"
- },
- "zawxiperkwer-kaa-guardioes-da-floresta-2019": {
-  "u": "https://image.tmdb.org/t/p/w342/c1Q2tui4J551icsw1uJ3EuP0Agb.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 720128,
-  "tit": "Guardiões da Floresta",
-  "y": 2019
- },
- "a-palavra-arete-1982": {
-  "u": "https://m.media-amazon.com/images/M/MV5BOTgyNGVhMGMtNmQ2MS00MTJjLTg3YTItYjk0MjA0N2Y4YmE4XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
-  "fonte": "imdb",
-  "plex": 1,
-  "imdb": "tt50873230",
-  "tit": "A Palavra Aretê - Narrativas Sobre o Escritor João Ubaldo Ribeiro"
- },
- "a-sombra-dos-abutres-1998": {
-  "u": "posteres/plex/a-sombra-dos-abutres-1998.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 216422,
-  "imdb": "tt0120159",
-  "tit": "A Sombra dos Abutres",
-  "y": 1998,
-  "de": "https://m.media-amazon.com/images/M/MV5BZDUxY2VmMzUtMGVlOC00MTA0LWIxMzEtZDdjNGNiMDkyZDMwXkEyXkFqcGc@._V1_.jpg"
- },
- "anciao-versus-sociedade-1983": {
-  "u": "https://image.tmdb.org/t/p/w342/cGRmlhAE8WPHKrAEdPrgL8XTysI.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 901458,
-  "tit": "Ancião versus Sociedade",
-  "y": 2022
- },
- "animando-1983": {
-  "u": "posteres/plex/animando-1983.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 232228,
-  "imdb": "tt0298735",
-  "tit": "Animando",
-  "y": 1987,
-  "de": "https://m.media-amazon.com/images/M/MV5BM2JlYzMzMTYtZDhiMy00MjYwLTg5NDctZGZlNjVlNzc2NjZiXkEyXkFqcGc@._V1_.jpg"
- },
- "as-armas-e-o-povo-1975": {
-  "u": "https://m.media-amazon.com/images/M/MV5BNTk5MzdlZjYtZjNlYS00YzdlLTgwZTUtNzBhODk3ZWYwMWFiXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
-  "fonte": "imdb",
-  "plex": 1,
-  "tmdb": 327210,
-  "imdb": "tt0072657",
-  "tit": "As Armas e o Povo",
-  "y": 1977
- },
- "as-carrancas-do-sao-francisco-1974": {
-  "u": "posteres/plex/as-carrancas-do-sao-francisco-1974.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 685610,
-  "imdb": "tt14329096",
-  "tit": "As Carrancas do Rio São Francisco",
-  "y": 1981,
-  "de": "https://m.media-amazon.com/images/M/MV5BMDIzOTUyY2YtNDkyNy00NWRlLWIzNWItZWMwYjMxMGY5NTY2XkEyXkFqcGc@._V1_.jpg"
- },
- "forca-estranha-estranhos-prazeres-de-uma-mulher-casada-1983": {
-  "u": "posteres/plex/forca-estranha-estranhos-prazeres-de-uma-mulher-casada-1983.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 359312,
-  "imdb": "tt0275357",
-  "tit": "Força Estranha",
-  "y": 1980,
-  "de": "https://metadata-static.plex.tv/f/cb525b2a0e/fbb9bcfbd3c774f41dd02b854efaa0d9.jpg"
- },
- "forever-juntos-para-sempre-1993": {
-  "u": "https://image.tmdb.org/t/p/w342/qH8Fz7zi0LFrog7JiFmqA1rwuai.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 195509,
-  "imdb": "tt0104289",
-  "tit": "Forever",
-  "y": 1991
- },
- "lesbianismo-feminismo-1974": {
-  "u": "posteres/plex/lesbianismo-feminismo-1974.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 752333,
-  "tit": "Lesbianism Feminism",
-  "y": 1974,
-  "de": "https://image.tmdb.org/t/p/original/goV0WRHVN8Q5pvmqXZyrbRXqodW.jpg"
- },
- "maes-lesbicas-1972": {
-  "u": "https://image.tmdb.org/t/p/w342/y8xfGXdJWKpID5Acl7kM2lorkcf.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 593987,
-  "imdb": "tt34257048",
-  "tit": "Mães Lésbicas",
-  "y": 1972
- },
- "maquina-do-desejo-60-anos-do-teatro-oficina-2012": {
-  "u": "https://image.tmdb.org/t/p/w342/5ULM0iHxL2oLTKidcgFfELrOKhl.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 810212,
-  "imdb": "tt14432716",
-  "tit": "Máquina do Desejo",
-  "y": 2021
- },
- "monica-passos-1981": {
-  "u": "https://image.tmdb.org/t/p/w342/ulz55ldSGOElhMMVzy0iV8WI7hF.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 920660,
-  "tit": "Mônica Passos",
-  "y": 1981
- },
- "mueda-memoria-e-massacre-1981": {
-  "u": "posteres/plex/mueda-memoria-e-massacre-1981.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 337279,
-  "imdb": "tt0081194",
-  "tit": "Mueda: Memória e Massacre",
-  "y": 1980,
-  "de": "https://image.tmdb.org/t/p/original/eSe1Jh5K7Z7TV9FMfuOoUAS5Zi8.jpg"
- },
- "na-sua-companhia-2012": {
-  "u": "posteres/plex/na-sua-companhia-2012.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 213573,
-  "imdb": "tt2815564",
-  "tit": "Na Sua Companhia",
-  "y": 2011,
-  "de": "https://m.media-amazon.com/images/M/MV5BY2VkNDk0YTMtNzk5NS00MWUxLWFmYjEtYmY4N2RlYzQyY2Q1XkEyXkFqcGc@._V1_.jpg"
- },
- "o-jogo-2023": {
-  "u": "https://m.media-amazon.com/images/M/MV5BMTE0MDhmYzEtMmU0Yi00N2EzLWE4ZWYtYzgzMjk1YTQ2NzJjXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
-  "fonte": "imdb",
-  "plex": 1,
-  "imdb": "tt3101760",
-  "tit": "O Jogo",
-  "y": 2013
- },
- "o-mar-tambem-e-seu-2022": {
-  "u": "posteres/plex/o-mar-tambem-e-seu-2022.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 1065124,
-  "tit": "O mar também é seu",
-  "y": 2023,
-  "de": "https://image.tmdb.org/t/p/original/eKOGhR1So21C4Lq8spb7q1W8L0l.jpg"
- },
- "os-cravos-e-a-rocha-2014": {
-  "u": "https://m.media-amazon.com/images/M/MV5BMmQ4ODRhZGItN2I5My00M2U3LWEyY2UtZjI0Njk3NzAyNzAxXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
-  "fonte": "imdb",
-  "plex": 1,
-  "tmdb": 417570,
-  "imdb": "tt5753252",
-  "tit": "Os Cravos e a Rocha",
-  "y": 2015
- },
- "os-paspalhoes-e-pinoquio-2000-2000": {
-  "u": "https://m.media-amazon.com/images/M/MV5BN2I1Y2EyYWItYWM4Zi00ZTBlLTk3NjktNzE1NGVkOTU3ZDdiXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
-  "fonte": "imdb",
-  "plex": 1,
-  "tmdb": 263605,
-  "imdb": "tt0274707",
-  "tit": "Os Paspalhões em Pinóquio 2000",
-  "y": 1980
- },
- "programa-de-acao-cultural-1973": {
-  "u": "https://image.tmdb.org/t/p/w342/9DaYk62MoXjvwZ07EHk6BdTgdTA.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 1212021,
-  "tit": "Miocárdio em Cultura: Potenciais de Ação",
-  "y": 1942
- },
- "projeto-pixinguinha-2006": {
-  "u": "posteres/plex/projeto-pixinguinha-2006.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 896559,
-  "imdb": "tt16226330",
-  "tit": "8 Presidentes 1 Juramento: A História de um Tempo Presente",
-  "y": 2021,
-  "de": "https://metadata-static.plex.tv/e/gracenote/edcde0e176951d8b30541e59d4850e26.jpg"
- },
- "quand-le-soleil-dort-1954": {
-  "u": "https://m.media-amazon.com/images/M/MV5BZWRhNDNmY2QtOGQ5Ny00NDg4LWJlNjItNTA5Y2ZjYjI5YTJkXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
-  "fonte": "imdb",
-  "plex": 1,
-  "tmdb": 810928,
-  "imdb": "tt0331326",
-  "tit": "Quand Le Soleil Dort",
-  "y": 1954
- },
- "um-a-um-1976": {
-  "u": "posteres/plex/um-a-um-1976.webp",
-  "fonte": "plex",
-  "plex": 1,
-  "tmdb": 685506,
-  "imdb": "tt14064532",
-  "tit": "Um a um",
-  "y": 1976,
-  "de": "https://image.tmdb.org/t/p/original/ghcHh34jF2wuhQsAFGjvN7OeYJg.jpg"
- },
- "vaquejada-1982": {
-  "u": "https://image.tmdb.org/t/p/w342/ao7Y06CiCWrNmiwylEHzby2TxPh.jpg",
-  "fonte": "tmdb",
-  "plex": 1,
-  "tmdb": 329057,
-  "imdb": "tt13510762",
-  "tit": "A Vaquejada",
-  "y": 1970
  }
 }

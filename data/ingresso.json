@@ -1,5 +1,5 @@
 {
- "ate": 34632,
+ "ate": 34637,
  "filmes": {
   "100": {
    "a": [
@@ -30101,6 +30101,7 @@
   },
   "32973": {
    "a": [
+    2026,
     2027
    ],
    "d": "Mauro Farias",
@@ -31420,13 +31421,14 @@
   },
   "34107": {
    "a": [
-    2026
+    2026,
+    2027
    ],
    "d": "Marcelo Martinessi",
    "img": "https://festivaldorio.s3.amazonaws.com/2026/site/ingresso_com/ingresso_cartaz/narciso_p01cor_2026116354.jpg",
    "k": "quem-matou-narciso",
    "t": "Quem Matou Narciso?",
-   "to": "Narciso"
+   "to": "¿Quién Mató a Narciso?"
   },
   "34197": {
    "a": [
@@ -33848,6 +33850,7 @@
   "https://ingresso-a.akamaihd.net/prd/img/movie/cinco-vezes-favela/d954b775-8bfa-49f8-aceb-10dfe0f3d296.webp": true,
   "https://ingresso-a.akamaihd.net/prd/img/movie/cine-bacante-dona-flor-e-seus-dois-maridos/8c0fef16-0b57-4836-bef7-6126d03f6691.webp": true,
   "https://ingresso-a.akamaihd.net/prd/img/movie/cine-bacante-sermoes-a-historia-de-antonio-vieira/214c2698-8860-4b68-b43e-cda073b4c50c.webp": true,
+  "https://ingresso-a.akamaihd.net/prd/img/movie/cinema-aspirinas-e-urubus-mostra-pernambucana/97b43be2-84b1-4bb1-bb25-4d95890346c4.webp": true,
   "https://ingresso-a.akamaihd.net/prd/img/movie/como-era-gostoso-o-meu-frances/e148e86e-9018-4423-ab9b-676957be1db6.webp": true,
   "https://ingresso-a.akamaihd.net/prd/img/movie/copacabana-mon-amour/769df3a7-8367-45c7-b618-975679b6cfbb.webp": true,
   "https://ingresso-a.akamaihd.net/prd/img/movie/copan/db615ef2-babf-4e30-98f3-56ed90dcc4d3.webp": true,
@@ -34198,5 +34201,5 @@
   "https://ingresso-a.akamaihd.net/prd/img/movie/yamiyhex-as-mulheres-espirito/cc7b29f2-7595-49af-b741-7b87dc2b3f4e.jpg": true,
   "https://ingresso-a.akamaihd.net/prd/img/movie/zimba/4929839d-07cd-46e8-bfaa-9658038de9a2.jpg": true
  },
- "ultimo": 34632
+ "ultimo": 34637
 }
