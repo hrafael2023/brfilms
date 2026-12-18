@@ -123,8 +123,15 @@ def main():
             if mp:
                 a, t = (mp.group(1), mp.group(2)) if mp.re.pattern.startswith("^(\\d{4})") else (mp.group(2), mp.group(1))
                 pasta_ta = (norm(t), int(a))
+            # nome do arquivo "Diretor - Título (ano)" ou "Título (ano-ano)": coletâneas como o Projeto Thomaz Farkas
+            arq_ta = []
+            for a in arqs:
+                ma = re.match(r"^(?:.+? - )?(.+?) \((\d{4})(?:-(\d{4}))?\)\.\w+$", a.replace("\\", "/").split("/")[-1])
+                if ma:
+                    t_arq = norm(ma.group(1)).replace(" ", "")   # sem espaços: "In_Merica" no arquivo = "In’Merica" no catálogo
+                    arq_ta += [(t_arq, int(ma.group(2)))] + ([(t_arq, int(ma.group(3)))] if ma.group(3) else [])
             itens.append({
-                "k": int(m["ratingKey"]), "pasta": pasta_ta, "pnome": pasta, "arqs": [a.replace("\\", "/").split("/")[-1] for a in arqs], "t": [norm(m.get("title")), norm(m.get("originalTitle"))],
+                "k": int(m["ratingKey"]), "pasta": pasta_ta, "arq_ta": arq_ta, "pnome": pasta, "arqs": [a.replace("\\", "/").split("/")[-1] for a in arqs], "t": [norm(m.get("title")), norm(m.get("originalTitle"))],
                 "a": m.get("year"), "imdb": imdb,
                 "slug": m.get("slug") if str(m.get("guid", "")).startswith("plex://") else None,
                 "d": " ".join(norm(d.get("tag")) for d in m.get("Director", [])),
@@ -143,6 +150,11 @@ def main():
     for i in itens:
         if i["pasta"]:
             por_pasta.setdefault(i["pasta"], []).append(i)
+
+    por_arquivo = {}
+    for i in itens:
+        for ta in i["arq_ta"]:
+            por_arquivo.setdefault(ta, []).append(i)
 
     # itens que o Fix Match automático (plex_match.py) ligou: o título no Plex passa a ser o do catálogo dele
     por_k = {i["k"]: i for i in itens}
@@ -164,6 +176,10 @@ def main():
         imdb = (posteres.get(f["id"]) or {}).get("imdb")
         if not achado and imdb:
             achado = por_imdb.get(imdb)
+        if not achado:
+            pa = por_arquivo.get((norm(f["t"]).replace(" ", ""), f.get("a"))) or []
+            if len({i["k"] for i in pa}) == 1:
+                achado = pa[0]
         if not achado:
             cands = [i for i in por_titulo.get(norm(f["t"]), []) if not i["a"] or not f.get("a") or abs(i["a"] - f["a"]) <= 1]
             if len(cands) > 1:
