@@ -289,9 +289,21 @@ def poster_de(det):
     return None, bool(galeria or det.get("poster_path"))
 
 
+# Ligações com o TMDB conferidas e recusadas (outro filme com o mesmo título):
+# data/tmdb-errados.json {"id-do-filme": [ids do TMDB que não são ele]}. A busca não casa com elas.
+_ERRADOS = None
+
+
+def tmdb_errados(fid):
+    global _ERRADOS
+    if _ERRADOS is None:
+        _ERRADOS = ler_json("tmdb-errados.json", {})
+    return set(_ERRADOS.get(fid, []))
+
+
 def procurar_tmdb(f):
     """Devolve (resultado ou None, dados do filme brasileiro casado ou None)."""
-    vistos, cands = set(), []
+    vistos, cands = set(tmdb_errados(f["id"])), []
     buscas = [dict(query=f["t"], year=f["a"])] if f["a"] else []
     buscas.append(dict(query=f["t"]))
     for b in buscas:

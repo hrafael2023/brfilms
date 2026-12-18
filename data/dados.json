@@ -53655,56 +53655,7 @@
   "y": 2021
  },
  "desterro-2020-taciano-valerio": {
-  "elenco": [
-   [
-    "Carla Kinzo",
-    "Laura"
-   ],
-   [
-    "Otto Jr.",
-    "Israël"
-   ],
-   [
-    "Rômulo Braga",
-    "Júlio"
-   ],
-   [
-    "David Lobo",
-    "Lucas"
-   ],
-   [
-    "Isabél Zuaa",
-    "Woman in Bus"
-   ],
-   [
-    "Bárbara Colen",
-    "Woman in Bus"
-   ]
-  ],
-  "fot": [
-   "Bruno Risas"
-  ],
-  "gen": [
-   "Drama"
-  ],
-  "imdb": "tt10507176",
-  "mon": [
-   "Patrícia Saramago"
-  ],
-  "prod": [
-   "Filmes de Abril",
-   "Frutacine",
-   "Terratreme"
-  ],
-  "rot": [
-   "Maria Clara Escobar"
-  ],
-  "sin": "Uma casa está em chamas. Todas as casas. Uma viagem resulta em várias viagens e essa é sem regresso. Muitas mulheres falam. Contam suas histórias. A perda, a morte e a luta por ser, ao lado dos outros.",
-  "tit": "Desterro",
-  "tmdb": 656531,
-  "to": "Desterro",
-  "v": 2,
-  "y": 2021
+  "v": 2
  },
  "desvio-1953": {
   "elenco": [
@@ -53755,52 +53706,38 @@
  "desvio-2019": {
   "elenco": [
    [
-    "Daniel Porpino",
-    "Pedro"
+    "Regina Mahia",
+    ""
    ],
    [
-    "Annie Goretti",
-    "Pamela"
+    "Verinha Silva",
+    ""
    ],
    [
-    "Melania Silveira",
-    "Odete"
+    "Angetona Dorgilus",
+    ""
    ],
    [
-    "Fabiano Raposo",
-    "Leo"
+    "Phanel Georges",
+    ""
    ],
    [
-    "Thardelly Lima",
-    "Beira Bica"
-   ],
-   [
-    "Cely Farias",
-    "Andrea"
+    "Dona Alaíde",
+    ""
    ]
   ],
   "fot": [
-   "Lucas Barbi"
+   "Cristina Maure"
   ],
   "gen": [
    "Drama"
   ],
-  "imdb": "tt15216944",
   "mon": [
-   "Arthur Lins"
+   "Ricardo Mehedff"
   ],
-  "mus": [
-   "Vitor Cozilos Vitor"
-  ],
-  "prod": [
-   "Vitrine Filmes"
-  ],
-  "rot": [
-   "Arthur Lins"
-  ],
-  "sin": "Pedro recebe o direito de uma saída temporária da cadeia para visitar a sua família que mora em Patos. Nesse curto tempo ele irá confrontar seus antigos fantasmas e planejar os novos rumos de sua vida, enquanto descobre em Pâmela, uma prima adolescente, a mesma chama que queimava em seu peito.",
+  "sin": "Desvios, golpes e visitas inesperadas acontecem. Um sitio precisa de limpeza. Uma funcionária é contratada para os serviços. O prazo é curto e uma série de acontecimentos, aparentemente sem importância, impede que ela conclua suas atividades.",
   "tit": "Desvio",
-  "tmdb": 576521,
+  "tmdb": 1776943,
   "to": "Desvio",
   "v": 2,
   "y": 2019
@@ -53808,55 +53745,29 @@
  "desvio-2020": {
   "elenco": [
    [
-    "Daniel Porpino",
-    "Pedro"
-   ],
-   [
-    "Annie Goretti",
-    "Pamela"
-   ],
-   [
-    "Melania Silveira",
-    "Odete"
-   ],
-   [
-    "Fabiano Raposo",
-    "Leo"
-   ],
-   [
-    "Thardelly Lima",
-    "Beira Bica"
-   ],
-   [
-    "Cely Farias",
-    "Andrea"
+    "Flora Nakazone",
+    "voz"
    ]
   ],
-  "fot": [
-   "Lucas Barbi"
-  ],
   "gen": [
-   "Drama"
+   "Documentário"
   ],
-  "imdb": "tt15216944",
+  "imdb": "tt13733624",
   "mon": [
-   "Arthur Lins"
+   "Rodrigo Faustini"
   ],
   "mus": [
-   "Vitor Cozilos Vitor"
-  ],
-  "prod": [
-   "Vitrine Filmes"
+   "Lea Taragona"
   ],
   "rot": [
-   "Arthur Lins"
+   "Flora Nakazone"
   ],
-  "sin": "Pedro recebe o direito de uma saída temporária da cadeia para visitar a sua família que mora em Patos. Nesse curto tempo ele irá confrontar seus antigos fantasmas e planejar os novos rumos de sua vida, enquanto descobre em Pâmela, uma prima adolescente, a mesma chama que queimava em seu peito.",
+  "sin": "Um filme feito com imagens encontradas no lixo, sobre um país sem memória. Uma tentativa de elaboração do passado por meio de cartas sem remetente ou destinatário nomeados. Aqui a autoficção surge como caminho de busca pela origem, rumo a tocar aquilo que dorme.",
   "tit": "Desvio",
-  "tmdb": 576521,
+  "tmdb": 779327,
   "to": "Desvio",
   "v": 2,
-  "y": 2019
+  "y": 2021
  },
  "desvio-2021": {
   "elenco": [
@@ -84561,47 +84472,7 @@
   "y": 1994
  },
  "loucos-por-cinema-1994": {
-  "elenco": [
-   [
-    "Nuno Leal Maia",
-    ""
-   ],
-   [
-    "Denise Bandeira",
-    ""
-   ],
-   [
-    "Roberto Bonfim",
-    ""
-   ],
-   [
-    "Jairo Mattos",
-    ""
-   ],
-   [
-    "Noemi Marinho",
-    ""
-   ],
-   [
-    "Eduardo Conde",
-    ""
-   ]
-  ],
-  "gen": [
-   "Comédia"
-  ],
-  "imdb": "tt0261026",
-  "prod": [
-   "Asa Cinema e Video"
-  ],
-  "rot": [
-   "André Luiz Oliveira"
-  ],
-  "tit": "Louco por Cinema",
-  "tmdb": 313737,
-  "to": "Louco por Cinema",
-  "v": 2,
-  "y": 1994
+  "v": 2
  },
  "loucos-por-musica-1950": {
   "v": 2
@@ -104278,39 +104149,53 @@
  "o-barco-2020": {
   "elenco": [
    [
-    "Isabela Catão",
-    "Vera"
+    "Rômulo Braga",
+    ""
    ],
    [
-    "Carolinne Nunes",
-    "Josi"
+    "Everaldo Pontes",
+    ""
+   ],
+   [
+    "Samya de Lavor",
+    ""
+   ],
+   [
+    "Veronica Cavalcanti",
+    ""
+   ],
+   [
+    "Nanego Lira",
+    "Pedro"
    ]
   ],
   "fot": [
-   "Valentina Ricardo"
+   "Petrus Cariry"
   ],
   "gen": [
-   "Drama"
+   "Fantasia"
   ],
-  "imdb": "tt13153974",
+  "imdb": "tt8272406",
   "mon": [
-   "César Nogueira"
+   "Firmino Holanda"
   ],
   "mus": [
-   "Heverson Batista"
+   "João Victor Barroso"
   ],
   "prod": [
-   "Fita Crepe Filmes"
+   "Iluminura Filmes"
   ],
   "rot": [
-   "Bernardo Ale Abinader"
+   "Rosemberg Cariry",
+   "Petrus Cariry",
+   "Firmino Holanda"
   ],
-  "sin": "Vera é uma mulher religiosa que cuida de um barco no porto de Manaus. Ela precisa lidar com a irmã Josi, de quem discorda sobre como cuidar do barco e como viver a vida.",
-  "tit": "O Barco e O Rio",
-  "tmdb": 739483,
-  "to": "O Barco e O Rio",
+  "sin": "Uma mulher de uma comunidade de pescadores no Ceará tem 26 filhos, o nome de cada filho corresponde a uma letra do alfabeto. Ela  consegue decifrar o futuro a partir deles e prevê a chegada de um misterioso barco e de uma mulher pelas águas. O destino dessa comunidade será alterado por esses acontecimentos.",
+  "tit": "O Barco",
+  "tmdb": 533412,
+  "to": "O Barco",
   "v": 2,
-  "y": 2020
+  "y": 2018
  },
  "o-barco-e-o-rio-2020": {
   "elenco": [
@@ -131722,59 +131607,14 @@
   "y": 2014
  },
  "pele-2021": {
-  "elenco": [
-   [
-    "Pelé",
-    "Self"
-   ],
-   [
-    "Zagallo",
-    "Self"
-   ],
-   [
-    "Gilberto Gil",
-    "Self"
-   ],
-   [
-    "Benedita da Silva",
-    "Self"
-   ],
-   [
-    "Fernando Henrique Cardoso",
-    "Self"
-   ],
-   [
-    "Amarildo",
-    "Self"
-   ]
-  ],
-  "fot": [
-   "Michael Latham"
-  ],
   "gen": [
    "Documentário"
   ],
-  "imdb": "tt13842562",
-  "mon": [
-   "Julian Hart",
-   "Andrew Hewitt",
-   "Matteo Bini"
-  ],
-  "mus": [
-   "Antonio Pinto",
-   "Felipe Romão",
-   "Gabriel Ferreira"
-  ],
-  "prod": [
-   "Pitch Productions",
-   "Saraguina Filmes"
-  ],
-  "sin": "Documentário que retrata a vida de Pelé, da busca pela perfeição à condição de mito. Abrangendo um extraordinário período de 12 anos, a produção mostra como o único jogador a vencer três Copas do Mundo passou de astro do futebol em 1958 a herói nacional em 1970, uma época radical e turbulenta no Brasil.",
-  "tit": "Pelé",
-  "tmdb": 785976,
-  "to": "Pelé",
+  "sin": "Um olhar sobre a interação entre os habitantes das cidades brasileiras e o que está expresso em seus muros e paredes. Grafites, pichações, símbolos indecifráveis, palavras de ordem e declarações de amor revelam desejos, medos, fantasias e devaneios. Letras e desenhos misturam-se àqueles que se movem pelos espaços públicos. A narrativa urgente das ruas expressa discursos visuais que revestem como epiderme as cidades brasileiras.",
+  "tit": "Pele",
+  "tmdb": 893398,
+  "to": "Pele",
   "v": 2,
-  "wd": "Q105694930",
   "y": 2021
  },
  "pele-2021-ben-nicholas": {
@@ -135978,15 +135818,7 @@
   "y": 1983
  },
  "programa-de-acao-cultural-1973": {
-  "gen": [
-   "Documentário"
-  ],
-  "sin": "Detalhes de uma câmera cinematográfica adaptada a um tubo com lente para filmar o experimento científico. As células miocárdicas são colocadas num microscópio pelo dr. Carlos Chagas Filho e imagens microscópicas captam os estímulos externos provocados na cultura de células. Um esquema gráfico explica o experimento (bateria com fios ao lado do projetor e da lente). Os impulsos elétricos das células miocárdicas mostrados na exibição de um ponto branco que se desloca sobre um fundo negro.",
-  "tit": "Miocárdio em Cultura: Potenciais de Ação",
-  "tmdb": 1212021,
-  "to": "Miocárdio em Cultura: Potenciais de Ação",
-  "v": 2,
-  "y": 1942
+  "v": 2
  },
  "proibido-nascer-no-paraiso-2021": {
   "fot": [
@@ -162671,28 +162503,15 @@
   "v": 2
  },
  "uma-questao-de-genero-1988": {
-  "fot": [
-   "Walter Carvalho"
-  ],
   "gen": [
    "Documentário"
   ],
-  "imdb": "tt0324356",
-  "mon": [
-   "Francisco Moreira"
-  ],
-  "mus": [
-   "Marcus Vinicius"
-  ],
-  "rot": [
-   "Manfredo Caldas"
-  ],
-  "sin": "\"(...) a recuperação da memória da população em geral através de denúncias e relatos/testemunhos de pessoas que tiveram relação ou participação nas lutas e trabalhos no meio rural paraibano, traçando assim uma trajetória de sofrimentos e lutas do povo nordestino. Nesse sentido, tentamos analisar os vários níveis de violência no campo tendo como referência o estado da Paraíba, não existindo neste panorama, a esperança de que as classes dominantes cheguem a resolver verdadeiramente a situação nordestina. Assim, no jogo das forças sociais, o Estado aparece ligado aos interesses dominantes ao mesmo tempo em que é a última instância da qual o povo pode esperar soluções.\" (CNBB/OI)",
-  "tit": "Uma Questão de Terra",
-  "tmdb": 516712,
-  "to": "Uma Questão de Terra",
+  "sin": "O documentário mostra como a violência doméstica é generalizada na sociedade brasileira e algumas ações para conter o crescimento de casos, além da condição das vítimas sob proteção do Estado.",
+  "tit": "Uma Questão De Gênero",
+  "tmdb": 979574,
+  "to": "Uma Questão De Gênero",
   "v": 2,
-  "y": 1988
+  "y": 1998
  },
  "uma-questao-de-terra-1986": {
   "fot": [
@@ -162792,35 +162611,7 @@
   "y": 2009
  },
  "uns-bracos-2009-jom-tob-azulay": {
-  "elenco": [
-   [
-    "Celso Frateschi",
-    "Solicitador Borges"
-   ],
-   [
-    "Ana Petta",
-    "Dona Severina"
-   ],
-   [
-    "Antônio Moraes",
-    "Inácio"
-   ]
-  ],
-  "gen": [
-   "Drama"
-  ],
-  "imdb": "tt2245251",
-  "prod": [
-   "RECORD",
-   "Contém Conteúdo"
-  ],
-  "sin": "Uma adaptação sutil de uma história clássica do maior escritor brasileiro: Machado de Assis. A história se passa no Rio de Janeiro em pleno século XIX. O adolescente Inácio mora na casa de Borges e trabalha como aprendiz. Sua rotina de tédio e solidão só é quebrada em momentos que vê os braços nus do chefe da esposa. Ao perceber que é desejado por ele, passa a tratá-lo com carinho. Um romance silencioso e proibido é contado com romance e poesia.",
-  "tit": "Uns Braços",
-  "tmdb": 45532,
-  "to": "Uns Braços",
-  "v": 2,
-  "wd": "Q129676409",
-  "y": 2009
+  "v": 2
  },
  "urdido-2021": {
   "v": 2
@@ -163728,29 +163519,7 @@
   "y": 1970
  },
  "vaquejada-1982": {
-  "elenco": [
-   [
-    "Ariano Suassuna",
-    "Ele mesmo"
-   ],
-   [
-    "Lenio Braga",
-    "Narrador"
-   ]
-  ],
-  "gen": [
-   "Documentário"
-  ],
-  "imdb": "tt13510762",
-  "prod": [
-   "Thomaz Farkas"
-  ],
-  "sin": "Vaquejada: festa do ciclo do gado. Os mitos do homem nordestino neste documento sobre uma vaquejada realizada nos sertões agrestes da Paraíba.",
-  "tit": "A Vaquejada",
-  "tmdb": 329057,
-  "to": "A Vaquejada",
-  "v": 2,
-  "y": 1970
+  "v": 2
  },
  "varias-vidas-de-joana-2009": {
   "v": 2

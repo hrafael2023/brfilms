@@ -13065,15 +13065,6 @@
   "u": "https://ingresso-a.akamaihd.net/prd/img/movie/desterro/eaa626d2-f665-4d9f-ae6a-1d7f3f90edbc.jpg",
   "y": 2019
  },
- "desterro-2020-taciano-valerio": {
-  "conf": 0.85,
-  "fonte": "tmdb",
-  "imdb": "tt10507176",
-  "tit": "Desterro",
-  "tmdb": 656531,
-  "u": "https://image.tmdb.org/t/p/w342/w3y7C8p2CfenguopR2yCOlIthP0.jpg",
-  "y": 2021
- },
  "desvio-1953": {
   "conf": 1.0,
   "fonte": "tmdb",
@@ -13086,20 +13077,20 @@
  "desvio-2019": {
   "conf": 1.0,
   "fonte": "tmdb",
-  "imdb": "tt15216944",
+  "imdb": null,
   "tit": "Desvio",
-  "tmdb": 576521,
-  "u": "https://image.tmdb.org/t/p/w342/x1GCvmubNCkgKCfeOQDJmMrqIpu.jpg",
+  "tmdb": 1776943,
+  "u": "https://image.tmdb.org/t/p/w342/sTHX27H9uJuGeOK0CRS5hVvyNDi.jpg",
   "y": 2019
  },
  "desvio-2020": {
-  "conf": 0.85,
+  "conf": 1.0,
   "fonte": "tmdb",
-  "imdb": "tt15216944",
+  "imdb": "tt13733624",
   "tit": "Desvio",
-  "tmdb": 576521,
-  "u": "https://image.tmdb.org/t/p/w342/x1GCvmubNCkgKCfeOQDJmMrqIpu.jpg",
-  "y": 2019
+  "tmdb": 779327,
+  "u": "https://image.tmdb.org/t/p/w342/9Bnx7RTD2s7PajyZ6fYlRrdZD4Z.jpg",
+  "y": 2021
  },
  "desvio-2021": {
   "conf": 1.0,
@@ -20927,14 +20918,6 @@
   "u": "https://a.ltrbxd.com/resized/film-poster/2/4/0/6/1/4/240614-louco-por-cinema-0-2000-0-3000-crop.jpg?v=aac901a012",
   "y": 1994
  },
- "loucos-por-cinema-1994": {
-  "conf": 0.84,
-  "fonte": "imdb",
-  "imdb": "tt0261026",
-  "tit": "Louco Por Cinema",
-  "u": "https://m.media-amazon.com/images/M/MV5BYjNiNzAwNjUtNmJjYy00ZTY4LWJmMDMtYjM5OTZlMWNmNmQ1XkEyXkFqcGc@._V1_QL75_UX380_.jpg",
-  "y": 1995
- },
  "loucos-por-musica-1950": {
   "conf": 0.9,
   "fonte": "letterboxd",
@@ -25695,12 +25678,11 @@
  },
  "o-barco-2020": {
   "conf": 1.0,
-  "fonte": "ingresso",
-  "imdb": "tt13153974",
-  "ingresso": "o-barco",
-  "tit": "O Barco ",
-  "tmdb": 739483,
-  "u": "https://ingresso-a.akamaihd.net/img/cinema/cartaz/22488-cartaz.jpg",
+  "fonte": "tmdb",
+  "imdb": "tt8272406",
+  "tit": "O Barco",
+  "tmdb": 533412,
+  "u": "https://image.tmdb.org/t/p/w342/2eUc4AN53u4aQLid56H7NJE8s4B.jpg",
   "y": 2018
  },
  "o-barco-e-o-rio-2020": {
@@ -32178,14 +32160,13 @@
   "y": 2014
  },
  "pele-2021": {
-  "conf": 0.9,
-  "fonte": "ingresso",
-  "imdb": "tt13842562",
-  "ingresso": "pele",
+  "conf": 1.0,
+  "fonte": "tmdb",
+  "imdb": null,
   "tit": "Pele",
-  "tmdb": 785976,
-  "u": "https://ingresso-a.akamaihd.net/prd/img/movie/pele/cf80b2a4-1c49-4af9-a49c-8dd7f02155f4.webp",
-  "y": 2023
+  "tmdb": 893398,
+  "u": "https://image.tmdb.org/t/p/w342/yC27fQi0rXkIVrSCLDNMzqrfUiK.jpg",
+  "y": 2021
  },
  "pele-2021-ben-nicholas": {
   "conf": 1.0,
@@ -33258,14 +33239,6 @@
   "tmdb": 259547,
   "u": "https://image.tmdb.org/t/p/w342/dwtPxLlJX0gyfOAOc78TvUuvCeA.jpg",
   "y": 1983
- },
- "programa-de-acao-cultural-1973": {
-  "fonte": "tmdb",
-  "plex": 1,
-  "tit": "Miocárdio em Cultura: Potenciais de Ação",
-  "tmdb": 1212021,
-  "u": "https://image.tmdb.org/t/p/w342/9DaYk62MoXjvwZ07EHk6BdTgdTA.jpg",
-  "y": 1942
  },
  "proibido-nascer-no-paraiso-2021": {
   "conf": 1.0,
@@ -39905,12 +39878,13 @@
   "y": 2020
  },
  "uma-questao-de-genero-1988": {
-  "conf": 0.91,
-  "fonte": "imdb",
-  "imdb": "tt0324356",
-  "tit": "Uma Questão de Terra",
-  "u": "https://m.media-amazon.com/images/M/MV5BZWU1MGU5MTYtNjRkZi00MWY3LThiNzgtNjAzNjUzN2Q1ZThjXkEyXkFqcGc@._V1_QL75_UX380_.jpg",
-  "y": 1988
+  "conf": 1.0,
+  "fonte": "tmdb",
+  "imdb": null,
+  "tit": "Uma Questão De Gênero",
+  "tmdb": 979574,
+  "u": "https://image.tmdb.org/t/p/w342/z3J1uXXdJg7b0W3bVIEjXjvsYh9.jpg",
+  "y": 1998
  },
  "uma-questao-de-terra-1986": {
   "conf": 0.6,
@@ -39930,15 +39904,6 @@
   "y": 2001
  },
  "uns-bracos-2009": {
-  "conf": 1.0,
-  "fonte": "tmdb",
-  "imdb": "tt2245251",
-  "tit": "Uns Braços",
-  "tmdb": 45532,
-  "u": "https://image.tmdb.org/t/p/w342/4ruHJpeh3aliNWrOyHpiXxkFqJc.jpg",
-  "y": 2009
- },
- "uns-bracos-2009-jom-tob-azulay": {
   "conf": 1.0,
   "fonte": "tmdb",
   "imdb": "tt2245251",
@@ -40153,15 +40118,6 @@
   "conf": 0.97,
   "fonte": "tmdb",
   "imdb": "tt13510762",
-  "tit": "A Vaquejada",
-  "tmdb": 329057,
-  "u": "https://image.tmdb.org/t/p/w342/ao7Y06CiCWrNmiwylEHzby2TxPh.jpg",
-  "y": 1970
- },
- "vaquejada-1982": {
-  "fonte": "tmdb",
-  "imdb": "tt13510762",
-  "plex": 1,
   "tit": "A Vaquejada",
   "tmdb": 329057,
   "u": "https://image.tmdb.org/t/p/w342/ao7Y06CiCWrNmiwylEHzby2TxPh.jpg",
