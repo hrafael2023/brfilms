@@ -35,7 +35,6 @@ filmes:
   - os-ultimos-cangaceiros-2011
   - a-luneta-do-tempo-2014
   - feminino-cangaco-2016
-  - lampiao-da-esquina-2016
 ---
 Os críticos apelidaram de *Nordestern* o filme de cangaço, numa brincadeira com o western estadunidense. Esta coleção reúne 31 títulos que vão de **O Cangaceiro** (1953), de Lima Barreto, produzido pela Vera Cruz, aos ciclos de aventura e vingança dirigidos por Carlos Coimbra, como **Lampião, O Rei do Cangaço** e **Corisco, O Diabo Loiro**, passando pelas comédias de Mazzaropi e dos Trapalhões e por apropriações mais livres, como **Orgia ou o Homem que Deu Cria** e **A Luneta do Tempo**, de Alceu Valença.
 
