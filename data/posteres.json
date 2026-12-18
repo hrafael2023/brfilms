@@ -7658,11 +7658,11 @@
  },
  "berenice-2017": {
   "conf": 1.0,
-  "fonte": "tmdb",
-  "imdb": "tt7504268",
+  "fonte": "imdb",
+  "imdb": "tt6738034",
   "tit": "Berenice",
-  "tmdb": 478656,
-  "u": "https://image.tmdb.org/t/p/w342/1c0YeuLvKeK3si8q24f7UAY45Mz.jpg",
+  "tmdb": 827353,
+  "u": "posteres/manual/berenice-2017.webp",
   "y": 2017
  },
  "berenice-procura-2017": {
