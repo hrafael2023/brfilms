@@ -1,0 +1,46 @@
+{
+ "ref": "51ig9hn9nrad",
+ "pedido": "10 filmes sobre futebol na década de 70 e 80",
+ "criado": "2026-12-21T23:56:09+00:00",
+ "modo": "filtros",
+ "status": "ok",
+ "titulo": "Futebol nos anos 70 e 80",
+ "descricao": "Dez filmes brasileiros das décadas de 1970 e 1980 sobre futebol, seus craques, torcidas e estádios.",
+ "aviso": "A seleção busca termos ligados ao futebol em títulos e sinopses; podem aparecer filmes que só mencionam o tema.",
+ "filtros": {
+  "ano_de": 1970,
+  "ano_ate": 1989,
+  "metragem": [],
+  "diretores": [],
+  "pessoas": [],
+  "generos": [],
+  "palavras": [
+   "futebol",
+   "futebolista",
+   "jogador de bola",
+   "Copa do Mundo",
+   "Maracanã",
+   "Pelé",
+   "Garrincha",
+   "Corinthians",
+   "Flamengo",
+   "seleção brasileira",
+   "torcida",
+   "torcedor"
+  ],
+  "quantidade": 10
+ },
+ "total": 10,
+ "ids": [
+  "a-matematica-e-o-futebol-1970",
+  "bandeiras-e-futebol-1972",
+  "o-anjo-negro-1972",
+  "novos-baianos-futebol-clube-1973",
+  "futebol-brasileiro-preparacao-tecnica-1974",
+  "isto-e-pele-1974",
+  "passe-livre-1974",
+  "vivencia-de-campeoes-1975",
+  "a-flor-da-pele-1976",
+  "copa-78-o-poder-do-futebol-1979"
+ ]
+}
