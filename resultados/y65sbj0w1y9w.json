@@ -1,0 +1,43 @@
+{
+ "ref": "y65sbj0w1y9w",
+ "pedido": "Faça uma coleção inspirada nesse post: https://www.instagram.com/p/DhOEl7RETzA/?img_index=8&gwpx=MW9kOHI2cHI5MGxlNA==",
+ "criado": "2026-12-21T22:43:28+00:00",
+ "modo": "filtros",
+ "status": "ok",
+ "titulo": "Coleção a definir",
+ "descricao": "Seleção provisória do catálogo, aguardando a descrição do tema do post indicado.",
+ "aviso": "Não consigo abrir links do Instagram; descreva o tema, filmes, pessoas ou época do post para montar a coleção.",
+ "filtros": {
+  "ano_de": 0,
+  "ano_ate": 0,
+  "metragem": [],
+  "diretores": [],
+  "pessoas": [],
+  "generos": [],
+  "palavras": [],
+  "quantidade": 20
+ },
+ "total": 20,
+ "ids": [
+  "carnaval-em-curitiba-1910",
+  "cerimonias-da-inauguracao-da-catedral-em-santa-maria-1910",
+  "corrida-de-sao-goncalo-1910",
+  "visita-do-dr-pedro-de-toledo-1911",
+  "cidade-de-bebedouro-1912",
+  "fatos-historicos-do-tiro-de-guerra-19-rio-branco-1912",
+  "homenagens-e-funerais-do-barao-do-rio-branco-1912",
+  "os-oculos-do-vovo-1913",
+  "um-domingo-em-casa-de-vovo-1916",
+  "rituais-e-festas-bororo-1917",
+  "exemplo-regenerador-1919",
+  "o-que-foi-o-carnaval-de-1920-1920",
+  "primeira-missa-campal-1920",
+  "amazonia-e-rio-exposicao-de-1922-1922",
+  "companhia-fabril-de-cubatao-1922",
+  "companhia-lumber-1922",
+  "no-paiz-das-amazonas-1922",
+  "sociedade-anonima-fabrica-votorantim-1922",
+  "cancao-da-primavera-1923",
+  "a-real-nave-italia-no-rio-grande-do-sul-1924"
+ ]
+}
