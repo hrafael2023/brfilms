@@ -1,7 +1,7 @@
 ---
 titulo: Futebol nos anos 70
 data: 2026-12-21
-criada: 2026-12-21T23:57:47Z
+criada: 2026-12-22T00:00:34Z
 descricao: Dez filmes brasileiros dos anos 1970 que olham o futebol pelo ensino, pelo documentário e pela ficção.
 pedido: 10 filmes sobre futebol na década de 70 e 80
 filmes:
@@ -13,7 +13,6 @@ filmes:
   - isto-e-pele-1974
   - passe-livre-1974
   - vivencia-de-campeoes-1975
-  - a-flor-da-pele-1976
   - copa-78-o-poder-do-futebol-1979
 ---
 Esta seleção reúne dez filmes realizados entre 1970 e 1979 em que o futebol aparece como tema, cenário ou pretexto. Há curtas educativos, como *A Matemática e o Futebol*, que usa imagens do esporte para introduzir a Matemática Moderna, *Bandeiras e Futebol*, sobre a bandeira como elo entre torcedor e clube, e *Futebol Brasileiro, Preparação Técnica*, que parte de crianças num campinho para refletir sobre a formação do atleta.
