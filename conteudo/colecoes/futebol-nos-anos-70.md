@@ -3,6 +3,7 @@ titulo: Futebol nos anos 70
 data: 2026-12-21
 criada: 2026-12-22T00:00:52Z
 descricao: Dez filmes brasileiros dos anos 1970 que olham o futebol pelo ensino, pelo documentário e pela ficção.
+capa: isto-e-pele-1974
 pedido: 10 filmes sobre futebol na década de 70 e 80
 filmes:
   - a-matematica-e-o-futebol-1970
