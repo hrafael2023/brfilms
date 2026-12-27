@@ -42,7 +42,8 @@
 
   // ---------- catálogo (os mesmos arquivos do site)
   const FILMES = new Map();   // id -> filme
-  let resultados = [], selecionados = new Set(), capa = null, aba = "res", slugManual = false;
+  let resultados = [], selecionados = new Set(), capas = [], aba = "res", slugManual = false;
+  const MAX_CAPAS = 3;   // 1ª no centro do thumbnail, 2ª à esquerda, 3ª à direita
   let criada = null;   // hora em que a coleção foi publicada pela primeira vez: desempata a ordem das do mesmo dia
 
   function poster(f, auto, manuais) {   // mesma regra do poster() do app.js
@@ -95,7 +96,7 @@
     $("aba-sel").setAttribute("aria-selected", aba === "sel");
     $("vazio").hidden = lista.length > 0;
     $("vazio").innerHTML = aba === "sel" ? "Nenhum filme selecionado ainda."
-      : "Descreva a coleção e clique em <b>Gerar com IA</b>, ou procure filmes em <b>Buscar no catálogo</b>. Clique num filme para marcar ou desmarcar; a ★ define a capa.";
+      : "Descreva a coleção e clique em <b>Gerar com IA</b>, ou procure filmes em <b>Buscar no catálogo</b>. Clique num filme para marcar ou desmarcar; a ★ escolhe até 3 cartazes para a capa (1º no centro, 2º à esquerda, 3º à direita).";
     $("grade").innerHTML = lista.slice(0, 600).map((id) => {
       const f = FILMES.get(id), sel = selecionados.has(id);
       return `<li class="${sel ? "sel" : ""}" data-id="${esc(id)}">
@@ -105,22 +106,28 @@
           <span class="tit">${esc(f.t)}</span></span>
         </button>
         <span class="marca">${sel ? "✓" : ""}</span>
-        <button class="estrela ${capa === id ? "ativa" : ""}" data-acao="capa" title="Usar como capa">★</button>
+        <button class="estrela ${capas.includes(id) ? "ativa" : ""}" data-acao="capa" ${capas.includes(id) ? `data-n="${capas.indexOf(id) + 1}"` : ""} title="${capas.includes(id) ? `Capa ${capas.indexOf(id) + 1} (${["centro", "esquerda", "direita"][capas.indexOf(id)]}): clique para tirar` : "Usar como capa"}">★</button>
       </li>`;
     }).join("");
   }
-  function mostraCapa() { const f = capa && FILMES.get(capa); $("c-capa").value = f ? `${f.t} (${f.a || "s/ano"})` : ""; }
+  function mostraCapa() { $("c-capa").value = capas.map((i, n) => { const f = FILMES.get(i); return `${n + 1}. ${f.t} (${f.a || "s/ano"})`; }).join("  ·  "); }
+  const limpaCapas = () => { capas = capas.filter((i) => selecionados.has(i)); };
   $("grade").addEventListener("click", (e) => {
     const li = e.target.closest("li"); if (!li) return;
     const id = li.dataset.id, acao = e.target.closest("[data-acao]")?.dataset.acao;
-    if (acao === "capa") { capa = capa === id ? null : id; if (capa) selecionados.add(id); }
-    else if (acao === "marcar") { selecionados.has(id) ? selecionados.delete(id) : selecionados.add(id); if (!selecionados.has(capa)) capa = null; }
+    if (acao === "capa") {
+      if (capas.includes(id)) capas = capas.filter((i) => i !== id);
+      else if (capas.length >= MAX_CAPAS) { status($("st-salvar"), `A capa já tem ${MAX_CAPAS} cartazes. Clique na ★ de um deles para tirar antes de escolher outro.`, "erro"); return; }
+      else { capas.push(id); selecionados.add(id); }
+      status($("st-salvar"), "");
+    }
+    else if (acao === "marcar") { selecionados.has(id) ? selecionados.delete(id) : selecionados.add(id); limpaCapas(); }
     mostraCapa(); desenha();
   });
   $("aba-res").onclick = () => { aba = "res"; desenha(); };
   $("aba-sel").onclick = () => { aba = "sel"; desenha(); };
   $("b-todos").onclick = () => { (aba === "res" ? resultados : [...selecionados]).forEach((i) => selecionados.add(i)); desenha(); };
-  $("b-nenhum").onclick = () => { (aba === "res" ? resultados : [...selecionados]).forEach((i) => selecionados.delete(i)); if (!selecionados.has(capa)) capa = null; mostraCapa(); desenha(); };
+  $("b-nenhum").onclick = () => { (aba === "res" ? resultados : [...selecionados]).forEach((i) => selecionados.delete(i)); limpaCapas(); mostraCapa(); desenha(); };
 
   // ---------- gerar com IA (GitHub Action)
   function chipsFiltros(f) {
@@ -176,7 +183,7 @@
       const r = await disparaIA({ pedido, ref: novoRef(), modo: "filtros" }, $("b-ia-txt"));
       $("criterios").innerHTML = chipsFiltros(r.filtros);
       resultados = r.ids.filter((i) => FILMES.has(i));
-      selecionados = new Set(resultados); capa = null; mostraCapa();
+      selecionados = new Set(resultados); capas = []; mostraCapa();
       if (!$("c-titulo").value || confirm("Substituir título e descrição pelos sugeridos pela IA?")) {
         $("c-titulo").value = r.titulo; $("c-descricao").value = r.descricao;
         if (!slugManual) $("c-slug").value = slugify(r.titulo);
@@ -252,7 +259,7 @@
   }
   $("escolha").onchange = async () => {
     const nome = $("escolha").value;
-    selecionados = new Set(); resultados = []; capa = null; slugManual = false; criada = null;
+    selecionados = new Set(); resultados = []; capas = []; slugManual = false; criada = null;
     ["c-titulo", "c-slug", "c-descricao", "c-texto", "c-capa", "pedido"].forEach((i) => ($(i).value = ""));
     $("c-data").value = hoje(); $("criterios").innerHTML = ""; status($("st-ia"), ""); status($("st-textos"), "");
     if (nome) {
@@ -264,7 +271,7 @@
         $("c-titulo").value = meta.titulo || ""; $("c-slug").value = nome; slugManual = true;
         $("c-descricao").value = meta.descricao || ""; $("c-texto").value = corpo; $("c-data").value = meta.data || hoje();
         $("pedido").value = meta.pedido || ""; criada = meta.criada || null;
-        capa = meta.capa && FILMES.has(meta.capa) ? meta.capa : null; mostraCapa();
+        capas = [].concat(meta.capa || []).filter((i) => FILMES.has(i) && selecionados.has(i)).slice(0, MAX_CAPAS); mostraCapa();
         if (fora.length) status($("st-ia"), `${fora.length} filme(s) desta coleção não estão mais no catálogo e vão sair ao publicar: ${esc(fora.join(", "))}.`, "erro");
       } catch (e) { status($("st-ia"), e.message, "erro"); }
     }
@@ -284,7 +291,9 @@
     const linhas = ["---", `titulo: ${limpa(titulo)}`, `data: ${$("c-data").value || hoje()}`,
       `criada: ${($("escolha").value && criada) || new Date().toISOString().slice(0, 19) + "Z"}`];
     if (limpa($("c-descricao").value)) linhas.push(`descricao: ${limpa($("c-descricao").value)}`);
-    if (capa && FILMES.has(capa)) linhas.push(`capa: ${capa}`);
+    const cs = capas.filter((i) => FILMES.has(i) && selecionados.has(i));
+    if (cs.length === 1) linhas.push(`capa: ${cs[0]}`);
+    else if (cs.length > 1) linhas.push("capa:", ...cs.map((i) => `  - ${i}`));
     if (limpa($("pedido").value)) linhas.push(`pedido: ${limpa($("pedido").value)}`);
     linhas.push("filmes:", ...ids.map((i) => `  - ${i}`), "---");
     const texto = $("c-texto").value.trim();

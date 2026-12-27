@@ -8,6 +8,8 @@ Cada coleção é um arquivo conteudo/colecoes/<nome>.md (como no brstamps):
     data: 2026-12-18
     descricao: Uma frase.
     capa: viramundo-1965          (id do filme; opcional)
+                                  (ou uma lista de até 3 ids: 1º no centro do
+                                   thumbnail, 2º à esquerda, 3º à direita)
     pedido: o pedido feito à IA   (opcional; o /admin/ usa para "Refazer busca")
     filmes:
       - memoria-do-cangaco-1964
@@ -146,7 +148,13 @@ def gerar(base_html, poster_de, filmes):
         if not ids:
             continue
         ids.sort(key=lambda i: (por_id[i].get("a") or 9999, por_id[i]["t"]))
-        capa = meta.get("capa") if meta.get("capa") in ids else next((i for i in ids if poster_de(i)[0]), ids[0])
+        escolhidas = []
+        for i in (meta.get("capa") if isinstance(meta.get("capa"), list) else [meta.get("capa")]):
+            if i in ids and i not in escolhidas:
+                escolhidas.append(i)
+        escolhidas = escolhidas[:3]
+        meta["_capas"] = escolhidas
+        capa = escolhidas[0] if escolhidas else next((i for i in ids if poster_de(i)[0]), ids[0])
         cols.append((meta, corpo_md, ids, capa))
 
     def gravar(caminho, html):
@@ -195,7 +203,10 @@ def gerar(base_html, poster_de, filmes):
     # ---------- lista de coleções
     cards = []
     for meta, _, ids, capa in cols:
-        outros = [i for i in ids if i != capa and poster_de(i)[0]][:3]
+        # na pilha: 1º à esquerda, 2º à direita, 3º atrás. As capas escolhidas no /admin/
+        # (2ª e 3ª) vêm primeiro; o resto é completado com os outros filmes que têm pôster
+        extras = [i for i in meta.get("_capas", [])[1:]]
+        outros = (extras + [i for i in ids if i != capa and i not in extras and poster_de(i)[0]])[:3]
         cards.append(f"""
     <li><a class="colecao" href="colecoes/{e(meta['slug'])}/">
       <span class="colecao-capa">{img(capa, 'eager' if len(cards) < 3 else 'lazy')}<span class="colecao-pilha">{''.join(img(i) for i in outros)}</span></span>

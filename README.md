@@ -77,6 +77,7 @@ Configuração (uma vez):
    cole o token e crie uma senha: ele fica guardado criptografado no navegador
    (`assets/admin-cofre.js`). Se o navegador já tem o token do site, o /admin/ só pede a senha.
 
-Uso: **Gerar com IA** (~30–60 s), marque e desmarque filmes, ★ escolhe a capa, **Sugerir
+Uso: **Gerar com IA** (~30–60 s), marque e desmarque filmes, ★ escolhe até 3 cartazes para a capa da coleção (o 1º fica no centro do
+thumbnail, o 2º à esquerda e o 3º à direita; com menos de 3, o resto é completado com outros filmes), **Sugerir
 textos com IA** escreve título, descrição e texto a partir dos filmes marcados, e **Publicar
 coleção** grava o `.md` na main. Em cerca de 2 minutos a coleção está no site.
